@@ -1,24 +1,10 @@
-NKA01|Kartalkaya|Kartalkaya ski Bolu
-NDA01|Davraz|Davraz ski Isparta
-NJA01|Saklıkent kayak|Saklikent ski Antalya
-NJB01|Ergan|Ergan mountain ski Erzincan
-NJC01|Zigana|Zigana ski Gumushane
-NJD01|Bozdağ kayak|Bozdag ski Odemis
-NJE01|Keltepe|Keltepe ski Karabuk
-NJF01|Konaklı|Konakli ski Erzurum
-NJG01|Yıldız Dağı|Yildiz Dagi ski Sivas
-NJH01|Hazarbaba|Hazarbaba ski Elazig
-NJI01|Nemrut Tatvan kayak|Nemrut ski Tatvan
-NJJ01|Yalnızçam|Yalnizcam ski Ardahan
-NJK01|Salda kayak|Salda ski Burdur
-NJL01|Elmadağ kayak|Elmadag ski Ankara
-NJM01|Hesarek|Hesarek ski Bingol
-NWA01|Alara Çayı|Alara river Alanya
-NWB01|Göksu|Goksu river Silifke
-NWC01|Munzur|Munzur river Tunceli
-NWD01|Barhal|Barhal river Yusufeli
-NWE01|Zap|Zap river Hakkari
-NWF01|Botan|Botan river Siirt
-NWG01|Harşit|Harsit river Torul
-NWH01|İkizdere|Ikizdere river Rize
-NWI01|Kemaliye Fırat|Euphrates Kemaliye canyon
+NJA01|Saklıkent Antalya kayak|Saklıkent Kayak Merkezi
+NJB01|Ergan|Ergan Dağı Kayak Merkezi
+NJD01|Bozdağ|Bozdağ Ödemiş
+NJE01|Keltepe Karabük|Keltepe Kayak Merkezi
+NJF01|Konaklı Erzurum|Konaklı Kayak Merkezi
+NJI01|Nemrut Tatvan|Nemrut Kalderası
+NJJ01|Yalnızçam|Yalnızçam Ardahan
+NJK01|Salda|Salda Kayak Merkezi
+NJL01|Elmadağ|Elmadağ Kayak Merkezi
+NWH01|İkizdere|İkizdere Rize river
