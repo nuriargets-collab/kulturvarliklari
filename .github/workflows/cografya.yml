@@ -45,7 +45,7 @@ jobs:
               sh("git", "push", "-qf", "origin", "HEAD:refs/heads/" + os.environ["DAL"])
           yeni = 0
           UA = {"User-Agent": "kulturvarliklari.com.tr educational maps (iletisim@kulturvarliklari.com.tr)"}
-          OVP = ["https://overpass.private.coffee/api/interpreter", "https://maps.mail.ru/osm/tools/overpass/api/interpreter", "https://overpass-api.de/api/interpreter"]
+          OVP = ["https://overpass-api.de/api/interpreter", "https://maps.mail.ru/osm/tools/overpass/api/interpreter", "https://overpass.private.coffee/api/interpreter"]
           only = set((os.environ.get("SADECE") or "").split())
           def get(url, data=None, tries=2, to=60):
               for k in range(tries):
@@ -53,7 +53,8 @@ jobs:
                       req = urllib.request.Request(url, data=data, headers=UA)
                       with urllib.request.urlopen(req, timeout=to) as r: return r.read()
                   except Exception as e:
-                      print("  retry", url[:40], k, str(e)[:80], flush=True); time.sleep(5)
+                      print("  retry", url[:40], k, str(e)[:80], flush=True)
+                      time.sleep(20 * (k + 1) if "429" in str(e) else 5)
               return None
           satirlar = open(".github/gorsel/cografya.txt", encoding="utf-8").read().splitlines()
           if (os.environ.get("TERS") or "").lower().startswith("e"): satirlar.reverse()
@@ -71,8 +72,8 @@ jobs:
               for k in range(0, len(pts), 100):
                   ch = pts[k:k + 100]
                   q = urllib.parse.urlencode({"latitude": ",".join(f"{a:.5f}" for a, _ in ch), "longitude": ",".join(f"{b:.5f}" for _, b in ch)})
-                  b = get("https://api.open-meteo.com/v1/elevation?" + q)
-                  elev += (json.loads(b)["elevation"] if b else [None] * len(ch)); time.sleep(0.4)
+                  b = get("https://api.open-meteo.com/v1/elevation?" + q, tries=5)
+                  elev += (json.loads(b)["elevation"] if b else [None] * len(ch)); time.sleep(11)
               # 2) OSM: kıyı, su, akarsu, zirve, yerleşim, ana yollar
               bb = f"{s},{w},{n},{e}"
               ql = f"""[out:json][timeout:50];(
@@ -89,7 +90,8 @@ jobs:
               for url in OVP:
                   b = get(url, urllib.parse.urlencode({"data": ql}).encode(), tries=1, to=70)
                   if b:
-                      try: js = json.loads(b); break
+                      try:
+                          js = json.loads(b); OVP.remove(url); OVP.insert(0, url); break
                       except Exception: pass
               feats = []
               for el in (js or {}).get("elements", []):
