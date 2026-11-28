@@ -1,0 +1,95 @@
+name: Coğrafya verisi (zamanda yolculuk çizimleri)
+on:
+  workflow_dispatch:
+    inputs:
+      sadece:
+        description: "Yalnız bu SID'ler (boşluklu; boş = hepsi)"
+        required: false
+        default: ""
+permissions:
+  contents: write
+jobs:
+  topla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Veriyi çek (OSM Overpass + Open-Meteo yükselti)
+        env:
+          SADECE: ${{ github.event.inputs.sadece }}
+        run: |
+          mkdir -p out
+          python3 - <<'PY'
+          import json, math, os, time, urllib.parse, urllib.request
+          UA = {"User-Agent": "kulturvarliklari.com.tr educational maps (iletisim@kulturvarliklari.com.tr)"}
+          OVP = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
+          only = set((os.environ.get("SADECE") or "").split())
+          def get(url, data=None, tries=4):
+              for k in range(tries):
+                  try:
+                      req = urllib.request.Request(url, data=data, headers=UA)
+                      with urllib.request.urlopen(req, timeout=180) as r: return r.read()
+                  except Exception as e:
+                      print("  retry", k, str(e)[:80]); time.sleep(8 * (k + 1))
+              return None
+          for line in open(".github/gorsel/cografya.txt", encoding="utf-8"):
+              if not line.strip(): continue
+              sid, lat, lon, rkm, name = line.rstrip("\n").split("|")
+              if only and sid not in only: continue
+              if os.path.exists(f"out/{sid}.json") : continue
+              lat, lon, rkm = float(lat), float(lon), float(rkm)
+              dlat = rkm / 111.0; dlon = rkm / (111.0 * math.cos(math.radians(lat)))
+              s, w, n, e = lat - dlat, lon - dlon, lat + dlat, lon + dlon
+              # 1) yükselti ızgarası 28x28 (Open-Meteo, 100 nokta/istek)
+              N = 28; pts = [(s + (n - s) * i / (N - 1), w + (e - w) * j / (N - 1)) for i in range(N) for j in range(N)]
+              elev = []
+              for k in range(0, len(pts), 100):
+                  ch = pts[k:k + 100]
+                  q = urllib.parse.urlencode({"latitude": ",".join(f"{a:.5f}" for a, _ in ch), "longitude": ",".join(f"{b:.5f}" for _, b in ch)})
+                  b = get("https://api.open-meteo.com/v1/elevation?" + q)
+                  elev += (json.loads(b)["elevation"] if b else [None] * len(ch)); time.sleep(0.4)
+              # 2) OSM: kıyı, su, akarsu, zirve, yerleşim, ana yollar
+              bb = f"{s},{w},{n},{e}"
+              ql = f"""[out:json][timeout:120];(
+                way["natural"="coastline"]({bb});
+                way["natural"="water"]({bb}); relation["natural"="water"]({bb});
+                way["waterway"~"^(river|canal)$"]({bb});
+                way["waterway"="stream"]["name"]({bb});
+                node["natural"~"^(peak|volcano)$"]["name"]({bb});
+                node["place"~"^(city|town|village)$"]["name"]({bb});
+                way["highway"~"^(motorway|trunk|primary|secondary)$"]({bb});
+                way["natural"="wetland"]({bb});
+              );out geom;"""
+              js = None
+              for url in OVP:
+                  b = get(url, urllib.parse.urlencode({"data": ql}).encode())
+                  if b:
+                      try: js = json.loads(b); break
+                      except Exception: pass
+              feats = []
+              for el in (js or {}).get("elements", []):
+                  t = el.get("tags", {})
+                  if el["type"] == "node":
+                      feats.append({"k": "peak" if t.get("natural") else "place", "sub": t.get("natural") or t.get("place"), "name": t.get("name"), "name_tr": t.get("name:tr"), "ele": t.get("ele"), "pt": [el["lat"], el["lon"]]})
+                  elif el["type"] == "way" and "geometry" in el:
+                      k = ("coast" if t.get("natural") == "coastline" else "water" if t.get("natural") == "water" else "wetland" if t.get("natural") == "wetland"
+                           else "river" if t.get("waterway") else "road")
+                      feats.append({"k": k, "sub": t.get("waterway") or t.get("highway"), "name": t.get("name"), "pts": [[g["lat"], g["lon"]] for g in el["geometry"]]})
+                  elif el["type"] == "relation":
+                      for m in el.get("members", []):
+                          if m.get("geometry") and m.get("role") == "outer":
+                              feats.append({"k": "water", "name": t.get("name"), "pts": [[g["lat"], g["lon"]] for g in m["geometry"]]})
+              json.dump({"sid": sid, "name": name, "lat": lat, "lon": lon, "bbox": [s, w, n, e], "N": N, "elev": elev, "osm_ok": js is not None, "feats": feats},
+                        open(f"out/{sid}.json", "w"), ensure_ascii=False)
+              print(sid, name, "elev", sum(1 for x in elev if x is not None), "feats", len(feats), "osm", js is not None)
+              time.sleep(2)
+          PY
+      - name: Sonuçları dala gönder
+        run: |
+          git config user.name "kv-bot"; git config user.email "bot@kulturvarliklari.com.tr"
+          git checkout --orphan cografya-veri
+          git rm -rq --cached . || true
+          find . -mindepth 1 -maxdepth 1 ! -name out ! -name .git -exec rm -rf {} +
+          git add out
+          git commit -qm "Coğrafya verisi"
+          git push -f origin cografya-veri

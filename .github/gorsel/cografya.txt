@@ -1,0 +1,100 @@
+EFS01|37.93950|27.34170|5.0|Efes
+AFR01|37.70833|28.72361|5.0|Afrodisias Müzesi ve Örenyeri
+AKR01|39.13301|27.18299|5.0|Bergama Akropolü
+ASP01|36.93889|31.17222|5.0|Aspendos
+ASS01|39.49056|26.33667|5.0|Assos Örenyeri
+DLO01|37.83583|29.10750|5.0|Laodikeia Örenyeri
+KND01|36.69017|27.37164|5.0|Muğla Knidos Örenyeri
+MLT01|37.53023|27.27837|5.0|Milet Örenyeri
+PMK01|37.92389|29.12333|5.0|Hierapolis (Pamukkale) Örenyeri
+PRG01|36.96035|30.85369|5.0|Perge Örenyeri
+PRI02|37.65972|27.29778|5.0|Priene Örenyeri
+PTR01|36.26200|29.31600|5.0|Patara Örenyeri
+QSL01|35.18566|33.90331|5.0|Salamis Örenyeri
+SAG01|37.67806|30.51944|5.0|Sagalassos Örenyeri
+SAR02|38.47881|28.03174|5.0|Sardes Örenyeri
+SDO01|36.76730|31.38900|5.0|Side Örenyeri
+TRV01|39.95750|26.23900|5.0|Troya
+XAN02|36.35600|29.31800|5.0|Xanthos Örenyeri
+MYR01|36.25900|29.98500|5.0|Myra Örenyeri
+OLY01|36.39656|30.47354|5.0|Olympos Örenyeri
+PHS01|36.52281|30.54905|5.0|Phaselis Örenyeri
+ARY01|36.51352|30.05992|5.0|Arykanda Örenyeri
+DAL02|36.22400|29.96300|5.0|Likya Uygarlıkları Müzesi ve Andrıake Örenyeri
+LMY02|36.34690|30.17376|5.0|Limyra Örenyeri
+SIO02|36.18300|29.86400|5.0|Simena Örenyeri
+TRM02|36.98247|30.46419|5.0|Termessos Örenyeri
+Y150|37.22923|31.12703|5.0|Selge Antik Kenti
+Y152|36.9925|30.98972|5.0|Sillyon Antik Kenti
+Y280|36.18333|29.88333|5.0|Kekova Batık Kent
+DDM01|37.38500|27.25639|5.0|Didim Apollon Tapınağı
+AMA02|37.85269|27.52710|5.0|Magnesia Örenyeri
+NYS02|37.88778|28.15119|5.0|Nysa Sultanhisar Örenyeri
+KDK01|37.79147|27.27030|5.0|Kadıkalesi Örenyeri
+ALI01|37.55806|27.82972|5.0|Alinda Örenyeri
+KAU02|36.82827|28.62584|5.0|Kaunos Örenyeri
+MLG01|37.37861|28.03944|5.0|Lagina Örenyeri
+MME02|37.37417|27.67500|5.0|Milas Euromos Örenyeri
+MML01|37.41892|27.81999|5.0|Labraunda Örenyeri
+MMO01|37.27815|27.58557|5.0|Iassos Örenyeri
+MST02|37.31383|28.05920|5.0|Stratonikeia Örenyeri
+TLO02|36.55300|29.42100|5.0|Fethiye Tlos Örenyeri
+MFP01|36.48900|29.25700|5.0|Fethiye Pınara Örenyeri
+Y191|37.50194|27.52472|5.0|Herakleia (Latmos) Antik Kenti
+Y182|37.05472|27.22806|5.0|Myndos Antik Kenti
+STJ01|37.95250|27.36778|5.0|Ayasuluk - St.Jean Örenyeri
+KLA01|38.00500|27.19306|5.0|Klaros Örenyeri
+TEO02|38.17722|26.78500|5.0|Teos Örenyeri
+IKZ01|38.35817|26.76758|5.0|Klazomenai Örenyeri
+Y014|38.6675|26.75806|5.0|Phokaia (Foça) Antik Kenti
+Y015|38.38271|26.48083|5.0|Erythrai Antik Kenti
+Y403|38.46444|27.17000|5.0|Eski Smyrna (Bayraklı Höyüğü)
+CAL01|39.76128|26.15255|5.0|Alexandria Troas Örenyeri
+Y011|40.38778|27.87056|5.0|Kyzikos Antik Kenti
+Y012|40.13219|28.05217|5.0|Daskyleion Antik Kenti
+Y194|40.4162|27.0703|5.0|Parion Antik Kenti
+MNA01|38.82032|27.17442|5.0|Aigai Örenyeri
+DTO01|38.03890|28.95103|5.0|Denizli Tripolis Örenyeri
+BKO02|37.16013|29.48921|5.0|Kibyra Örenyeri
+Y171|37.5843|30.0845|5.0|Hacılar Höyük
+BGO02|40.01972|34.61528|5.0|Hattuşa
+ALC02|40.23389|34.69557|5.0|Alacahöyük Müzesi ve Örenyeri
+KCO01|37.66750|32.82833|5.0|Çatalhöyük Örenyeri
+KKO01|38.81848|35.63103|5.0|Kültepe Örenyeri
+AIZ02|39.20430|29.61050|5.0|Aizanoi Örenyeri
+EMO01|39.20048|30.71367|5.0|Midas Yazılıkaya Örenyeri
+EPO01|39.33170|31.58090|5.0|Pessinus Örenyeri
+Y121|39.75|35.06556|5.0|Kerkenes Antik Kenti
+Y025|38.30611|31.18917|5.0|Pisidia Antiokheia Antik Kenti
+Y074|39.94434|32.85827|5.0|Augustus Tapınağı
+AHK01|38.34900|34.23000|5.0|Aşıklı Höyük
+Y297|40.25278|35.2375|5.0|Şapinuva
+GRM01|38.64005|34.84538|5.0|Göreme Örenyeri
+DKY01|38.37340|34.73503|3.0|Derinkuyu Yeraltı Şehri
+KYY01|38.46000|34.75227|3.0|Kaymaklı Yeraltı Şehri
+IH101|38.25750|34.29528|5.0|Ihlara Vadisi Örenyeri
+ADN01|37.98074|38.74083|5.0|Nemrut Dağı
+ARS01|37.94400|38.62600|5.0|Arsemeia Örenyeri
+SGT01|37.22306|38.92250|5.0|Göbeklitepe
+KRH01|37.09160|39.30270|5.0|Karahantepe Örenyeri
+HAR01|36.86400|39.03200|5.0|Harran Örenyeri
+GZO02|37.05861|37.86583|5.0|Zeugma Örenyeri
+DRA01|37.18333|40.93333|5.0|Dara Örenyeri
+HKM02|37.72674|41.42865|5.0|Hasankeyf Müzesi ve Örenyeri
+Y230|37.60833|40.49917|5.0|Zerzevan Kalesi
+Y004|36.82972|38.015|5.0|Karkamış Antik Kenti
+Y304|38.21600|39.72500|5.0|Çayönü Höyüğü
+MLA02|38.38194|38.36111|5.0|Arslantepe Örenyeri
+ADV01|37.25640|35.89855|5.0|Anavarza Örenyeri
+OKA02|37.30022|36.25004|5.0|Karatepe Aslantaş Müzesi ve Örenyeri
+Y124|36.48362|34.17372|5.0|Elaiussa Sebaste Antik Kenti
+ANM02|36.02300|32.80400|5.0|Anemurium Örenyeri
+SUO02|36.58052|33.92479|5.0|Uzuncaburç Örenyeri
+CEV02|36.12300|35.92200|5.0|Çevlik Örenyeri
+Y146|36.23778|36.38472|5.0|Aççana Höyük (Alalah)
+ANI01|40.50750|43.57278|5.0|Ani Örenyeri
+Y244|38.70827|43.21118|5.0|Ayanis Kalesi
+Y214|41.31912|36.32367|5.0|Amisos Tepesi (Amisos Antik Kenti)
+Y276|41.00639|28.97556|5.0|Sultanahmet Meydanı (Hipodrom)
+QEN01|35.16060|33.88140|5.0|Enkomi (Alasya) Örenyeri
+QSO01|35.14140|32.81360|5.0|Soli Örenyeri
