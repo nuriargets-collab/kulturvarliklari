@@ -1,45 +1,24 @@
-JOL01|Ölüdeniz|Oludeniz lagoon Fethiye
-JPA01|Patara beach|Patara beach dunes
-JKP01|Kaputaş beach|Kaputas beach Kas
-JCI01|Çıralı beach|Cirali beach Olympos
-JIZ01|İztuzu beach|Iztuzu beach Dalyan
-JKL01|Cleopatra beach Alanya|Kleopatra beach Alanya
-JKO01|Konyaaltı beach|Konyaalti beach Antalya
-JGU01|Gümüşlük|Gumusluk bay Bodrum
-JPM01|Palamutbükü|Palamutbuku Datca
-JAK01|Altınkum Didim|Altinkum beach Didim
-JPC01|Pamucak beach|Pamucak beach Selcuk
-JIL01|Ilıca beach Çeşme|Ilica beach Cesme
-JFO01|Foça|Foca Izmir coast
-JSR01|Sarımsaklı|Sarimsakli beach Ayvalik
-JAY01|Ayazma beach Bozcaada|Bozcaada Ayazma
-JSA01|Gulf of Saros|Saros Bay
-JKZ01|Kızkalesi|Kizkalesi castle beach
-JAN01|Anamur beach|Mamure castle Anamur
-JSM01|Samandağ beach|Samandag beach
-JAM01|Amasra|Amasra harbour
-JSL01|Şile lighthouse|Sile beach Istanbul
-JHM01|Hamsilos|Hamsilos bay Sinop
-JAL01|Alagadi beach|Alagadi turtle beach
-JSL02|Salamis beach|Salamis Famagusta beach
-GBU01|Lake Burdur|Burdur Gölü
-GIZ01|Lake Iznik|İznik Gölü
-GMY01|Lake Manyas|Kuşcenneti Manyas
-GUL01|Lake Uluabat|Gölyazı Uluabat
-GMR01|Lake Marmara Manisa|Marmara Gölü Manisa
-RKZ01|Kızılırmak Avanos|Kizilirmak river Avanos
-RFR01|Euphrates Halfeti|Halfeti Euphrates
-RDC01|Ten-eyed bridge Diyarbakir|Dicle Köprüsü Diyarbakır
-RBM01|Büyük Menderes river|Maeander river
-RGD01|Gediz river|Gediz delta
-RYS01|Yeşilırmak Amasya|Amasya river houses
-RSK01|Sakarya river|Sakarya Nehri
-RKM01|Karamenderes|Scamander river Troy
-RKC01|Köprüçay|Eurymedon river Aspendos bridge
-RMN01|Manavgat river|Manavgat waterfall
-RSY01|Seyhan river Adana|Taşköprü Adana
-RCY01|Ceyhan river|Misis bridge Ceyhan
-RAS01|Orontes Antakya|Asi river Antakya
-RCR01|Çoruh river|Coruh river Artvin
-RGS01|Göksu Silifke|Goksu river Silifke
-RKD01|Pedieos river Nicosia|Pedieos
+NKA01|Kartalkaya|Kartalkaya ski Bolu
+NDA01|Davraz|Davraz ski Isparta
+NJA01|Saklıkent kayak|Saklikent ski Antalya
+NJB01|Ergan|Ergan mountain ski Erzincan
+NJC01|Zigana|Zigana ski Gumushane
+NJD01|Bozdağ kayak|Bozdag ski Odemis
+NJE01|Keltepe|Keltepe ski Karabuk
+NJF01|Konaklı|Konakli ski Erzurum
+NJG01|Yıldız Dağı|Yildiz Dagi ski Sivas
+NJH01|Hazarbaba|Hazarbaba ski Elazig
+NJI01|Nemrut Tatvan kayak|Nemrut ski Tatvan
+NJJ01|Yalnızçam|Yalnizcam ski Ardahan
+NJK01|Salda kayak|Salda ski Burdur
+NJL01|Elmadağ kayak|Elmadag ski Ankara
+NJM01|Hesarek|Hesarek ski Bingol
+NWA01|Alara Çayı|Alara river Alanya
+NWB01|Göksu|Goksu river Silifke
+NWC01|Munzur|Munzur river Tunceli
+NWD01|Barhal|Barhal river Yusufeli
+NWE01|Zap|Zap river Hakkari
+NWF01|Botan|Botan river Siirt
+NWG01|Harşit|Harsit river Torul
+NWH01|İkizdere|Ikizdere river Rize
+NWI01|Kemaliye Fırat|Euphrates Kemaliye canyon
