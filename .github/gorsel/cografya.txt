@@ -98,3 +98,174 @@ Y214|41.31912|36.32367|5.0|Amisos Tepesi (Amisos Antik Kenti)
 Y276|41.00639|28.97556|5.0|Sultanahmet Meydanı (Hipodrom)
 QEN01|35.16060|33.88140|5.0|Enkomi (Alasya) Örenyeri
 QSO01|35.14140|32.81360|5.0|Soli Örenyeri
+ASO01|37.62667|37.98338|5.0|Sofraz Anıt Mezarı
+AYE01|37.94799|38.65332|5.0|Kahta Yenikale Örenyeri
+PRN02|37.79167|38.30111|5.0|Perre Örenyeri
+AKM02|38.26722|34.36944|5.0|Aksaray Manastır Vadisi Örenyeri
+AKS01|38.44503|34.23232|3.0|Saratlı Kırkgöz Yeraltı Şehri
+ROM02|39.94650|32.85300|5.0|Roma Hamamı Örenyeri
+ALA01|37.59779|27.95883|5.0|Alabanda Örenyeri
+BAS01|38.74252|42.45776|5.0|Ahlat Selçuklu Mezarlığı
+CSM02|39.53621|26.11775|5.0|Apollon Smintheion Örenyeri
+GRO01|37.27078|37.83792|5.0|Rumkale Örenyeri
+GYO01|36.90444|36.74583|5.0|Yesemek Örenyeri
+EFS01|37.93950|27.34170|5.0|Efes
+ASK01|39.11965|27.16490|5.0|Bergama Asklepion Örenyeri
+EFS02|37.93819|27.34208|5.0|Efes Örenyeri-Yamaçevler
+AGR01|38.41889|27.13778|5.0|Agora Örenyeri
+IME01|38.12399|27.32452|5.0|Metropolis Örenyeri
+HPO01|40.92578|32.49133|5.0|Hadrianopolis Örenyeri
+KYS01|38.33917|34.98083|5.0|Yeşilhisar Soğanlı Örenyeri
+KKS01|39.67724|33.60484|3.0|Keskin Sulu Mağara Yeraltı Şehri
+KKK02|39.34589|33.79134|5.0|Kaman Kalehöyük Arkeoloji Müzesi
+AKH02|38.92008|27.83665|5.0|Manisa Akhisar Müzesi ve Akhisar Tepe Mezarlığı
+MSY01|36.35700|33.93300|5.0|Silifke Ayatekla Örenyeri
+KYK02|36.57410|29.09423|5.0|Fethiye Kayaköy Örenyeri
+BCN02|37.27500|27.78917|5.0|Milas Beçin Kalesi ve Örenyeri
+LET02|36.33056|29.28917|5.0|Fethiye Letoon Örenyeri
+MBA01|37.04012|27.42154|5.0|Bodrum Antik Tiyatrosu
+MFA02|36.61830|29.11780|5.0|Amintas Kaya Mezarı
+MFG02|36.55600|29.06400|5.0|Fethiye Gemile Adası
+SDR01|36.99306|28.20611|5.0|Sedir Adası Örenyeri
+CAV01|38.66752|34.84313|5.0|Çavuşin Örenyeri (Çavuşin Kilisesi)
+MAZ02|38.46999|34.83891|3.0|Mazı Yeraltı Şehri
+NVT01|38.62947|34.46487|3.0|Tatlarin Yeraltı Şehri
+SBS01|38.50800|34.96300|5.0|Sobessos Örenyeri
+OZK01|38.80667|34.84000|3.0|Özkonak Yeraltı Şehri
+ZPO01|38.67427|34.84958|5.0|Zelve - Paşabağlar Örenyeri
+GMS02|37.99834|34.77202|3.0|Gümüşler Manastırı ve Yeraltı Şehri
+NAO02|38.01875|34.74089|5.0|Niğde Andaval Örenyeri
+OSK01|37.17743|36.18744|5.0|Kastabala Örenyeri
+USB01|38.35677|29.21061|5.0|Blaundos Örenyeri
+RMH01|39.49455|35.37646|5.0|Sarıkaya Roma Hamamı
+FLO01|41.57000|32.02300|5.0|Filyos(Tios) Örenyeri
+QKM01|35.17700|33.88700|5.0|Kral Mezarları Müzesi ve Örenyeri
+QVO01|35.15937|32.77312|5.0|Vouni Sarayı
+Y002|38.57694|27.99333|5.0|Bin Tepe Lidya Tümülüsleri
+Y005|37.10361|36.67861|5.0|Zincirli Höyük (Sam'al)
+Y006|37.03006|36.70423|5.0|Tilmen Höyük
+Y013|39.57583|26.79056|5.0|Antandros Antik Kenti
+Y016|38.75917|26.93639|5.0|Kyme Antik Kenti
+Y017|37.99278|27.1975|5.0|Notion Antik Kenti
+Y019|38.37056|27.45597|5.0|Karabel Kaya Kabartması
+Y026|37.57516|30.98531|5.0|Adada Antik Kenti
+Y027|39.0225|31.295|5.0|Amorium Antik Kenti
+Y032|41.00972|28.96361|5.0|Theodosius Forumu Kalıntıları
+Y075|39.94206|32.86022|5.0|Ankara Roma Tiyatrosu
+Y093|40.16964|28.68253|5.0|Gölyazı (Apollonia ad Rhyndacum)
+Y107|37.66412|32.21071|5.0|Kilistra Antik Kenti
+Y109|37.8257|31.6747|5.0|Eflatunpınar Hitit Su Anıtı
+Y110|37.75183|32.86478|5.0|Boncuklu Höyük
+Y111|37.74333|31.43884|5.0|Kubadabad Sarayı
+Y115|37.43134|33.11713|5.0|Binbir Kilise
+Y116|38.47111|34.9475|5.0|Sobesos Antik Kenti (Şahinefendi)
+Y122|37.84806|34.61111|5.0|Tyana Antik Kenti ve Roma Havuzu (Kemerhisar)
+Y125|36.52556|34.17944|5.0|Kanlıdivane (Kanytelis)
+Y127|36.58083|33.92528|5.0|Olba Antik Kenti
+Y128|36.74194|34.54|5.0|Soli Pompeiopolis Antik Kenti
+Y129|36.48261|34.11973|5.0|Adamkayalar
+Y130|36.14417|33.32278|5.0|Kelenderis Antik Kenti
+Y133|36.8|34.6|5.0|Yumuktepe Höyüğü
+Y134|36.91278|34.89444|5.0|Tarsus Gözlükule
+Y135|36.91303|34.89206|5.0|Tarsus Kleopatra Kapısı ve Antik Yol
+Y137|36.95778|35.61948|5.0|Misis (Mopsuestia) Antik Kenti
+Y139|36.54423|35.34619|5.0|Magarsus Antik Kenti
+Y144|36.12278|35.92917|5.0|Titus Tüneli (Vespasianus Tüneli)
+Y151|36.87373|31.47555|5.0|Seleukeia (Pamfilya) Antik Kenti
+Y153|36.32056|32.235|5.0|Iotape Antik Kenti
+Y154|36.26111|32.28472|5.0|Selinus Antik Kenti
+Y155|36.15726|32.41602|5.0|Antiokheia ad Cragum Antik Kenti
+Y156|36.15861|29.78361|5.0|Aperlai Antik Kenti
+Y157|36.1971|29.8502|5.0|Teimiussa Antik Kenti
+Y158|36.2475|29.81778|5.0|Kyaneai Antik Kenti
+Y159|36.24403|29.94481|5.0|Sura Antik Kenti
+Y160|36.18667|29.76389|5.0|Apollonia (Likya) Antik Kenti
+Y161|36.2424|29.662|5.0|Phellos Antik Kenti
+Y162|36.38333|30.26667|5.0|Rhodiapolis Antik Kenti
+Y164|37.1549|30.4885|5.0|Ariassos Antik Kenti
+Y169|37.50014|30.6911|5.0|Kremna Antik Kenti
+Y170|36.95236|29.57914|5.0|Balbura Antik Kenti
+Y172|36.80963|29.55|5.0|Oinoanda Antik Kenti
+Y173|36.7154|29.23589|5.0|Kadyanda Antik Kenti
+Y175|36.75756|28.26889|5.0|Amos Antik Kenti
+Y176|36.56611|28.01528|5.0|Loryma Antik Kenti
+Y178|36.40833|29.19333|5.0|Sidyma Antik Kenti
+Y183|37.04242|27.95133|5.0|Keramos Antik Kenti
+Y184|37.0546|27.41279|5.0|Pedasa Antik Kenti
+Y185|37.315|27.78275|5.0|Milas Uzunyuva (Hekatomnos Anıt Mezarı)
+Y186|37.31781|27.77204|5.0|Gümüşkesen Anıt Mezarı
+Y188|37.85999|27.83547|5.0|Tralleis Antik Kenti
+Y192|37.51858|28.14815|5.0|Gerga Antik Kenti
+Y193|37.59444|27.42778|5.0|Myus Antik Kenti
+Y197|40.17032|26.36767|5.0|Gelibolu Tarihi Alanı (Çanakkale Savaşları)
+Y209|40.90611|31.14806|5.0|Prusias ad Hypium (Konuralp) Antik Kenti
+Y215|41.20453|36.46157|5.0|Tekkeköy Mağaraları
+Y218|41.5236|34.2147|5.0|Pompeiopolis Antik Kenti
+Y224|40.02611|39.59056|5.0|Satala Antik Kenti
+Y229|37.86939|38.588|5.0|Karakuş Tümülüsü
+Y231|38.52965|40.54745|5.0|Dicle Tüneli (Birkleyn Mağaraları)
+Y240|36.99608|39.33946|5.0|Soğmatar Antik Kenti
+Y241|36.9|39.04|5.0|Şuayb Şehri
+Y267|41.69111|26.55572|5.0|Edirne Sarayı (Saray-ı Cedid) Kalıntıları
+Y300|36.59667|30.57333|5.0|İdyros Antik Kenti
+Y301|38.11556|27.14222|5.0|Kolophon Antik Kenti
+Y302|38.07361|26.96722|5.0|Lebedos Antik Kenti
+Y303|37.34857|33.36145|5.0|Derbe Höyüğü
+Y305|39.69654|39.64663|5.0|Altıntepe Urartu Kalesi
+Y309|39.60611|35.26139|5.0|Alişar Höyüğü
+Y310|40.35737|36.63859|5.0|Komana Pontika Antik Kenti
+Y311|35.35583|33.19556|5.0|Lambousa (Lapithos) Antik Kenti
+Y312|38.33000|36.33000|5.0|Şar (Komana) Antik Kenti
+Y313|37.20000|27.57550|5.0|Bargylia Antik Kenti
+Y314|38.25000|29.70000|5.0|Beycesultan Höyüğü
+Y315|38.41159|33.83548|5.0|Acemhöyük
+Y316|37.60870|27.71100|5.0|Amyzon Antik Kenti
+Y317|40.14833|35.76222|5.0|Maşat Höyük
+Y318|39.30833|36.90972|5.0|Sarissa (Kuşaklı) Hitit Kenti
+Y319|36.20000|29.63833|5.0|Antiphellos Antik Tiyatrosu (Kaş)
+Y321|37.00167|31.44917|5.0|Etenna Antik Kenti
+Y322|39.72363|26.27312|5.0|Neandreia Antik Kenti
+Y323|36.86572|30.47573|5.0|Trebenna Antik Kenti
+Y324|37.08900|30.57600|5.0|Öküzini Mağarası
+Y325|40.75655|34.91043|5.0|Kapılıkaya Kaya Mezarı
+Y326|40.54570|35.62850|5.0|Oluz Höyük
+Y328|36.55472|30.20222|5.0|Idebessos Antik Kenti
+Y329|36.21537|29.85640|5.0|Tyberissos Antik Kenti
+Y334|36.46667|34.03333|5.0|Mezgitkale Mezar Anıtı
+Y336|37.50500|28.34944|5.0|Hyllarima Antik Kenti
+Y337|37.00389|35.74528|5.0|Sirkeli Höyüğü ve Muwatalli Kabartması
+Y338|36.69914|37.17846|5.0|Oylum Höyük
+Y339|36.52889|34.22278|5.0|Akkale Ören Yeri
+Y340|37.22139|30.92056|5.0|Pednelissos Antik Kenti
+Y341|36.44187|29.86920|5.0|Arneai Antik Kenti
+Y342|36.68330|34.10000|5.0|Üçayaklı Villa Rustika
+Y343|38.44139|27.21472|5.0|Yeşilova Höyüğü
+Y346|36.29900|30.35480|5.0|Gagae Antik Kenti
+Y352|38.51666|43.39020|5.0|Mher Kapısı (Meher Kapı)
+Y353|36.51670|33.95000|5.0|Gökkale Ören Yeri
+Y354|36.26929|29.90596|5.0|Trysa Antik Kenti
+Y355|36.24062|32.45037|5.0|Lamos Antik Kenti
+Y356|36.58330|34.20000|5.0|Yanıkhan Ören Yeri
+Y357|36.56667|34.16667|5.0|Öküzlü Ören Yeri
+Y358|36.52139|34.12611|5.0|Çatıören Antik Yerleşimi
+Y359|36.43056|34.01667|5.0|Karakabaklı Antik Yerleşimi
+Y360|37.15193|37.35944|5.0|Dülük (Doliche) Antik Kenti
+Y361|37.62259|28.98571|5.0|Herakleia Salbake Antik Kenti
+Y362|36.65000|34.03333|5.0|Tapureli Antik Kenti
+Y363|39.26020|26.96300|5.0|Perperene Antik Kenti
+Y366|36.74528|30.57000|5.0|Beldibi Mağarası
+Y375|41.81750|27.81417|5.0|Demirköy Dökümhanesi
+Y376|39.99739|36.08337|5.0|Sebastopolis Antik Kenti
+Y378|37.65833|31.89583|5.0|Fasıllar Anıtı
+Y381|37.18429|32.34404|5.0|Zengibar Kalesi (Isaura)
+Y393|36.31898|29.67380|5.0|Kandyba Antik Kenti
+Y394|36.37667|30.27328|5.0|Korydalla Antik Kenti
+Y395|36.64750|30.36639|5.0|Kitanaura Antik Kenti
+Y396|37.06750|30.16190|5.0|Isinda Antik Kenti
+Y397|36.52732|30.22145|5.0|Akalissos Antik Kenti
+Y398|36.17331|29.65092|5.0|Sebeda Antik Kenti
+Y399|36.49147|29.42881|5.0|Arsada Antik Kenti
+Y400|36.33318|29.23170|5.0|Pydnai Kalesi
+Y401|37.05000|34.90000|5.0|Tarsus Antik Roma Yolu
+Y402|40.04580|26.17920|5.0|Helles Anıtı (Seddülbahir)
+Y412|40.06667|31.66667|5.0|Juliopolis Nekropolü
