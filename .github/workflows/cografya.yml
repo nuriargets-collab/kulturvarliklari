@@ -29,7 +29,9 @@ jobs:
           git config --global user.name "kv-bot"; git config --global user.email "bot@kulturvarliklari.com.tr"
           if git fetch -q origin "$DAL"; then git worktree add -q pub FETCH_HEAD; else git worktree add -q --detach pub; (cd pub && git checkout -q --orphan tmp && git rm -rqf . ); fi
           mkdir -p pub/out out; cp pub/out/*.json out/ 2>/dev/null || true; ls out | wc -l
-      - name: Veriyi çek (OSM Overpass + Open-Meteo yükselti)
+      - name: Pillow kur
+        run: python3 -m pip install --quiet pillow
+      - name: Veriyi çek (OSM Overpass + AWS Terrain Tiles yükselti)
         env:
           SADECE: ${{ github.event.inputs.sadece }}
           DAL: ${{ github.event.inputs.dal || 'cografya-veri' }}
@@ -37,7 +39,21 @@ jobs:
         run: |
           mkdir -p out
           python3 - <<'PY'
-          import json, math, os, time, urllib.parse, urllib.request, subprocess, shutil
+          import json, math, os, time, urllib.parse, urllib.request, subprocess, shutil, io
+          from PIL import Image
+          TC = {}
+          def tile(z, x, y):
+              if (z, x, y) not in TC:
+                  bt = get(f"https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png", tries=3, to=30)
+                  TC[(z, x, y)] = Image.open(io.BytesIO(bt)).convert("RGB") if bt else None
+              return TC[(z, x, y)]
+          def yukselti(lat, lon, z=12):
+              nn = 2 ** z; fx = (lon + 180) / 360 * nn
+              fy = (1 - math.log(math.tan(math.radians(lat)) + 1 / math.cos(math.radians(lat))) / math.pi) / 2 * nn
+              tx, ty = int(fx), int(fy); im = tile(z, tx, ty)
+              if im is None: return None
+              r, g, bl = im.getpixel((min(255, int((fx - tx) * 256)), min(255, int((fy - ty) * 256))))
+              return round(max(0.0, r * 256 + g + bl / 256 - 32768), 1)
           def yayinla():
               for f in os.listdir("out"): shutil.copy(os.path.join("out", f), os.path.join("pub/out", f))
               sh = lambda *a: subprocess.run(a, cwd="pub", check=False)
@@ -68,12 +84,7 @@ jobs:
               s, w, n, e = lat - dlat, lon - dlon, lat + dlat, lon + dlon
               # 1) yükselti ızgarası 28x28 (Open-Meteo, 100 nokta/istek)
               N = 28; pts = [(s + (n - s) * i / (N - 1), w + (e - w) * j / (N - 1)) for i in range(N) for j in range(N)]
-              elev = []
-              for k in range(0, len(pts), 100):
-                  ch = pts[k:k + 100]
-                  q = urllib.parse.urlencode({"latitude": ",".join(f"{a:.5f}" for a, _ in ch), "longitude": ",".join(f"{b:.5f}" for _, b in ch)})
-                  b = get("https://api.open-meteo.com/v1/elevation?" + q, tries=5)
-                  elev += (json.loads(b)["elevation"] if b else [None] * len(ch)); time.sleep(11)
+              elev = [yukselti(a, b) for a, b in pts]
               # 2) OSM: kıyı, su, akarsu, zirve, yerleşim, ana yollar
               bb = f"{s},{w},{n},{e}"
               ql = f"""[out:json][timeout:50];(
