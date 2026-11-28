@@ -6,21 +6,44 @@ on:
         description: "Yalnız bu SID'ler (boşluklu; boş = hepsi)"
         required: false
         default: ""
+      dal:
+        description: "Sonuçların gönderileceği dal"
+        required: false
+        default: "cografya-veri"
+      ters:
+        description: "Listeyi sondan başa işle (evet/hayır)"
+        required: false
+        default: "hayir"
 permissions:
   contents: write
 jobs:
   topla:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
+      - name: Dalı hazırla (varsa önceki sonuçlarla devam)
+        env:
+          DAL: ${{ github.event.inputs.dal || 'cografya-veri' }}
+        run: |
+          git config --global user.name "kv-bot"; git config --global user.email "bot@kulturvarliklari.com.tr"
+          if git fetch -q origin "$DAL"; then git worktree add -q pub FETCH_HEAD; else git worktree add -q --detach pub; (cd pub && git checkout -q --orphan tmp && git rm -rqf . ); fi
+          mkdir -p pub/out out; cp pub/out/*.json out/ 2>/dev/null || true; ls out | wc -l
       - name: Veriyi çek (OSM Overpass + Open-Meteo yükselti)
         env:
           SADECE: ${{ github.event.inputs.sadece }}
+          DAL: ${{ github.event.inputs.dal || 'cografya-veri' }}
+          TERS: ${{ github.event.inputs.ters }}
         run: |
           mkdir -p out
           python3 - <<'PY'
-          import json, math, os, time, urllib.parse, urllib.request
+          import json, math, os, time, urllib.parse, urllib.request, subprocess, shutil
+          def yayinla():
+              for f in os.listdir("out"): shutil.copy(os.path.join("out", f), os.path.join("pub/out", f))
+              sh = lambda *a: subprocess.run(a, cwd="pub", check=False)
+              sh("git", "add", "out"); sh("git", "commit", "-qm", "Coğrafya verisi (ara)")
+              sh("git", "push", "-qf", "origin", "HEAD:refs/heads/" + os.environ["DAL"])
+          yeni = 0
           UA = {"User-Agent": "kulturvarliklari.com.tr educational maps (iletisim@kulturvarliklari.com.tr)"}
           OVP = ["https://overpass.private.coffee/api/interpreter", "https://maps.mail.ru/osm/tools/overpass/api/interpreter", "https://overpass-api.de/api/interpreter"]
           only = set((os.environ.get("SADECE") or "").split())
@@ -32,7 +55,9 @@ jobs:
                   except Exception as e:
                       print("  retry", url[:40], k, str(e)[:80], flush=True); time.sleep(5)
               return None
-          for line in open(".github/gorsel/cografya.txt", encoding="utf-8"):
+          satirlar = open(".github/gorsel/cografya.txt", encoding="utf-8").read().splitlines()
+          if (os.environ.get("TERS") or "").lower().startswith("e"): satirlar.reverse()
+          for line in satirlar:
               if not line.strip(): continue
               sid, lat, lon, rkm, name = line.rstrip("\n").split("|")
               if only and sid not in only: continue
@@ -83,13 +108,7 @@ jobs:
                         open(f"out/{sid}.json", "w"), ensure_ascii=False)
               print(sid, name, "elev", sum(1 for x in elev if x is not None), "feats", len(feats), "osm", js is not None)
               time.sleep(2)
+              yeni += 1
+              if yeni % 6 == 0: yayinla()
+          yayinla()
           PY
-      - name: Sonuçları dala gönder
-        run: |
-          git config user.name "kv-bot"; git config user.email "bot@kulturvarliklari.com.tr"
-          git checkout --orphan cografya-veri
-          git rm -rq --cached . || true
-          find . -mindepth 1 -maxdepth 1 ! -name out ! -name .git -exec rm -rf {} +
-          git add out
-          git commit -qm "Coğrafya verisi"
-          git push -f origin cografya-veri
