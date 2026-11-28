@@ -1,48 +1,45 @@
-ASO01|Sofraz|Sofraz tomb Adıyaman
-AKM02|Manastır Vadisi Aksaray|Monastery Valley Güzelyurt
-TAM02|Taksiyarhis Ayvalık|Taxiarchis church Ayvalık
-BAK01|Akşemsettin Göynük|Akşemsettin türbesi
-BIG03|İznik basilica lake|Iznik underwater basilica
-CEV02|Seleucia Pieria|Titus tunnel Samandağ
-KGM01|Germanicia mosaic|Germanicia Kahramanmaraş
-HPO01|Hadrianopolis Eskipazar|Hadrianopolis Paphlagonia
-BSA05|Serçe Limanı|Glass wreck Bodrum museum
-MAZ02|Mazı underground city|Mazı yeraltı
-SBS01|Sobesos|Sobessos Ürgüp mosaic
-NAO02|Andaval church|Andaval Niğde
-VAN01|Akdamar church|Akdamar Island church Holy Cross
-FLO01|Filyos Tios|Tios ancient city Filyos
-QKM01|Royal Tombs Salamis|Salamis royal tombs Cyprus
-QAT01|Agia Triada basilica Sipahi|Ayia Trias Sipahi Cyprus
-WFP01|Ecumenical Patriarchate Fener|St. George's Cathedral Istanbul Phanar
-NUC01|Harbiye waterfall|Daphne Harbiye Antakya
-Y033|Fildamı Cistern|Fildami cistern Bakırköy
-Y104|Seyitgazi complex|Seyyid Battal Gazi complex
-Y170|Balbura|Balboura ancient city
-Y185|Hekatomnos|Uzunyuva Milas
-Y205|Vize Hagia Sophia|Vize Ayasofya
-Y241|Shuayb city|Şuayb şehri Harran
-Y256|Kemaliye Erzincan|Kemaliye Eğin
-Y300|Idyros Kemer|İdyros
-Y303|Derbe Karaman|Derbe höyük
-Y306|Tilbeşar|Tilbaşar kalesi
-Y310|Comana Pontica|Komana Tokat
-Y311|Lambousa|Lapithos Lambousa
-Y316|Amyzon|Amyzon Aydın
-Y321|Etenna ruins|Etenna Manavgat
-Y322|Neandreia|Neandria Troad
-Y336|Hyllarima|Hyllarima Muğla
-Y340|Pednelissos|Pednelissos Antalya
-Y341|Arneai|Arneai Lycia
-Y346|Gagae|Gagai Lycia
-Y355|Lamos Antalya|Lamos Gazipaşa
-Y360|Doliche|Dülük Gaziantep
-Y363|Perperene|Perperene Bergama
-Y366|Beldibi cave|Beldibi mağarası
-Y376|Sebastopolis Sulusaray|Sulusaray Tokat
-Y393|Kandyba|Kandyba Kaş
-Y394|Korydalla|Korydalla Kumluca
-Y397|Akalissos|Akalissos Kumluca
-AAM01|Saint Mercurius underground|Saratlı underground city
-KDK01|Kadıkalesi Kuşadası|Anaia Kuşadası
-Y218|Pompeiopolis Taşköprü|Pompeiopolis Paphlagonia excavation
+JOL01|Ölüdeniz|Oludeniz lagoon Fethiye
+JPA01|Patara beach|Patara beach dunes
+JKP01|Kaputaş beach|Kaputas beach Kas
+JCI01|Çıralı beach|Cirali beach Olympos
+JIZ01|İztuzu beach|Iztuzu beach Dalyan
+JKL01|Cleopatra beach Alanya|Kleopatra beach Alanya
+JKO01|Konyaaltı beach|Konyaalti beach Antalya
+JGU01|Gümüşlük|Gumusluk bay Bodrum
+JPM01|Palamutbükü|Palamutbuku Datca
+JAK01|Altınkum Didim|Altinkum beach Didim
+JPC01|Pamucak beach|Pamucak beach Selcuk
+JIL01|Ilıca beach Çeşme|Ilica beach Cesme
+JFO01|Foça|Foca Izmir coast
+JSR01|Sarımsaklı|Sarimsakli beach Ayvalik
+JAY01|Ayazma beach Bozcaada|Bozcaada Ayazma
+JSA01|Gulf of Saros|Saros Bay
+JKZ01|Kızkalesi|Kizkalesi castle beach
+JAN01|Anamur beach|Mamure castle Anamur
+JSM01|Samandağ beach|Samandag beach
+JAM01|Amasra|Amasra harbour
+JSL01|Şile lighthouse|Sile beach Istanbul
+JHM01|Hamsilos|Hamsilos bay Sinop
+JAL01|Alagadi beach|Alagadi turtle beach
+JSL02|Salamis beach|Salamis Famagusta beach
+GBU01|Lake Burdur|Burdur Gölü
+GIZ01|Lake Iznik|İznik Gölü
+GMY01|Lake Manyas|Kuşcenneti Manyas
+GUL01|Lake Uluabat|Gölyazı Uluabat
+GMR01|Lake Marmara Manisa|Marmara Gölü Manisa
+RKZ01|Kızılırmak Avanos|Kizilirmak river Avanos
+RFR01|Euphrates Halfeti|Halfeti Euphrates
+RDC01|Ten-eyed bridge Diyarbakir|Dicle Köprüsü Diyarbakır
+RBM01|Büyük Menderes river|Maeander river
+RGD01|Gediz river|Gediz delta
+RYS01|Yeşilırmak Amasya|Amasya river houses
+RSK01|Sakarya river|Sakarya Nehri
+RKM01|Karamenderes|Scamander river Troy
+RKC01|Köprüçay|Eurymedon river Aspendos bridge
+RMN01|Manavgat river|Manavgat waterfall
+RSY01|Seyhan river Adana|Taşköprü Adana
+RCY01|Ceyhan river|Misis bridge Ceyhan
+RAS01|Orontes Antakya|Asi river Antakya
+RCR01|Çoruh river|Coruh river Artvin
+RGS01|Göksu Silifke|Goksu river Silifke
+RKD01|Pedieos river Nicosia|Pedieos
