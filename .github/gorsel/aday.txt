@@ -1,4 +1,2 @@
-XTK01|Elmalı Museum Karaburun tomb|Kızılbel tomb painting
-XTG01|Lydian Hoard Uşak|Uşak Archaeological Museum Lydian treasure
-XTS01|Sesönk tumulus Adıyaman|Dikilitaş Besni tumulus
-XTV02|Belevi Mausoleum ruins|Belevi Mausoleum
+XTK01|Elmalı Museum painting|Elmali Museum tomb
+XTS01|Commagene tumulus Besni|Sesonk
