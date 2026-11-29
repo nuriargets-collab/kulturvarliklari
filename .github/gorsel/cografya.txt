@@ -277,3 +277,171 @@ KMU01|39.06477|34.37814|3.0|Mucur Yeraltı Şehri
 ALS01|38.35030|28.51850|5.0|Alaşehir Örenyeri
 MKD02|36.52970|34.17970|5.0|Kanlı Divane Örenyeri
 MUA02|37.31550|27.78060|5.0|Milas Uzunyuva Anıt Mezarı
+ISH02|39.52060|44.12893|5.0|İshak Paşa Sarayı
+ALN01|36.53700|31.99000|5.0|Alanya Kalesi
+BAK01|40.40030|30.78360|5.0|Akşemsettin Türbesi
+BIG03|40.43000|29.71700|5.0|Bursa İznik Göl Bazilikası
+EMK02|41.67742|26.55193|5.0|Edirne Makedonya Kulesi
+HPK01|38.70340|39.25740|5.0|Harput Kalesi
+ERZ02|39.90770|41.27680|5.0|Erzurum Kalesi
+GKL01|37.06640|37.38330|5.0|Gaziantep Kalesi
+GMA01|40.27619|38.50635|5.0|Meryem Ana Manastırı
+HSM01|36.09167|36.03556|5.0|St. Simon Manastırı
+GLT04|41.02563|28.97415|5.0|İstanbul Galata Kulesi
+HIS01|41.08472|29.05611|5.0|Rumeli Hisarı
+KZK02|41.02111|29.00417|5.0|Kız Kulesi
+IAO01|37.95556|27.36806|5.0|Ayasuluk Kalesi
+GOZ02|36.99222|34.57417|5.0|Gözne Kalesi
+KIZ02|36.45681|34.14806|5.0|Mersin Kız Kalesi
+MMA02|36.08083|32.89444|5.0|Mamure Kalesi
+MPK02|36.91800|34.89500|5.0|Tarsus St. Paul Kuyusu
+MSA01|36.77944|33.36556|5.0|Alahan Manastırı
+GRM02|38.63870|34.84627|5.0|Karanlık Kilise (Göreme)
+ENK02|38.63867|34.83913|5.0|El Nazar Kilisesi
+NGK02|38.74096|34.63485|5.0|Gülşehir-St.Jean Kilisesi
+SCE01|42.02444|35.14306|5.0|Tarihi Cezaevi
+SUK01|37.14540|38.78400|5.0|Şanlıurfa Kalesi
+SML01|40.69000|39.65833|5.0|Sümela Manastırı
+TRK01|41.00450|39.72800|5.0|Küçük Ayvasıl St. Anna Kilisesi
+VCK01|38.35300|43.47100|5.0|Çavuştepe Kalesi
+VHC01|38.31694|43.80167|5.0|Hoşap Kalesi
+VKA02|38.50250|43.34000|5.0|Van Kalesi
+QBR01|35.17190|33.88760|5.0|St. Barnabas Manastırı
+QOT01|35.12769|33.94324|5.0|Othello Kalesi
+QLM01|35.12489|33.94273|5.0|Lala Mustafa Paşa Camii
+QKN01|35.40640|33.92330|5.0|Kantara Kalesi
+QAA01|35.65944|34.57139|5.0|Apostolos Andreas Manastırı
+QAT01|35.62670|34.37060|5.0|Ayia Trias Bazilikası
+QGK01|35.34161|33.32236|5.0|Girne Kalesi ve Batık Gemi Müzesi
+QBP01|35.30740|33.35537|5.0|Bellapais Manastırı
+QSH01|35.31250|33.28090|5.0|St. Hilarion Kalesi
+QBF01|35.28750|33.41000|5.0|Buffavento Kalesi
+QAN01|35.34830|33.56310|5.0|Antiphonitis Kilisesi
+QSM01|35.17655|33.36460|5.0|Selimiye Camii
+QBH01|35.17630|33.36250|5.0|Büyük Han
+WSU01|41.01611|28.96389|5.0|Süleymaniye Camii
+WSA01|41.00539|28.97682|5.0|Sultanahmet Camii (Mavi Cami)
+WAY01|41.00833|28.98000|5.0|Ayasofya-i Kebir Cami-i Şerifi
+WKR01|41.03111|28.93917|5.0|Kariye Camii (Khora)
+WEY01|41.04795|28.93379|5.0|Eyüp Sultan Camii
+WAI01|41.00972|28.98111|5.0|Aya İrini Anıt Müzesi
+WAN01|41.03360|28.97700|5.0|St. Antuan Kilisesi
+WFP01|41.02900|28.95180|5.0|Fener Rum Patrikhanesi ve Aya Yorgi Kilisesi
+WBD01|41.03181|28.94969|5.0|Bulgar Sveti Stefan (Demir) Kilisesi
+WAH01|41.03290|28.94551|5.0|Ahrida Sinagogu
+WES01|41.67806|26.55944|5.0|Edirne Selimiye Camii
+WEB01|41.67161|26.55157|5.0|Edirne Büyük Sinagog
+WBU01|40.18400|29.06180|5.0|Bursa Ulu Camii
+WYC01|40.18170|29.07420|5.0|Bursa Yeşil Cami ve Yeşil Türbe
+WDV01|39.37130|38.11970|5.0|Divriği Ulu Camii ve Darüşşifası
+WMA01|37.91153|27.33397|5.0|Meryem Ana Evi
+WDZ01|37.29800|40.79140|5.0|Deyrulzafaran Manastırı
+WMG01|37.32178|41.53850|5.0|Mor Gabriel Manastırı
+WDU01|37.91222|40.23583|5.0|Diyarbakır Ulu Camii
+WSG01|37.91260|40.23780|5.0|Surp Giragos Ermeni Kilisesi
+WBG01|37.14778|38.78444|5.0|Balıklıgöl ve Halil-ür Rahman Camii
+WTP01|41.01300|28.98400|5.0|Topkapı Sarayı
+WDB01|41.03944|29.00167|5.0|Dolmabahçe Sarayı
+WYS01|41.00840|28.97792|5.0|Yerebatan Sarnıcı
+Y020|38.41420|27.14880|5.0|Kadifekale
+Y029|38.75366|30.53353|5.0|Afyon Mevlevihanesi (Sultan Divani)
+Y030|40.99611|28.92861|5.0|İmrahor İlyas Bey Camii (Studios Manastırı)
+Y031|41.00900|28.97100|5.0|Çemberlitaş Sütunu (Konstantin Forumu)
+Y033|40.99310|28.88610|5.0|Fildamı Sarnıcı
+Y034|41.04260|29.03990|5.0|Beylerbeyi Sarayı
+Y035|41.04940|29.01110|5.0|Yıldız Sarayı
+Y036|41.07833|29.06472|5.0|Küçüksu Kasrı
+Y037|41.03812|28.95533|5.0|Aynalıkavak Kasrı
+Y038|41.05167|29.00028|5.0|Ihlamur Kasrı
+Y039|41.18472|29.04167|5.0|Maslak Kasırları
+Y041|41.08214|29.06703|5.0|Anadolu Hisarı
+Y043|40.99306|28.92333|5.0|Yedikule Hisarı
+Y045|41.00750|28.97444|5.0|Binbirdirek Sarnıcı
+Y046|41.00725|28.97260|5.0|Şerefiye Sarnıcı
+Y072|41.04917|28.91556|5.0|Rami Kışlası (Rami Kütüphanesi)
+Y087|39.93694|32.80722|5.0|Devlet Mezarlığı
+Y094|40.18433|29.06353|5.0|Koza Han
+Y095|40.17521|29.17269|5.0|Cumalıkızık Köyü
+Y096|40.19083|29.04611|5.0|Muradiye Külliyesi
+Y104|39.44556|30.69389|5.0|Nakoleia ve Seyitgazi Külliyesi
+Y108|37.93333|32.41667|5.0|Sille ve Aya Elenia Kilisesi
+Y112|38.00393|32.67763|5.0|Zazadin Hanı
+Y113|38.24790|33.54670|5.0|Sultanhanı Kervansarayı
+Y114|38.44472|34.14139|5.0|Ağzıkara Han
+Y117|38.27722|34.37194|5.0|Güzelyurt Manastır Vadisi
+Y118|38.58419|34.89690|5.0|Mustafapaşa (Sinasos) Köyü
+Y120|38.72339|35.48685|5.0|Sahabiye Medresesi
+Y123|39.14516|34.16135|5.0|Cacabey Medresesi
+Y126|36.46528|34.15417|5.0|Korykos ve Kızkalesi
+Y131|36.37667|33.91556|5.0|Silifke Kalesi
+Y136|37.01771|35.75692|5.0|Yılankale
+Y140|36.76968|35.78949|5.0|Ayas (Yumurtalık) Kalesi
+Y141|37.24340|34.97678|5.0|Varda Köprüsü
+Y142|36.98628|35.33512|5.0|Taşköprü
+Y145|36.42694|36.22500|5.0|Bakras Kalesi
+Y147|36.20168|36.16564|5.0|Habib-i Neccar Camii
+Y148|38.24833|36.85528|5.0|Ashab-ı Kehf Külliyesi
+Y165|36.91441|31.16301|5.0|Köprüpazar (Aspendos) Köprüsü
+Y167|36.53644|31.99831|5.0|Kızılkule
+Y196|40.14766|26.37956|5.0|Kilitbahir Kalesi
+Y202|40.72420|26.08046|5.0|Enez Kalesi (Ainos)
+Y204|41.65256|26.52005|5.0|Lozan Anıtı ve Karaağaç Garı
+Y205|41.57640|27.76720|5.0|Vize Ayasofya (Gazi Süleyman Paşa) Camii
+Y208|40.73736|30.37276|5.0|Justinianus (Beşköprü) Köprüsü
+Y211|41.74972|32.38667|5.0|Amasra Kalesi
+Y219|41.48053|33.68802|5.0|Mahmut Bey Camii
+Y220|40.65858|35.83489|5.0|Büyük Ağa Medresesi
+Y221|40.65500|35.82900|5.0|Harşena Kalesi
+Y222|41.00333|39.69611|5.0|Trabzon Ayasofya Camii
+Y223|40.92583|40.95417|5.0|Zilkale
+Y225|40.61361|43.08972|5.0|Kars Kalesi
+Y228|37.93292|38.60849|5.0|Cendere Köprüsü
+Y232|37.91086|40.22728|5.0|Diyarbakır Surları
+Y233|37.88260|40.24190|5.0|On Gözlü (Dicle) Köprüsü
+Y234|37.91272|40.23717|5.0|Hasan Paşa Hanı
+Y235|38.25722|40.08472|5.0|Eğil Kalesi ve Peygamber Türbeleri
+Y237|37.30758|40.72006|5.0|Kasımiye Medresesi
+Y239|37.91225|40.23505|5.0|Zinciriye Medresesi
+Y242|36.82539|39.29017|5.0|Han el Ba'rur Kervansarayı
+Y246|38.40153|42.10753|5.0|Bitlis Kalesi
+Y248|39.94167|32.86500|5.0|Ankara Kalesi
+Y249|39.94444|32.85778|5.0|Hacı Bayram Veli Camii
+Y250|37.87347|32.49278|5.0|Alaeddin Camii
+Y251|38.72110|35.48880|5.0|Kayseri Kalesi
+Y252|40.31290|36.55360|5.0|Tokat Taşhan
+Y253|41.24469|32.69349|5.0|Cinci Hanı
+Y254|41.22278|32.79861|5.0|Yörük Köyü
+Y255|37.94139|27.43306|5.0|Şirince Köyü
+Y256|39.26160|38.49500|5.0|Kemaliye (Eğin) Tarihi Kenti
+Y258|39.90378|41.27850|5.0|Üç Kümbetler
+Y260|38.15348|41.20373|5.0|Malabadi Köprüsü
+Y261|40.61131|43.09144|5.0|Havariler (Kümbet) Camii
+Y262|40.92146|38.39183|5.0|Giresun Kalesi
+Y263|38.75667|30.53167|5.0|Afyonkarahisar Kalesi
+Y264|39.41947|29.96967|5.0|Kütahya Kalesi
+Y268|41.66354|26.55223|5.0|Meriç Köprüsü
+Y269|40.18195|29.07083|5.0|Irgandı Köprüsü
+Y270|40.18111|29.08100|5.0|Emir Sultan Camii
+Y272|41.01759|28.96875|5.0|Rüstem Paşa Camii
+Y273|41.03060|28.93670|5.0|Mihrimah Sultan Camii (Edirnekapı)
+Y274|41.01603|28.95548|5.0|Bozdoğan Kemeri
+Y275|41.01806|28.92333|5.0|Theodosius Surları
+Y277|41.01379|28.95717|5.0|Şehzade Camii
+Y278|36.88531|30.70835|5.0|Hadrian Kapısı
+Y279|36.88639|30.70444|5.0|Yivli Minare Camii
+Y306|36.87417|37.55889|5.0|Tilbaşar Kalesi
+Y307|37.16674|34.60223|5.0|Namrun Kalesi
+Y308|38.60962|43.08498|5.0|Gıduts Manastırı
+Y335|38.42611|27.42278|5.0|Nymphaion (Nif) Laskaris Sarayı
+Y348|41.03670|37.59110|5.0|Bolaman Kalesi ve Hazinedaroğlu Konağı
+Y350|36.10444|33.01722|5.0|Softa Kalesi
+Y351|41.08610|31.09280|5.0|Akçakoca (Ceneviz) Kalesi
+Y364|37.89563|40.22920|5.0|Gazi Köşkü
+Y367|36.58819|31.87111|5.0|Şarapsa Hanı
+Y368|38.51861|34.35444|5.0|Alay Han
+Y374|38.71167|34.90889|5.0|Sarıhan Kervansarayı
+Y380|36.69222|31.72361|5.0|Alarahan
+Y404|36.69339|29.36194|5.0|Kemer Köprüsü (Seydikemer)
+Y414|37.57440|43.74080|5.0|Hakkari Meydan Medresesi
+Y415|37.93000|41.94310|5.0|Siirt Ulu Camii
+Y416|37.32700|42.19500|5.0|Cizre Kırmızı Medrese
