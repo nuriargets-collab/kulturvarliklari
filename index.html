@@ -96,7 +96,7 @@
   .search-wrap{position:relative;z-index:10;margin:-34px auto 0;max-width:860px;padding:0 16px}
   .search{display:flex;align-items:center;gap:10px;background:var(--white);border-radius:18px;padding:10px 10px 10px 20px;box-shadow:0 18px 50px rgba(40,25,10,.18);border:1px solid var(--line)}
   .search svg{width:22px;height:22px;color:var(--stone);flex:none}
-  .search input{flex:1;border:0;outline:0;font:inherit;font-size:17px;background:transparent;padding:10px 0;color:var(--ink)}
+  .search input{flex:1;min-width:0;border:0;outline:0;font:inherit;font-size:17px;background:transparent;padding:10px 0;color:var(--ink)}
   .search .btn{background:var(--terra);color:#fff}
   .hints{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:14px;font-size:13px;color:var(--stone)}
   .hints button{background:transparent;border:1px dashed var(--line);border-radius:999px;padding:5px 12px;color:var(--ink2)}
@@ -108,6 +108,25 @@
   .fgroup label{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--stone);font-weight:700;margin-right:4px}
   .chip{border:1px solid var(--line);background:var(--white);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:600;color:var(--ink2)}
   .chip.on{background:var(--ink);color:var(--sand);border-color:var(--ink)}
+  .filters{display:block!important;margin:20px 0 26px;position:relative}
+  .filters [hidden]{display:none!important}
+  .fbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center}
+  .fbtn{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--white);border-radius:999px;padding:9px 16px;font:inherit;font-size:14px;font-weight:600;color:var(--ink2);cursor:pointer}
+  .fbtn .fl{font-size:11px;letter-spacing:1.4px;text-transform:uppercase;color:var(--stone);font-weight:700}
+  .fbtn .fa{font-size:11px;color:var(--stone);transition:transform .2s}
+  .fbtn[aria-expanded="true"]{border-color:var(--ink)}.fbtn[aria-expanded="true"] .fa{transform:rotate(180deg)}
+  .fbtn .fx{display:none;font-size:11px;width:18px;height:18px;border-radius:50%;align-items:center;justify-content:center;background:rgba(255,255,255,.18)}
+  .fbtn.set{background:var(--ink);color:var(--sand);border-color:var(--ink)}.fbtn.set .fl,.fbtn.set .fa{color:var(--sand);opacity:.75}.fbtn.set .fx{display:inline-flex}
+  .fclear{border:0;background:none;font:inherit;font-size:13px;font-weight:700;color:var(--terra,#b5532f);text-decoration:underline;cursor:pointer;padding:6px}
+  .fpanel{margin-top:12px;background:var(--white);border:1px solid var(--line);border-radius:20px;padding:16px 18px;box-shadow:0 12px 30px rgba(22,18,15,.08);animation:fpin .18s ease-out}
+  @keyframes fpin{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+  .fpanel .fgroup{justify-content:flex-start}
+  .fpanel .fsub{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)}
+  #pIl{max-height:340px;overflow:auto}
+  .ilg{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:10px}
+  .ilg b{flex-basis:100%;font-size:11px;letter-spacing:1.4px;text-transform:uppercase;color:var(--stone);margin:4px 0 2px}
+  .ilg .chip{padding:5px 11px;font-size:12.5px}
+  @media(max-width:560px){.fbar{justify-content:flex-start}.fbtn{padding:8px 12px;font-size:13px}.fbtn:not(.set) .fv{display:none}.fbtn.set .fl{display:none}.fbtn .fl{font-size:12px}.fpanel{padding:12px}}
   .result-info{font-size:14px;color:var(--stone);margin-bottom:16px}
   .result-info b{color:var(--ink)}
 
@@ -140,8 +159,8 @@
   .slide .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
   .credit{font-size:11px;color:var(--stone);margin-top:14px}.credit a{color:var(--stone)}
   .hero .photo{z-index:0}.hero .shade{z-index:1}.hero>div{position:relative;z-index:2}
-  .features{margin-top:70px;display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-  @media(max-width:760px){.features{grid-template-columns:1fr}}
+  .features{margin-top:70px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+  @media(max-width:760px){.features{grid-template-columns:minmax(0,1fr)}}
   .feat{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:24px 24px 22px}
   .feat.guide{grid-column:1/-1}
   .ftag{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--terra);font-weight:700}
@@ -160,7 +179,7 @@
   .msg .opts button{border:1px solid var(--line);background:var(--sand);border-radius:999px;padding:5px 11px;font-size:12.5px;font-weight:600;color:var(--ink2)}
   .msg .opts button:hover{border-color:var(--terra);color:var(--terra)}
   .askform{display:flex;gap:10px;margin-top:12px}
-  .askform input{flex:1;border:1px solid var(--line);border-radius:999px;padding:12px 18px;font:inherit;font-size:15px;background:var(--white);outline:0}
+  .askform input{flex:1;min-width:0;border:1px solid var(--line);border-radius:999px;padding:12px 18px;font:inherit;font-size:15px;background:var(--white);outline:0}
   .askform input:focus{border-color:var(--terra)}
   .inl{border:0;background:none;padding:0;font:inherit;font-weight:700;color:var(--terra);text-decoration:underline;cursor:pointer}
   .typing{display:inline-flex;gap:4px;padding:4px 0}.typing i{width:7px;height:7px;border-radius:50%;background:var(--stone);animation:tp 1s infinite}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
@@ -284,12 +303,20 @@ body{padding-bottom:64px}:root{--bnav:64px}.tourbar{bottom:78px}}
 <section class="ilham" aria-labelledby="ilhamh"><div class="ihd"><span class="eyebrow">İlham alın</span><h2 id="ilhamh">Bugün ne keşfetmek istersiniz?</h2></div><div class="igrid"><button type="button" class="icard" data-q="tiyatro"><img loading="lazy" src="img/md/ASP01.jpg" alt="Aspendos"><span>Antik tiyatrolar</span></button><button type="button" class="icard" data-q="mozaik"><img loading="lazy" src="img/md/GZN01.jpg" alt="Zeugma Mozaik Müzesi"><span>Mozaik hazineleri</span></button><button type="button" class="icard" data-q="yeraltı şehri"><img loading="lazy" src="img/md/DKY01.jpg" alt="Derinkuyu Yeraltı Şehri"><span>Yeraltı şehirleri</span></button><button type="button" class="icard" data-q="Hitit"><img loading="lazy" src="img/md/BGO02.jpg" alt="Hattuşa"><span>Hitit izleri</span></button><button type="button" class="icard" data-q="Likya"><img loading="lazy" src="img/md/PTR01.jpg" alt="Patara Örenyeri"><span>Likya kentleri</span></button><button type="button" class="icard" data-q="UNESCO"><img loading="lazy" src="img/md/AKR01.jpg" alt="Bergama Akropolü"><span>UNESCO mirası</span></button></div><div class="ihd"><span class="eyebrow">Bölgeler</span><h2>Türkiye'yi bölge bölge gezin</h2></div><div class="rgrid2"><button type="button" class="rbox" data-reg="Ege"><img loading="lazy" src="img/md/PMK01.jpg" alt="Hierapolis (Pamukkale) Örenyeri"><span><b>Ege</b><em>153 yer</em></span></button><button type="button" class="rbox" data-reg="Akdeniz"><img loading="lazy" src="img/md/MYR01.jpg" alt="Myra Örenyeri"><span><b>Akdeniz</b><em>190 yer</em></span></button><button type="button" class="rbox" data-reg="Marmara"><img loading="lazy" src="img/md/WTP01.jpg" alt="Topkapı Sarayı"><span><b>Marmara</b><em>182 yer</em></span></button><button type="button" class="rbox" data-reg="İç Anadolu"><img loading="lazy" src="img/md/GRM01.jpg" alt="Göreme Örenyeri"><span><b>İç Anadolu</b><em>142 yer</em></span></button><button type="button" class="rbox" data-reg="Karadeniz"><img loading="lazy" src="img/md/SML01.jpg" alt="Sümela Manastırı"><span><b>Karadeniz</b><em>87 yer</em></span></button><button type="button" class="rbox" data-reg="Doğu Anadolu"><img loading="lazy" src="img/md/ANI01.jpg" alt="Ani Örenyeri"><span><b>Doğu Anadolu</b><em>60 yer</em></span></button><button type="button" class="rbox" data-reg="Güneydoğu Anadolu"><img loading="lazy" src="img/md/ADN01.jpg" alt="Nemrut Dağı"><span><b>Güneydoğu Anadolu</b><em>67 yer</em></span></button><button type="button" class="rbox" data-reg="KKTC"><img loading="lazy" src="img/md/QSL01.jpg" alt="Salamis Örenyeri"><span><b>KKTC</b><em>34 yer</em></span></button></div><a class="tband" href="turlar.html"><span><span class="eyebrow">Turlar ve rehberler</span><b>Gezinizi bir rehberle derinleştirin</b><em>Belgeli acente ve rehberlerin turlarını inceleyin ya da ücretsiz talep bırakın.</em></span><i>Turları gör →</i></a></section>
 <main>
   <div class="stats" id="stats"></div>
-  <div class="filters">
-    <div class="fgroup" id="typeFilter"><label>Tür</label></div>
-    <div class="fgroup" id="subFilter" hidden><label>Alt tür</label></div>
-    <div class="fgroup" id="regionFilter"><label>Bölge</label></div>
-    <div class="fgroup"><label for="ilSelect">İl</label><select id="ilSelect"><option value="">Tüm iller</option></select>
-      <button class="chip" id="audioOnly" type="button">🔊 Sesli anlatımı hazır olanlar</button></div>
+  <div class="filters" id="filters">
+    <div class="fbar">
+      <button type="button" class="fbtn" data-p="pType" aria-expanded="false" aria-controls="pType"><span class="fl">Tür</span><span class="fv" id="fvType">Tümü</span><span class="fx" data-x="type" aria-label="Türü temizle">✕</span><span class="fa">▾</span></button>
+      <button type="button" class="fbtn" data-p="pRegion" aria-expanded="false" aria-controls="pRegion"><span class="fl">Bölge</span><span class="fv" id="fvRegion">Tümü</span><span class="fx" data-x="region" aria-label="Bölgeyi temizle">✕</span><span class="fa">▾</span></button>
+      <button type="button" class="fbtn" data-p="pIl" aria-expanded="false" aria-controls="pIl"><span class="fl">İl</span><span class="fv" id="fvIl">Tümü</span><span class="fx" data-x="il" aria-label="İli temizle">✕</span><span class="fa">▾</span></button>
+      <button class="chip fsesli" id="audioOnly" type="button">🔊 Sesli anlatım</button>
+      <button class="fclear" id="fclear" type="button" hidden>Filtreleri temizle</button>
+    </div>
+    <div class="fpanel" id="pType" hidden>
+      <div class="fgroup" id="typeFilter"></div>
+      <div class="fgroup fsub" id="subFilter" hidden><label>Alt tür</label></div>
+    </div>
+    <div class="fpanel" id="pRegion" hidden><div class="fgroup" id="regionFilter"></div></div>
+    <div class="fpanel" id="pIl" hidden><select id="ilSelect" hidden aria-hidden="true" tabindex="-1"><option value="">Tüm iller</option></select><div id="ilChips"></div></div>
   </div>
   <div class="result-info" id="info"></div>
   <div class="grid" id="grid"></div>
@@ -4637,6 +4664,42 @@ ilSel.onchange=()=>{state.il=ilSel.value;state.limit=PAGE();render();};
 const aBtn=document.getElementById('audioOnly');
 aBtn.onclick=()=>{state.audio=!state.audio;aBtn.classList.toggle('on',state.audio);state.limit=PAGE();render();};
 document.getElementById('more').onclick=()=>{state.limit+=PAGE();render();};
+/* --- açılır filtre paneli --- */
+{const F=document.getElementById('filters'),btns=[...F.querySelectorAll('.fbtn')],ilBox=document.getElementById('ilChips'),fclear=document.getElementById('fclear');
+ const panels=btns.map(b=>document.getElementById(b.dataset.p));
+ const closeAll=()=>{btns.forEach(b=>b.setAttribute('aria-expanded','false'));panels.forEach(p=>p.hidden=true);};
+ const openP=b=>{const was=b.getAttribute('aria-expanded')==='true';closeAll();if(!was){b.setAttribute('aria-expanded','true');document.getElementById(b.dataset.p).hidden=false;}};
+ let ilKey=null;
+ function buildIl(){const key=state.region+'|'+state.il; if(key===ilKey)return; ilKey=key;
+  const regs=Object.keys(REGION).filter(r=>state.region==='Tümü'||r===state.region);
+  ilBox.innerHTML=`<div class="ilg"><button type="button" class="chip${state.il?'':' on'}" data-il="">Tüm iller</button></div>`+regs.map(r=>{const cs=[...new Set(ITEMS.filter(p=>p.region===r).map(p=>p.city))].sort((a,b)=>a.localeCompare(b,'tr'));
+   return cs.length?`<div class="ilg"><b>${esc(r)}</b>${cs.map(c=>`<button type="button" class="chip${c===state.il?' on':''}" data-il="${esc(c)}">${esc(c)}</button>`).join('')}</div>`:'';}).join('');}
+ function syncF(){
+  const t=state.sub&&SUBDEF.n[state.sub]?subName(state.sub):state.type;
+  const set=[[0,t,state.type!=='Tümü'],[1,state.region,state.region!=='Tümü'],[2,state.il||'Tümü',!!state.il]];
+  set.forEach(([i,v,on])=>{btns[i].querySelector('.fv').textContent=v;btns[i].classList.toggle('set',on);});
+  fclear.hidden=!(state.type!=='Tümü'||state.region!=='Tümü'||state.il||state.audio);
+  buildIl();}
+ const _r=render; render=function(){_r.apply(this,arguments);syncF();};
+ btns.forEach(b=>b.addEventListener('click',e=>{const x=e.target.closest('.fx');
+  if(x){e.stopPropagation();clr(x.dataset.x);return;} openP(b);}));
+ function clr(k){
+  if(k==='type'||k==='all'){state.type='Tümü';state.sub='';document.querySelectorAll('#typeFilter .chip').forEach(c=>c.classList.toggle('on',c.dataset.v==='Tümü'));setSubs();}
+  if(k==='region'||k==='all'){state.region='Tümü';document.querySelectorAll('#regionFilter .chip').forEach(c=>c.classList.toggle('on',c.dataset.v==='Tümü'));}
+  if(k==='il'||k==='all'){state.il='';ilSel.value='';}
+  if(k==='all'&&state.audio){state.audio=false;aBtn.classList.remove('on');}
+  state.limit=PAGE();closeAll();render();}
+ fclear.onclick=()=>clr('all');
+ ilBox.addEventListener('click',e=>{const b=e.target.closest('[data-il]');if(!b)return;state.il=b.dataset.il;ilSel.value=state.il;state.limit=PAGE();closeAll();render();});
+ document.getElementById('pRegion').addEventListener('click',e=>{if(!e.target.closest('.chip'))return;
+  if(state.il&&state.region!=='Tümü'&&!ITEMS.some(p=>p.city===state.il&&p.region===state.region)){state.il='';ilSel.value='';render();}
+  closeAll();});
+ document.getElementById('pType').addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;
+  if(c.closest('#subFilter')||document.getElementById('subFilter').hidden)closeAll();});
+ document.addEventListener('click',e=>{if(!F.contains(e.target))closeAll();});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeAll();});
+ syncF();}
+
 const cities=new Set(ITEMS.map(p=>p.city)).size;
 const cnt=t=>ITEMS.filter(p=>p.type===t).length;
 document.getElementById('stats').innerHTML=`<div><b>${ITEMS.length}</b><span>Kültür varlığı</span></div><div><b>${cnt('Müze')}</b><span>Müze</span></div><div><b>${cnt('Ören Yeri')}</b><span>Ören yeri</span></div><div><b>${cities}</b><span>İl</span></div>`;
