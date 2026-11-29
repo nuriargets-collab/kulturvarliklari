@@ -1,8 +1,4 @@
-XTM01|Tumulus MM Gordion|Midas Mound Gordion
-XTT01|Tatarlı tumulus|Tatarli tomb Afyon
-XTK01|Kızılbel tomb Elmalı|Kizilbel tumulus
-XTB01|Bayındır tumulus Elmalı|Bayindir tumulus
-XTG01|İkiztepe tumulus Uşak|Güre tumulus
-XTV01|Belevi Mausoleum|Belevi mausoleum Selçuk
-XTZ01|Polyxena sarcophagus|Kızöldün tumulus
-XTS01|Sesönk tumulus|Sesönk Commagene
+XTK01|Elmalı Museum Karaburun tomb|Kızılbel tomb painting
+XTG01|Lydian Hoard Uşak|Uşak Archaeological Museum Lydian treasure
+XTS01|Sesönk tumulus Adıyaman|Dikilitaş Besni tumulus
+XTV02|Belevi Mausoleum ruins|Belevi Mausoleum
