@@ -128,7 +128,7 @@
   .ilg{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:10px}
   .ilg b{flex-basis:100%;font-size:11px;letter-spacing:1.4px;text-transform:uppercase;color:var(--stone);margin:4px 0 2px}
   .ilg .chip{padding:5px 11px;font-size:12.5px}
-  @media(max-width:560px){.fbar{justify-content:flex-start}.fbtn{padding:8px 12px;font-size:13px}.fbtn:not(.set) .fv{display:none}.fbtn.set .fl{display:none}.fsrch:not(.set) .fl{display:none}.fsrch .fv{max-width:90px}.fbtn .fl{font-size:12px}.fpanel{padding:12px}}
+  @media(max-width:560px){.fbar{justify-content:flex-start}.fbtn{padding:8px 12px;font-size:13px}.fbtn:not(.set) .fv{display:none}.fbtn.set .fl{display:none}.fsrch:not(.set) .fl{display:none}.fsrch .fv{max-width:90px}.fbar{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:2px 16px}.fbar::-webkit-scrollbar{display:none}.fbar>*{flex:none}.fsesli .fst{display:none}.fsesli{padding:8px 12px;font-size:14px}.fclear{font-size:12.5px;white-space:nowrap}.fbtn{gap:5px}.fbtn .fl{font-size:12px}.fpanel{padding:12px}}
   .result-info{font-size:14px;color:var(--stone);margin-bottom:16px}
   .result-info b{color:var(--ink)}
 
@@ -296,7 +296,7 @@ body{padding-bottom:64px}:root{--bnav:64px}.tourbar{bottom:78px}}
       <button type="button" class="fbtn" data-p="pType" aria-expanded="false" aria-controls="pType"><span class="fl">Tür</span><span class="fv" id="fvType">Tümü</span><span class="fx" data-x="type" aria-label="Türü temizle">✕</span><span class="fa">▾</span></button>
       <button type="button" class="fbtn" data-p="pRegion" aria-expanded="false" aria-controls="pRegion"><span class="fl">Bölge</span><span class="fv" id="fvRegion">Tümü</span><span class="fx" data-x="region" aria-label="Bölgeyi temizle">✕</span><span class="fa">▾</span></button>
       <button type="button" class="fbtn" data-p="pIl" aria-expanded="false" aria-controls="pIl"><span class="fl">İl</span><span class="fv" id="fvIl">Tümü</span><span class="fx" data-x="il" aria-label="İli temizle">✕</span><span class="fa">▾</span></button>
-      <button class="chip fsesli" id="audioOnly" type="button">🔊 Sesli anlatım</button>
+      <button class="chip fsesli" id="audioOnly" type="button" aria-label="Sesli anlatımı olanlar" title="Sesli anlatımı olanlar">🔊<span class="fst"> Sesli anlatım</span></button>
       <button class="fclear" id="fclear" type="button" hidden>Filtreleri temizle</button>
     </div>
     <div class="fpanel" id="pSrch" hidden>
