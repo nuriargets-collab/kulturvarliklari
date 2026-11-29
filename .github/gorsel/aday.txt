@@ -1,30 +1,8 @@
-NJA01|Bakırlıtepe Antalya|Saklıkent Antalya snow
-NJE01|Keltepe Safranbolu|Keltepe winter Karabük
-NJF01|Konaklı Erzurum|Palandöken Konaklı
-NJL01|Elmadağ Ankara snow|Elmadağ ski resort
-JAY01|Ayazma beach|Ayazma plajı
-JSL02|Salamis Gazimağusa sea|Salamis Cyprus beach
-MAZ02|Mazıköy|Mazı Ürgüp
-SBS01|Sobesos|Sobesos Ürgüp
-AAM01|Saratlı Kırkgöz|Gelveri Güzelyurt underground
-Y300|Kemer Idyros|Idyros antik kent
-Y322|Çığrı Dağı|Neandria walls
-Y341|Ernez Finike|Arneae
-Y346|Mavikent Kumluca|Gagae ruins
-Y366|Beldibi Kemer|Beldibi mağarası
-Y393|Çataloluk Kaş|Kandyba ruins
-Y414|Hakkari medresesi|Meydan Medresesi
-Y241|Şuayip şehri|Şuayp Urfa
-Y310|Gömenek Tokat|Komana Tokat
-Y311|Lapta Cyprus|Lapithos ancient
-Y316|Amyzon Mazin kale|Amyzon ruins
-Y336|Hyllarima ruins|Derebağ Kavaklıdere
-Y340|Pednelissos ruins|Kozan Serik
-Y363|Perperene ruins|Perperene Bergama
-Y376|Sulusaray Tokat|Sebastopolis ruins
-Y394|Kumluca Antalya|Corydalla
-Y396|Korkuteli Antalya|Isinda ruins
-Y397|Akalissos ruins|Alakır Kumluca
-Y303|Derbe Karaman höyük|Derbe tell
-Y306|Tilbeşar|Turbessel castle
-Y170|Balboura|Balbura Çölkayığı
+XTM01|Tumulus MM Gordion|Midas Mound Gordion
+XTT01|Tatarlı tumulus|Tatarli tomb Afyon
+XTK01|Kızılbel tomb Elmalı|Kizilbel tumulus
+XTB01|Bayındır tumulus Elmalı|Bayindir tumulus
+XTG01|İkiztepe tumulus Uşak|Güre tumulus
+XTV01|Belevi Mausoleum|Belevi mausoleum Selçuk
+XTZ01|Polyxena sarcophagus|Kızöldün tumulus
+XTS01|Sesönk tumulus|Sesönk Commagene

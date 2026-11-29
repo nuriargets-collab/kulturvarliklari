@@ -53,7 +53,7 @@ jobs:
                   res[sid] = cands; print(sid, len(cands))
               json.dump(res, open("out/aday.json", "w"), ensure_ascii=False, indent=1)
           elif mod == "wikidata":
-              res = {}
+              res = {}; coords = {}
               def wd(params):
                   b = get("https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode({**params, "format": "json"}))
                   return json.loads(b) if b else {}
@@ -73,6 +73,10 @@ jobs:
                           e = ent.get(qid, {}); cl = e.get("claims", {})
                           ctry = [c["mainsnak"].get("datavalue", {}).get("value", {}).get("id") for c in cl.get("P17", [])]
                           if not set(ctry) & {"Q43", "Q23681", "Q229"}: continue
+                          for c in cl.get("P625", [])[:1]:
+                              v = c["mainsnak"].get("datavalue", {}).get("value") or {}
+                              lab0 = (e.get("labels", {}).get("tr") or e.get("labels", {}).get("en") or {}).get("value", "")
+                              if v and qid not in [x[0] for x in coords.setdefault(sid, [])]: coords[sid].append([qid, lab0, v.get("latitude"), v.get("longitude")])
                           for c in cl.get("P18", [])[:1]:
                               fn = c["mainsnak"].get("datavalue", {}).get("value")
                               if not fn or ("File:" + fn) in [x["title"] for x in cands]: continue
@@ -92,6 +96,7 @@ jobs:
                       if b: open(f"out/t/{sid}_{k}.jpg", "wb").write(b)
                   res[sid] = cands[:4]; print(sid, len(cands))
               json.dump(res, open("out/aday.json", "w"), ensure_ascii=False, indent=1)
+              json.dump(coords, open("out/coords.json", "w"), ensure_ascii=False, indent=1)
           else:
               sec = json.load(open(".github/gorsel/secim.json", encoding="utf-8"))
               os.makedirs("out/full", exist_ok=True)
