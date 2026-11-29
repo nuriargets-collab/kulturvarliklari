@@ -1,2 +1,108 @@
-XTK01|Elmalı Museum painting|Elmali Museum tomb
-XTS01|Commagene tumulus Besni|Sesonk
+OTS01|Kahramankazan 15 Temmuz Şehitleri ve Demokrasi Müzesi Ankara|Kahramankazan 15 Temmuz Şehitleri ve Demokrasi Ankara
+ATM01|Alanya Atatürk Evi Müzesi Antalya|Alanya Atatürk Evi Antalya
+AEL01|Elmalı Müzesi Antalya|Elmalı Antalya
+AME01|Mevlevihane Müzesi Antalya|Mevlevihane Antalya
+NKR02|Antalya Nekropol Müzesi Antalya|Antalya Nekropol Antalya
+KDK01|Kadıkalesi Örenyeri Aydın|Kadıkalesi Aydın
+BAT01|Mehmet Cabir Alper Arkeoloji Müzesi Batman|Mehmet Cabir Alper Arkeoloji Batman
+BLC01|Bilecik Müzesi Bilecik|Bilecik Bilecik
+BET01|Bitlis Etnografya Müzesi Bitlis|Bitlis Etnografya Bitlis
+DTM02|Doğa Tarihi Müzesi Burdur|Doğa Tarihi Burdur
+BOS01|Osmanlı Evi Müzesi Bursa|Osmanlı Evi Bursa
+INH02|Nilüfer Hatun İmareti Türk İslam Eserleri Müzesi Bursa|Nilüfer Hatun İmareti Türk İslam Eserleri Bursa
+CDT01|Çanakkale Destanı Tanıtım Merkezi Çanakkale|Çanakkale Destanı Tanıtım Merkezi Çanakkale
+CHC01|Çanakkale Hilal-i Ahmer Canlandırma Alanı Çanakkale|Çanakkale Hilal-i Ahmer Canlandırma Alanı Çanakkale
+CHT01|Hamidiye Tabyası ve Çanakkale Savaşları Tarihi Müzesi Çanakkale|Hamidiye Tabyası ve Çanakkale Savaşları Tarihi Çanakkale
+DAE01|Atatürk Evi Müzesi Diyarbakır|Atatürk Evi Diyarbakır
+DAM01|Silvan Atatürk Evi Müzesi Diyarbakır|Silvan Atatürk Evi Diyarbakır
+EIE02|Türk İslam Eserleri Müzesi Edirne|Türk İslam Eserleri Edirne
+HTB02|Edirne Hıdırlık Tabya Balkan Tarihi Müzesi Edirne|Edirne Hıdırlık Tabya Balkan Tarihi Edirne
+ELM02|Elazığ Müzesi Elâzığ|Elazığ Elâzığ
+ERE01|Erzurum Resim Heykel Müzesi Erzurum|Erzurum Resim Heykel Erzurum
+GMM01|Gümüşhane Müzesi Gümüşhane|Gümüşhane Gümüşhane
+NAM01|Hatay Necmi Asfuroğlu Arkeoloji Müzesi Hatay|Hatay Necmi Asfuroğlu Arkeoloji Hatay
+ISU01|Uluborlu Müzesi Isparta|Uluborlu Isparta
+IHM01|İstanbul Havalimanı Müzesi İstanbul|İstanbul Havalimanı İstanbul
+EFS03|Efes Deneyim Müzesi İzmir|Efes Deneyim İzmir
+ODM02|Ödemiş Müzesi İzmir|Ödemiş İzmir
+EKM02|Elbistan Şehir Müzesi Kahramanmaraş|Elbistan Şehir Kahramanmaraş
+EMM01|Ermenek Ahmet Keleşoğlu Arkeoloji ve Etnografya Müzesi Karaman|Ermenek Ahmet Keleşoğlu Arkeoloji ve Etnografya Karaman
+KSL01|Livapaşa Konağı Etnografya Müzesi Kastamonu|Livapaşa Konağı Etnografya Kastamonu
+KMU01|Mucur Yeraltı Şehri Kırşehir|Mucur Yeraltı Şehri Kırşehir
+KRU02|Kırşehir Müzesi Kırşehir|Kırşehir Kırşehir
+AYM01|Alaeddin Yavaşça Müze Evi Kilis|Alaeddin Yavaşça  Evi Kilis
+KLS02|Kilis Müzesi Kilis|Kilis Kilis
+KOE01|Ereğli Müzesi Konya|Ereğli Konya
+KUA02|Kütahya Müzesi Kütahya|Kütahya Kütahya
+MAT01|Malatya Atatürk Anı Evi ve Etnoğrafya Müzesi Malatya|Malatya Atatürk Anı Evi ve Etnoğrafya Malatya
+MLB01|Beşkonaklar Etnografya Müzesi ve Geleneksel Malatya Evi Malatya|Beşkonaklar Etnografya  ve Geleneksel Malatya Evi Malatya
+ANR01|Anamur Müzesi Mersin|Anamur Mersin
+MRM01|Marmaris Müzesi Muğla|Marmaris Muğla
+MTE01|Milas Taş Eserler Müzesi Muğla|Milas Taş Eserler Muğla
+MAL01|Malazgirt Müzesi Muş|Malazgirt Muş
+MMU01|Muş Müzesi Muş|Muş Muş
+MAZ02|Mazı Yeraltı Şehri Nevşehir|Mazı Yeraltı Şehri Nevşehir
+NHA01|Nevşehir Hacıbektaş Atatürk Evi Müzesi Nevşehir|Nevşehir Hacıbektaş Atatürk Evi Nevşehir
+NHC01|Nevşehir Hacıbektaş Arkeoloji ve Etnografya Müzesi Nevşehir|Nevşehir Hacıbektaş Arkeoloji ve Etnografya Nevşehir
+ORM01|Ordu Müzesi Ordu|Ordu Ordu
+OSM01|Osmaniye Müzesi Osmaniye|Osmaniye Osmaniye
+SET01|Sinop Arslantorunlar Etnografya Müzesi Sinop|Sinop Arslantorunlar Etnografya Sinop
+TMA01|Tekirdağ Muratlı Atatürk Evi Müzesi Tekirdağ|Tekirdağ Muratlı Atatürk Evi Tekirdağ
+TAT01|Tokat Atatürk Evi ve Etnografya Müzesi Tokat|Tokat Atatürk Evi ve Etnografya Tokat
+USA01|Atatürk ve Etnografya Müzesi Uşak|Atatürk ve Etnografya Uşak
+ZMM02|Maden Müzesi Zonguldak|Maden Zonguldak
+QKM01|Kral Mezarları Müzesi ve Örenyeri Gazimağusa|Kral Mezarları  ve Gazimağusa
+QAT01|Ayia Trias Bazilikası İskele|Ayia Trias Bazilikası İskele
+NAP01|Aziz Pavlus Yolu Antalya|Aziz Pavlus Yolu Antalya
+NSY01|Sultanlar Yolu Edirne|Sultanlar Yolu Edirne
+Y010|Emine Göğüş Mutfak Müzesi Gaziantep|Emine Göğüş Mutfak Gaziantep
+Y062|Kandilli Deprem Müzesi İstanbul|Kandilli Deprem İstanbul
+Y084|Mta Şehvar Doğa Tarihi Müzesi Ankara|Mta Şehvar Doğa Tarihi Ankara
+Y085|Mehmet Akif Ersoy Edebiyat Müze Kütüphanesi Ankara|Mehmet Akif Ersoy Edebiyat  Kütüphanesi Ankara
+Y103|İnönü Savaşları Karargâh Müzesi Eskişehir|İnönü Savaşları Karargâh Eskişehir
+Y170|Balbura Antik Kenti Burdur|Balbura Burdur
+Y201|Adatepe Zeytinyağı Müzesi Çanakkale|Adatepe Zeytinyağı Çanakkale
+Y207|Namık Kemal Evi Müzesi Tekirdağ|Namık Kemal Evi Tekirdağ
+Y216|Alaçam Mübadele Müzesi Samsun|Alaçam Mübadele Samsun
+Y218|Pompeiopolis Antik Kenti Kastamonu|Pompeiopolis Kastamonu
+Y226|Boğatepe Peynir Müzesi Kars|Boğatepe Peynir Kars
+Y241|Şuayb Şehri Şanlıurfa|Şuayb Şehri Şanlıurfa
+Y271|Hisart Canlı Tarih ve Diorama Müzesi İstanbul|Hisart Canlı Tarih ve Diorama İstanbul
+Y300|İdyros Antik Kenti Antalya|İdyros Antalya
+Y306|Tilbaşar Kalesi Gaziantep|Tilbaşar Kalesi Gaziantep
+Y310|Komana Pontika Antik Kenti Tokat|Komana Pontika Tokat
+Y311|Lambousa (Lapithos) Antik Kenti Girne|Lambousa (Lapithos) Girne
+Y316|Amyzon Antik Kenti Aydın|Amyzon Aydın
+Y321|Etenna Antik Kenti Antalya|Etenna Antalya
+Y322|Neandreia Antik Kenti Çanakkale|Neandreia Çanakkale
+Y336|Hyllarima Antik Kenti Muğla|Hyllarima Muğla
+Y340|Pednelissos Antik Kenti Antalya|Pednelissos Antalya
+Y341|Arneai Antik Kenti Antalya|Arneai Antalya
+Y344|Havza Atatürk Evi Müzesi Samsun|Havza Atatürk Evi Samsun
+Y346|Gagae Antik Kenti Antalya|Gagae Antalya
+Y355|Lamos Antik Kenti Antalya|Lamos Antalya
+Y363|Perperene Antik Kenti Balıkesir|Perperene Balıkesir
+Y365|Tahtakuşlar Etnografya Müzesi Balıkesir|Tahtakuşlar Etnografya Balıkesir
+Y366|Beldibi Mağarası Antalya|Beldibi Mağarası Antalya
+Y370|Tayfun Talipoğlu Daktilo Müzesi Eskişehir|Tayfun Talipoğlu Daktilo Eskişehir
+Y371|Ege Üniversitesi Tabiat Tarihi Müzesi İzmir|Ege Üniversitesi Tabiat Tarihi İzmir
+Y372|İskenderun Deniz Müzesi Hatay|İskenderun Deniz Hatay
+Y373|Ali Demirsoy Doğal Tarih Müzesi Erzincan|Ali Demirsoy Doğal Tarih Erzincan
+Y375|Demirköy Dökümhanesi Kırklareli|Demirköy Dökümhanesi Kırklareli
+Y376|Sebastopolis Antik Kenti Tokat|Sebastopolis Tokat
+Y379|Hilmi Nakipoğlu Fotoğraf Makineleri Müzesi İstanbul|Hilmi Nakipoğlu Fotoğraf Makineleri İstanbul
+Y387|Jandarma Müzesi Ankara|Jandarma Ankara
+Y393|Kandyba Antik Kenti Antalya|Kandyba Antalya
+Y394|Korydalla Antik Kenti Antalya|Korydalla Antalya
+Y396|Isinda Antik Kenti Antalya|Isinda Antalya
+Y397|Akalissos Antik Kenti Antalya|Akalissos Antalya
+Y414|Hakkari Meydan Medresesi Hakkari|Hakkari Meydan Medresesi Hakkari
+JAY01|Ayazma Plajı Çanakkale|Ayazma Plajı Çanakkale
+JSL02|Salamis Plajı Gazimağusa|Salamis Plajı Gazimağusa
+NJA01|Saklıkent Kayak Merkezi Antalya|Saklıkent Kayak Merkezi Antalya
+NJB01|Ergan Dağı Kayak Merkezi Erzincan|Ergan Dağı Kayak Merkezi Erzincan
+NJE01|Keltepe Kayak Merkezi Karabük|Keltepe Kayak Merkezi Karabük
+NJF01|Konaklı Kayak Merkezi Erzurum|Konaklı Kayak Merkezi Erzurum
+NJL01|Elmadağ Kayak Merkezi Ankara|Elmadağ Kayak Merkezi Ankara
+XTK01|Kızılbel ve Karaburun Tümülüsleri Antalya|Kızılbel ve Karaburun Tümülüsleri Antalya
+XTS01|Sesönk (Dikilitaş) Tümülüsü Adıyaman|Sesönk (Dikilitaş) Tümülüsü Adıyaman
