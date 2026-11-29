@@ -1,0 +1,69 @@
+name: Büyük nehirler (uygarlık haritaları)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  cek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: OSM Overpass'tan nehir çizgilerini çek ve sadeleştir
+        run: |
+          mkdir -p out
+          python3 - <<'PY'
+          import json, time, urllib.parse, urllib.request
+          UA = {"User-Agent": "kulturvarliklari.com.tr educational maps (iletisim@kulturvarliklari.com.tr)"}
+          OVP = ["https://overpass-api.de/api/interpreter", "https://maps.mail.ru/osm/tools/overpass/api/interpreter", "https://overpass.private.coffee/api/interpreter"]
+          ADLAR = ["Kızılırmak", "Sakarya", "Yeşilırmak", "Büyük Menderes", "Küçük Menderes", "Gediz", "Bakırçay", "Seyhan", "Ceyhan", "Göksu",
+                   "Köprüçay", "Manavgat Çayı", "Aksu", "Eşen Çayı", "Dalaman Çayı", "Porsuk", "Murat", "Aras", "Çoruh", "Kelkit", "Fırat", "Dicle",
+                   "Meriç", "Ergene", "Filyos", "Bartın Çayı", "Asi", "Zamantı", "Delice", "Melendiz", "Karasu", "Simav Çayı", "Susurluk", "Biga Çayı", "Karamenderes"]
+          rx = "^(" + "|".join(ADLAR) + ")( Nehri| Irmağı| Çayı)?$"
+          q = f'''[out:json][timeout:300];
+          ( relation["waterway"="river"]["name"~"{rx}"](34.5,25.5,42.5,45.0);
+            relation["type"="waterway"]["name"~"{rx}"](34.5,25.5,42.5,45.0);
+            way["waterway"="river"]["name"~"{rx}"](34.5,25.5,42.5,45.0); );
+          out geom;'''
+          js = None
+          for url in OVP:
+              for k in range(2):
+                  try:
+                      req = urllib.request.Request(url, urllib.parse.urlencode({"data": q}).encode(), headers=UA)
+                      with urllib.request.urlopen(req, timeout=400) as r: js = json.loads(r.read()); break
+                  except Exception as e:
+                      print("retry", url, k, str(e)[:120], flush=True); time.sleep(30)
+              if js: break
+          assert js, "Overpass yanıt vermedi"
+          def dp(pts, eps):
+              if len(pts) < 3: return pts
+              (x1, y1), (x2, y2) = pts[0], pts[-1]; dx, dy = x2 - x1, y2 - y1; L = (dx * dx + dy * dy) ** .5 or 1e-12
+              i, dm = 0, 0
+              for j in range(1, len(pts) - 1):
+                  d = abs(dy * pts[j][0] - dx * pts[j][1] + x2 * y1 - y2 * x1) / L
+                  if d > dm: i, dm = j, d
+              if dm > eps: return dp(pts[:i + 1], eps)[:-1] + dp(pts[i:], eps)
+              return [pts[0], pts[-1]]
+          lines = {}; seen = set()
+          def add(name, geom):
+              pts = [(round(g["lon"], 4), round(g["lat"], 4)) for g in geom if g]
+              if len(pts) < 2: return
+              key = (pts[0], pts[-1], len(pts))
+              if key in seen: return
+              seen.add(key)
+              lines.setdefault(name, []).append([[round(x, 3), round(y, 3)] for x, y in dp(pts, 0.004)])
+          for el in js["elements"]:
+              nm = (el.get("tags") or {}).get("name", "")
+              if el["type"] == "way" and el.get("geometry"): add(nm, el["geometry"])
+              if el["type"] == "relation":
+                  for m in el.get("members", []):
+                      if m.get("type") == "way" and m.get("role", "") in ("", "main_stream", "side_stream") and m.get("geometry"): add(nm, m["geometry"])
+          json.dump(lines, open("out/nehirler.json", "w"), ensure_ascii=False, separators=(",", ":"))
+          print({k: len(v) for k, v in lines.items()})
+          PY
+          ls -la out
+      - name: Sonucu dala gönder
+        run: |
+          git config --global user.name "kv-bot"; git config --global user.email "bot@kulturvarliklari.com.tr"
+          git checkout -q --orphan nehir-veri && git rm -rqf . && cp out/nehirler.json . && git add nehirler.json
+          git commit -qm "Nehir verisi (OSM, ODbL)" && git push -qf origin HEAD:refs/heads/nehir-veri
