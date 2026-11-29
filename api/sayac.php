@@ -31,7 +31,7 @@ function bot(string $ua): bool {
 }
 
 /* ======================= kayıt ======================= */
-if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+if ($_SERVER['REQUEST_METHOD'] === 'POST' && !isset($_POST['rapor'])) {
     header('Content-Type: text/plain');
     $ua = (string)($_SERVER['HTTP_USER_AGENT'] ?? '');
     if (bot($ua)) { http_response_code(204); exit; }
@@ -81,9 +81,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 header('Content-Type: text/html; charset=utf-8');
 header('X-Robots-Tag: noindex');
 $key = (string)($CONFIG['SAYAC_RAPOR_ANAHTARI'] ?? ($CONFIG['ERISIM_RAPOR_ANAHTARI'] ?? ($CONFIG['REKLAM_RAPOR_ANAHTARI'] ?? '')));
-if ($key === '' || !hash_equals($key, (string)($_GET['rapor'] ?? ''))) {
-    http_response_code(403);
-    echo '<!doctype html><meta charset="utf-8"><title>Yetkisiz</title><p style="font:16px system-ui;padding:40px">Bu sayfa için parola gerekli.</p>';
+$girilen = (string)($_POST['rapor'] ?? ($_GET['rapor'] ?? ''));
+if ($key === '' || !hash_equals($key, $girilen)) {
+    if ($girilen !== '') http_response_code(403);
+    echo '<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ziyaretçi raporu</title>'
+       . '<form method="post" style="font:16px system-ui;padding:40px;max-width:420px"><h1 style="font-size:20px">Ziyaretçi raporu</h1>'
+       . ($girilen !== '' ? '<p style="color:#b00">Parola yanlış.</p>' : '')
+       . '<label>Rapor parolası<br><input type="password" name="rapor" autocomplete="current-password" style="font:inherit;padding:8px;width:100%;margin:8px 0" autofocus></label>'
+       . '<label>Dönem <select name="gun" style="font:inherit;padding:6px"><option value="7">7 gün</option><option value="30" selected>30 gün</option><option value="90">90 gün</option><option value="365">1 yıl</option></select></label> '
+       . '<button style="font:inherit;padding:8px 16px">Göster</button></form>';
     exit;
 }
 
@@ -139,7 +145,7 @@ function ozet(string $DIR, string $day): array {
     return $O;
 }
 
-$gun = max(1, min(365, (int)($_GET['gun'] ?? 30)));
+$gun = max(1, min(365, (int)($_POST['gun'] ?? ($_GET['gun'] ?? 30))));
 $days = []; for ($i = $gun - 1; $i >= 0; $i--) $days[] = date('Y-m-d', strtotime("-$i day"));
 $D = []; foreach ($days as $d) $D[$d] = ozet($DIR, $d);
 $names = [];
@@ -163,7 +169,7 @@ uasort($YER, fn($a, $b) => ($b['g'] ?? 0) <=> ($a['g'] ?? 0));
 $OLAY = ['dinle' => 'Dinle', 'yol' => 'Yol tarifi', 'liste' => 'Listeme ekle', 'gezdim' => 'Gezdim', 'konaklama' => 'Yakında konaklama', 'kart' => 'Ana sayfada kart açma', 'harita' => 'Haritada aç', 'rehber' => 'Rehbere sor'];
 $DIL = ['tr' => 'Türkçe', 'en' => 'English', 'de' => 'Deutsch', 'zh' => '中文', 'hi' => 'हिन्दी', 'es' => 'Español', 'ar' => 'العربية'];
 $maxZ = max(1, max(array_map(fn($o) => $o['ziyaretci'], $D)));
-$q = '?rapor=' . rawurlencode((string)$_GET['rapor']);
+$q = '';
 ?><!doctype html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><title>Ziyaretçi istatistikleri | Kültür Varlıkları</title>
@@ -182,7 +188,7 @@ th,td{padding:8px 10px;border-bottom:1px solid #eee3d0;text-align:left;font-size
 </style></head><body><main>
 <h1>Ziyaretçi istatistikleri</h1>
 <div class="sub">Son <?= $gun ?> gün · <?= $e(date('d.m.Y H:i')) ?> ·
-<a href="<?= $e($q) ?>&gun=7">7 gün</a><a href="<?= $e($q) ?>&gun=30">30 gün</a><a href="<?= $e($q) ?>&gun=90">90 gün</a><a href="<?= $e($q) ?>&gun=365">1 yıl</a></div>
+<?php foreach ([7 => '7 gün', 30 => '30 gün', 90 => '90 gün', 365 => '1 yıl'] as $g_ => $t_): ?><form method="post" style="display:inline"><input type="hidden" name="rapor" value="<?= $e($girilen) ?>"><input type="hidden" name="gun" value="<?= $g_ ?>"><button type="submit" style="border:0;background:none;color:inherit;text-decoration:underline;cursor:pointer;font:inherit;margin-left:8px"><?= $t_ ?></button></form><?php endforeach ?></div>
 
 <h2>Bugün</h2>
 <div class="kpis">
