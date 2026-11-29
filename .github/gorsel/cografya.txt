@@ -445,3 +445,11 @@ Y404|36.69339|29.36194|5.0|Kemer Köprüsü (Seydikemer)
 Y414|37.57440|43.74080|5.0|Hakkari Meydan Medresesi
 Y415|37.93000|41.94310|5.0|Siirt Ulu Camii
 Y416|37.32700|42.19500|5.0|Cizre Kırmızı Medrese
+XTM01|39.65050|31.99650|5.0|Midas Tümülüsü
+XTT01|38.26009|30.50449|5.0|Tatarlı Tümülüsü
+XTK01|36.72563|29.87294|5.0|Kızılbel ve Karaburun Tümülüsleri
+XTB01|36.74000|29.97000|5.0|Bayındır Tümülüsleri
+XTG01|38.67614|29.12198|5.0|Güre Tümülüsleri
+XTV01|38.01475|27.47214|5.0|Belevi Tümülüsü ve Mozolesi
+XTZ01|40.27272|27.30491|5.0|Kızöldün ve Dedetepe Tümülüsleri
+XTS01|37.48514|38.06790|5.0|Sesönk Tümülüsü
