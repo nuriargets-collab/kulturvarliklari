@@ -52,6 +52,30 @@ jobs:
                       if b: open(f"out/t/{sid}_{k}.jpg", "wb").write(b)
                   res[sid] = cands; print(sid, len(cands))
               json.dump(res, open("out/aday.json", "w"), ensure_ascii=False, indent=1)
+          elif mod == "kategori":
+              res = {}
+              for line in open(".github/gorsel/kategori.txt", encoding="utf-8"):
+                  if not line.strip(): continue
+                  sid, cat = line.rstrip("\n").split("|")[:2]
+                  cats = ["Category:" + cat]; cands = []
+                  b = get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({"action": "query", "list": "categorymembers", "cmtitle": cats[0], "cmtype": "subcat", "cmlimit": 10, "format": "json"}))
+                  if b: cats += [m["title"] for m in json.loads(b).get("query", {}).get("categorymembers", [])][:6]
+                  for ct in cats:
+                      j = info({"action": "query", "generator": "categorymembers", "gcmtitle": ct, "gcmtype": "file", "gcmlimit": 40, "w": 400})
+                      for p in (j.get("query") or {}).get("pages", {}).values():
+                          ii = (p.get("imageinfo") or [{}])[0]; m = ii.get("extmetadata") or {}
+                          lic = (m.get("LicenseShortName") or {}).get("value", "")
+                          if not OK.match(lic.strip()) or ii.get("width", 0) < 1000 or ii.get("width", 0) < ii.get("height", 1) or p["title"] in [c["title"] for c in cands]: continue
+                          if not re.search(r"\.(jpe?g|png|tiff?)$", p["title"], re.I): continue
+                          art = re.sub("<[^>]+>", "", (m.get("Artist") or {}).get("value", "")).strip()[:80]
+                          cands.append({"title": p["title"], "cat": ct, "lic": lic, "artist": art, "page": ii.get("descriptionurl"), "thumb": ii.get("thumburl"), "w": ii.get("width"), "h": ii.get("height")})
+                      time.sleep(0.5)
+                      if len(cands) >= 6: break
+                  for k, c in enumerate(cands[:6]):
+                      bb = get(c["thumb"])
+                      if bb: open(f"out/t/{sid}_{k}.jpg", "wb").write(bb)
+                  res[sid] = cands[:6]; print(sid, len(cands))
+              json.dump(res, open("out/aday.json", "w"), ensure_ascii=False, indent=1)
           elif mod == "wikidata":
               res = {}; coords = {}
               def wd(params):
