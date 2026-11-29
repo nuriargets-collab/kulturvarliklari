@@ -422,7 +422,7 @@
     var fold = function (s) { return (s || '').toLocaleLowerCase('tr').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ı/g, 'i'); };
     var run = function () {
       var q = fold(xq.value).trim(), r = sr.value, t = st.value, n = 0;
-      cards.forEach(function (c) { var ok = (!q || fold(c.getAttribute('data-s')).indexOf(q) >= 0) && (!r || c.getAttribute('data-r') === r) && (!t || c.getAttribute('data-t') === t); c.hidden = !ok; if (ok) n++; });
+      cards.forEach(function (c) { var ok = (!q || fold(c.getAttribute('data-s')).indexOf(q) >= 0) && (!r || c.getAttribute('data-r') === r) && (!t || (t.slice(0, 2) === 'g:' ? c.getAttribute('data-g') === t.slice(2) : t.slice(0, 2) === 's:' ? c.getAttribute('data-u') === t.slice(2) : c.getAttribute('data-t') === t)); c.hidden = !ok; if (ok) n++; });
       cnt.textContent = n;
     };
     [xq, sr, st].forEach(function (e) { e.addEventListener('input', run); e.addEventListener('change', run); });
