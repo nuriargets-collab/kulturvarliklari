@@ -1,51 +1,30 @@
-AAM01|Saint Mercurius underground city Saratlı|Saratlı yeraltı şehri
-BAK01|Akşemseddin türbesi Göynük|Akşemsettin Türbesi Göynük
-JAY01|Ayazma beach Bozcaada|Ayazma Bozcaada
-JIZ01|İztuzu beach|Iztuzu Dalyan beach
-JPC01|Pamucak beach|Pamucak Selçuk
-JSL02|Salamis beach Famagusta|Salamis bay Cyprus
-KDK01|Kadıkalesi Kuşadası|Anaia Kadıkalesi
-KGM01|Germanicia mosaic Kahramanmaraş|Germanicia mozaik
-KMU01|Mucur yeraltı şehri|Mucur underground city
-MAZ02|Mazı underground city|Mazı yeraltı şehri
-NAO02|Andaval Niğde church|Andaval
-NAP01|St Paul Trail Turkey|Saint Paul Trail Eğirdir
-NJA01|Saklıkent ski Antalya Bakırlı|Saklıkent kayak merkezi
-NJB01|Ergan Dağı|Ergan mountain Erzincan ski
-NJE01|Keltepe Karabük|Keltepe kayak
-NJF01|Konaklı ski Erzurum|Konaklı kayak merkezi
-NJL01|Elmadağ kayak|Elmadağ Ankara ski
-NSY01|Sultans Trail|Via Militaris Edirne
-NUC01|Harbiye Antakya waterfall|Harbiye Daphne waterfall
-QAT01|Agia Trias basilica Sipahi|Ayia Trias Karpas
-QKM01|Royal Tombs Salamis|Royal tombs Famagusta Enkomi
-RBM01|Büyük Menderes river|Meander river Aydın
-SBS01|Sobesos Şahinefendi|Sobessos mosaic
-Y033|Fildamı sarnıcı|Fil Damı cistern
-Y170|Balbura ancient city|Balboura
-Y205|Vize Ayasofya|Hagia Sophia Vize
-Y218|Pompeiopolis Taşköprü|Pompeiopolis Paphlagonia
-Y241|Şuayb şehri|Shuayb city Harran
-Y300|Idyros Kemer|Idyros
-Y303|Derbe höyük|Derbe Karaman
-Y306|Tilbaşar kalesi|Tilbeşar castle
-Y310|Komana Pontika|Comana Pontica Tokat
-Y311|Lambousa Lapta|Lambousa Cyprus
-Y316|Amyzon Caria|Amyzon Koçarlı
-Y321|Etenna Manavgat|Etenna Sırtköy
-Y322|Neandreia|Neandria Troad
-Y336|Hyllarima|Hyllarima Kavaklıdere
-Y340|Pednelissos|Pednelissos Serik
-Y341|Arneai Lycia|Arneai Ernez
-Y346|Gagae Lycia|Gagai Mavikent
-Y355|Lamos Cilicia Gazipaşa|Lamos ancient city Antalya
-Y360|Doliche Dülük|Dülük Baba Tepesi
-Y363|Perperene|Perperene Aşağıbey
-Y366|Beldibi cave|Beldibi rock shelter
-Y375|Demirköy dökümhanesi|Demirköy foundry
-Y376|Sebastopolis Sulusaray|Sulusaray Roma hamamı
-Y393|Kandyba Lycia|Kandyba Çataloluk
-Y394|Korydalla Kumluca|Korydalla
-Y396|Isinda Korkuteli|Isinda Pisidia
-Y397|Akalissos|Akalissos Lycia
-Y414|Meydan medresesi Hakkari|Hakkari medrese
+NJA01|Bakırlıtepe Antalya|Saklıkent Antalya snow
+NJE01|Keltepe Safranbolu|Keltepe winter Karabük
+NJF01|Konaklı Erzurum|Palandöken Konaklı
+NJL01|Elmadağ Ankara snow|Elmadağ ski resort
+JAY01|Ayazma beach|Ayazma plajı
+JSL02|Salamis Gazimağusa sea|Salamis Cyprus beach
+MAZ02|Mazıköy|Mazı Ürgüp
+SBS01|Sobesos|Sobesos Ürgüp
+AAM01|Saratlı Kırkgöz|Gelveri Güzelyurt underground
+Y300|Kemer Idyros|Idyros antik kent
+Y322|Çığrı Dağı|Neandria walls
+Y341|Ernez Finike|Arneae
+Y346|Mavikent Kumluca|Gagae ruins
+Y366|Beldibi Kemer|Beldibi mağarası
+Y393|Çataloluk Kaş|Kandyba ruins
+Y414|Hakkari medresesi|Meydan Medresesi
+Y241|Şuayip şehri|Şuayp Urfa
+Y310|Gömenek Tokat|Komana Tokat
+Y311|Lapta Cyprus|Lapithos ancient
+Y316|Amyzon Mazin kale|Amyzon ruins
+Y336|Hyllarima ruins|Derebağ Kavaklıdere
+Y340|Pednelissos ruins|Kozan Serik
+Y363|Perperene ruins|Perperene Bergama
+Y376|Sulusaray Tokat|Sebastopolis ruins
+Y394|Kumluca Antalya|Corydalla
+Y396|Korkuteli Antalya|Isinda ruins
+Y397|Akalissos ruins|Alakır Kumluca
+Y303|Derbe Karaman höyük|Derbe tell
+Y306|Tilbeşar|Turbessel castle
+Y170|Balboura|Balbura Çölkayığı
