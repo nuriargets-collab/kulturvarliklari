@@ -26,7 +26,7 @@ if (!is_dir($DIR)) @mkdir($DIR, 0755, true);
 $DB = $DIR . '/ilanlar.json';
 $SITE = 'https://kulturvarliklari.com.tr';
 $FROM = (string)($CONFIG['ILAN_GONDEREN'] ?? ($CONFIG['BULTEN_GONDEREN'] ?? 'bulten@kulturvarliklari.com.tr'));
-$ADMIN = (string)($CONFIG['YONETICI_EPOSTA'] ?? '');
+$ADMIN = (string)($CONFIG['BILDIRIM_EPOSTA'] ?? ($CONFIG['YONETICI_EPOSTA'] ?? 'iletisim@kulturvarliklari.com.tr'));
 
 function load_db(): array { global $DB; $d = json_decode((string)@file_get_contents($DB), true); return is_array($d) ? $d : []; }
 function save_db(array $d): void { global $DB; @file_put_contents($DB, json_encode($d, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT), LOCK_EX); }

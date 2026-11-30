@@ -9,6 +9,7 @@
  */
 declare(strict_types=1);
 require_once __DIR__ . '/_ip.php';
+require_once __DIR__ . '/_bildir.php';
 header('X-Content-Type-Options: nosniff');
 header('Cache-Control: no-store');
 function jout(int $code, array $data): void { http_response_code($code); header('Content-Type: application/json; charset=utf-8'); echo json_encode($data, JSON_UNESCAPED_UNICODE); exit; }
@@ -90,4 +91,6 @@ $id = bin2hex(random_bytes(6)); $fn = $id . '.' . $tips[$info['mime']];
 if (!move_uploaded_file($f['tmp_name'], $dir . '/' . $fn)) jout(500, ['error' => 'yazma']);
 $rec = ['id' => $id, 'zaman' => date('c'), 'sid' => $sid, 'ad' => $ad, 'dosya' => $fn, 'tip' => $info['mime'], 'en' => $info[0], 'boy' => $info[1], 'lisans' => 'CC BY-SA 4.0'];
 @file_put_contents($log, json_encode($rec, JSON_UNESCAPED_UNICODE) . "\n", FILE_APPEND | LOCK_EX);
+$yer = $texts[$sid]['name'] ?? $sid;
+kv_bildir($CONFIG, 'Yeni fotoğraf: ' . $yer, "Yer: $yer ($sid)\nÇeken: $ad\nBoyut: {$info[0]}×{$info[1]} px\n\nÖnizleme ve indirme: https://kulturvarliklari.com.tr/api/foto.php?rapor=");
 jout(200, ['ok' => true]);

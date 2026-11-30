@@ -8,6 +8,7 @@
  */
 declare(strict_types=1);
 require_once __DIR__ . '/_ip.php';
+require_once __DIR__ . '/_bildir.php';
 header('Content-Type: application/json; charset=utf-8');
 header('X-Content-Type-Options: nosniff');
 header('Cache-Control: no-store');
@@ -73,4 +74,6 @@ $hits[] = time(); @file_put_contents($ipFile, json_encode($hits), LOCK_EX);
 if (is_file($file) && filesize($file) > 5 * 1024 * 1024) out(507, ['error' => 'dolu']);
 
 if (@file_put_contents($file, json_encode($rec, JSON_UNESCAPED_UNICODE) . "\n", FILE_APPEND | LOCK_EX) === false) out(500, ['error' => 'yazma']);
+$yer = $texts[$rec['sid'] ?? '']['name'] ?? ($rec['sid'] ?? '');
+kv_bildir($CONFIG, 'Engelsiz erişim bildirimi: ' . $yer, "Yer: $yer\n\n" . json_encode($rec, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT) . "\n\nTüm bildirimler: https://kulturvarliklari.com.tr/api/erisim.php?rapor=", (string)($rec['eposta'] ?? ''));
 out(200, ['ok' => true]);

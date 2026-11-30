@@ -8,6 +8,7 @@
  */
 declare(strict_types=1);
 require_once __DIR__ . '/_ip.php';
+require_once __DIR__ . '/_bildir.php';
 header('X-Content-Type-Options: nosniff');
 header('Cache-Control: no-store');
 function jout(int $code, array $data): void { http_response_code($code); header('Content-Type: application/json; charset=utf-8'); echo json_encode($data, JSON_UNESCAPED_UNICODE); exit; }
@@ -80,4 +81,6 @@ if (is_file($file) && filesize($file) > 3 * 1024 * 1024) jout(507, ['error' => '
 $dil = preg_match('/^[a-z]{2}$/', (string)($in['dil'] ?? '')) ? (string)$in['dil'] : 'tr';
 $rec = ['id' => bin2hex(random_bytes(6)), 'zaman' => date('c'), 'sid' => $sid, 'alan' => $alan, 'metin' => $metin, 'eposta' => $ep, 'dil' => $dil];
 if (@file_put_contents($file, json_encode($rec, JSON_UNESCAPED_UNICODE) . "\n", FILE_APPEND | LOCK_EX) === false) jout(500, ['error' => 'yazma']);
+$yer = $texts[$sid]['name'] ?? $sid;
+kv_bildir($CONFIG, 'Bilgi düzeltme: ' . $yer . ' – ' . $ALAN[$alan], "Yer: $yer ($sid)\nKonu: {$ALAN[$alan]}\nDil: $dil\n" . ($ep ? "E-posta: $ep\n" : '') . "\n$metin\n\nTüm bildirimler: https://kulturvarliklari.com.tr/api/duzelt.php?rapor=", $ep);
 jout(200, ['ok' => true]);
