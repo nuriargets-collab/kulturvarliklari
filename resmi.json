@@ -1,0 +1,422 @@
+{
+ "WBU01": {
+  "qid": "Q32339",
+  "label": "Bursa Ulu Camii",
+  "url": "http://www.bursaulucamii.com/",
+  "km": 0.02
+ },
+ "WMA01": {
+  "qid": "Q135779",
+  "label": "Meryem Ana Evi",
+  "url": "https://www.hzmeryemanaevi.com/",
+  "km": 0.0
+ },
+ "WDZ01": {
+  "qid": "Q1776325",
+  "label": "Deyrulzafarân Manastırı",
+  "url": "http://www.deyrulzafaran.org/",
+  "km": 0.19
+ },
+ "WMG01": {
+  "qid": "Q1434981",
+  "label": "Mor Gabriel Manastırı",
+  "url": "http://www.morgabriel.org",
+  "km": 0.0
+ },
+ "WTP01": {
+  "qid": "Q170495",
+  "label": "Topkapı Sarayı",
+  "url": "https://www.millisaraylar.gov.tr/Lokasyon/2/topkapi-sarayi",
+  "km": 0.0
+ },
+ "WDB01": {
+  "qid": "Q274141",
+  "label": "Dolmabahçe Sarayı",
+  "url": "https://www.millisaraylar.gov.tr/",
+  "km": 0.0
+ },
+ "WYS01": {
+  "qid": "Q216511",
+  "label": "Yerebatan Sarnıcı",
+  "url": "https://yerebatansarnici.gov.tr/",
+  "km": 0.0
+ },
+ "WPE01": {
+  "qid": "Q1662392",
+  "label": "Pera Müzesi",
+  "url": "http://en.peramuzesi.org.tr/",
+  "km": 0.0
+ },
+ "WIM01": {
+  "qid": "Q1463961",
+  "label": "İstanbul Modern",
+  "url": "http://www.istanbulmodern.org/",
+  "km": 0.0
+ },
+ "WRK01": {
+  "qid": "Q3404565",
+  "label": "Rahmi M. Koç Müzesi",
+  "url": "http://www.rmk-museum.org.tr/english/index.html",
+  "km": 0.0
+ },
+ "WSS01": {
+  "qid": "Q3395851",
+  "label": "Sakıp Sabancı Müzesi",
+  "url": "https://www.sakipsabancimuzesi.org/",
+  "km": 0.0
+ },
+ "Y010": {
+  "qid": "Q56260284",
+  "label": "Emine Göğüş Mutfak Müzesi",
+  "url": "http://www.eminegogusmutfakmuzesi.org/",
+  "km": 0.0
+ },
+ "Y021": {
+  "qid": "Q5997141",
+  "label": "Arkas Sanat Merkezi",
+  "url": "http://www.arkassanatmerkezi.com",
+  "km": 0.0
+ },
+ "Y022": {
+  "qid": "Q6047798",
+  "label": "Ahmet Piriştina Kent Arşivi ve Müzesi",
+  "url": "https://www.apikam.org.tr",
+  "km": 0.0
+ },
+ "Y029": {
+  "qid": "Q20471219",
+  "label": "Sultan Dîvânî Mevlevîhâne Müzesi",
+  "url": "http://www.sultandivanimuzesi.com/",
+  "km": 0.0
+ },
+ "Y034": {
+  "qid": "Q794349",
+  "label": "Beylerbeyi Sarayı",
+  "url": "http://www.millisaraylar.gov.tr/",
+  "km": 0.0
+ },
+ "Y036": {
+  "qid": "Q1755906",
+  "label": "Küçüksu Kasrı",
+  "url": "http://www.millisaraylar.gov.tr/source.cms4/index.snet?wapp=historyen&did=56284333-3795-4A49-A4FF-1B76E908B0AC",
+  "km": 0.0
+ },
+ "Y040": {
+  "qid": "Q5461957",
+  "label": "Florya Atatürk Deniz Köşkü",
+  "url": "http://www.kultur.gov.tr/TR/belge/1-861/florya-ataturk-kosku.html|www.florya-ataturk-kosku.html",
+  "km": 0.0
+ },
+ "Y046": {
+  "qid": "Q3150393",
+  "label": "Şerefiye Sarnıcı",
+  "url": "https://www.serefiyesarnici.istanbul/",
+  "km": 0.0
+ },
+ "Y047": {
+  "qid": "Q6090202",
+  "label": "Panorama 1453 Tarih Müzesi",
+  "url": "https://www.panoramikmuze.com/",
+  "km": 0.0
+ },
+ "Y048": {
+  "qid": "Q15961492",
+  "label": "Masumiyet Müzesi",
+  "url": "https://www.masumiyetmuzesi.org/en",
+  "km": 0.0
+ },
+ "Y049": {
+  "qid": "Q25338955",
+  "label": "Arter",
+  "url": "https://www.arter.org.tr",
+  "km": 0.0
+ },
+ "Y051": {
+  "qid": "Q11787082",
+  "label": "İstanbul Deniz Müzesi",
+  "url": "https://www.turkishmuseums.com/museum/detail/22321-istanbul-deniz-muzesi/22321/1",
+  "km": 0.0
+ },
+ "Y052": {
+  "qid": "Q12808583",
+  "label": "Askeri Müze",
+  "url": "https://askerimuze.msb.gov.tr/ing/index.html",
+  "km": 0.0
+ },
+ "Y053": {
+  "qid": "Q3300324",
+  "label": "Sadberk Hanım Müzesi",
+  "url": "http://www.sadberkhanimmuzesi.org.tr/default.asp?page=iletisim&hl=tr",
+  "km": 0.0
+ },
+ "Y054": {
+  "qid": "Q7319839",
+  "label": "Rezan Has Müzesi",
+  "url": "http://www.rhm.org.tr",
+  "km": 0.0
+ },
+ "Y055": {
+  "qid": "Q20474042",
+  "label": "Adalar Müzesi",
+  "url": "http://www.adalarmuzesi.org/",
+  "km": 0.0
+ },
+ "Y056": {
+  "qid": "Q107475211",
+  "label": "Müze Gazhane",
+  "url": "https://muzegazhane.istanbul/",
+  "km": 0.0
+ },
+ "Y057": {
+  "qid": "Q117012211",
+  "label": "Santralistanbul Enerji Müzesi",
+  "url": "https://www.santralistanbul.org/",
+  "km": 0.04
+ },
+ "Y059": {
+  "qid": "Q2743371",
+  "label": "İstanbul Oyuncak Müzesi",
+  "url": "http://www.istanbuloyuncakmuzesi.com/",
+  "km": 0.0
+ },
+ "Y060": {
+  "qid": "Q3394116",
+  "label": "İstanbul Havacılık Müzesi",
+  "url": "http://www.hho.edu.tr/Muze/muze.htm",
+  "km": 0.0
+ },
+ "Y061": {
+  "qid": "Q96756361",
+  "label": "Ara Güler Müzesi",
+  "url": "http://aragulermuzesi.com/",
+  "km": 0.0
+ },
+ "Y064": {
+  "qid": "Q6053818",
+  "label": "Türkiye İş Bankası Müzesi",
+  "url": "http://muze.isbank.com.tr/",
+  "km": 0.0
+ },
+ "Y071": {
+  "qid": "Q1085952",
+  "label": "Miniatürk",
+  "url": "http://www.miniaturk.com.tr/",
+  "km": 0.0
+ },
+ "Y072": {
+  "qid": "Q116189093",
+  "label": "Rami Kütüphanesi",
+  "url": "https://ramikutuphanesi.gov.tr/",
+  "km": 0.03
+ },
+ "Y073": {
+  "qid": "Q615404",
+  "label": "Anıtkabir",
+  "url": "http://www.anitkabir.tsk.tr/",
+  "km": 0.0
+ },
+ "Y077": {
+  "qid": "Q8077662",
+  "label": "Çengelhan Rahmi M. Koç Müzesi",
+  "url": "http://www.rmk-museum.org.tr/cengelhan/english/index.html",
+  "km": 0.0
+ },
+ "Y078": {
+  "qid": "Q190497",
+  "label": "Ulucanlar Cezaevi Müzesi",
+  "url": "http://www.ulucanlarcezaevimuzesi.com/",
+  "km": 0.0
+ },
+ "Y079": {
+  "qid": "Q123615433",
+  "label": "CerModern",
+  "url": "https://www.cermodern.org",
+  "km": 0.0
+ },
+ "Y080": {
+  "qid": "Q7669659",
+  "label": "TCDD Açık Hava Buharlı Lokomotif Müzesi",
+  "url": "http://www.tcdd.gov.tr/tcdding/ankloko_ing.htm",
+  "km": 0.0
+ },
+ "Y085": {
+  "qid": "Q16334461",
+  "label": "Mehmet Akif Ersoy Edebiyat Müze Kütüphanesi",
+  "url": "http://www.mehmetakifersoyedebiyatmuzekutuphanesi.gov.tr/",
+  "km": 0.0
+ },
+ "Y086": {
+  "qid": "Q56435626",
+  "label": "Erimtan Arkeoloji ve Sanat Müzesi",
+  "url": "http://erimtanmuseum.org",
+  "km": 0.0
+ },
+ "Y087": {
+  "qid": "Q2617627",
+  "label": "Devlet Mezarlığı",
+  "url": "http://www.msb.gov.tr/",
+  "km": 0.0
+ },
+ "Y088": {
+  "qid": "Q4765968",
+  "label": "Türk Hava Kurumu Müzesi",
+  "url": "http://www.hho.edu.tr/muze/muze.htm",
+  "km": 0.0
+ },
+ "Y090": {
+  "qid": "Q56440080",
+  "label": "Beypazarı Yaşayan Müze",
+  "url": "http://www.yasayanmuze.net",
+  "km": 0.0
+ },
+ "Y092": {
+  "qid": "Q6040943",
+  "label": "Bursa Kent Müzesi",
+  "url": "http://www.bursakentmuzesi.com/",
+  "km": 0.0
+ },
+ "Y097": {
+  "qid": "Q25474853",
+  "label": "Odunpazarı Modern Müze",
+  "url": "https://www.omm.art",
+  "km": 0.0
+ },
+ "Y100": {
+  "qid": "Q29831487",
+  "label": "Yılmaz Büyükerşen Balmumu Heykeller Müzesi",
+  "url": "http://www.balmumuheykeller.com/hakkinda.php",
+  "km": 0.0
+ },
+ "Y110": {
+  "qid": "Q6099672",
+  "label": "Boncuklu Höyük",
+  "url": "https://boncuklu.org/",
+  "km": 0.0
+ },
+ "Y138": {
+  "qid": "Q6875685",
+  "label": "Misis Mozaik Müzesi",
+  "url": "https://www.muze.gov.tr/tr/muzeler/misis-mozaik-muzesi",
+  "km": 0.0
+ },
+ "Y148": {
+  "qid": "Q27058189",
+  "label": "Ashâb-ı Kehf Külliyesi",
+  "url": "http://www.kahramanmaraskulturturizm.gov.tr/TR,152519/eshab-i-kehf-kulliyesi.html",
+  "km": 0.0
+ },
+ "Y198": {
+  "qid": "Q28136355",
+  "label": "Çanakkale Deniz Müzesi",
+  "url": "http://cdmk.denizmuzeleri.tsk.tr/tr/hakkimizda",
+  "km": 0.0
+ },
+ "Y200": {
+  "qid": "Q28136539",
+  "label": "Gelibolu Savaş Müzesi",
+  "url": "http://gallipolidigger.com/gelibolusavasmuzesi/SAYFALAR/GELIBOLU.SAVAS.MUZESI.htm",
+  "km": 0.0
+ },
+ "Y201": {
+  "qid": "Q39057885",
+  "label": "Adatepe Zeytinyağı Müzesi",
+  "url": "https://www.adatepe.com/StaticPages/adatepe-zeytinyagi-muzesi/145",
+  "km": 0.0
+ },
+ "Y203": {
+  "qid": "Q4874490",
+  "label": "Sultan II. Bayezid Külliyesi Sağlık Müzesi",
+  "url": "http://saglikmuzesi.trakya.edu.tr/",
+  "km": 0.0
+ },
+ "Y212": {
+  "qid": "Q27890315",
+  "label": "SEKA Kâğıt Müzesi",
+  "url": "http://sekakagitmuzesi.com/",
+  "km": 0.0
+ },
+ "Y215": {
+  "qid": "Q19612689",
+  "label": "Tekkeköy Mağaraları Arkeoloji Vadisi Müze Evi",
+  "url": "http://www.samsun.gov.tr/arkeoloji-vadisi-muze-evi",
+  "km": 0.0
+ },
+ "Y222": {
+  "qid": "Q1568666",
+  "label": "Ayasofya Camii, Trabzon",
+  "url": "https://www.trabzon.gov.tr/",
+  "km": 0.0
+ },
+ "Y238": {
+  "qid": "Q125536834",
+  "label": "Mardin Sakıp Sabancı Kent Müzesi",
+  "url": "https://www.sakipsabancimardinkentmuzesi.org/",
+  "km": 0.0
+ },
+ "Y248": {
+  "qid": "Q206225",
+  "label": "Ankara Kalesi",
+  "url": "http://www.ankarakalesi.com/",
+  "km": 0.0
+ },
+ "Y263": {
+  "qid": "Q1014726",
+  "label": "Afyonkarahisar Kalesi",
+  "url": "https://www.kulturportali.gov.tr/turkiye/afyonkarahisar/gezilecekyer/afyonkarahisar-kalesi",
+  "km": 0.0
+ },
+ "Y333": {
+  "qid": "Q20949672",
+  "label": "Orhan Kemal Müzesi",
+  "url": "http://www.orhankemal.org/",
+  "km": 0.0
+ },
+ "Y338": {
+  "qid": "Q1528589",
+  "label": "Oylum Höyük",
+  "url": "https://www.kilis.gov.tr/oylum-hoyuk",
+  "km": 0.0
+ },
+ "Y349": {
+  "qid": "Q30639078",
+  "label": "Taşucu Aslan Eyce Amfora Müzesi",
+  "url": "http://www.tasucuamphoramuzesi.com/tr/t-c-kultur-ve-turizm-bakanligi-arslan-eyce-ozel-amphora-muzesi-1997/",
+  "km": 0.0
+ },
+ "Y369": {
+  "qid": "Q38216880",
+  "label": "Ankara Oyuncak Müzesi",
+  "url": "http://cokaum.ankara.edu.tr/oyuncak-muzesi/",
+  "km": 0.0
+ },
+ "Y379": {
+  "qid": "Q132681961",
+  "label": "Hilmi Nakipoğlu Fotoğraf Makineleri Müzesi",
+  "url": "http://www.cameramuseum.com.tr/",
+  "km": 0.0
+ },
+ "Y382": {
+  "qid": "Q6102514",
+  "label": "Fenerbahçe Müzesi",
+  "url": "https://www.fenerbahce.org/fbmuze/",
+  "km": 0.0
+ },
+ "Y388": {
+  "qid": "Q56438830",
+  "label": "Altınköy Açık Hava Müzesi",
+  "url": "http://www.altinkoy.tc/",
+  "km": 0.0
+ },
+ "Y391": {
+  "qid": "Q25472494",
+  "label": "Key Museum",
+  "url": "http://keymuseum.com",
+  "km": 0.0
+ },
+ "Y408": {
+  "qid": "Q131861582",
+  "label": "İlhan Koman Heykel ve Resim Müzesi",
+  "url": "https://ilhankoman.trakya.edu.tr/",
+  "km": 0.0
+ }
+}
