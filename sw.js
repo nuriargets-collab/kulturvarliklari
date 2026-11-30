@@ -1,6 +1,6 @@
 /* kulturvarliklari.com.tr — çevrimdışı destek */
-const V = 'kv-2983c9dcee';
-const A = 'kv-assets-2983c9dcee';
+const V = 'kv-38fc5d2565';
+const A = 'kv-assets-38fc5d2565';
 const CORE = ['./', 'index.html', 'site.css', 'app.js', 'data.json', 'fonts/fonts.css', 'favicon.svg', 'offline.html', 'manifest.webmanifest'];
 
 self.addEventListener('install', e => {

@@ -43,7 +43,7 @@ html[lang=zh-Hans] .eyebrow,html[lang=hi] .eyebrow,html[lang=ar] .eyebrow{letter
 [dir=rtl] td,[dir=rtl] th{text-align:right}[dir=rtl] .prose ul{margin:0 22px 14px 0}[dir=rtl] .reg em{text-align:left}
 [dir=rtl] .bizc .tag{margin-right:0;margin-left:6px}
 .box{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-top:26px}
-.whenbox dl{margin:6px 0 0}.whenbox dt{font-weight:700;font-size:13px;color:var(--stone);margin-top:8px}.whenbox dd{margin:2px 0 0;font-size:14px}.whenbox dd.wx{color:var(--terra);margin-top:6px}
+.whenbox dl{margin:6px 0 0;display:block!important}.whenbox dt,.whenbox dd{display:block}.whenbox dt{font-weight:700;font-size:13px;color:var(--stone);margin-top:8px}.whenbox dd{margin:2px 0 0;font-size:14px}.whenbox dd.wx{color:var(--terra);margin-top:6px}
 .dzbox summary{cursor:pointer;font-weight:700;font-size:14px;list-style:none}.dzbox summary::-webkit-details-marker{display:none}.dzbox[open] summary{margin-bottom:10px}
 .dzform{display:grid;gap:8px}.dzform select,.dzform textarea,.dzform input{font:inherit;font-size:15px;border:1px solid var(--line);border-radius:10px;padding:9px 11px;background:var(--sand);width:100%;box-sizing:border-box}.dzform .hp{position:absolute;left:-9999px;width:1px;height:1px}
 .dzform output{font-size:14px;font-weight:600}.dzform output.ok{color:#2f7040}.dzform output.no{color:var(--terra)}.srcn a{font-weight:700}
