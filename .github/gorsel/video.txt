@@ -1,5 +1,5 @@
-EFS01|x
-SGT01|x
-GRM01|x
-PMK01|x
-ADV01|x
+TRMA|?Termessos odeon;?Termessos bouleuterion
+TRMB|?Termessos gymnasium;?Termessos agora
+TRMC|?Termessos necropolis;?Termessos sarcophagus
+TRMD|?Termessos Hadrian gate;?Termessos propylon;?Termessos temple
+TRME|Termessos
