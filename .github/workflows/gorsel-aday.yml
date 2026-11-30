@@ -53,20 +53,26 @@ jobs:
                   res[sid] = cands; print(sid, len(cands))
               json.dump(res, open("out/aday.json", "w"), ensure_ascii=False, indent=1)
           elif mod == "ses":
-              # Video seslendirmesi: sitedeki profesyonel sesli anlatım dosyalarını indir (yoksa sunucu bir kez üretir)
+              # Video seslendirmesi: sitedeki profesyonel sesli anlatım dosyalarını indir (yoksa sunucu bir kez üretir). curl -4: IPv4 zorunlu
+              import subprocess
               os.makedirs("out/ses", exist_ok=True); res = {}
+              def curl(url, out=None, extra=()):
+                  cmd = ["curl", "-s", "-4", "-L", "--max-time", "120", "-A", "Mozilla/5.0 (kv-video)", *extra, url]
+                  if out: cmd[1:1] = ["-o", out, "-w", "%{http_code}"]
+                  return subprocess.run(cmd, capture_output=True, text=not out).stdout
               for line in open(".github/gorsel/video.txt", encoding="utf-8"):
                   if not line.strip(): continue
                   sid = line.split("|")[0].strip()
                   for lang in ("tr", "en"):
+                      raw = curl(f"https://kulturvarliklari.com.tr/api/seslendir.php?sid={sid}&lang={lang}", extra=("-H", "Origin: https://kulturvarliklari.com.tr", "-H", "Accept: application/json"))
                       try:
-                          rq = urllib.request.Request(f"https://kulturvarliklari.com.tr/api/seslendir.php?sid={sid}&lang={lang}", headers={**UA, "Origin": "https://kulturvarliklari.com.tr", "Accept": "application/json"})
-                          j = json.loads(urllib.request.urlopen(rq, timeout=90).read())
-                          b = get("https://kulturvarliklari.com.tr/" + j["url"])
-                          if b: open(f"out/ses/{sid}_{lang}.mp3", "wb").write(b); res[f"{sid}_{lang}"] = j["url"]; print(sid, lang, "ok", len(b))
+                          u = json.loads(raw)["url"]
+                          code = curl("https://kulturvarliklari.com.tr/" + u, out=f"out/ses/{sid}_{lang}.mp3")
+                          sz = os.path.getsize(f"out/ses/{sid}_{lang}.mp3") if os.path.exists(f"out/ses/{sid}_{lang}.mp3") else 0
+                          print(sid, lang, "ok", code, sz); res[f"{sid}_{lang}"] = u
                       except Exception as e:
-                          print(sid, lang, "hata", e); res[f"{sid}_{lang}"] = str(e)
-                      time.sleep(2)
+                          print(sid, lang, "hata", str(raw)[:200]); res[f"{sid}_{lang}"] = str(raw)[:300]
+                      time.sleep(3)
               json.dump(res, open("out/ses.json", "w"), ensure_ascii=False, indent=1)
           elif mod == "video":
               # Tanıtım videoları: video.txt'deki her yer için, ";" ile ayrılmış Commons kategorilerinden yatay, serbest lisanslı 1920 px fotoğraflar

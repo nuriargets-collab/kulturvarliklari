@@ -1,2 +1,5 @@
-EFS01|?Library of Celsus Ephesus;?Ephesus theatre;?Curetes Street Ephesus;?Ephesus terrace houses;?Temple of Hadrian Ephesus;?Ephesus Arcadian Way
-GRM01|?Göreme Open Air Museum;?Tokalı Church Göreme;?Göreme rock church;?Göreme fresco church
+EFS01|x
+SGT01|x
+GRM01|x
+PMK01|x
+ADV01|x
