@@ -53,9 +53,40 @@
     b.classList.toggle('on', on);
     b.textContent = on ? b.getAttribute('data-on') : b.getAttribute('data-off');
   }
+  /* rozetler: [id, ikon, hedef, tür, ad, açıklama] -> ilerleme */
+  var PP = I.pp || null;
+  function badges(D, vis) {
+    var by = {}; D.forEach(function (p) { by[p.sid] = p; });
+    var v = vis.map(function (s) { return by[s]; }).filter(Boolean), c = {}, r = {};
+    v.forEach(function (p) { c[p.city] = 1; r[p.region] = 1; });
+    var cnt = { n: v.length, muze: v.filter(function (p) { return p.type === 'Müze'; }).length, antik: v.filter(function (p) { return p.sub === 'o_kent'; }).length,
+      unesco: v.filter(function (p) { return p.u; }).length, quiz: KV.list('kv_quiz').length, il: Object.keys(c).length, bolge: Object.keys(r).filter(function (x) { return x !== 'KKTC'; }).length };
+    return ((PP && PP.badges) || []).map(function (B) { var have = Math.min(cnt[B[3]] || 0, B[2]); return { id: B[0], ic: B[1], goal: B[2], have: have, on: have >= B[2], name: B[4], desc: B[5] }; });
+  }
+  KV.badges = badges;
+  var toastT;
+  function toast(html) {
+    var t = $('.kvtoast'); if (!t) { t = document.createElement('div'); t.className = 'kvtoast'; t.setAttribute('role', 'status'); document.body.appendChild(t); }
+    t.innerHTML = html; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(function () { t.classList.remove('show'); }, 4200);
+  }
+  KV.toast = toast;
   $$('[data-k]').forEach(function (b) {
     syncBtn(b);
-    b.addEventListener('click', function () { KV.toggle(b.getAttribute('data-k'), b.getAttribute('data-sid')); syncBtn(b); });
+    b.addEventListener('click', function () {
+      var k = b.getAttribute('data-k'), sid = b.getAttribute('data-sid');
+      var before = k === 'kv_vis' ? KV.list(k).slice() : null;
+      var added = KV.toggle(k, sid); syncBtn(b);
+      if (k !== 'kv_vis') return;
+      var tm = LS.get('kv_vis_t', {}); if (added) tm[sid] = Date.now(); else delete tm[sid]; LS.set('kv_vis_t', tm);
+      if (!added || !PP) return;
+      data().then(function (D) {
+        var was = {}; badges(D, before).forEach(function (x) { was[x.id] = x.on; });
+        var nb = badges(D, KV.list('kv_vis')).filter(function (x) { return x.on && !was[x.id]; });
+        var msg = esc(PP.toast_add.replace('{n}', KV.list('kv_vis').length));
+        if (nb.length) msg = esc(PP.toast_badge.replace('{b}', nb.map(function (x) { return x.ic + ' ' + x.name; }).join(', '))) + '<br><small>' + msg + '</small>';
+        toast('<span>' + msg + '</span><a href="' + LBASE + 'listem.html">' + esc(PP.see) + '</a>');
+      });
+    });
   });
 
   /* ---------- Service worker + çevrimdışı kaydet ---------- */
@@ -67,11 +98,17 @@
     btn.disabled = true;
     caches.open('kv-pages').then(function (c) {
       return Promise.all(urls.map(function (u) { return fetch(u).then(function (r) { if (r.ok) return c.put(u, r); }).catch(function () {}); }));
-    }).then(function () { btn.textContent = btn.getAttribute('data-done'); btn.classList.add('on'); }).catch(function () { btn.disabled = false; });
+    }).then(function () {
+      btn.textContent = btn.getAttribute('data-done'); btn.classList.add('on'); btn.disabled = false;
+      var k = location.pathname, a = LS.get('kv_off', []); if (a.indexOf(k) < 0) { a.push(k); LS.set('kv_off', a); }
+    }).catch(function () { btn.disabled = false; });
   }
   $$('[data-offline]').forEach(function (b) {
+    if (LS.get('kv_off', []).indexOf(location.pathname) >= 0) { b.textContent = b.getAttribute('data-done'); b.classList.add('on'); }
     b.addEventListener('click', function () {
       var urls = [location.href.split('#')[0]].concat((b.getAttribute('data-offline') || '').split('|').filter(Boolean).map(function (u) { return new URL(u, location.href).href; }));
+      // sesli anlatım dosyası (varsa) da indirilsin
+      $$('[data-mp3]').forEach(function (x) { try { var m = JSON.parse(x.getAttribute('data-mp3') || '{}'); Object.keys(m).forEach(function (l) { urls.push(new URL(ROOT + m[l], location.href).href); }); } catch (e) {} });
       saveOffline(urls, b);
     });
   });
@@ -407,12 +444,82 @@
       D.forEach(function (p) { allC[p.city] = 1; regAll[p.regionL] = (regAll[p.regionL] || 0) + 1; });
       vis.forEach(function (s) { cities[by[s].city] = 1; reg[by[s].regionL] = (reg[by[s].regionL] || 0) + 1; });
       var nC = Object.keys(cities).length, tC = Object.keys(allC).length, pct = Math.round(100 * vis.length / D.length);
+      if (PP) {
+        $$('.trmap path').forEach(function (pa) { var on = !!cities[pa.getAttribute('data-c')]; pa.classList.toggle('v', on); });
+        var kk = $('#ppKktc'); if (kk) kk.classList.toggle('v', vis.some(function (s) { return by[s].region === 'KKTC'; }));
+        var bl = badges(D, vis), bx = $('#badges');
+        if (bx) bx.innerHTML = bl.map(function (x) { return '<div class="bdg' + (x.on ? ' on' : '') + '"><span class="bi" aria-hidden="true">' + x.ic + '</span><b>' + esc(x.name) + '</b><span>' + esc(x.desc) + '</span>' + (x.on ? '' : '<div class="bp" title="' + x.have + '/' + x.goal + '"><i style="width:' + Math.round(100 * x.have / x.goal) + '%"></i></div>') + '</div>'; }).join('');
+        var sh = $('#ppShare');
+        if (sh) sh.onclick = function () {
+          var txt = PP.share_txt.replace('{n}', vis.length).replace('{c}', Object.keys(cities).length).replace('{b}', bl.filter(function (x) { return x.on; }).length), url = location.origin + '/';
+          if (navigator.share) navigator.share({ text: txt, url: url }).catch(function () {});
+          else { try { navigator.clipboard.writeText(txt + ' ' + url); } catch (e) {} toast(esc(PP.copied)); }
+        };
+      }
       $('#progress').innerHTML = '<div class="big"><b>' + vis.length + '</b> / ' + D.length + ' <span>' + esc(I.places) + '</span></div>' +
         '<div class="bar"><i style="width:' + pct + '%"></i></div>' +
         '<p>' + esc(I.prov_line.replace('{n}', nC).replace('{t}', tC)) + '</p>' +
         '<div class="regs">' + Object.keys(regAll).sort().map(function (r) { var v = reg[r] || 0; return '<div class="reg"><span>' + esc(r) + '</span><div class="bar sm"><i style="width:' + Math.round(100 * v / regAll[r]) + '%"></i></div><em>' + v + '/' + regAll[r] + '</em></div>'; }).join('') + '</div>';
     }
     render();
+    /* --- Listemden rota --- */
+    var RT = I.rt, mk = $('#rtMake'), rmap = null, rlayer = null;
+    if (RT && mk) mk.onclick = function () {
+      var fav = KV.list('kv_fav').filter(function (s) { return by[s]; }).map(function (s) { return by[s]; });
+      var out = $('#rtOut'), mEl = $('#rtMap');
+      if (fav.length < 2) { out.innerHTML = '<p class="note">' + esc(RT.need) + '</p>'; mEl.hidden = true; return; }
+      var per = +$('#rtPer').value || 4;
+      function go(start) {
+        var left = fav.slice(), path = [], cur = start;
+        if (!cur) { cur = [left[0].lat, left[0].lng]; }
+        while (left.length) {
+          var bi = 0, bd = 1e12;
+          left.forEach(function (p, i) { var d = km(cur, [p.lat, p.lng]); if (d < bd) { bd = d; bi = i; } });
+          var p = left.splice(bi, 1)[0]; path.push(p); cur = [p.lat, p.lng];
+        }
+        // 2-opt iyileştirme
+        var pt = function (p) { return [p.lat, p.lng]; }, imp = true, n = path.length, guard = 0;
+        while (imp && guard++ < 50) { imp = false;
+          for (var i = 0; i < n - 2; i++) for (var j = i + 2; j < n - 1; j++) {
+            var a1 = pt(path[i]), a2 = pt(path[i + 1]), b1 = pt(path[j]), b2 = pt(path[j + 1]);
+            if (km(a1, b1) + km(a2, b2) < km(a1, a2) + km(b1, b2) - 0.5) { path = path.slice(0, i + 1).concat(path.slice(i + 1, j + 1).reverse(), path.slice(j + 1)); imp = true; }
+          } }
+        // gün bölme: günde en fazla `per` yer ve ~350 km yol
+        var days = [], dcur = [], dkm = 0;
+        path.forEach(function (p) {
+          var leg = dcur.length ? km([dcur[dcur.length - 1].lat, dcur[dcur.length - 1].lng], [p.lat, p.lng]) * 1.25 : 0;
+          if (dcur.length && (dcur.length >= per || dkm + leg > 350)) { days.push(dcur); dcur = []; dkm = 0; leg = 0; }
+          dcur.push(p); dkm += leg;
+        });
+        if (dcur.length) days.push(dcur);
+        var col = ['#b5532f', '#2f6db5', '#3d8b4f', '#8b3d84', '#c9a24a', '#2a8a8a', '#7a5c2e'];
+        out.innerHTML = days.map(function (d, di) {
+          var dist = 0; for (var i = 1; i < d.length; i++) dist += km([d[i - 1].lat, d[i - 1].lng], [d[i].lat, d[i].lng]);
+          var ll = function (p) { return p.lat + ',' + p.lng; };
+          var g = 'https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=' + ll(d[0]) + '&destination=' + ll(d[d.length - 1]) + (d.length > 2 ? '&waypoints=' + encodeURIComponent(d.slice(1, -1).slice(0, 9).map(ll).join('|')) : '');
+          return '<div class="rtday"><h3><span style="color:' + col[di % col.length] + '">●</span> ' + esc(RT.day.replace('{n}', di + 1)) + ' <small>' + d.map(function (p) { return esc(cn(p)); }).filter(function (v, i, a) { return a.indexOf(v) === i; }).join(' · ') + (dist ? ' · ' + esc(RT.km.replace('{k}', Math.round(dist * 1.25))) : '') + '</small></h3><ol>' +
+            d.map(function (p) { return '<li><a href="' + placeUrl(p) + '">' + esc(nm(p)) + '</a></li>'; }).join('') + '</ol><div class="actions"><a class="act" target="_blank" rel="noopener" href="' + g + '">🧭 ' + esc(RT.gmaps) + '</a></div></div>';
+        }).join('') + '<div class="actions"><button type="button" class="act" onclick="window.print()">' + esc(RT.print) + '</button></div>';
+        if (window.L) {
+          mEl.hidden = false;
+          if (!rmap) { rmap = L.map(mEl, { scrollWheelZoom: false }); tiles(rmap); }
+          if (rlayer) rlayer.remove(); rlayer = L.layerGroup().addTo(rmap);
+          var all = [];
+          days.forEach(function (d, di) {
+            var c = col[di % col.length], line = [];
+            d.forEach(function (p, i) { line.push([p.lat, p.lng]); all.push([p.lat, p.lng]);
+              L.marker([p.lat, p.lng], { icon: L.divIcon({ className: 'num', html: '<span style="background:' + c + '">' + (i + 1) + '</span>', iconSize: [24, 24] }) }).bindPopup(esc(nm(p))).addTo(rlayer); });
+            L.polyline(line, { color: c, weight: 3, opacity: .75, dashArray: '6 6' }).addTo(rlayer);
+          });
+          setTimeout(function () { rmap.invalidateSize(); rmap.fitBounds(L.latLngBounds(all).pad(0.15)); }, 60);
+        }
+      }
+      if ($('#rtStart').value === 'me' && navigator.geolocation) {
+        mk.disabled = true;
+        navigator.geolocation.getCurrentPosition(function (pos) { mk.disabled = false; go([pos.coords.latitude, pos.coords.longitude]); },
+          function () { mk.disabled = false; go(null); out.insertAdjacentHTML('afterbegin', '<p class="note">' + esc(RT.geo_err) + '</p>'); }, { timeout: 10000, maximumAge: 600000 });
+      } else go(null);
+    };
   });
 
   /* ---------- Keşfet (EN/DE) ve Zaman çizelgesi filtreleri ---------- */
@@ -438,7 +545,9 @@
     var qs = $$('.qq', qz), res = $('.qres', qz), again = $('.qagain', qz);
     function upd() {
       var done = qs.filter(function (q) { return q.classList.contains('done'); }), ok = qs.filter(function (q) { return q.getAttribute('data-ok') === '1'; }).length;
-      if (done.length === qs.length) { res.textContent = (qz.getAttribute('data-score') || '{n}/{m}').replace('{n}', ok).replace('{m}', qs.length) + (ok === qs.length ? ' 🎉' : ''); again.hidden = false; }
+      if (done.length === qs.length) { res.textContent = (qz.getAttribute('data-score') || '{n}/{m}').replace('{n}', ok).replace('{m}', qs.length) + (ok === qs.length ? ' 🎉' : ''); again.hidden = false;
+        if (ok === qs.length && qz.classList.contains('yq')) { var sq = qz.getAttribute('data-sid'), lq = KV.list('kv_quiz'); if (lq.indexOf(sq) < 0) { lq.push(sq); LS.set('kv_quiz', lq); toast(esc(qz.getAttribute('data-full'))); } }
+        if (KV.track) KV.track('quiz' + (ok === qs.length ? '_tam' : '')); }
     }
     qs.forEach(function (q) {
       var a = +q.getAttribute('data-a');
@@ -485,6 +594,37 @@
   })();
 
 
+
+  /* ---------- Ziyaretçi fotoğrafı ---------- */
+  document.addEventListener('submit', function (ev) {
+    var f = ev.target; if (!f.matches || !f.matches('form.ftform')) return;
+    ev.preventDefault();
+    var o = f.querySelector('output'), bt = f.querySelector('button'), fl = f.foto.files[0];
+    var bad = function (k) { o.className = 'no'; o.textContent = f.getAttribute('data-' + k); };
+    if (!fl || f.ad.value.trim().length < 2 || !f.onay.checked) return bad('eksik');
+    if (fl.size > 10 * 1024 * 1024) return bad('buyuk');
+    bt.disabled = true; o.className = ''; o.textContent = '…';
+    var fd = new FormData(f); fd.append('sid', f.getAttribute('data-sid'));
+    fetch(ROOT + 'api/foto.php', { method: 'POST', body: fd })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { if (!r.ok) throw (j.error || 'x'); }); })
+      .then(function () { o.className = 'ok'; o.textContent = f.getAttribute('data-ok'); f.reset(); if (KV.track) KV.track('foto'); })
+      .catch(function (er) { if (er === 'kucuk') bad('kucuk'); else if (er === 'buyuk') bad('buyuk'); else bad('err'); })
+      .then(function () { bt.disabled = false; });
+  });
+
+  /* ---------- Bilgi hatalı mı? ---------- */
+  document.addEventListener('submit', function (ev) {
+    var f = ev.target; if (!f.matches || !f.matches('form.dzform')) return;
+    ev.preventDefault();
+    var o = f.querySelector('output'), bt = f.querySelector('button'), m = f.metin.value.trim();
+    if (m.length < 10) { o.className = 'no'; o.textContent = f.getAttribute('data-short'); return; }
+    bt.disabled = true; o.textContent = '…'; o.className = '';
+    fetch(ROOT + 'api/duzelt.php', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ sid: f.getAttribute('data-sid'), dil: f.getAttribute('data-lang'), alan: f.alan.value, metin: m, eposta: f.eposta.value.trim(), web: f.web.value }) })
+      .then(function (r) { if (!r.ok) throw 0; o.className = 'ok'; o.textContent = f.getAttribute('data-ok'); f.metin.value = ''; f.eposta.value = ''; if (KV.track) KV.track('duzelt'); })
+      .catch(function () { o.className = 'no'; o.textContent = f.getAttribute('data-err'); })
+      .then(function () { bt.disabled = false; });
+  });
 
   /* ---------- E-posta bülteni ---------- */
   document.addEventListener('submit', function (ev) {
