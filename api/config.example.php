@@ -14,6 +14,7 @@ return [
     'TTS_PROVIDER'     => 'google',          // 'google' (Chirp 3 HD) veya 'elevenlabs'
     'GOOGLE_TTS_KEY'   => '',                // Google Cloud > API ve Hizmetler > Kimlik bilgileri > API anahtarı (yalnızca Text-to-Speech API'ye kısıtlayın)
     'GOOGLE_TTS_VOICE' => 'Charon',          // Chirp 3 HD ses adı: Charon, Kore, Puck, Aoede, Orus, Leda…
+    'GOOGLE_TTS_VOICE_HIKAYE' => '',     // isteğe bağlı: "Bir gün" hikâyeleri için ayrı anlatıcı (ör. Aoede, Kore); boşsa yukarıdaki ses
     'ELEVENLABS_KEY'   => '',
     'ELEVENLABS_VOICE_ID' => '',             // ElevenLabs'te seçtiğiniz sesin kimliği
     'TTS_PER_DAY'      => 300,               // günde en fazla kaç yeni ses dosyası üretilsin (bütçe koruması)

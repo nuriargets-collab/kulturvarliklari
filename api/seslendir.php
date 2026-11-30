@@ -7,6 +7,7 @@
  *      bundan sonra sunucu (ve Cloudflare) onu sıradan bir dosya gibi verir. Metin düzeltilirse
  *      özet değişir ve yeni ses kendiliğinden üretilir.
  *  GET ?toplu=PAROLA[&lang=tr]   → eksik dosyaları ~25 saniye boyunca üretir, kalan sayısını yazar.
+ *  GET ?toplu=PAROLA&tur=hikaye&lang=tr,en&oto=1 → yalnız "Bir gün" hikâyelerini (TR ve EN) üretir.
  *      Sayfayı "kalan: 0" görünene kadar yenileyin. Bütün site bir kerelik iştir.
  *
  *  Sağlayıcı ve anahtar kv_config.php içindedir (asla depoya girmez):
@@ -112,7 +113,7 @@ function synth(string $text, string $lang): ?string {
             ['Content-Type: application/json; charset=utf-8', 'X-Goog-Api-Key: ' . $GKEY],
             json_encode([
                 'input' => ['text' => $c],
-                'voice' => ['languageCode' => $lc, 'name' => $lc . '-Chirp3-HD-' . $GVOICE],
+                'voice' => ['languageCode' => $lc, 'name' => $lc . '-Chirp3-HD-' . (($GLOBALS['HIKAYE_SES'] ?? '') !== '' ? $GLOBALS['HIKAYE_SES'] : $GVOICE)],
                 'audioConfig' => ['audioEncoding' => 'MP3', 'speakingRate' => 0.97],
             ], JSON_UNESCAPED_UNICODE)
         );
@@ -126,7 +127,8 @@ function synth(string $text, string $lang): ?string {
 }
 
 function day_ok(): bool {
-    global $PER_DAY;
+    global $PER_DAY, $TOPLU;
+    if (!empty($TOPLU)) return true;   // site sahibinin toplu üretimi günlük sınıra takılmaz
     $tmp = sys_get_temp_dir() . '/kv_rehber';
     if (!is_dir($tmp)) @mkdir($tmp, 0700, true);
     $f = $tmp . '/ttsday_' . date('Ymd') . '.txt';
@@ -155,6 +157,8 @@ function make(string $sid, string $lang): string {
     try {
         if (is_file($file) && filesize($file) > 1000) return $rel;
         if (!day_ok()) throw new RuntimeException('rate_day');
+        global $CONFIG;
+        $GLOBALS['HIKAYE_SES'] = $sid[0] === 'Z' ? (string)($CONFIG['GOOGLE_TTS_VOICE_HIKAYE'] ?? '') : '';   // hikâyeler için istenirse ayrı anlatıcı sesi
         $mp3 = synth($text, $lang);
         if (!$mp3) throw new RuntimeException('provider');
         $tmpf = $file . '.part';
@@ -165,12 +169,15 @@ function make(string $sid, string $lang): string {
     } finally { flock($lock, LOCK_UN); fclose($lock); @unlink($file . '.lock'); }
 }
 
+const HIKAYE_DILLER = ['tr', 'en'];
+$TOPLU = false;
 if ($_SERVER['REQUEST_METHOD'] !== 'GET') out(405, ['error' => 'method']);
 
 // ---------- toplu üretim (yalnızca site sahibi) ----------
 if (isset($_GET['toplu'])) {
     if ($ADMIN === '' || !hash_equals($ADMIN, (string)$_GET['toplu'])) out(403, ['error' => 'parola']);
     if (!configured()) out(503, ['error' => 'not_configured']);
+    $TOPLU = true;
     if (isset($_GET['oto'])) {   // kendi kendine devam eden ilerleme sayfası
         header('Content-Type: text/html; charset=utf-8'); header('Cache-Control: no-store'); header('X-Robots-Tag: noindex');
         echo '<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Ses üretimi</title>'
@@ -182,10 +189,13 @@ if (isset($_GET['toplu'])) {
            . '.catch(function(){setTimeout(go,5000)})}go();</script>';
         exit;
     }
-    $only = (string)($_GET['lang'] ?? '');
-    $langs = $only !== '' && isset($LANGS[$only]) ? [$only] : array_values(array_filter(['tr', 'en', 'de', 'zh', 'hi', 'es', 'ar'], fn($l) => isset(reset($texts)[$l])));
+    $only = array_values(array_filter(explode(',', (string)($_GET['lang'] ?? '')), fn($l) => isset($LANGS[$l])));
+    $langs = $only ? $only : array_values(array_filter(['tr', 'en', 'de', 'zh', 'hi', 'es', 'ar'], fn($l) => isset(reset($texts)[$l])));
+    $tur = (string)($_GET['tur'] ?? '');   // tur=hikaye → yalnız "Bir gün" hikâyeleri (Z… anahtarları)
     $t0 = microtime(true); $made = 0; $errors = []; $left = 0;
     foreach ($langs as $l) foreach (array_keys($texts) as $sid) {
+        if ($tur === 'hikaye' && $sid[0] !== 'Z') continue;
+        if ($sid[0] === 'Z' && !in_array($l, HIKAYE_DILLER, true)) continue;
         $n = name_for($sid, $l);
         if ($n === null || is_file("$sesRoot/$l/$n")) continue;
         if (microtime(true) - $t0 > 25) { $left++; continue; }
@@ -198,6 +208,7 @@ if (isset($_GET['toplu'])) {
 $sid = strtoupper(preg_replace('/[^A-Za-z0-9]/', '', (string)($_GET['sid'] ?? '')));
 $lang = (string)($_GET['lang'] ?? '');
 if (!isset($LANGS[$lang]) || strlen($sid) < 3 || strlen($sid) > 6) out(400, ['error' => 'param']);
+if ($sid[0] === 'Z' && !in_array($lang, HIKAYE_DILLER, true)) out(404, ['error' => 'text']);   // hikâyeler yalnız TR/EN seslendirilir
 $n = name_for($sid, $lang);
 if ($n === null) out(404, ['error' => 'text']);
 if (is_file("$sesRoot/$lang/$n")) out(200, ['url' => "ses/$lang/$n"]);
