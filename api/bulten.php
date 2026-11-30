@@ -5,6 +5,7 @@
  *  POST {e: e-posta, l: dil, k: 1 (KVKK onayı)}  → onay e-postası gönderir
  *  GET  ?onay=JETON                              → aboneliği etkinleştirir
  *  GET  ?cik=JETON                               → abonelikten çıkarır
+ *  GET  ?gonder=PAROLA&sayi=2026-11-30        → haftalık sayıyı etkin abonelere gönderir (30'ar 30'ar; &oto=1 ile otomatik)
  *  GET  ?liste=PAROLA                            → etkin aboneleri CSV olarak verir (parola: kv_config.php > SAYAC_RAPOR_ANAHTARI)
  *  Veriler web kökünün dışında, kv_cache/bulten/aboneler.json dosyasında tutulur.
  */
@@ -51,6 +52,56 @@ if (isset($_GET['liste'])) {
     echo "eposta,dil,tarih\n";
     foreach (load_db() as $r) if (($r['d'] ?? '') === 'etkin') echo $r['e'] . ',' . $r['l'] . ',' . $r['t'] . "\n";
     exit;
+}
+
+/* ---------- haftalık sayıyı gönder (site sahibi) ----------
+ *  GET ?gonder=PAROLA&sayi=2026-11-30[&oto=1]
+ *  /haberler/<sayi>.html sayfasından başlık, özet ve haber başlıklarını alır; etkin abonelere
+ *  her çağrıda en fazla 30 e-posta gönderir (barındırma sınırları için). oto=1 ile sayfa bitene kadar kendini yeniler.
+ *  Aynı sayı aynı kişiye iki kez gitmez (kv_cache/bulten/gonderildi-<sayi>.json).
+ */
+if (isset($_GET['gonder'])) {
+    $pw = (string)($CONFIG['SAYAC_RAPOR_ANAHTARI'] ?? '');
+    if ($pw === '' || !hash_equals($pw, (string)$_GET['gonder'])) { http_response_code(403); page('Yetkisiz', 'Parola gerekli.'); }
+    $sayi = preg_replace('/[^0-9-]/', '', (string)($_GET['sayi'] ?? ''));
+    $src = dirname(__DIR__) . '/haberler/' . $sayi . '.html';
+    if ($sayi === '' || !is_file($src)) page('Sayı bulunamadı', 'haberler/' . htmlspecialchars($sayi) . '.html yok. Örnek: ?gonder=PAROLA&amp;sayi=2026-11-30');
+    $h = (string)file_get_contents($src);
+    $dec = fn($x) => trim(html_entity_decode(strip_tags($x), ENT_QUOTES | ENT_HTML5, 'UTF-8'));
+    preg_match('~<title>(.*?)</title>~s', $h, $m); $baslik = $dec(preg_replace('~\s*\|.*$~', '', $m[1] ?? 'Kazılardan haberler'));
+    preg_match('~<meta name="description" content="([^"]*)"~', $h, $m); $ozet = $dec($m[1] ?? '');
+    preg_match_all('~<h2[^>]*>(.*?)</h2>~s', $h, $m); $hab = array_slice(array_map($dec, $m[1] ?? []), 0, 12);
+    $url = $SITE . '/haberler/' . $sayi . '.html';
+    $logf = $DIR . '/gonderildi-' . $sayi . '.json';
+    $sent = json_decode((string)@file_get_contents($logf), true) ?: [];
+    $hedef = array_values(array_filter(load_db(), fn($r) => ($r['d'] ?? '') === 'etkin' && !isset($sent[$r['e']])));
+    $LIM = 30; $n = 0; $hata = 0;
+    foreach (array_slice($hedef, 0, $LIM) as $r) {
+        $cik = $SITE . '/api/bulten.php?cik=' . $r['ck'];
+        $txt = $baslik . "\n\n" . $ozet . "\n\n" . implode("\n", array_map(fn($x) => '• ' . $x, $hab)) . "\n\nTamamını okuyun: $url\n\n—\nKültür Varlıkları · kulturvarliklari.com.tr\nAbonelikten çıkmak için: $cik";
+        $li = implode('', array_map(fn($x) => '<li style="margin:0 0 8px">' . htmlspecialchars($x) . '</li>', $hab));
+        $html = '<!doctype html><html lang="tr"><meta charset="utf-8"><body style="margin:0;background:#f4ede1;font:16px/1.55 Arial,sans-serif;color:#16120f">'
+              . '<div style="max-width:600px;margin:0 auto;background:#fff;padding:28px 26px">'
+              . '<div style="font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#b5532f;font-weight:bold">Kültür Varlıkları bülteni</div>'
+              . '<h1 style="font:bold 26px/1.2 Georgia,serif;margin:10px 0 12px">' . htmlspecialchars($baslik) . '</h1>'
+              . '<p style="color:#4a3f33">' . htmlspecialchars($ozet) . '</p><ol style="padding-left:22px">' . $li . '</ol>'
+              . '<p style="margin:24px 0"><a href="' . $url . '" style="background:#b5532f;color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-weight:bold;display:inline-block">Haberlerin tamamını okuyun</a></p>'
+              . '<p style="font-size:13px;color:#6b5d4c;border-top:1px solid #e8dcc6;padding-top:14px">Bu e-postayı kulturvarliklari.com.tr bültenine kaydolduğunuz için aldınız. '
+              . '<a href="' . $cik . '" style="color:#6b5d4c">Abonelikten çıkın</a></p></div></body></html>';
+        $b = 'kv' . bin2hex(random_bytes(8));
+        $body = "--$b\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\n\r\n" . chunk_split(base64_encode($txt))
+              . "--$b\r\nContent-Type: text/html; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\n\r\n" . chunk_split(base64_encode($html)) . "--$b--";
+        $hd = "From: =?UTF-8?B?" . base64_encode('Kültür Varlıkları') . "?= <$FROM>\r\nMIME-Version: 1.0\r\nContent-Type: multipart/alternative; boundary=\"$b\"\r\n"
+            . "List-Unsubscribe: <$cik>\r\nList-Unsubscribe-Post: List-Unsubscribe=One-Click";
+        $ok = @mail($r['e'], '=?UTF-8?B?' . base64_encode($baslik) . '?=', $body, $hd, '-f' . $FROM);
+        $sent[$r['e']] = $ok ? date('c') : 'hata'; $ok ? $n++ : $hata++;
+    }
+    @file_put_contents($logf, json_encode($sent, JSON_PRETTY_PRINT), LOCK_EX);
+    $kalan = max(0, count($hedef) - $LIM);
+    $toplam = count(array_filter($sent, fn($v) => $v !== 'hata'));
+    if (!empty($_GET['oto']) && $kalan > 0) header('Refresh: 5');
+    page('Bülten: ' . $baslik, "Bu turda gönderilen: $n · hata: $hata · bu sayı için toplam gönderilen: $toplam · kalan: $kalan"
+        . ($kalan > 0 ? (empty($_GET['oto']) ? '<br>Devam etmek için sayfayı yenileyin.' : '<br>Sayfa 5 sn sonra kendini yenileyecek…') : '<br>Bitti.'));
 }
 
 /* ---------- onay / çıkış ---------- */
