@@ -1,0 +1,5 @@
+EFS01|Ephesus
+SGT01|Göbekli Tepe
+GRM01|Göreme Open-Air Museum
+PMK01|Pamukkale
+ADV01|Anazarbus

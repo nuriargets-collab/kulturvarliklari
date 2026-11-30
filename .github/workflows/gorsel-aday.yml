@@ -52,6 +52,32 @@ jobs:
                       if b: open(f"out/t/{sid}_{k}.jpg", "wb").write(b)
                   res[sid] = cands; print(sid, len(cands))
               json.dump(res, open("out/aday.json", "w"), ensure_ascii=False, indent=1)
+          elif mod == "video":
+              # Tanıtım videoları için yer başına en çok 16 yatay, serbest lisanslı, 1920 px fotoğraf
+              res = {}; os.makedirs("out/v", exist_ok=True)
+              for line in open(".github/gorsel/video.txt", encoding="utf-8"):
+                  if not line.strip(): continue
+                  sid, cat = line.rstrip("\n").split("|")[:2]
+                  cats = ["Category:" + cat]; cands = []
+                  b = get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({"action": "query", "list": "categorymembers", "cmtitle": cats[0], "cmtype": "subcat", "cmlimit": 30, "format": "json"}))
+                  if b: cats += [m["title"] for m in json.loads(b).get("query", {}).get("categorymembers", [])][:20]
+                  for ct in cats:
+                      j = info({"action": "query", "generator": "categorymembers", "gcmtitle": ct, "gcmtype": "file", "gcmlimit": 60, "w": 1920})
+                      for p in (j.get("query") or {}).get("pages", {}).values():
+                          ii = (p.get("imageinfo") or [{}])[0]; m = ii.get("extmetadata") or {}
+                          lic = (m.get("LicenseShortName") or {}).get("value", "")
+                          if not OK.match(lic.strip()) or ii.get("width", 0) < 1600 or ii.get("width", 0) < 1.3 * ii.get("height", 1) or p["title"] in [c["title"] for c in cands]: continue
+                          if not re.search(r"\.(jpe?g)$", p["title"], re.I): continue
+                          art = re.sub("<[^>]+>", "", (m.get("Artist") or {}).get("value", "")).strip()[:80]
+                          cands.append({"title": p["title"], "cat": ct, "lic": lic, "artist": art, "page": ii.get("descriptionurl"), "thumb": ii.get("thumburl"), "w": ii.get("width"), "h": ii.get("height")})
+                      time.sleep(0.5)
+                      if len(cands) >= 16: break
+                  for k, c in enumerate(cands[:16]):
+                      bb = get(c["thumb"])
+                      if bb: open(f"out/v/{sid}_{k}.jpg", "wb").write(bb)
+                      time.sleep(0.3)
+                  res[sid] = cands[:16]; print(sid, len(cands))
+              json.dump(res, open("out/video.json", "w"), ensure_ascii=False, indent=1)
           elif mod == "kategori":
               res = {}
               for line in open(".github/gorsel/kategori.txt", encoding="utf-8"):
