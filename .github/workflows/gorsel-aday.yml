@@ -121,6 +121,41 @@ jobs:
                   res[sid] = cands[:4]; print(sid, len(cands))
               json.dump(res, open("out/aday.json", "w"), ensure_ascii=False, indent=1)
               json.dump(coords, open("out/coords.json", "w"), ensure_ascii=False, indent=1)
+          elif mod == "resmi":
+              import math
+              def wd(params):
+                  b = get("https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode({**params, "format": "json"}))
+                  return json.loads(b) if b else {}
+              coords = json.load(open(".github/gorsel/resmi_geo.json", encoding="utf-8"))
+              def km(a, b):
+                  t = math.radians; dl, dn = t(b[0] - a[0]), t(b[1] - a[1])
+                  h = math.sin(dl / 2) ** 2 + math.cos(t(a[0])) * math.cos(t(b[0])) * math.sin(dn / 2) ** 2
+                  return 2 * 6371 * math.asin(math.sqrt(h))
+              res = {}
+              for line in open(".github/gorsel/resmi.txt", encoding="utf-8"):
+                  if not line.strip(): continue
+                  sid, name, city = (line.rstrip("\n").split("|") + ["", ""])[:3]
+                  me = coords.get(sid); best = None
+                  for q in dict.fromkeys([name, re.sub(r"\s*\(.*?\)", "", name)]):
+                      r = wd({"action": "wbsearchentities", "search": q, "language": "tr", "uselang": "tr", "limit": 7})
+                      ids = [e["id"] for e in r.get("search", [])]
+                      if not ids: continue
+                      ent = wd({"action": "wbgetentities", "ids": "|".join(ids), "props": "claims|labels", "languages": "tr|en"}).get("entities", {})
+                      for qid in ids:
+                          cl = ent.get(qid, {}).get("claims", {})
+                          web = [c["mainsnak"].get("datavalue", {}).get("value") for c in cl.get("P856", [])]
+                          web = [w for w in web if isinstance(w, str) and w.startswith("http")]
+                          pos = [c["mainsnak"].get("datavalue", {}).get("value") for c in cl.get("P625", [])]
+                          pos = [p for p in pos if isinstance(p, dict)]
+                          if not web or not pos or not me: continue
+                          d = km(me, [pos[0]["latitude"], pos[0]["longitude"]])
+                          if d > 2.5: continue
+                          lab = (ent[qid].get("labels", {}).get("tr") or ent[qid].get("labels", {}).get("en") or {}).get("value", "")
+                          if not best or d < best["km"]: best = {"qid": qid, "label": lab, "url": web[0], "km": round(d, 2)}
+                      time.sleep(0.3)
+                      if best: break
+                  if best: res[sid] = best; print(sid, best["url"])
+              json.dump(res, open("out/resmi.json", "w"), ensure_ascii=False, indent=1)
           else:
               sec = json.load(open(".github/gorsel/secim.json", encoding="utf-8"))
               os.makedirs("out/full", exist_ok=True)

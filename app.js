@@ -662,10 +662,10 @@
     if (eu) return load(false);
     var b = A.bar, d = document.createElement('div');
     d.setAttribute('role', 'dialog'); d.setAttribute('aria-live', 'polite');
-    d.style.cssText = 'position:fixed;left:12px;right:12px;bottom:calc(12px + var(--bnav,0px));z-index:9999;max-width:760px;margin:0 auto;background:#16120f;color:#f4ede1;border-radius:14px;padding:14px 16px;box-shadow:0 8px 30px rgba(0,0,0,.35);font:14px/1.45 system-ui,sans-serif;display:flex;flex-wrap:wrap;gap:10px;align-items:center';
+    d.style.cssText = 'box-sizing:border-box;position:fixed;left:12px;right:12px;bottom:calc(12px + var(--bnav,0px));z-index:9999;max-width:760px;margin:0 auto;background:#16120f;color:#f4ede1;border-radius:14px;padding:14px 16px;box-shadow:0 8px 30px rgba(0,0,0,.35);font:14px/1.45 system-ui,sans-serif;display:flex;flex-wrap:wrap;gap:10px;align-items:center';
     var sm = window.matchMedia && matchMedia('(max-width:700px)').matches;
     if (sm) d.style.cssText = 'position:fixed;left:0;right:0;bottom:var(--bnav,0px);z-index:9999;background:rgba(22,18,15,.97);color:#f4ede1;border-top:1px solid #ffffff22;padding:8px 12px;font:12px/1.4 system-ui,sans-serif;display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;justify-content:flex-end';
-    var p = document.createElement('p'); p.style.cssText = sm ? 'margin:0;flex:1 1 100%' : 'margin:0;flex:1 1 320px'; p.textContent = b[0] + ' ';
+    var p = document.createElement('p'); p.style.cssText = (sm ? 'margin:0;flex:1 1 100%' : 'margin:0;flex:1 1 320px') + ';min-width:0;max-width:100%;overflow-wrap:anywhere'; p.textContent = b[0] + ' ';
     var l = document.createElement('a'); l.href = A.cerez; l.textContent = b[3]; l.style.color = '#c9a24a'; p.appendChild(l);
     function btn(t, main, v) {
       var x = document.createElement('button'); x.type = 'button'; x.textContent = t;
