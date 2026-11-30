@@ -52,6 +52,22 @@ jobs:
                       if b: open(f"out/t/{sid}_{k}.jpg", "wb").write(b)
                   res[sid] = cands; print(sid, len(cands))
               json.dump(res, open("out/aday.json", "w"), ensure_ascii=False, indent=1)
+          elif mod == "ses":
+              # Video seslendirmesi: sitedeki profesyonel sesli anlatım dosyalarını indir (yoksa sunucu bir kez üretir)
+              os.makedirs("out/ses", exist_ok=True); res = {}
+              for line in open(".github/gorsel/video.txt", encoding="utf-8"):
+                  if not line.strip(): continue
+                  sid = line.split("|")[0].strip()
+                  for lang in ("tr", "en"):
+                      try:
+                          rq = urllib.request.Request(f"https://kulturvarliklari.com.tr/api/seslendir.php?sid={sid}&lang={lang}", headers={**UA, "Origin": "https://kulturvarliklari.com.tr", "Accept": "application/json"})
+                          j = json.loads(urllib.request.urlopen(rq, timeout=90).read())
+                          b = get("https://kulturvarliklari.com.tr/" + j["url"])
+                          if b: open(f"out/ses/{sid}_{lang}.mp3", "wb").write(b); res[f"{sid}_{lang}"] = j["url"]; print(sid, lang, "ok", len(b))
+                      except Exception as e:
+                          print(sid, lang, "hata", e); res[f"{sid}_{lang}"] = str(e)
+                      time.sleep(2)
+              json.dump(res, open("out/ses.json", "w"), ensure_ascii=False, indent=1)
           elif mod == "video":
               # Tanıtım videoları için yer başına en çok 16 yatay, serbest lisanslı, 1920 px fotoğraf
               res = {}; os.makedirs("out/v", exist_ok=True)
