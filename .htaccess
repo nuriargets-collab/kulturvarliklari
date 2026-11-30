@@ -10,6 +10,7 @@ RewriteCond %{HTTPS} off
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 RewriteCond %{HTTP_HOST} ^www\.(.*)$ [NC]
 RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
+RewriteRule ^blog/kazilardan-haberler-23-30-kasim-2026\.html$ /haberler/2026-11-30.html [L,R=301]
 </IfModule>
 <IfModule mod_headers.c>
 <Files "sw.js">
