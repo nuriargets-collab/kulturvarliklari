@@ -69,30 +69,40 @@ jobs:
                       time.sleep(2)
               json.dump(res, open("out/ses.json", "w"), ensure_ascii=False, indent=1)
           elif mod == "video":
-              # Tanıtım videoları için yer başına en çok 16 yatay, serbest lisanslı, 1920 px fotoğraf
+              # Tanıtım videoları: video.txt'deki her yer için, ";" ile ayrılmış Commons kategorilerinden yatay, serbest lisanslı 1920 px fotoğraflar
               res = {}; os.makedirs("out/v", exist_ok=True)
+              def fetch_cat(ct, cands, need):
+                  j = info({"action": "query", "generator": "categorymembers", "gcmtitle": ct, "gcmtype": "file", "gcmlimit": 60, "w": 1920})
+                  for p in (j.get("query") or {}).get("pages", {}).values():
+                      if need <= 0: break
+                      ii = (p.get("imageinfo") or [{}])[0]; m = ii.get("extmetadata") or {}
+                      lic = (m.get("LicenseShortName") or {}).get("value", "")
+                      if not OK.match(lic.strip()) or ii.get("width", 0) < 1600 or ii.get("width", 0) < 1.3 * ii.get("height", 1) or p["title"] in [c["title"] for c in cands]: continue
+                      if not re.search(r"\.(jpe?g)$", p["title"], re.I) or re.search(r"(map|plan|sign|info|karte|carte)", p["title"], re.I): continue
+                      art = re.sub("<[^>]+>", "", (m.get("Artist") or {}).get("value", "")).strip()[:80]
+                      cands.append({"title": p["title"], "cat": ct, "lic": lic, "artist": art, "page": ii.get("descriptionurl"), "thumb": ii.get("thumburl"), "w": ii.get("width"), "h": ii.get("height")}); need -= 1
+                  time.sleep(0.5)
+                  return need
               for line in open(".github/gorsel/video.txt", encoding="utf-8"):
                   if not line.strip(): continue
                   sid, cat = line.rstrip("\n").split("|")[:2]
-                  cats = ["Category:" + cat]; cands = []
-                  b = get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({"action": "query", "list": "categorymembers", "cmtitle": cats[0], "cmtype": "subcat", "cmlimit": 30, "format": "json"}))
-                  if b: cats += [m["title"] for m in json.loads(b).get("query", {}).get("categorymembers", [])][:20]
-                  for ct in cats:
-                      j = info({"action": "query", "generator": "categorymembers", "gcmtitle": ct, "gcmtype": "file", "gcmlimit": 60, "w": 1920})
-                      for p in (j.get("query") or {}).get("pages", {}).values():
-                          ii = (p.get("imageinfo") or [{}])[0]; m = ii.get("extmetadata") or {}
-                          lic = (m.get("LicenseShortName") or {}).get("value", "")
-                          if not OK.match(lic.strip()) or ii.get("width", 0) < 1600 or ii.get("width", 0) < 1.3 * ii.get("height", 1) or p["title"] in [c["title"] for c in cands]: continue
-                          if not re.search(r"\.(jpe?g)$", p["title"], re.I): continue
-                          art = re.sub("<[^>]+>", "", (m.get("Artist") or {}).get("value", "")).strip()[:80]
-                          cands.append({"title": p["title"], "cat": ct, "lic": lic, "artist": art, "page": ii.get("descriptionurl"), "thumb": ii.get("thumburl"), "w": ii.get("width"), "h": ii.get("height")})
-                      time.sleep(0.5)
-                      if len(cands) >= 16: break
-                  for k, c in enumerate(cands[:16]):
+                  tops = ["Category:" + c.strip() for c in cat.split(";") if c.strip()]; cands = []
+                  per = max(3, 20 // len(tops))
+                  for top in tops:
+                      need = fetch_cat(top, cands, per)
+                      if need > 0:
+                          b = get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({"action": "query", "list": "categorymembers", "cmtitle": top, "cmtype": "subcat", "cmlimit": 30, "format": "json"}))
+                          subs = [m["title"] for m in json.loads(b).get("query", {}).get("categorymembers", [])] if b else []
+                          for sc in subs[:12]:
+                              if need <= 0: break
+                              if re.search(r"(map|plan|sign|info|drawing|engraving|postcard|1[0-9]th|museum objects|people)", sc, re.I): continue
+                              need = fetch_cat(sc, cands, need)
+                  cands = cands[:20]
+                  for k, c in enumerate(cands):
                       bb = get(c["thumb"])
                       if bb: open(f"out/v/{sid}_{k}.jpg", "wb").write(bb)
                       time.sleep(0.3)
-                  res[sid] = cands[:16]; print(sid, len(cands))
+                  res[sid] = cands; print(sid, len(cands))
               json.dump(res, open("out/video.json", "w"), ensure_ascii=False, indent=1)
           elif mod == "kategori":
               res = {}
