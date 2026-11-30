@@ -1,0 +1,85 @@
+ATM01|36.54400|31.99900|Alanya Atatürk Evi Müzesi
+AEL01|36.74009|29.91689|Elmalı Müzesi
+KDK01|37.79147|27.27030|Kadıkalesi Örenyeri
+BLC01|40.14361|29.98194|Bilecik Müzesi
+BET01|38.40897|42.10992|Bitlis Etnografya Müzesi
+DTM02|37.71403|30.28111|Doğa Tarihi Müzesi
+BOS01|40.19146|29.04569|Osmanlı Evi Müzesi
+CDT01|40.21600|26.29000|Çanakkale Destanı Tanıtım Merkezi
+CHT01|40.13381|26.40631|Hamidiye Tabyası ve Çanakkale Savaşları Tarihi Müzesi
+DAE01|37.91527|40.24236|Atatürk Evi Müzesi
+EIE02|41.67797|26.56013|Türk İslam Eserleri Müzesi
+HTB02|41.68200|26.54500|Edirne Hıdırlık Tabya Balkan Tarihi Müzesi
+ELM02|38.67301|39.19011|Elazığ Müzesi
+NAM01|36.21101|36.17436|Hatay Necmi Asfuroğlu Arkeoloji Müzesi
+ISU01|38.07269|30.46984|Uluborlu Müzesi
+IHM01|41.26200|28.74200|İstanbul Havalimanı Müzesi
+ODM02|38.22806|27.98917|Ödemiş Müzesi
+KSL01|41.37506|33.77551|Livapaşa Konağı Etnografya Müzesi
+KMU01|39.06477|34.37814|Mucur Yeraltı Şehri
+KRU02|39.14861|34.15861|Kırşehir Müzesi
+KLS02|36.71694|37.11139|Kilis Müzesi
+KUA02|39.41705|29.97587|Kütahya Müzesi
+ANR01|36.07000|32.86583|Anamur Müzesi
+MRM01|36.85066|28.27437|Marmaris Müzesi
+MAZ02|38.46999|34.83891|Mazı Yeraltı Şehri
+NHA01|38.94286|34.56075|Nevşehir Hacıbektaş Atatürk Evi Müzesi
+NHC01|38.94173|34.55996|Nevşehir Hacıbektaş Arkeoloji ve Etnografya Müzesi
+ORM01|40.98278|37.87528|Ordu Müzesi
+OSM01|37.07306|36.24694|Osmaniye Müzesi
+TMA01|41.17100|27.49930|Tekirdağ Muratlı Atatürk Evi Müzesi
+ZMM02|41.44744|31.81460|Maden Müzesi
+QKM01|35.17700|33.88700|Kral Mezarları Müzesi ve Örenyeri
+QAT01|35.62670|34.37060|Ayia Trias Bazilikası
+NAP01|36.96|30.85|Aziz Pavlus Yolu
+NSY01|41.677|26.555|Sultanlar Yolu
+Y010|37.0645|37.38258|Emine Göğüş Mutfak Müzesi
+Y062|41.06383|29.05991|Kandilli Deprem Müzesi
+Y084|39.917|32.8124|Mta Şehvar Doğa Tarihi Müzesi
+Y085|39.932|32.8669|Mehmet Akif Ersoy Edebiyat Müze Kütüphanesi
+Y103|39.81472|30.14389|İnönü Savaşları Karargâh Müzesi
+Y170|36.95236|29.57914|Balbura Antik Kenti
+Y201|39.5475|26.60111|Adatepe Zeytinyağı Müzesi
+Y207|40.97898|27.5167|Namık Kemal Evi Müzesi
+Y216|41.60556|35.59694|Alaçam Mübadele Müzesi
+Y218|41.5236|34.2147|Pompeiopolis Antik Kenti
+Y241|36.9|39.04|Şuayb Şehri
+Y271|41.0606|28.9333|Hisart Canlı Tarih ve Diorama Müzesi
+Y300|36.59667|30.57333|İdyros Antik Kenti
+Y306|36.87417|37.55889|Tilbaşar Kalesi
+Y310|40.35737|36.63859|Komana Pontika Antik Kenti
+Y311|35.35583|33.19556|Lambousa (Lapithos) Antik Kenti
+Y316|37.60870|27.71100|Amyzon Antik Kenti
+Y321|37.00167|31.44917|Etenna Antik Kenti
+Y322|39.72363|26.27312|Neandreia Antik Kenti
+Y336|37.50500|28.34944|Hyllarima Antik Kenti
+Y340|37.22139|30.92056|Pednelissos Antik Kenti
+Y341|36.44187|29.86920|Arneai Antik Kenti
+Y344|40.97062|35.65882|Havza Atatürk Evi Müzesi
+Y346|36.29900|30.35480|Gagae Antik Kenti
+Y355|36.24062|32.45037|Lamos Antik Kenti
+Y363|39.26020|26.96300|Perperene Antik Kenti
+Y365|39.59111|26.85833|Tahtakuşlar Etnografya Müzesi
+Y366|36.74528|30.57000|Beldibi Mağarası
+Y370|39.76222|30.52472|Tayfun Talipoğlu Daktilo Müzesi
+Y371|38.45861|27.23139|Ege Üniversitesi Tabiat Tarihi Müzesi
+Y372|36.59417|36.16361|İskenderun Deniz Müzesi
+Y373|39.26083|38.49750|Ali Demirsoy Doğal Tarih Müzesi
+Y375|41.81750|27.81417|Demirköy Dökümhanesi
+Y376|39.99739|36.08337|Sebastopolis Antik Kenti
+Y379|40.99434|28.87878|Hilmi Nakipoğlu Fotoğraf Makineleri Müzesi
+Y387|39.84266|32.75163|Jandarma Müzesi
+Y393|36.31898|29.67380|Kandyba Antik Kenti
+Y394|36.37667|30.27328|Korydalla Antik Kenti
+Y396|37.06750|30.16190|Isinda Antik Kenti
+Y397|36.52732|30.22145|Akalissos Antik Kenti
+Y414|37.57440|43.74080|Hakkari Meydan Medresesi
+JAY01|39.8053|26.0042|Ayazma Plajı
+JSL02|35.183|33.905|Salamis Plajı
+NJA01|36.856|30.335|Saklıkent Kayak Merkezi
+NJB01|39.677|39.556|Ergan Dağı Kayak Merkezi
+NJE01|41.085|32.47|Keltepe Kayak Merkezi
+NJF01|39.8|41.2|Konaklı Kayak Merkezi
+NJL01|39.85|33.03|Elmadağ Kayak Merkezi
+XTK01|36.72563|29.87294|Kızılbel ve Karaburun Tümülüsleri
+XTS01|37.48514|38.06790|Sesönk (Dikilitaş) Tümülüsü

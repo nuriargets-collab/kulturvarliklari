@@ -74,6 +74,31 @@ jobs:
                           print(sid, lang, "hata", str(raw)[:200]); res[f"{sid}_{lang}"] = str(raw)[:300]
                       time.sleep(3)
               json.dump(res, open("out/ses.json", "w"), ensure_ascii=False, indent=1)
+          elif mod == "yakin":
+              # Konuma göre: yerin koordinatına yakın çekilmiş Commons fotoğrafları (geosearch)
+              res = {}
+              for line in open(".github/gorsel/yakin.txt", encoding="utf-8"):
+                  if not line.strip(): continue
+                  sid, lat, lng = line.split("|")[:3]
+                  cands = []
+                  for rad in (150, 400):
+                      if len(cands) >= 6: break
+                      j = info({"action": "query", "generator": "geosearch", "ggscoord": f"{lat}|{lng}", "ggsradius": rad, "ggsnamespace": 6, "ggslimit": 30, "w": 400})
+                      pages = sorted((j.get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
+                      for p in pages:
+                          ii = (p.get("imageinfo") or [{}])[0]; m = ii.get("extmetadata") or {}
+                          lic = (m.get("LicenseShortName") or {}).get("value", "")
+                          if not OK.match(lic.strip()) or ii.get("width", 0) < 1000 or p["title"] in [c["title"] for c in cands]: continue
+                          if not re.search(r"\.(jpe?g)$", p["title"], re.I): continue
+                          art = re.sub("<[^>]+>", "", (m.get("Artist") or {}).get("value", "")).strip()[:80]
+                          cands.append({"title": p["title"], "lic": lic, "artist": art, "page": ii.get("descriptionurl"), "thumb": ii.get("thumburl"), "w": ii.get("width"), "h": ii.get("height"), "r": rad})
+                          if len(cands) >= 6: break
+                      time.sleep(0.5)
+                  for k, c in enumerate(cands):
+                      b = get(c["thumb"])
+                      if b: open(f"out/t/{sid}_{k}.jpg", "wb").write(b)
+                  res[sid] = cands; print(sid, len(cands))
+              json.dump(res, open("out/yakin.json", "w"), ensure_ascii=False, indent=1)
           elif mod == "video":
               # Tanıtım videoları: video.txt'deki her yer için, ";" ile ayrılmış Commons kategorilerinden yatay, serbest lisanslı 1920 px fotoğraflar
               res = {}; os.makedirs("out/v", exist_ok=True)
