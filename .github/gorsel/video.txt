@@ -1,5 +1,2 @@
-EFS01|Library of Celsus;Great Theatre of Ephesus;Curetes Street;Terrace Houses (Ephesus);Temple of Hadrian (Ephesus);Arcadian Street
-GRM01|Göreme Open Air Museum;Tokalı Church;Dark Church (Göreme);Apple Church (Göreme)
-PMK01|Pamukkale;Theatre of Hierapolis;Necropolis of Hierapolis;Martyrium of St. Philip (Hierapolis)
-ADV01|Anazarbus
-SGT01|Göbekli Tepe
+EFS01|?Library of Celsus Ephesus;?Ephesus theatre;?Curetes Street Ephesus;?Ephesus terrace houses;?Temple of Hadrian Ephesus;?Ephesus Arcadian Way
+GRM01|?Göreme Open Air Museum;?Tokalı Church Göreme;?Göreme rock church;?Göreme fresco church
