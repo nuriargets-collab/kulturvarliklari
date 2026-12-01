@@ -1,20 +1,7 @@
-E36|?Sarcophagus of Tabnit Istanbul
-E37|?Satrap sarcophagus Istanbul
-E38|?Lycian sarcophagus Istanbul Archaeological
-E39|?Serpent Column head Istanbul Archaeological Museum
-E40|?Obelisk of Theodosius
-E41|?King's Gate relief Hattusa Museum of Anatolian Civilizations;?Hattusa warrior god relief
-E42|?Lion Gate Hattusa
-E43|?Carchemish orthostat Museum of Anatolian Civilizations;?Karkamış relief Ankara
-E44|?Midas tumulus wooden table;?Gordion wooden furniture Ankara
-E45|?Monumentum Ancyranum;?Res Gestae Ankara temple
-E46|?Nemrut Dağı heads;?Mount Nemrut statues
-E47|?Vulture stone Göbekli Tepe;?Gobekli Tepe pillar 43
-E48|?Kubadabad tiles Karatay;?Kubadabad tile
-E49|?Heracles sarcophagus Konya Archaeological Museum;?Konya archaeological museum sarcophagus Herakles
-E50|?Serçe Limanı glass wreck Bodrum;?Bodrum glass wreck hall
-E51|?Suppiluliuma statue Hatay;?Tayinat statue Antakya museum
-E52|?Divriği hospital portal;?Divriği Darüşşifa portal
-E53|?Zeugma Mars bronze;?Zeugma museum Mars statue
-E54|?Tokalı Church frescoes;?Tokali kilise Göreme
-E55|?Alacahöyük sphinx gate
+T1|?Termessos theatre;?Termessos theater mountain
+T2|?Termessos aerial;?Termessos drone;?Güllük Dağı Termessos
+T3|?Termessos Odeon;?Termessos bouleuterion
+T4|?Termessos Hadrian gate;?Termessos propylon
+T5|?Termessos necropolis sarcophagus;?Termessos tomb
+T6|?Termessos cisterns agora;?Termessos city walls
+T7|?Termessos ruins forest;?Termessos Antalya
