@@ -4,3 +4,4 @@ Disallow: /qr/
 Disallow: /api/
 
 Sitemap: https://kulturvarliklari.com.tr/sitemap.xml
+Sitemap: https://kulturvarliklari.com.tr/sitemap-gorsel.xml
