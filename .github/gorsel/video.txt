@@ -1,5 +1,18 @@
-TRMA|?Termessos odeon;?Termessos bouleuterion
-TRMB|?Termessos gymnasium;?Termessos agora
-TRMC|?Termessos necropolis;?Termessos sarcophagus
-TRMD|?Termessos Hadrian gate;?Termessos propylon;?Termessos temple
-TRME|Termessos
+E18|?Kültepe tablet cuneiform museum;?Kanesh tablet Anatolian Civilizations
+E19|?İnandık vase;?Inandik vase Hittite
+E20|?Çatalhöyük wall painting town plan;?Catalhoyuk mural volcano
+E21|?Mourning Women Sarcophagus Istanbul
+E22|?Sidamara sarcophagus Istanbul
+E23|?Gezer calendar Istanbul
+E24|?Temple warning inscription Istanbul;?Soreg inscription
+E25|?Eros dolphin Ephesus Museum;?Ephesus museum Eros bronze
+E26|?Antakya skeleton mosaic;?Hatay museum skeleton mosaic
+E27|?Haleplibahçe Amazon mosaic;?Haleplibahce mosaic museum Amazon
+E28|?Troy Museum gold jewellery;?Troya müzesi altın
+E29|?Carian Princess Bodrum
+E30|?Elmalı hoard decadrachm;?Elmali hoard Antalya museum
+E31|?Spoonmaker's Diamond Topkapi;?Kaşıkçı elması
+E32|?Topkapi dagger
+E33|?Medusa Basilica Cistern
+E34|?Misis mosaic Noah;?Misis mosaic museum
+E35|?Hüseyindede vase;?Huseyindede vase Corum
