@@ -1,16 +1,2 @@
-E56|?Ishtar Gate lion Istanbul Archaeology Museum;?Ishtar Gate glazed brick Istanbul
-E57|?Karaman mihrab Tiled Kiosk;?Ibrahim Bey Imaret mihrab Cinili Kosk
-E58|?Maras lion Istanbul Archaeological;?Lion of Maras
-E59|?Socrates fresco Ephesus
-E60|?Akdamar church relief;?Aghtamar Holy Cross reliefs
-E61|?Yazilikaya relief gods;?Yazilikaya Hattusa twelve gods
-E62|?Deesis mosaic Hagia Sophia
-E63|?Anastasis Chora fresco;?Kariye Anastasis
-E64|?Green Tomb Bursa interior tiles;?Yesil Turbe Bursa
-E65|?Sumela monastery frescoes
-E66|?Gordion pebble mosaic
-E67|?Tortoise Trainer Osman Hamdi
-E68|?Kaunos rock tombs Dalyan
-E69|?Myra rock tombs Demre
-E70|?Karakus tumulus column eagle
-E71|?Arslantepe lion Museum of Anatolian Civilizations;?Malatya lion statue Ankara
+E58|?Marash lion Istanbul;?Maraş aslanı;?Luwian lion Istanbul Archaeology Museum;?Gurgum lion
+E67|?Osman Hamdi Bey Kaplumbaga Terbiyecisi;?The Tortoise Trainer 1906
