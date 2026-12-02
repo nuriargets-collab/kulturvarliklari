@@ -1,10 +1,10 @@
-H1|?Hattusa Lion Gate;?Hattusa King's Gate;?Hattusa Yerkapı
-H2|?Hattusa Great Temple;?Hattusa reconstructed wall;?Hattusa Yazılıkaya
-I1|?Ani cathedral;?Ani ruins Kars
-I2|?Ani Church of Saint Gregory Tigran Honents;?Ani city walls;?Ani Arpaçay
-S1|?Sagalassos Antonine Nymphaeum;?Sagalassos fountain
-S2|?Sagalassos theatre;?Sagalassos Hadrian statue;?Sagalassos agora
-K1|?Safranbolu houses;?Safranbolu old town
-K2|?Cinci Han Safranbolu;?Safranbolu Çarşı
-P1|?Pergamon theatre;?Pergamon Trajaneum
-P2|?Pergamon Asclepieion;?Pergamon Red Basilica;?Pergamon acropolis
+E72|?Haleplibahçe Amazon mosaic;?Haleplibahce mosaic museum
+E73|?Yesemek;?Yesemek open air museum sculpture
+E74|?Xerxes inscription Van;?Van Fortress inscription Xerxes
+E75|?Ahlat Seljuk cemetery;?Ahlat tombstones
+E76|?Kumbet Mosque Kars;?Church of the Holy Apostles Kars
+E77|?Great Mosque Diyarbakır courtyard;?Diyarbakir Ulu Camii
+E78|?Emir Saltuk tomb Erzurum;?Üç Kümbetler Erzurum
+E79|?Ishak Pasha Palace portal;?İshak Paşa Sarayı
+E80|?Hagia Sophia Trabzon fresco;?Trabzon Ayasofya
+E81|?Zeynel Bey tomb Hasankeyf;?Zeynel Bey Türbesi
