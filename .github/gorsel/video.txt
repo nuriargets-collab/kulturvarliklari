@@ -1,10 +1,1 @@
-E72|?Haleplibahçe Amazon mosaic;?Haleplibahce mosaic museum
-E73|?Yesemek;?Yesemek open air museum sculpture
-E74|?Xerxes inscription Van;?Van Fortress inscription Xerxes
-E75|?Ahlat Seljuk cemetery;?Ahlat tombstones
-E76|?Kumbet Mosque Kars;?Church of the Holy Apostles Kars
-E77|?Great Mosque Diyarbakır courtyard;?Diyarbakir Ulu Camii
-E78|?Emir Saltuk tomb Erzurum;?Üç Kümbetler Erzurum
-E79|?Ishak Pasha Palace portal;?İshak Paşa Sarayı
-E80|?Hagia Sophia Trabzon fresco;?Trabzon Ayasofya
-E81|?Zeynel Bey tomb Hasankeyf;?Zeynel Bey Türbesi
+E72|?Amazon queens mosaic Urfa;?Haleplibahçe Amazon Villa mosaic;?Amazonlar mozaiği Şanlıurfa
