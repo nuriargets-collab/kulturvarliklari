@@ -121,15 +121,15 @@ table{width:100%;border-collapse:collapse;font-size:13px;background:var(--white)
 .langs a{border-radius:6px}.langs a.on{background:#ffffff1c}
 .hero .in{padding-bottom:40px}.hero h1{letter-spacing:-.5px}
 .hero-place{height:min(70vh,640px)}.hero-place:after{background:linear-gradient(0deg,rgba(10,8,6,.88),rgba(10,8,6,.15) 55%,rgba(10,8,6,0) 75%)}
-.hero-place .in{max-width:1240px;width:100%;margin:0 auto;padding:0 clamp(16px,4vw,48px) 44px}
-.pg{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,48px);display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:44px;align-items:start}
+.hero-place .in{max-width:1440px;width:100%;margin:0 auto;padding:0 clamp(16px,4vw,48px) 44px}
+.pg{max-width:1440px;margin:0 auto;padding:0 clamp(16px,4vw,48px);display:grid;grid-template-columns:minmax(0,1fr) clamp(320px,24vw,380px);gap:clamp(28px,3vw,52px);align-items:start}
 .pg main.pmain{max-width:none;margin:0;padding:30px 0 40px}
 .pside{position:sticky;top:76px;padding:30px 0 40px;display:grid;gap:16px}
 .pside .box{margin-top:0;border-radius:18px;box-shadow:0 10px 30px -18px rgba(22,18,15,.35)}
 .vbox{border-top:4px solid var(--terra)}.vbox h2{font-size:24px}.vbox dl{grid-template-columns:1fr;gap:2px}.vbox dt{font-size:11px;letter-spacing:1.4px;text-transform:uppercase;margin-top:10px}.vbox dd{font-size:14.5px}
 .vbox .minimap{height:220px}
 .tourbox{display:grid;gap:6px;background:var(--ink);color:var(--sand);border-color:var(--ink)}.tourbox b{font-family:"Cormorant Garamond",Georgia,serif;font-size:23px;line-height:1.15;color:#fff}.tourbox span{font-size:13.5px;opacity:.85}.tourbox a{margin-top:6px;justify-self:start;background:var(--gold);color:var(--ink);font-weight:700;text-decoration:none;padding:9px 16px;border-radius:999px;font-size:14px}
-.pwide{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,48px) 70px}.pwide .rel{margin-top:10px;border-top:1px solid var(--line);padding-top:30px}
+.pwide{max-width:1440px;margin:0 auto;padding:0 clamp(16px,4vw,48px) 70px}@media(min-width:1400px){.pmain .story{font-size:18px;line-height:1.85}}.pwide .rel{margin-top:10px;border-top:1px solid var(--line);padding-top:30px}
 .fact{border-radius:999px;padding:7px 14px}
 .act{padding:10px 16px;font-size:13.5px}.act.primary{box-shadow:0 8px 20px -10px rgba(181,83,47,.8)}
 .story{font-size:19px}.pmain .story:first-of-type::first-letter{font-family:"Cormorant Garamond",Georgia,serif;font-size:3.4em;float:left;line-height:.8;padding:6px 10px 0 0;color:var(--terra)}
