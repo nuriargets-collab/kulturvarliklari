@@ -211,6 +211,13 @@
       }
       speak();
     });
+    if (location.hash === '#dinle') {       // ana sayfadaki "Dinle"den gelindi: düğmeyi göster ve vurgula
+      try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
+      setTimeout(function () {
+        btn.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        var n = 0, iv = setInterval(function () { btn.style.boxShadow = (n % 2 ? '' : '0 0 0 8px rgba(224,185,90,.55)'); if (++n > 7) { clearInterval(iv); btn.style.boxShadow = ''; } }, 450);
+      }, 300);
+    }
     function speak() {
       if (!s || typeof SpeechSynthesisUtterance === 'undefined') { note.textContent = I.no_tts; return; }
       unlockIOS(); if (isIOS && I.ios_mute) note.textContent = I.ios_mute;
