@@ -1,8 +1,10 @@
-A1|?Aspendos theatre;?Aspendos theater interior
-A2|?Aspendos aqueduct;?Aspendos basilica nymphaeum
-G1|?Göbekli Tepe;?Gobekli Tepe pillar
-G2|?Göbekli Tepe enclosure;?Gobekli Tepe relief animal
-N1|?Mount Nemrut heads;?Nemrut Dağı statues
-N2|?Nemrut sunrise;?Nemrut Dagi east terrace;?Nemrut Antiochus Herakles relief
-F1|?Library of Celsus;?Ephesus theatre
-F2|?Curetes Street;?Ephesus Terrace Houses;?Temple of Hadrian Ephesus
+H1|?Hattusa Lion Gate;?Hattusa King's Gate;?Hattusa Yerkapı
+H2|?Hattusa Great Temple;?Hattusa reconstructed wall;?Hattusa Yazılıkaya
+I1|?Ani cathedral;?Ani ruins Kars
+I2|?Ani Church of Saint Gregory Tigran Honents;?Ani city walls;?Ani Arpaçay
+S1|?Sagalassos Antonine Nymphaeum;?Sagalassos fountain
+S2|?Sagalassos theatre;?Sagalassos Hadrian statue;?Sagalassos agora
+K1|?Safranbolu houses;?Safranbolu old town
+K2|?Cinci Han Safranbolu;?Safranbolu Çarşı
+P1|?Pergamon theatre;?Pergamon Trajaneum
+P2|?Pergamon Asclepieion;?Pergamon Red Basilica;?Pergamon acropolis
