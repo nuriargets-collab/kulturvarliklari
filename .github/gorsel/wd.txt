@@ -1,25 +1,29 @@
-Y644|Selymbria|İstanbul
-Y645|Eskiyapar|Çorum
-Y646|Hüseyindede|Çorum
-Y647|Kayalıpınar|Sivas
-Y648|Mokissos|Aksaray
-Y649|Nisa Lycia|Antalya
-Y650|Maeonia|Manisa
-Y651|Ophryneion|Çanakkale
-Y652|Syangela|Muğla
-Y653|Körzüt|Van
-Y654|Mazgirt Kaleköy|Tunceli
-Y655|Sefertepe|Şanlıurfa
-Y656|Vazelon Monastery|Trabzon
-Y657|Kuştul Monastery|Trabzon
-Y658|İşhan Monastery|Artvin
-Y659|Oshki Monastery|Erzurum
-Y660|Khakhuli Monastery|Erzurum
-Y661|Oltu Castle|Erzurum
-Y662|Kastros Cyprus|İskele
-Y663|Vrysi|Girne
-Y664|Kilise Tepe|Mersin
-Y665|Tell Tayinat|Hatay
-Y666|Ilıpınar|Bursa
-Y667|Barcın Höyük|Bursa
-Y668|Yarımburgaz Cave|İstanbul
+Y669|Allianoi|İzmir
+Y670|Nevalı Çori|Şanlıurfa
+Y671|Samosata|Adıyaman
+Y672|Hallan Çemi|Batman
+Y673|Körtik Tepe|Diyarbakır
+Y674|Norşuntepe|Elazığ
+Y675|Gürcütepe|Şanlıurfa
+Y676|Lidar Höyük|Şanlıurfa
+Y677|Hacınebi|Şanlıurfa
+Y678|Can Hasan|Karaman
+Y679|Cape Gelidonya|Antalya
+Y680|Sigeion|Çanakkale
+Y681|Lysimachia Thrace|Çanakkale
+Y682|Bozcaada Castle|Çanakkale
+Y683|Temnos|İzmir
+Y684|Pygela|Aydın
+Y685|Mallus|Adana
+Y686|Arsamosata|Elazığ
+Y687|Trapessac|Hatay
+Y688|Şavşat Castle|Artvin
+Y689|Peterek Castle|Artvin
+Y690|Agios Mamas Morphou|Güzelyurt
+Y691|Panagia Kanakaria|İskele
+Y692|Kumarcilar Han|Lefkoşa
+Y693|Kyrenia Gate|Lefkoşa
+Y694|Saints Peter and Paul Famagusta|Gazimağusa
+Y695|Sourp Magar|Girne
+Y696|Cytorus|Kastamonu
+Y697|Nerik Oymaağaç|Samsun
