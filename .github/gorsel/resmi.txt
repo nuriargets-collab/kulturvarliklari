@@ -537,3 +537,32 @@ Y611|Çadır Höyük|Yozgat
 Y612|Sayburç|Şanlıurfa
 Y613|Gerger Kalesi (Arsameia)|Adıyaman
 Y614|Ardanuç Kalesi (Gevhernik)|Artvin
+Y615|Iotape Antik Kenti|Antalya
+Y616|Kolybrassos Antik Kenti|Antalya
+Y617|Synnada Antik Kenti|Afyonkarahisar
+Y618|Dokimeion Antik Kenti ve Mermer Ocakları|Afyonkarahisar
+Y619|Prymnessos Antik Kenti|Afyonkarahisar
+Y620|Kebrene Antik Kenti|Çanakkale
+Y621|Viranşehir Surları (Tella-Konstantina)|Şanlıurfa
+Y622|Abonuteikhos Antik Kenti|Kastamonu
+Y623|Domuztepe Höyüğü|Kahramanmaraş
+Y624|Porsuk (Zeyve Höyük)|Niğde
+Y625|Aphrodision Antik Kenti|Gazimağusa
+Y626|Niksar Kalesi (Kabeira-Neokaisareia)|Tokat
+Y627|Hadrianoi Antik Kenti|Bursa
+Y628|Saittai Antik Kenti|Manisa
+Y629|Polemonion Antik Kenti|Ordu
+Y630|Idebessos Antik Kenti|Antalya
+Y631|Kozan Kalesi (Sis)|Adana
+Y632|Kef Kalesi|Bitlis
+Y633|Arsameia (Eski Kale)|Adıyaman
+Y634|Aphrodisias (Kilikya) Antik Kenti|Mersin
+Y635|Seleukeia Sidera Antik Kenti|Isparta
+Y636|Isaura (Zengibar Kalesi)|Konya
+Y637|Harpasa Antik Kenti|Aydın
+Y638|Toprakkale Kalesi (Osmaniye)|Osmaniye
+Y639|Harun Reşit (Haruniye) Kalesi|Osmaniye
+Y640|Amuda (Hemite) Kalesi ve Hitit Kabartması|Osmaniye
+Y641|Demircili (Imbriogon) Mezar Anıtları|Mersin
+Y642|Babakale Kalesi|Çanakkale
+Y643|Güvercinada Kalesi|Aydın

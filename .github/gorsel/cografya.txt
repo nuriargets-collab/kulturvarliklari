@@ -567,3 +567,32 @@ Y611|39.67672|35.14335|5.0|Çadır Höyük
 Y612|37.11188|38.62059|5.0|Sayburç
 Y613|37.95721|39.01633|5.0|Gerger Kalesi (Arsameia)
 Y614|41.12670|42.05460|5.0|Ardanuç Kalesi (Gevhernik)
+Y615|36.32056|32.23500|5.0|Iotape Antik Kenti
+Y616|36.73160|31.97540|5.0|Kolybrassos Antik Kenti
+Y617|38.53333|30.55000|5.0|Synnada Antik Kenti
+Y618|38.86667|30.75000|5.0|Dokimeion Antik Kenti ve Mermer Ocakları
+Y619|38.69746|30.56915|5.0|Prymnessos Antik Kenti
+Y620|39.74417|26.56639|5.0|Kebrene Antik Kenti
+Y621|37.22902|39.75583|5.0|Viranşehir Surları (Tella-Konstantina)
+Y622|41.97403|33.76605|5.0|Abonuteikhos Antik Kenti
+Y623|37.32100|37.03600|5.0|Domuztepe Höyüğü
+Y624|37.51444|34.57944|5.0|Porsuk (Zeyve Höyük)
+Y625|35.40000|33.74200|5.0|Aphrodision Antik Kenti
+Y626|40.59206|36.95914|5.0|Niksar Kalesi (Kabeira-Neokaisareia)
+Y627|39.90613|28.99885|5.0|Hadrianoi Antik Kenti
+Y628|38.79014|28.61884|5.0|Saittai Antik Kenti
+Y629|41.02660|37.49400|5.0|Polemonion Antik Kenti
+Y630|36.55472|30.20222|5.0|Idebessos Antik Kenti
+Y631|37.44167|35.80972|5.0|Kozan Kalesi (Sis)
+Y632|38.83354|42.71895|5.0|Kef Kalesi
+Y633|37.95500|38.69700|5.0|Arsameia (Eski Kale)
+Y634|36.15700|33.69100|5.0|Aphrodisias (Kilikya) Antik Kenti
+Y635|37.90000|30.61790|5.0|Seleukeia Sidera Antik Kenti
+Y636|37.18778|32.24806|5.0|Isaura (Zengibar Kalesi)
+Y637|37.80583|28.34806|5.0|Harpasa Antik Kenti
+Y638|37.06400|36.14300|5.0|Toprakkale Kalesi (Osmaniye)
+Y639|37.26879|36.48799|5.0|Harun Reşit (Haruniye) Kalesi
+Y640|37.18861|36.09444|5.0|Amuda (Hemite) Kalesi ve Hitit Kabartması
+Y641|36.42806|33.94917|5.0|Demircili (Imbriogon) Mezar Anıtları
+Y642|39.47944|26.06417|5.0|Babakale Kalesi
+Y643|37.86361|27.24778|5.0|Güvercinada Kalesi
