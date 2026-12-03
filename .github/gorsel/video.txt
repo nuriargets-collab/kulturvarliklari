@@ -1,6 +1,1 @@
-E82|?Kyrenia ship;?Kyrenia shipwreck museum
-E83|?Salamis royal tombs;?Royal Tombs Salamis horse skeleton
-S3|?Salamis Cyprus gymnasium;?Salamis Cyprus theatre;?Salamis Cyprus columns
-S4|?Salamis Cyprus baths mosaic;?Salamis ruins Famagusta
-G3|?Kyrenia Castle;?Kyrenia harbour
-G4|?Bellapais Abbey;?St Hilarion Castle
+E83|?Salamis necropolis tomb;?Tomb 79 Salamis;?Salamis Royal Tombs Cyprus;?Royal Tombs Museum Famagusta
