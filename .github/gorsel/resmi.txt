@@ -474,3 +474,34 @@ Y548|Lydai Antik Kenti|Muğla
 Y549|Baltalı Kapı (Mylasa)|Muğla
 Y550|Lyrboton Kome Antik Yerleşimi|Antalya
 Y551|Laertes Antik Kenti|Antalya
+Y552|Mastaura Antik Kenti|Aydın
+Y553|Orthosia Antik Kenti|Aydın
+Y554|Akharaka ve Plutonion|Aydın
+Y555|Larisa (Buruncuk) Antik Kenti|İzmir
+Y556|Atarneus Antik Kenti|İzmir
+Y557|Priapos Antik Kenti|Çanakkale
+Y558|Tios (Filyos) Antik Kenti|Zonguldak
+Y559|Germia Antik Kenti|Eskişehir
+Y560|Göllüdağ Geç Hitit Kenti|Niğde
+Y561|Zile Kalesi (Zela)|Tokat
+Y562|Nikopolis Antik Kenti|Sivas
+Y563|Toprakkale (Rusahinili)|Van
+Y564|Anzaf Kaleleri|Van
+Y565|Kayalıdere Urartu Kalesi|Muş
+Y566|Perrhe Antik Kenti|Adıyaman
+Y567|Sakçagözü (Coba Höyük)|Gaziantep
+Y568|Nagidos Antik Kenti|Mersin
+Y569|Hamaxia Antik Kenti|Antalya
+Y570|Kalynda Antik Kenti|Muğla
+Y571|Pogla Antik Kenti|Antalya
+Y572|Komama Antik Kenti|Burdur
+Y573|Akmonia Antik Kenti|Uşak
+Y574|Eumeneia Antik Kenti|Denizli
+Y575|Kelainai-Apameia Antik Kenti|Afyonkarahisar
+Y576|Theangela Antik Kenti|Muğla
+Y577|İvriz Kaya Kabartması|Konya
+Y578|Gavurkalesi Hitit Anıtı|Ankara
+Y579|Nitovikla Kalesi|İskele
+Y580|Aphendrika Antik Kenti|İskele
+Y581|Petra tou Limniti|Lefke
+Y582|Pigadhes Tunç Çağı Kutsal Alanı|Girne

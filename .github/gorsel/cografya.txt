@@ -504,3 +504,34 @@ Y548|36.62164|28.85926|5.0|Lydai Antik Kenti
 Y549|37.31750|27.77950|5.0|Baltalı Kapı (Mylasa)
 Y550|36.99810|30.72500|5.0|Lyrboton Kome Antik Yerleşimi
 Y551|36.62000|32.06000|5.0|Laertes Antik Kenti
+Y552|37.95633|28.34176|5.0|Mastaura Antik Kenti
+Y553|37.82412|28.22804|5.0|Orthosia Antik Kenti
+Y554|37.90000|28.10000|5.0|Akharaka ve Plutonion
+Y555|38.66759|27.03139|5.0|Larisa (Buruncuk) Antik Kenti
+Y556|39.09136|26.92131|5.0|Atarneus Antik Kenti
+Y557|40.40300|27.30500|5.0|Priapos Antik Kenti
+Y558|41.56126|32.02311|5.0|Tios (Filyos) Antik Kenti
+Y559|39.53176|31.62688|5.0|Germia Antik Kenti
+Y560|38.25466|34.54460|5.0|Göllüdağ Geç Hitit Kenti
+Y561|40.30409|35.89005|5.0|Zile Kalesi (Zela)
+Y562|40.30000|37.82900|5.0|Nikopolis Antik Kenti
+Y563|38.50800|43.40000|5.0|Toprakkale (Rusahinili)
+Y564|38.55639|43.46972|5.0|Anzaf Kaleleri
+Y565|39.06556|41.57833|5.0|Kayalıdere Urartu Kalesi
+Y566|37.79167|38.30111|5.0|Perrhe Antik Kenti
+Y567|37.18667|36.89139|5.0|Sakçagözü (Coba Höyük)
+Y568|36.09983|32.97817|5.0|Nagidos Antik Kenti
+Y569|36.57829|31.93935|5.0|Hamaxia Antik Kenti
+Y570|36.75065|28.83586|5.0|Kalynda Antik Kenti
+Y571|37.29030|30.24800|5.0|Pogla Antik Kenti
+Y572|37.33330|30.45000|5.0|Komama Antik Kenti
+Y573|38.65000|29.63000|5.0|Akmonia Antik Kenti
+Y574|38.32585|29.85059|5.0|Eumeneia Antik Kenti
+Y575|38.07000|30.16500|5.0|Kelainai-Apameia Antik Kenti
+Y576|37.04449|27.59493|5.0|Theangela Antik Kenti
+Y577|37.40972|34.17250|5.0|İvriz Kaya Kabartması
+Y578|39.53139|32.55889|5.0|Gavurkalesi Hitit Anıtı
+Y579|35.49417|34.28306|5.0|Nitovikla Kalesi
+Y580|35.65500|34.41000|5.0|Aphendrika Antik Kenti
+Y581|35.18146|32.73827|5.0|Petra tou Limniti
+Y582|35.29000|33.08000|5.0|Pigadhes Tunç Çağı Kutsal Alanı
