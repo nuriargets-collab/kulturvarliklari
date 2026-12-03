@@ -1,31 +1,32 @@
-Y552|Mastaura|Aydın
-Y553|Orthosia Caria|Aydın
-Y554|Acharaca|Aydın
-Y555|Larisa Phrikonis|İzmir
-Y556|Atarneus|İzmir
-Y557|Priapus Mysia|Çanakkale
-Y558|Tieion|Zonguldak
-Y559|Germia|Eskişehir
-Y560|Göllü Dağ|Niğde
-Y561|Zile Kalesi|Tokat
-Y562|Nicopolis Armenia|Sivas
-Y563|Toprakkale Van|Van
-Y564|Anzaf|Van
-Y565|Kayalıdere|Muş
-Y566|Perrhe|Adıyaman
-Y567|Coba Höyük|Gaziantep
-Y568|Nagidos|Mersin
-Y569|Hamaxia|Antalya
-Y570|Calynda|Muğla
-Y571|Pogla|Antalya
-Y572|Comama|Burdur
-Y573|Akmonia|Uşak
-Y574|Eumeneia|Denizli
-Y575|Apamea Phrygia|Afyonkarahisar
-Y576|Theangela|Muğla
-Y577|İvriz relief|Konya
-Y578|Gavurkalesi|Ankara
-Y579|Nitovikla|İskele
-Y580|Aphendrika|İskele
-Y581|Petra tou Limniti|Lefke
-Y582|Myrtou-Pigades|Girne
+Y583|Kelbessos|Antalya
+Y584|Neapolis Doyran|Antalya
+Y585|Abydos Hellespont|Çanakkale
+Y586|Sestos|Çanakkale
+Y587|Lampsacus|Çanakkale
+Y588|Dardanos|Çanakkale
+Y589|Scepsis|Çanakkale
+Y590|Helenopolis|Yalova
+Y591|Cius|Bursa
+Y592|Yoros Castle|İstanbul
+Y593|Aydos Castle|İstanbul
+Y594|Bathonea|İstanbul
+Y595|Çimpe Castle|Çanakkale
+Y596|Gaziura|Tokat
+Y597|Servantikar|Osmaniye
+Y598|Meydancık Castle|Mersin
+Y599|Tokmar Castle|Mersin
+Y600|Gülek Castle|Mersin
+Y601|Pepuza|Uşak
+Y602|Ziyaret Tepe|Diyarbakır
+Y603|Boncuklu Tarla|Mardin
+Y604|Chytri|Lefkoşa
+Y605|Hypaipa|İzmir
+Y606|Hacımusalar Höyüğü|Antalya
+Y607|Araxa|Muğla
+Y608|Podalia|Antalya
+Y609|İnandıktepe|Çankırı
+Y610|Büklükale|Kırıkkale
+Y611|Çadır Höyük|Yozgat
+Y612|Sayburç|Şanlıurfa
+Y613|Gerger Castle|Adıyaman
+Y614|Ardanuç Castle|Artvin
