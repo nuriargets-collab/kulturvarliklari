@@ -535,3 +535,35 @@ Y579|35.49417|34.28306|5.0|Nitovikla Kalesi
 Y580|35.65500|34.41000|5.0|Aphendrika Antik Kenti
 Y581|35.18146|32.73827|5.0|Petra tou Limniti
 Y582|35.29000|33.08000|5.0|Pigadhes Tunç Çağı Kutsal Alanı
+Y583|36.89532|30.43889|5.0|Kelbessos Antik Yerleşimi
+Y584|36.91500|30.51400|5.0|Neapolis (Doyran) Antik Kenti
+Y585|40.19500|26.40500|5.0|Abydos Antik Kenti
+Y586|40.21667|26.38333|5.0|Sestos Antik Kenti
+Y587|40.34389|26.68361|5.0|Lampsakos Antik Kenti
+Y588|40.08400|26.36700|5.0|Dardanos Antik Kenti
+Y589|39.80278|26.68611|5.0|Skepsis Antik Kenti
+Y590|40.72000|29.50000|5.0|Helenopolis Antik Kenti
+Y591|40.43247|29.15639|5.0|Kios Antik Kenti
+Y592|41.17861|29.09444|5.0|Yoros Kalesi
+Y593|40.95006|29.25863|5.0|Aydos Kalesi
+Y594|41.03639|28.73300|5.0|Bathonea Antik Yerleşimi
+Y595|40.64445|27.01133|5.0|Çimpe Kalesi
+Y596|40.40405|36.05911|5.0|Turhal Kalesi (Gaziura)
+Y597|37.14889|36.45917|5.0|Savranda Kalesi
+Y598|36.28417|33.42972|5.0|Meydancık Kalesi (Kirşu)
+Y599|36.25639|33.77056|5.0|Tokmar Kalesi
+Y600|37.27000|34.79139|5.0|Gülek Kalesi
+Y601|38.40806|29.46139|5.0|Pepuza Antik Kenti
+Y602|37.79400|40.79300|5.0|Ziyaret Tepe (Tuşhan)
+Y603|37.52944|41.83236|5.0|Boncuklu Tarla
+Y604|35.25198|33.49477|5.0|Khytri Antik Kenti
+Y605|38.27654|27.96000|5.0|Hypaipa Antik Kenti
+Y606|36.64222|29.83611|5.0|Hacımusalar Höyüğü
+Y607|36.74603|29.36897|5.0|Araxa Antik Kenti
+Y608|36.67410|30.03640|5.0|Podalia Antik Kenti
+Y609|40.38111|33.53528|5.0|İnandıktepe
+Y610|39.58353|33.42842|5.0|Büklükale
+Y611|39.67672|35.14335|5.0|Çadır Höyük
+Y612|37.11188|38.62059|5.0|Sayburç
+Y613|37.95721|39.01633|5.0|Gerger Kalesi (Arsameia)
+Y614|41.12670|42.05460|5.0|Ardanuç Kalesi (Gevhernik)

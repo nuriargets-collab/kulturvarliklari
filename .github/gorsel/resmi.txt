@@ -505,3 +505,35 @@ Y579|Nitovikla Kalesi|İskele
 Y580|Aphendrika Antik Kenti|İskele
 Y581|Petra tou Limniti|Lefke
 Y582|Pigadhes Tunç Çağı Kutsal Alanı|Girne
+Y583|Kelbessos Antik Yerleşimi|Antalya
+Y584|Neapolis (Doyran) Antik Kenti|Antalya
+Y585|Abydos Antik Kenti|Çanakkale
+Y586|Sestos Antik Kenti|Çanakkale
+Y587|Lampsakos Antik Kenti|Çanakkale
+Y588|Dardanos Antik Kenti|Çanakkale
+Y589|Skepsis Antik Kenti|Çanakkale
+Y590|Helenopolis Antik Kenti|Yalova
+Y591|Kios Antik Kenti|Bursa
+Y592|Yoros Kalesi|İstanbul
+Y593|Aydos Kalesi|İstanbul
+Y594|Bathonea Antik Yerleşimi|İstanbul
+Y595|Çimpe Kalesi|Çanakkale
+Y596|Turhal Kalesi (Gaziura)|Tokat
+Y597|Savranda Kalesi|Osmaniye
+Y598|Meydancık Kalesi (Kirşu)|Mersin
+Y599|Tokmar Kalesi|Mersin
+Y600|Gülek Kalesi|Mersin
+Y601|Pepuza Antik Kenti|Uşak
+Y602|Ziyaret Tepe (Tuşhan)|Diyarbakır
+Y603|Boncuklu Tarla|Mardin
+Y604|Khytri Antik Kenti|Lefkoşa
+Y605|Hypaipa Antik Kenti|İzmir
+Y606|Hacımusalar Höyüğü|Antalya
+Y607|Araxa Antik Kenti|Muğla
+Y608|Podalia Antik Kenti|Antalya
+Y609|İnandıktepe|Çankırı
+Y610|Büklükale|Kırıkkale
+Y611|Çadır Höyük|Yozgat
+Y612|Sayburç|Şanlıurfa
+Y613|Gerger Kalesi (Arsameia)|Adıyaman
+Y614|Ardanuç Kalesi (Gevhernik)|Artvin
