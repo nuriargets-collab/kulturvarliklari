@@ -423,3 +423,54 @@ XTG01|Güre Tümülüsleri (Aktepe, İkiztepe, Toptepe)|Uşak
 XTV01|Belevi Tümülüsü ve Mozolesi|İzmir
 XTZ01|Kızöldün ve Dedetepe Tümülüsleri|Çanakkale
 XTS01|Sesönk (Dikilitaş) Tümülüsü|Adıyaman
+Y501|İznik (Nikaia) Surları ve Roma Tiyatrosu|Bursa
+Y502|Nikomedia Antik Kenti|Kocaeli
+Y503|Lystra Antik Kenti|Konya
+Y504|Kolossai Höyüğü|Denizli
+Y505|Tabae Antik Kenti|Denizli
+Y506|Attouda Antik Kenti|Denizli
+Y507|Trapezopolis Antik Kenti|Denizli
+Y508|Bubon Antik Kenti|Burdur
+Y509|Panionion|Aydın
+Y510|Antiokheia (Menderes) Antik Kenti|Aydın
+Y511|Çandarlı Kalesi ve Pitane|İzmir
+Y512|Myrina Antik Kenti|İzmir
+Y513|Gryneion Antik Kenti|İzmir
+Y514|Elaia Antik Kenti|İzmir
+Y515|Adramytteion Antik Kenti|Balıkesir
+Y516|Gargara Antik Kenti|Çanakkale
+Y517|Elaious Antik Kenti|Çanakkale
+Y518|Epiphaneia Antik Kenti|Hatay
+Y519|Kinet Höyük (Issos)|Hatay
+Y520|Perinthos Antik Kenti|Tekirdağ
+Y521|Tavium Antik Kenti|Yozgat
+Y522|Karadeniz Ereğli Kalesi (Herakleia Pontike)|Zonguldak
+Y523|İkiztepe Höyüğü|Samsun
+Y524|Balatlar Kilisesi ve Roma Hamamı|Sinop
+Y525|Sinop Kalesi|Sinop
+Y526|Kurul Kalesi|Ordu
+Y527|Yason Burnu|Ordu
+Y528|Çankırı Kalesi (Gangra)|Çankırı
+Y529|Eski Malatya (Melitene) Surları|Malatya
+Y530|Palu Kalesi|Elâzığ
+Y531|Pasinler (Hasankale) Kalesi|Erzurum
+Y532|Malazgirt Kalesi|Muş
+Y533|Şeytan Kalesi|Ardahan
+Y534|Doğubayazıt Kalesi ve Urartu Kaya Mezarı|Ağrı
+Y535|Aznavurtepe Urartu Kalesi|Ağrı
+Y536|Bayburt Kalesi|Bayburt
+Y537|Pertek Kalesi|Tunceli
+Y538|Finik Kalesi ve Kaya Kabartmaları|Şırnak
+Y539|Kızıldağ Hitit Kabartması|Karaman
+Y540|Aslantaş ve Yılantaş Frig Anıtları|Afyonkarahisar
+Y541|Ayazini Kaya Yerleşimi|Afyonkarahisar
+Y542|Dorylaion (Şarhöyük)|Eskişehir
+Y543|Akpınar Kybele Kabartması (Taş Suret)|Manisa
+Y544|Sebaste Antik Kenti|Uşak
+Y545|Kalekapı Kaya Mezarı|Kastamonu
+Y546|Ayios Philon ve Karpasia|İskele
+Y547|Toumba tou Skourou|Güzelyurt
+Y548|Lydai Antik Kenti|Muğla
+Y549|Baltalı Kapı (Mylasa)|Muğla
+Y550|Lyrboton Kome Antik Yerleşimi|Antalya
+Y551|Laertes Antik Kenti|Antalya

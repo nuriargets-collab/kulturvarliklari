@@ -453,3 +453,54 @@ XTG01|38.67614|29.12198|5.0|Güre Tümülüsleri
 XTV01|38.01475|27.47214|5.0|Belevi Tümülüsü ve Mozolesi
 XTZ01|40.27272|27.30491|5.0|Kızöldün ve Dedetepe Tümülüsleri
 XTS01|37.48514|38.06790|5.0|Sesönk Tümülüsü
+Y501|40.42286|29.71803|5.0|İznik (Nikaia) Surları ve Roma Tiyatrosu
+Y502|40.76250|29.91750|5.0|Nikomedia Antik Kenti
+Y503|37.60170|32.33840|5.0|Lystra Antik Kenti
+Y504|37.83583|29.10750|5.0|Kolossai Höyüğü
+Y505|37.43114|28.84689|5.0|Tabae Antik Kenti
+Y506|37.84219|28.80588|5.0|Attouda Antik Kenti
+Y507|37.85591|28.93226|5.0|Trapezopolis Antik Kenti
+Y508|36.96797|29.40781|5.0|Bubon Antik Kenti
+Y509|37.70392|27.32999|5.0|Panionion
+Y510|37.88000|28.53000|5.0|Antiokheia (Menderes) Antik Kenti
+Y511|38.93381|26.93369|5.0|Çandarlı Kalesi ve Pitane
+Y512|38.84500|26.97500|5.0|Myrina Antik Kenti
+Y513|38.87444|27.06917|5.0|Gryneion Antik Kenti
+Y514|38.93700|27.04500|5.0|Elaia Antik Kenti
+Y515|39.49889|26.93583|5.0|Adramytteion Antik Kenti
+Y516|39.58708|26.53750|5.0|Gargara Antik Kenti
+Y517|40.05972|26.23056|5.0|Elaious Antik Kenti
+Y518|36.96500|36.19200|5.0|Epiphaneia Antik Kenti
+Y519|36.85366|36.15700|5.0|Kinet Höyük (Issos)
+Y520|40.97089|27.95454|5.0|Perinthos Antik Kenti
+Y521|39.85890|34.50680|5.0|Tavium Antik Kenti
+Y522|41.28472|31.41472|5.0|Karadeniz Ereğli Kalesi (Herakleia Pontike)
+Y523|41.61222|35.86864|5.0|İkiztepe Höyüğü
+Y524|42.02611|35.15722|5.0|Balatlar Kilisesi ve Roma Hamamı
+Y525|42.02370|35.15060|5.0|Sinop Kalesi
+Y526|40.90312|37.91716|5.0|Kurul Kalesi
+Y527|41.13333|37.68333|5.0|Yason Burnu
+Y528|40.60848|33.61491|5.0|Çankırı Kalesi (Gangra)
+Y529|38.42172|38.36129|5.0|Eski Malatya (Melitene) Surları
+Y530|38.70236|39.95440|5.0|Palu Kalesi
+Y531|39.97911|41.68127|5.0|Pasinler (Hasankale) Kalesi
+Y532|39.14679|42.54490|5.0|Malazgirt Kalesi
+Y533|41.08500|43.17500|5.0|Şeytan Kalesi
+Y534|39.52161|44.13294|5.0|Doğubayazıt Kalesi ve Urartu Kaya Mezarı
+Y535|39.24963|42.83433|5.0|Aznavurtepe Urartu Kalesi
+Y536|40.26360|40.22940|5.0|Bayburt Kalesi
+Y537|38.84444|39.27167|5.0|Pertek Kalesi
+Y538|37.40849|42.07459|5.0|Finik Kalesi ve Kaya Kabartmaları
+Y539|37.38000|33.09000|5.0|Kızıldağ Hitit Kabartması
+Y540|39.04833|30.52333|5.0|Aslantaş ve Yılantaş Frig Anıtları
+Y541|39.01389|30.57500|5.0|Ayazini Kaya Yerleşimi
+Y542|39.78333|30.51667|5.0|Dorylaion (Şarhöyük)
+Y543|38.61200|27.47100|5.0|Akpınar Kybele Kabartması (Taş Suret)
+Y544|38.54500|29.62800|5.0|Sebaste Antik Kenti
+Y545|41.56557|34.09049|5.0|Kalekapı Kaya Mezarı
+Y546|35.62984|34.37376|5.0|Ayios Philon ve Karpasia
+Y547|35.22434|33.00150|5.0|Toumba tou Skourou
+Y548|36.62164|28.85926|5.0|Lydai Antik Kenti
+Y549|37.31750|27.77950|5.0|Baltalı Kapı (Mylasa)
+Y550|36.99810|30.72500|5.0|Lyrboton Kome Antik Yerleşimi
+Y551|36.62000|32.06000|5.0|Laertes Antik Kenti
