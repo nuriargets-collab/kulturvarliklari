@@ -591,3 +591,32 @@ Y665|Tell Tayinat (Kunulua)|Hatay
 Y666|Ilıpınar Höyüğü|Bursa
 Y667|Barcın Höyük|Bursa
 Y668|Yarımburgaz Mağarası|İstanbul
+Y669|Allianoi Antik Kaplıcası|İzmir
+Y670|Nevalı Çori|Şanlıurfa
+Y671|Samsat Höyüğü (Samosata)|Adıyaman
+Y672|Hallan Çemi|Batman
+Y673|Körtiktepe|Diyarbakır
+Y674|Norşuntepe|Elazığ
+Y675|Gürcütepe|Şanlıurfa
+Y676|Lidar Höyük|Şanlıurfa
+Y677|Hacınebi Höyüğü|Şanlıurfa
+Y678|Can Hasan Höyüğü|Karaman
+Y679|Gelidonya Burnu|Antalya
+Y680|Sigeion Antik Kenti|Çanakkale
+Y681|Lysimakheia Antik Kenti|Çanakkale
+Y682|Bozcaada Kalesi|Çanakkale
+Y683|Temnos Antik Kenti|İzmir
+Y684|Pygela Antik Kenti|Aydın
+Y685|Mallos Antik Kenti|Adana
+Y686|Arsamosata|Elazığ
+Y687|Darb-ı Sak Kalesi (Trapessac)|Hatay
+Y688|Şavşat Kalesi|Artvin
+Y689|Peterek Kalesi|Artvin
+Y690|Ayios Mamas Kilisesi|Güzelyurt
+Y691|Panagia Kanakaria Kilisesi|İskele
+Y692|Kumarcılar Hanı|Lefkoşa
+Y693|Girne Kapısı|Lefkoşa
+Y694|Sinan Paşa Camii (St. Peter ve Paul Kilisesi)|Gazimağusa
+Y695|Sourp Magar Manastırı|Girne
+Y696|Gideros Koyu (Kytoros)|Kastamonu
+Y697|Oymaağaç Höyük (Nerik)|Samsun

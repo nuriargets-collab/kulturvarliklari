@@ -1077,3 +1077,32 @@ Y665 | Tell Tayinat (Kunulua) | Reyhanlı/Hatay | Ören Yeri | Tunç Çağı / G
 Y666 | Ilıpınar Höyüğü | Orhangazi/Bursa | Ören Yeri | Neolitik / Kalkolitik |  | 40.47,29.31 | Ilıpınar Höyüğü, Bursa'nın Orhangazi ilçesinde, İznik Gölü'nün batısında yükselen bir Neolitik ve Kalkolitik yerleşimdir.
 Y667 | Barcın Höyük | Yenişehir/Bursa | Ören Yeri | Neolitik |  | 40.27,29.60 | Barcın Höyük, Bursa'nın Yenişehir ilçesinde bulunan bir Neolitik yerleşimdir.
 Y668 | Yarımburgaz Mağarası | Küçükçekmece/İstanbul | Ören Yeri | Paleolitik / Bizans |  | 41.08,28.74 | Yarımburgaz Mağarası, İstanbul'un Küçükçekmece ilçesinde, Sazlıdere vadisindeki iki katlı bir mağaradır.
+Y669 | Allianoi Antik Kaplıcası | Bergama/İzmir | Ören Yeri | Roma |  | 39.23,27.31 | Allianoi, Bergama'nın kuzeydoğusunda, Paşa Ilıcası mevkiinde bulunan bir Roma kaplıca yerleşimidir.
+Y670 | Nevalı Çori | Hilvan/Şanlıurfa | Ören Yeri | Neolitik |  | 37.52,38.61 | Nevalı Çori, Şanlıurfa'nın Hilvan ilçesinde, Fırat'a dökülen bir derenin kıyısında yer alan Çanak Çömleksiz Neolitik bir köydü.
+Y671 | Samsat Höyüğü (Samosata) | Samsat/Adıyaman | Ören Yeri | Kommagene / Roma |  | 37.58,38.48 | Samsat Höyüğü, Kommagene Krallığı'nın başkenti Samosata'nın yeriydi.
+Y672 | Hallan Çemi | Kozluk/Batman | Ören Yeri | Neolitik |  | 38.22,41.24 | Hallan Çemi, Batman'ın Kozluk ilçesinde, Batman Çayı kıyısında bulunan ve Yukarı Dicle'nin en eski yerleşik köylerinden biri olan bir Neolitik…
+Y673 | Körtiktepe | Bismil/Diyarbakır | Ören Yeri | Neolitik |  | 37.81,40.99 | Körtiktepe, Diyarbakır'ın Bismil ilçesinde, Batman Çayı'nın Dicle'ye karıştığı yerin yakınında bulunan Çanak Çömleksiz Neolitik bir yerleşimdir.
+Y674 | Norşuntepe | Merkez/Elâzığ | Ören Yeri | Kalkolitik / Tunç Çağı |  | 38.62,39.47 | Norşuntepe, Elazığ'ın Altınova ovasında yükselen büyük bir höyüktür.
+Y675 | Gürcütepe | Eyyübiye/Şanlıurfa | Ören Yeri | Neolitik |  | 37.12,38.85 | Gürcütepe, Şanlıurfa kentinin güneydoğusunda, Harran Ovası'nın kenarında bulunan Neolitik bir yerleşim yeridir.
+Y676 | Lidar Höyük | Bozova/Şanlıurfa | Ören Yeri | Tunç Çağı / Ortaçağ |  | 37.56,38.60 | Lidar Höyük, Şanlıurfa'nın Bozova ilçesinde, Fırat'ın doğu kıyısında yükselen bir höyüktü.
+Y677 | Hacınebi Höyüğü | Birecik/Şanlıurfa | Ören Yeri | Kalkolitik |  | 37.06,37.98 | Hacınebi Höyüğü, Şanlıurfa'nın Birecik ilçesinde, Fırat'ın doğu kıyısında bulunan bir Kalkolitik yerleşimdir.
+Y678 | Can Hasan Höyüğü | Merkez/Karaman | Ören Yeri | Kalkolitik |  | 37.26,33.33 | Can Hasan Höyüğü, Karaman'ın kuzeydoğusunda yer alan bir Kalkolitik yerleşimdir.
+Y679 | Gelidonya Burnu | Kumluca/Antalya | Ören Yeri | Tunç Çağı |  | 36.22,30.41 | Gelidonya Burnu, Antalya'nın Kumluca ilçesinde, Beş Adalar'ın karşısında denize uzanan bir burundur.
+Y680 | Sigeion Antik Kenti | Merkez/Çanakkale | Ören Yeri | Arkaik / Klasik |  | 39.99,26.18 | Sigeion, Çanakkale Boğazı'nın Ege'ye açıldığı yerde, Troas kıyısında kurulmuş antik bir kentti.
+Y681 | Lysimakheia Antik Kenti | Gelibolu/Çanakkale | Ören Yeri | Hellenistik |  | 40.55,26.75 | Lysimakheia, Gelibolu Yarımadası'nın en dar yerinde, bugünkü Bolayır yakınlarında MÖ 309'da Makedon kralı Lysimakhos tarafından kurulan bir kentti.
+Y682 | Bozcaada Kalesi | Bozcaada/Çanakkale | Kale & Tarihi Yapı | Bizans / Venedik / Osmanlı |  | 39.83,26.07 | Bozcaada Kalesi, adanın limanına bakan burunda yükselen büyük bir kaledir.
+Y683 | Temnos Antik Kenti | Menemen/İzmir | Ören Yeri | Aiolis / Hellenistik |  | 38.68,27.18 | Temnos, İzmir'in Menemen ilçesinde, Gediz (Hermos) vadisine bakan bir tepede kurulmuş Aiolis kentlerinden biriydi.
+Y684 | Pygela Antik Kenti | Kuşadası/Aydın | Ören Yeri | Arkaik / Hellenistik |  | 37.86,27.26 | Pygela, Kuşadası yakınlarında, denize yakın bir tepede kurulmuş küçük bir İyon kentiydi.
+Y685 | Mallos Antik Kenti | Karataş/Adana | Ören Yeri | Hellenistik / Roma |  | 36.76,35.49 | Mallos, Adana'nın Karataş ilçesinde, Ceyhan Nehri'nin eski ağzına yakın bir yerde bulunan antik bir Kilikya kentiydi.
+Y686 | Arsamosata | Merkez/Elâzığ | Ören Yeri | Hellenistik / Ortaçağ |  | 38.66,39.51 | Arsamosata, Elazığ yakınlarında, Murat Nehri kıyısında kurulmuş Hellenistik bir kentti.
+Y687 | Darb-ı Sak Kalesi (Trapessac) | Kırıkhan/Hatay | Kale & Tarihi Yapı | Haçlı / Memlük |  | 36.53,36.37 | Darb-ı Sak Kalesi, Hatay'ın Kırıkhan ilçesinde, Amanos Dağları'ndan Antakya'ya inen yolu denetleyen bir tepe üzerindedir.
+Y688 | Şavşat Kalesi | Şavşat/Artvin | Kale & Tarihi Yapı | Gürcü / Ortaçağ |  | 41.26,42.33 | Şavşat Kalesi, Artvin'in Şavşat ilçe merkezine bakan sarp bir tepe üzerinde yer alan Ortaçağ kalesidir.
+Y689 | Peterek Kalesi | Yusufeli/Artvin | Kale & Tarihi Yapı | Gürcü / Ortaçağ |  | 40.75,41.48 | Peterek Kalesi, Artvin'in Yusufeli ilçesinde, Çoruh vadisine bakan sarp bir kaya kütlesi üzerine kurulmuş Ortaçağ kalesidir.
+Y690 | Ayios Mamas Kilisesi | Güzelyurt/Güzelyurt | Dini Yapı | Bizans / Venedik |  | 35.20,32.99 | Ayios Mamas Kilisesi, Güzelyurt'ta, adını taşıyan azizin mezarının bulunduğu yerde yükselir.
+Y691 | Panagia Kanakaria Kilisesi | Boltaşlı/İskele | Dini Yapı | Bizans |  | 35.48,34.17 | Panagia Kanakaria Kilisesi, Karpaz Yarımadası'ndaki Boltaşlı köyünde bulunan bir Bizans kilisesidir.
+Y692 | Kumarcılar Hanı | Lefkoşa/Lefkoşa | Kale & Tarihi Yapı | Osmanlı |  | 35.18,33.36 | Kumarcılar Hanı, Lefkoşa'nın surlarla çevrili eski kentinde, Büyük Han'ın yakınında bulunan bir Osmanlı kervansarayıdır.
+Y693 | Girne Kapısı | Lefkoşa/Lefkoşa | Kale & Tarihi Yapı | Venedik / Osmanlı |  | 35.18,33.36 | Girne Kapısı, Lefkoşa'yı çevreleyen Venedik surlarının kuzeydeki kapısıdır.
+Y694 | Sinan Paşa Camii (St. Peter ve Paul Kilisesi) | Gazimağusa/Gazimağusa | Dini Yapı | Lüzinyan / Osmanlı |  | 35.13,33.94 | Sinan Paşa Camii, Gazimağusa'nın surlarla çevrili kentinde, Lüzinyan döneminde St.
+Y695 | Sourp Magar Manastırı | Alevkayası/Girne | Dini Yapı | Ermeni |  | 35.29,33.52 | Sourp Magar Manastırı, Beşparmak Dağları'nın ormanlık yamacında, Alevkayası yakınlarında bulunan bir Ermeni manastırıdır.
+Y696 | Gideros Koyu (Kytoros) | Cide/Kastamonu | Ören Yeri | Antik / Bizans |  | 41.86,32.86 | Gideros Koyu, Kastamonu'nun Cide ilçesinde, Karadeniz kıyısında dar bir girişle denize açılan doğal bir limandır.
+Y697 | Oymaağaç Höyük (Nerik) | Vezirköprü/Samsun | Ören Yeri | Hitit |  | 41.21,35.42 | Oymaağaç Höyük, Samsun'un Vezirköprü ilçesinde bulunan bir Hitit yerleşimidir.

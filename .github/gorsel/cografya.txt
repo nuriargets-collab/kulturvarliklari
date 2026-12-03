@@ -621,3 +621,32 @@ Y665|36.24750|36.37639|5.0|Tell Tayinat (Kunulua)
 Y666|40.46800|29.30900|5.0|Ilıpınar Höyüğü
 Y667|40.26660|29.60210|5.0|Barcın Höyük
 Y668|41.07540|28.74160|5.0|Yarımburgaz Mağarası
+Y669|39.23485|27.30557|5.0|Allianoi Antik Kaplıcası
+Y670|37.51833|38.60556|5.0|Nevalı Çori
+Y671|37.57955|38.48132|5.0|Samsat Höyüğü (Samosata)
+Y672|38.22417|41.24167|5.0|Hallan Çemi
+Y673|37.81399|40.98950|5.0|Körtiktepe
+Y674|38.61889|39.47000|5.0|Norşuntepe
+Y675|37.11987|38.84593|5.0|Gürcütepe
+Y676|37.56228|38.60033|5.0|Lidar Höyük
+Y677|37.05964|37.97503|5.0|Hacınebi Höyüğü
+Y678|37.26300|33.33130|5.0|Can Hasan Höyüğü
+Y679|36.21937|30.40985|5.0|Gelidonya Burnu
+Y680|39.99000|26.18056|5.0|Sigeion Antik Kenti
+Y681|40.54800|26.75100|5.0|Lysimakheia Antik Kenti
+Y682|39.83333|26.06667|5.0|Bozcaada Kalesi
+Y683|38.67845|27.17669|5.0|Temnos Antik Kenti
+Y684|37.86221|27.26373|5.0|Pygela Antik Kenti
+Y685|36.75745|35.48676|5.0|Mallos Antik Kenti
+Y686|38.66087|39.51092|5.0|Arsamosata
+Y687|36.53200|36.36550|5.0|Darb-ı Sak Kalesi (Trapessac)
+Y688|41.25929|42.32732|5.0|Şavşat Kalesi
+Y689|40.74600|41.48095|5.0|Peterek Kalesi
+Y690|35.19850|32.99350|5.0|Ayios Mamas Kilisesi
+Y691|35.47833|34.16528|5.0|Panagia Kanakaria Kilisesi
+Y692|35.17710|33.36270|5.0|Kumarcılar Hanı
+Y693|35.18139|33.36167|5.0|Girne Kapısı
+Y694|35.12530|33.94050|5.0|Sinan Paşa Camii (St. Peter ve Paul Kilisesi)
+Y695|35.28750|33.52222|5.0|Sourp Magar Manastırı
+Y696|41.85942|32.85803|5.0|Gideros Koyu (Kytoros)
+Y697|41.20700|35.42000|5.0|Oymaağaç Höyük (Nerik)
