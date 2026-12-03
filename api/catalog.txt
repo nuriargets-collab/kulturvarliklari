@@ -1052,3 +1052,28 @@ Y640 | Amuda (Hemite) Kalesi ve Hitit Kabartması | Merkez/Osmaniye | Kale & Tar
 Y641 | Demircili (Imbriogon) Mezar Anıtları | Silifke/Mersin | Ören Yeri | Roma |  | 36.43,33.95 | Demircili (Imbriogon), Mersin'in Silifke ilçesinin kuzeyinde, Uzuncaburç yolu üzerindeki bir antik yerleşimdir.
 Y642 | Babakale Kalesi | Ayvacık/Çanakkale | Kale & Tarihi Yapı | Osmanlı |  | 39.48,26.06 | Babakale Kalesi, Çanakkale'nin Ayvacık ilçesinde, Anadolu'nun en batı ucundaki Babakale köyünde, denize bakan bir tepe üzerindedir.
 Y643 | Güvercinada Kalesi | Kuşadası/Aydın | Kale & Tarihi Yapı | Osmanlı |  | 37.86,27.25 | Güvercinada Kalesi, Aydın'ın Kuşadası ilçesinde, kente bir set yoluyla bağlanan küçük adanın üzerindedir.
+Y644 | Silivri Kalesi (Selymbria) | Silivri/İstanbul | Kale & Tarihi Yapı | Bizans |  | 41.07,28.25 | Silivri, İstanbul'un batısında, antik Selymbria kentinin yerindedir.
+Y645 | Eskiyapar Höyüğü | Alaca/Çorum | Ören Yeri | Tunç Çağı / Hitit |  | 40.16,34.77 | Eskiyapar Höyüğü, Çorum'un Alaca ilçesinde, Alacahöyük'e yakın bir köyün yanında yükselir.
+Y646 | Hüseyindede Tepesi | Sungurlu/Çorum | Ören Yeri | Hitit |  | 40.29,34.23 | Hüseyindede Tepesi, Çorum'un Sungurlu ilçesinde bulunan bir Hitit yerleşimidir.
+Y647 | Kayalıpınar (Şamuha) | Yıldızeli/Sivas | Ören Yeri | Asur Ticaret Kolonileri / Hitit |  | 39.61,36.51 | Kayalıpınar, Sivas'ın Yıldızeli ilçesinde, Kızılırmak'ın kuzey kıyısında yükselen bir höyüktür.
+Y648 | Mokissos (Viranşehir) Antik Kenti | Merkez/Aksaray | Ören Yeri | Bizans |  | 38.19,34.21 | Mokissos, Aksaray'ın güneydoğusunda, Hasan Dağı'nın eteğindeki Helvadere yakınında, bugün Viranşehir olarak bilinen bir Bizans kentidir.
+Y649 | Nisa (Likya) Antik Kenti | Kaş/Antalya | Ören Yeri | Likya / Roma |  | 36.44,29.63 | Nisa, Antalya'nın Kaş ilçesinin kuzeyinde, Sütleğen köyü yakınında, dağlık bir sırtta kurulmuş küçük bir Likya kentidir.
+Y650 | Maionia Antik Kenti | Kula/Manisa | Ören Yeri | Roma |  | 38.54,28.49 | Maionia, Manisa'nın Kula ilçesindeki Gökçeören (Menye) köyünde kurulmuş bir Lidya kentidir.
+Y651 | Ophryneion Antik Kenti | Merkez/Çanakkale | Ören Yeri | Arkaik / Hellenistik |  | 40.02,26.34 | Ophryneion, Çanakkale'nin güneyinde, Erenköy (İntepe) yakınında Boğaz'a bakan bir tepede kurulmuş bir Troas kentidir.
+Y652 | Syangela (Alazeytin) | Bodrum/Muğla | Ören Yeri | Leleg / Klasik |  | 37.02,27.54 | Alazeytin, Muğla'nın Bodrum Yarımadası'nda, Kızılağaç yakınında bir yamaçta bulunan, Lelegler'e ait olduğu düşünülen bir yerleşimdir.
+Y653 | Körzüt Kalesi | Muradiye/Van | Ören Yeri | Urartu |  | 38.91,43.74 | Körzüt Kalesi, Van'ın Muradiye ilçesinin yaklaşık 9 km güneyinde, Muradiye Ovası'ndaki kayalık bir tepe üzerinde kurulmuş bir Urartu kalesidir.
+Y654 | Kaleköy Urartu Kaya Mezarı (Mazgirt) | Mazgirt/Tunceli | Ören Yeri | Urartu |  | 39.10,39.72 | Kaleköy Urartu Kaya Mezarı, Tunceli'nin Mazgirt ilçesinin yaklaşık 15 km kuzeydoğusundaki Kaleköy'de, sarp bir kayalığın üzerindedir.
+Y655 | Sefertepe | Haliliye/Şanlıurfa | Ören Yeri | Neolitik |  | 37.19,39.49 | Sefertepe, Şanlıurfa'da, Göbeklitepe ve Karahantepe ile birlikte Taş Tepeler adıyla anılan Neolitik yerleşimlerden biridir.
+Y656 | Vazelon Manastırı | Maçka/Trabzon | Dini Yapı | Bizans / Osmanlı |  | 40.76,39.53 | Vazelon Manastırı, Trabzon'un Maçka ilçesinde, ormanlık bir yamaçta Aziz Yahya'ya adanmış bir Bizans manastırıdır.
+Y657 | Kuştul Manastırı | Maçka/Trabzon | Dini Yapı | Bizans / Osmanlı |  | 40.80,39.71 | Kuştul Manastırı, Trabzon'un Maçka ilçesinde, sarp bir kayalığın kenarına kurulmuş bir Bizans manastırıdır.
+Y658 | İşhan Manastırı | Yusufeli/Artvin | Dini Yapı | Gürcü |  | 40.77,41.72 | İşhan Manastırı, Artvin'in Yusufeli ilçesindeki İşhan köyünde, Orta Çağ Gürcü mimarisinin en önemli örneklerinden biridir.
+Y659 | Öşk Vank (Öşkvank) Manastırı | Uzundere/Erzurum | Dini Yapı | Gürcü |  | 40.61,41.54 | Öşk Vank, Erzurum'un Uzundere ilçesindeki Çamlıyamaç köyünde, 10.
+Y660 | Haho Manastırı | Uzundere/Erzurum | Dini Yapı | Gürcü |  | 40.51,41.46 | Haho Manastırı, Erzurum'un Uzundere ilçesindeki Bağbaşı köyünde, 10.
+Y661 | Oltu Kalesi | Oltu/Erzurum | Kale & Tarihi Yapı | Ortaçağ / Osmanlı |  | 40.54,41.99 | Oltu Kalesi, Erzurum'un Oltu ilçesinin ortasında, Oltu Çayı'na bakan bir kayalığın üzerindedir.
+Y662 | Kastros Neolitik Yerleşimi | Dipkarpaz/İskele | Ören Yeri | Neolitik |  | 35.69,34.59 | Kastros, Kıbrıs'ın Karpaz Yarımadası'nın en uç noktasında, Zafer Burnu'nda bulunan bir Neolitik yerleşimdir.
+Y663 | Vrysi (Ayios Epiktitos) Neolitik Yerleşimi | Çatalköy/Girne | Ören Yeri | Neolitik |  | 35.34,33.39 | Vrysi, Kıbrıs'ın Girne bölgesinde, Çatalköy (Ayios Epiktitos) yakınında, deniz kıyısındaki kayalık bir burunda kurulmuş bir Neolitik köydür.
+Y664 | Kilise Tepe Höyüğü | Mut/Mersin | Ören Yeri | Tunç Çağı / Bizans |  | 36.50,33.55 | Kilise Tepe, Mersin'in Mut ilçesinde, Göksu vadisinde yükselen bir höyüktür.
+Y665 | Tell Tayinat (Kunulua) | Reyhanlı/Hatay | Ören Yeri | Tunç Çağı / Geç Hitit |  | 36.25,36.38 | Tell Tayinat, Hatay'ın Reyhanlı ilçesinde, Amik Ovası'nda yükselen büyük bir höyüktür.
+Y666 | Ilıpınar Höyüğü | Orhangazi/Bursa | Ören Yeri | Neolitik / Kalkolitik |  | 40.47,29.31 | Ilıpınar Höyüğü, Bursa'nın Orhangazi ilçesinde, İznik Gölü'nün batısında yükselen bir Neolitik ve Kalkolitik yerleşimdir.
+Y667 | Barcın Höyük | Yenişehir/Bursa | Ören Yeri | Neolitik |  | 40.27,29.60 | Barcın Höyük, Bursa'nın Yenişehir ilçesinde bulunan bir Neolitik yerleşimdir.
+Y668 | Yarımburgaz Mağarası | Küçükçekmece/İstanbul | Ören Yeri | Paleolitik / Bizans |  | 41.08,28.74 | Yarımburgaz Mağarası, İstanbul'un Küçükçekmece ilçesinde, Sazlıdere vadisindeki iki katlı bir mağaradır.

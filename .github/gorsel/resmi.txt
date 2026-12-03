@@ -566,3 +566,28 @@ Y640|Amuda (Hemite) Kalesi ve Hitit Kabartması|Osmaniye
 Y641|Demircili (Imbriogon) Mezar Anıtları|Mersin
 Y642|Babakale Kalesi|Çanakkale
 Y643|Güvercinada Kalesi|Aydın
+Y644|Silivri Kalesi (Selymbria)|İstanbul
+Y645|Eskiyapar Höyüğü|Çorum
+Y646|Hüseyindede Tepesi|Çorum
+Y647|Kayalıpınar (Şamuha)|Sivas
+Y648|Mokissos (Viranşehir) Antik Kenti|Aksaray
+Y649|Nisa (Likya) Antik Kenti|Antalya
+Y650|Maionia Antik Kenti|Manisa
+Y651|Ophryneion Antik Kenti|Çanakkale
+Y652|Syangela (Alazeytin)|Muğla
+Y653|Körzüt Kalesi|Van
+Y654|Kaleköy Urartu Kaya Mezarı (Mazgirt)|Tunceli
+Y655|Sefertepe|Şanlıurfa
+Y656|Vazelon Manastırı|Trabzon
+Y657|Kuştul Manastırı|Trabzon
+Y658|İşhan Manastırı|Artvin
+Y659|Öşk Vank (Öşkvank) Manastırı|Erzurum
+Y660|Haho Manastırı|Erzurum
+Y661|Oltu Kalesi|Erzurum
+Y662|Kastros Neolitik Yerleşimi|İskele
+Y663|Vrysi (Ayios Epiktitos) Neolitik Yerleşimi|Girne
+Y664|Kilise Tepe Höyüğü|Mersin
+Y665|Tell Tayinat (Kunulua)|Hatay
+Y666|Ilıpınar Höyüğü|Bursa
+Y667|Barcın Höyük|Bursa
+Y668|Yarımburgaz Mağarası|İstanbul

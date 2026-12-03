@@ -596,3 +596,28 @@ Y640|37.18861|36.09444|5.0|Amuda (Hemite) Kalesi ve Hitit Kabartması
 Y641|36.42806|33.94917|5.0|Demircili (Imbriogon) Mezar Anıtları
 Y642|39.47944|26.06417|5.0|Babakale Kalesi
 Y643|37.86361|27.24778|5.0|Güvercinada Kalesi
+Y644|41.06986|28.24874|5.0|Silivri Kalesi (Selymbria)
+Y645|40.16083|34.76528|5.0|Eskiyapar Höyüğü
+Y646|40.28700|34.23280|5.0|Hüseyindede Tepesi
+Y647|39.61028|36.51028|5.0|Kayalıpınar (Şamuha)
+Y648|38.18560|34.20720|5.0|Mokissos (Viranşehir) Antik Kenti
+Y649|36.44200|29.63000|5.0|Nisa (Likya) Antik Kenti
+Y650|38.53516|28.49147|5.0|Maionia Antik Kenti
+Y651|40.02278|26.33500|5.0|Ophryneion Antik Kenti
+Y652|37.01944|27.54111|5.0|Syangela (Alazeytin)
+Y653|38.91286|43.74493|5.0|Körzüt Kalesi
+Y654|39.10000|39.72000|5.0|Kaleköy Urartu Kaya Mezarı (Mazgirt)
+Y655|37.18643|39.48982|5.0|Sefertepe
+Y656|40.75983|39.52999|5.0|Vazelon Manastırı
+Y657|40.80253|39.70679|5.0|Kuştul Manastırı
+Y658|40.77000|41.72000|5.0|İşhan Manastırı
+Y659|40.61371|41.54211|5.0|Öşk Vank (Öşkvank) Manastırı
+Y660|40.51250|41.45510|5.0|Haho Manastırı
+Y661|40.54311|41.99339|5.0|Oltu Kalesi
+Y662|35.69300|34.58500|5.0|Kastros Neolitik Yerleşimi
+Y663|35.34300|33.39200|5.0|Vrysi (Ayios Epiktitos) Neolitik Yerleşimi
+Y664|36.50244|33.55350|5.0|Kilise Tepe Höyüğü
+Y665|36.24750|36.37639|5.0|Tell Tayinat (Kunulua)
+Y666|40.46800|29.30900|5.0|Ilıpınar Höyüğü
+Y667|40.26660|29.60210|5.0|Barcın Höyük
+Y668|41.07540|28.74160|5.0|Yarımburgaz Mağarası
