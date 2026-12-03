@@ -207,6 +207,31 @@ jobs:
                   res[sid] = cands[:4]; print(sid, len(cands))
               json.dump(res, open("out/aday.json", "w"), ensure_ascii=False, indent=1)
               json.dump(coords, open("out/coords.json", "w"), ensure_ascii=False, indent=1)
+          elif mod == "antik":
+              # Wikidata: Türkiye ve Kıbrıs'taki antik kent / arkeolojik alanların tam listesi (koordinatlı)
+              q = """SELECT ?it ?tr ?en ?lat ?lon ?tw ?ew ?n WHERE {
+                VALUES ?ty { wd:Q15661340 wd:Q839954 wd:Q1350451 wd:Q2065736 wd:Q57821 wd:Q15243209 wd:Q109607 wd:Q1265635 }
+                VALUES ?c { wd:Q43 wd:Q229 wd:Q23681 }
+                ?it wdt:P31/wdt:P279? ?ty ; wdt:P17 ?c ; p:P625/psv:P625 [ wikibase:geoLatitude ?lat ; wikibase:geoLongitude ?lon ] .
+                OPTIONAL { ?it rdfs:label ?tr FILTER(lang(?tr)="tr") }
+                OPTIONAL { ?it rdfs:label ?en FILTER(lang(?en)="en") }
+                OPTIONAL { ?tw schema:about ?it ; schema:isPartOf <https://tr.wikipedia.org/> }
+                OPTIONAL { ?ew schema:about ?it ; schema:isPartOf <https://en.wikipedia.org/> }
+                OPTIONAL { ?it wikibase:sitelinks ?n }
+              }"""
+              u = "https://query.wikidata.org/sparql?" + urllib.parse.urlencode({"query": q, "format": "json"})
+              b = None
+              for i in range(4):
+                  try: b = urllib.request.urlopen(urllib.request.Request(u, headers={**UA, "Accept": "application/sparql-results+json"}), timeout=300).read(); break
+                  except Exception as e: print("retry", e); time.sleep(20)
+              rows = json.loads(b)["results"]["bindings"] if b else []
+              res = {}
+              for r in rows:
+                  qid = r["it"]["value"].rsplit("/", 1)[-1]
+                  g = lambda k: r.get(k, {}).get("value", "")
+                  res.setdefault(qid, {"tr": g("tr"), "en": g("en"), "lat": float(g("lat")), "lon": float(g("lon")), "trwiki": g("tw"), "enwiki": g("ew"), "n": int(g("n") or 0)})
+              print(len(rows), len(res))
+              json.dump(res, open("out/antik.json", "w"), ensure_ascii=False, indent=0)
           elif mod == "resmi":
               import math
               def wd(params):
