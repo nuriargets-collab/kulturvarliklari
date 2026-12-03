@@ -1,51 +1,31 @@
-Y501|İznik surları|Bursa
-Y502|Nikomedia|Kocaeli
-Y503|Lystra|Konya
-Y504|Kolossai|Denizli
-Y505|Tabae|Denizli
-Y506|Attouda|Denizli
-Y507|Trapezopolis|Denizli
-Y508|Bubon|Burdur
-Y509|Panionion|Aydın
-Y510|Antiochia on the Maeander|Aydın
-Y511|Çandarlı Kalesi|İzmir
-Y512|Myrina Aeolis|İzmir
-Y513|Gryneion|İzmir
-Y514|Elaia|İzmir
-Y515|Adramytteion|Balıkesir
-Y516|Gargara|Çanakkale
-Y517|Elaious|Çanakkale
-Y518|Epiphaneia Cilicia|Hatay
-Y519|Kinet Höyük|Hatay
-Y520|Perinthos|Tekirdağ
-Y521|Tavium|Yozgat
-Y522|Heraclea Pontica|Zonguldak
-Y523|İkiztepe|Samsun
-Y524|Balatlar Kilisesi|Sinop
-Y525|Sinop Kalesi|Sinop
-Y526|Kurul Kalesi|Ordu
-Y527|Yason Burnu|Ordu
-Y528|Çankırı Kalesi|Çankırı
-Y529|Battalgazi surları|Malatya
-Y530|Palu Kalesi|Elâzığ
-Y531|Pasinler Kalesi|Erzurum
-Y532|Malazgirt Kalesi|Muş
-Y533|Şeytan Kalesi Çıldır|Ardahan
-Y534|Doğubayazıt Kalesi|Ağrı
-Y535|Aznavurtepe|Ağrı
-Y536|Bayburt Kalesi|Bayburt
-Y537|Pertek Kalesi|Tunceli
-Y538|Finik Kalesi|Şırnak
-Y539|Kızıldağ Karaman|Karaman
-Y540|Aslantaş|Afyonkarahisar
-Y541|Ayazini|Afyonkarahisar
-Y542|Şarhöyük|Eskişehir
-Y543|Taş Suret|Manisa
-Y544|Sebaste Phrygia|Uşak
-Y545|Kalekapı kaya mezarı|Kastamonu
-Y546|Ayios Philon|İskele
-Y547|Toumba tou Skourou|Güzelyurt
-Y548|Lydae|Muğla
-Y549|Baltalı Kapı|Muğla
-Y550|Lyrboton Kome|Antalya
-Y551|Laertes Alanya|Antalya
+Y552|Mastaura|Aydın
+Y553|Orthosia Caria|Aydın
+Y554|Acharaca|Aydın
+Y555|Larisa Phrikonis|İzmir
+Y556|Atarneus|İzmir
+Y557|Priapus Mysia|Çanakkale
+Y558|Tieion|Zonguldak
+Y559|Germia|Eskişehir
+Y560|Göllü Dağ|Niğde
+Y561|Zile Kalesi|Tokat
+Y562|Nicopolis Armenia|Sivas
+Y563|Toprakkale Van|Van
+Y564|Anzaf|Van
+Y565|Kayalıdere|Muş
+Y566|Perrhe|Adıyaman
+Y567|Coba Höyük|Gaziantep
+Y568|Nagidos|Mersin
+Y569|Hamaxia|Antalya
+Y570|Calynda|Muğla
+Y571|Pogla|Antalya
+Y572|Comama|Burdur
+Y573|Akmonia|Uşak
+Y574|Eumeneia|Denizli
+Y575|Apamea Phrygia|Afyonkarahisar
+Y576|Theangela|Muğla
+Y577|İvriz relief|Konya
+Y578|Gavurkalesi|Ankara
+Y579|Nitovikla|İskele
+Y580|Aphendrika|İskele
+Y581|Petra tou Limniti|Lefke
+Y582|Myrtou-Pigades|Girne
