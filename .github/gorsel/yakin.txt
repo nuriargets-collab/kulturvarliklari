@@ -1,33 +1,49 @@
+OTS01|40.20500|32.68300|Kahramankazan 15 Temmuz Şehitleri ve Demokrasi Müzesi
 ATM01|36.54400|31.99900|Alanya Atatürk Evi Müzesi
 AEL01|36.74009|29.91689|Elmalı Müzesi
+AME01|36.88500|30.70500|Mevlevihane Müzesi
+NKR02|36.89000|30.70000|Antalya Nekropol Müzesi
 KDK01|37.79147|27.27030|Kadıkalesi Örenyeri
+BAT01|38.08194|41.40722|Mehmet Cabir Alper Arkeoloji Müzesi
 BLC01|40.14361|29.98194|Bilecik Müzesi
 BET01|38.40897|42.10992|Bitlis Etnografya Müzesi
 DTM02|37.71403|30.28111|Doğa Tarihi Müzesi
 BOS01|40.19146|29.04569|Osmanlı Evi Müzesi
+INH02|40.42411|29.72069|Nilüfer Hatun İmareti Türk İslam Eserleri Müzesi
 CDT01|40.21600|26.29000|Çanakkale Destanı Tanıtım Merkezi
+CHC01|40.20000|26.30000|Çanakkale Hilal-i Ahmer Canlandırma Alanı
 CHT01|40.13381|26.40631|Hamidiye Tabyası ve Çanakkale Savaşları Tarihi Müzesi
-DAE01|37.91527|40.24236|Atatürk Evi Müzesi
-EIE02|41.67797|26.56013|Türk İslam Eserleri Müzesi
+DAM01|38.13800|41.00800|Silvan Atatürk Evi Müzesi
 HTB02|41.68200|26.54500|Edirne Hıdırlık Tabya Balkan Tarihi Müzesi
 ELM02|38.67301|39.19011|Elazığ Müzesi
-NAM01|36.21101|36.17436|Hatay Necmi Asfuroğlu Arkeoloji Müzesi
+ERE01|39.90500|41.27306|Erzurum Resim Heykel Müzesi
+GMM01|40.46000|39.48100|Gümüşhane Müzesi
 ISU01|38.07269|30.46984|Uluborlu Müzesi
-IHM01|41.26200|28.74200|İstanbul Havalimanı Müzesi
+EFS03|37.94200|27.35400|Efes Deneyim Müzesi
 ODM02|38.22806|27.98917|Ödemiş Müzesi
+EKM02|38.21556|37.20472|Elbistan Şehir Müzesi
+EMM01|37.01667|33.08333|Ermenek Ahmet Keleşoğlu Arkeoloji ve Etnografya Müzesi
 KSL01|41.37506|33.77551|Livapaşa Konağı Etnografya Müzesi
 KMU01|39.06477|34.37814|Mucur Yeraltı Şehri
 KRU02|39.14861|34.15861|Kırşehir Müzesi
+AYM01|36.80083|37.12389|Alaeddin Yavaşça Müze Evi
 KLS02|36.71694|37.11139|Kilis Müzesi
-KUA02|39.41705|29.97587|Kütahya Müzesi
+KOE01|37.52306|34.05556|Ereğli Müzesi
+MAT01|38.30667|38.25361|Malatya Atatürk Anı Evi ve Etnoğrafya Müzesi
+MLB01|38.42278|38.36556|Beşkonaklar Etnografya Müzesi ve Geleneksel Malatya Evi
 ANR01|36.07000|32.86583|Anamur Müzesi
 MRM01|36.85066|28.27437|Marmaris Müzesi
+MTE01|37.31667|27.78333|Milas Taş Eserler Müzesi
+MAL01|39.15167|42.51059|Malazgirt Müzesi
+MMU01|38.74600|41.50600|Muş Müzesi
 MAZ02|38.46999|34.83891|Mazı Yeraltı Şehri
 NHA01|38.94286|34.56075|Nevşehir Hacıbektaş Atatürk Evi Müzesi
 NHC01|38.94173|34.55996|Nevşehir Hacıbektaş Arkeoloji ve Etnografya Müzesi
 ORM01|40.98278|37.87528|Ordu Müzesi
 OSM01|37.07306|36.24694|Osmaniye Müzesi
+SET01|42.02600|35.15300|Sinop Arslantorunlar Etnografya Müzesi
 TMA01|41.17100|27.49930|Tekirdağ Muratlı Atatürk Evi Müzesi
+USA01|38.68000|29.40600|Atatürk ve Etnografya Müzesi
 ZMM02|41.44744|31.81460|Maden Müzesi
 QKM01|35.17700|33.88700|Kral Mezarları Müzesi ve Örenyeri
 QAT01|35.62670|34.37060|Ayia Trias Bazilikası
@@ -42,7 +58,7 @@ Y170|36.95236|29.57914|Balbura Antik Kenti
 Y201|39.5475|26.60111|Adatepe Zeytinyağı Müzesi
 Y207|40.97898|27.5167|Namık Kemal Evi Müzesi
 Y216|41.60556|35.59694|Alaçam Mübadele Müzesi
-Y218|41.5236|34.2147|Pompeiopolis Antik Kenti
+Y226|40.8|42.9|Boğatepe Peynir Müzesi
 Y241|36.9|39.04|Şuayb Şehri
 Y271|41.0606|28.9333|Hisart Canlı Tarih ve Diorama Müzesi
 Y300|36.59667|30.57333|İdyros Antik Kenti
@@ -75,7 +91,6 @@ Y396|37.06750|30.16190|Isinda Antik Kenti
 Y397|36.52732|30.22145|Akalissos Antik Kenti
 Y414|37.57440|43.74080|Hakkari Meydan Medresesi
 JAY01|39.8053|26.0042|Ayazma Plajı
-JSL02|35.183|33.905|Salamis Plajı
 NJA01|36.856|30.335|Saklıkent Kayak Merkezi
 NJB01|39.677|39.556|Ergan Dağı Kayak Merkezi
 NJE01|41.085|32.47|Keltepe Kayak Merkezi
@@ -83,3 +98,37 @@ NJF01|39.8|41.2|Konaklı Kayak Merkezi
 NJL01|39.85|33.03|Elmadağ Kayak Merkezi
 XTK01|36.72563|29.87294|Kızılbel ve Karaburun Tümülüsleri
 XTS01|37.48514|38.06790|Sesönk (Dikilitaş) Tümülüsü
+Y501|40.42286|29.71803|İznik (Nikaia) Surları ve Roma Tiyatrosu
+Y502|40.76250|29.91750|Nikomedia Antik Kenti
+Y503|37.60170|32.33840|Lystra Antik Kenti
+Y505|37.43114|28.84689|Tabae Antik Kenti
+Y506|37.84219|28.80588|Attouda Antik Kenti
+Y507|37.85591|28.93226|Trapezopolis Antik Kenti
+Y510|37.88000|28.53000|Antiokheia (Menderes) Antik Kenti
+Y512|38.84500|26.97500|Myrina Antik Kenti
+Y514|38.93700|27.04500|Elaia Antik Kenti
+Y515|39.49889|26.93583|Adramytteion Antik Kenti
+Y516|39.58708|26.53750|Gargara Antik Kenti
+Y518|36.96500|36.19200|Epiphaneia Antik Kenti
+Y519|36.85366|36.15700|Kinet Höyük (Issos)
+Y521|39.85890|34.50680|Tavium Antik Kenti
+Y522|41.28472|31.41472|Karadeniz Ereğli Kalesi (Herakleia Pontike)
+Y523|41.61222|35.86864|İkiztepe Höyüğü
+Y526|40.90312|37.91716|Kurul Kalesi
+Y528|40.60848|33.61491|Çankırı Kalesi (Gangra)
+Y529|38.42172|38.36129|Eski Malatya (Melitene) Surları
+Y530|38.70236|39.95440|Palu Kalesi
+Y531|39.97911|41.68127|Pasinler (Hasankale) Kalesi
+Y532|39.14679|42.54490|Malazgirt Kalesi
+Y533|41.08500|43.17500|Şeytan Kalesi
+Y535|39.24963|42.83433|Aznavurtepe Urartu Kalesi
+Y538|37.40849|42.07459|Finik Kalesi ve Kaya Kabartmaları
+Y539|37.38000|33.09000|Kızıldağ Hitit Kabartması
+Y542|39.78333|30.51667|Dorylaion (Şarhöyük)
+Y543|38.61200|27.47100|Akpınar Kybele Kabartması (Taş Suret)
+Y544|38.54500|29.62800|Sebaste Antik Kenti
+Y545|41.56557|34.09049|Kalekapı Kaya Mezarı
+Y548|36.62164|28.85926|Lydai Antik Kenti
+Y549|37.31750|27.77950|Baltalı Kapı (Mylasa)
+Y550|36.99810|30.72500|Lyrboton Kome Antik Yerleşimi
+Y551|36.62000|32.06000|Laertes Antik Kenti
