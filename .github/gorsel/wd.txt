@@ -1,10 +1,12 @@
-Y835|Mahperi Hatun Kervansarayı Pazar|Tokat
-Y836|Çardak Han|Denizli
-Y837|Kadınhanı|Konya
-Y838|Kuruçeşme Hanı|Konya
-Y839|Altınapa Hanı|Konya
-Y840|Ertokuş Hanı|Isparta
-Y841|Taşhan Hekimhan|Malatya
-Y842|Dündar Bey Medresesi|Isparta
-Y843|Lala Mustafa Paşa Camii Ilgın|Konya
-Y844|St George of the Latins|Gazimağusa
+Y886|Kiğı Camii|Bingöl
+Y887|Mar Shalita|Hakkari
+Y888|Kemere Köprüsü|Amasra
+Y889|Kemerdere Köprüsü|Amasra
+Y890|Kırıkkale MKE Weapons Industry Museum|Kırıkkale
+Y891|Elti Hatun Camii|Mazgirt
+Y892|Yelmaniye Camii|Çemişgezek
+Y893|Muş Ulu Camii|Muş
+Y894|Alaaddin Bey Camii|Muş
+Y895|Haspet Kalesi|Muş
+Y896|Yalova Atatürk Köşkü|Yalova
+Y897|Kutup Osman Efendi Türbesi|Gazimağusa
