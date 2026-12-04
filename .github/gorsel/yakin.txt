@@ -1,8 +1,10 @@
-Y790|40.8735|35.463|Kara Mustafa Pasha Mosque Merzifon
-Y791|40.594|36.959|Great Mosque of Niksar
-Y792|40.5925|36.9555|Yağıbasan Madrasa
-Y793|40.166|25.807|Zeytinliköy Gökçeada
-Y794|37.0629807|37.3854027|Zincirli Bedesten
-Y796|37.912|40.23|Virgin Mary Church Diyarbakır
-Y797|35.1255|33.9425|Sea Gate Famagusta
-Y798|35.1215|33.937|Ravelin Famagusta
+Y799|39.60333333333333|39.03916666666667|Kemah Castle
+Y800|37.011|34.854|Ashab al-Kahf Tarsus
+Y801|36.985|35.330833|Great Mosque of Adana
+Y802|36.9855|35.327|Yağ Mosque Adana
+Y803|38.5|43.342|Hüsrev Pasha Mosque Van
+Y804|37.8665|32.496|Sahib Ata complex
+Y805|37.873|32.5|Shams Tabrizi Mosque Konya
+Y808|37.182|33.222|Hatuniye Madrasa Karaman
+Y809|35.129|33.939|Martinengo Bastion
+Y810|35.127|33.9395|Templar and Hospitaller churches Famagusta
