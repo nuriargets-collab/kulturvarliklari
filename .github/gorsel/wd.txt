@@ -1,10 +1,8 @@
-Y835|Mahperi Hatun Kervansarayı Pazar|Tokat
-Y836|Çardak Han|Denizli
-Y837|Kadınhanı|Konya
-Y838|Kuruçeşme Hanı|Konya
-Y839|Altınapa Hanı|Konya
-Y840|Ertokuş Hanı|Isparta
-Y841|Taşhan Hekimhan|Malatya
-Y842|Dündar Bey Medresesi|Isparta
-Y843|Lala Mustafa Paşa Camii Ilgın|Konya
-Y844|St George of the Latins|Gazimağusa
+Y856|Mama Hatun Kümbeti|Tercan
+Y857|Hasan Padişah Kümbeti|Ahlat
+Y858|Çifte Kümbet|Ahlat
+Y859|İhlasiye Medresesi|Bitlis
+Y860|Şerefiye Camii|Bitlis
+Y861|Taşköprü|Kars
+Y862|El Aman Hanı|Bitlis
+Y863|İplik Pazarı Mosque|Nicosia
