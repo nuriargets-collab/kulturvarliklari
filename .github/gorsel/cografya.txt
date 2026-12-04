@@ -650,3 +650,27 @@ Y694|35.12530|33.94050|5.0|Sinan Paşa Camii (St. Peter ve Paul Kilisesi)
 Y695|35.28750|33.52222|5.0|Sourp Magar Manastırı
 Y696|41.85942|32.85803|5.0|Gideros Koyu (Kytoros)
 Y697|41.20700|35.42000|5.0|Oymaağaç Höyük (Nerik)
+Y698|40.81417|41.47111|5.0|Dörtkilise (Otkhta Eklesia)
+Y699|40.66806|42.26996|5.0|Bana Kilisesi
+Y700|38.44964|43.46082|5.0|Yedi Kilise (Varak Manastırı)
+Y701|39.05345|43.35334|5.0|Zernaki Tepe
+Y702|38.80050|42.73500|5.0|Adilcevaz Kalesi
+Y703|40.27589|42.86429|5.0|Keçivan Kalesi
+Y704|37.63440|30.16700|5.0|Kuruçay Höyük
+Y705|38.34725|34.22629|5.0|Musular
+Y706|38.17194|34.49361|5.0|Tepecik-Çiftlik Höyüğü
+Y707|41.09719|37.24003|5.0|Ünye Kalesi
+Y708|41.00744|38.82117|5.0|Tirebolu Kalesi (St. Jean)
+Y709|40.99850|39.72900|5.0|Kızlar Manastırı
+Y710|40.68030|39.78420|5.0|Santa Harabeleri
+Y711|36.29900|30.35480|5.0|Gagai Antik Kenti
+Y712|36.85278|30.79361|5.0|Magydos Antik Kenti
+Y713|37.65833|34.72361|5.0|Faustinopolis
+Y714|35.17670|33.36470|5.0|Bedesten (Ayios Nikolaos Kilisesi)
+Y715|35.17710|33.35790|5.0|Arabahmet Camii
+Y716|35.17850|33.36550|5.0|Haydarpaşa Camii (St. Catherine Kilisesi)
+Y717|35.17550|33.36000|5.0|Büyük Hamam
+Y718|35.11980|33.94460|5.0|Canbulat Burcu ve Müzesi
+Y719|35.12540|33.94090|5.0|Venedik Sarayı (Palazzo del Provveditore)
+Y720|35.12400|33.94000|5.0|Rum Ortodoks St. George Kilisesi
+Y721|35.35319|33.19093|5.0|Akhiropiitos Manastırı

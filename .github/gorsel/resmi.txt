@@ -620,3 +620,27 @@ Y694|Sinan Paşa Camii (St. Peter ve Paul Kilisesi)|Gazimağusa
 Y695|Sourp Magar Manastırı|Girne
 Y696|Gideros Koyu (Kytoros)|Kastamonu
 Y697|Oymaağaç Höyük (Nerik)|Samsun
+Y698|Dörtkilise (Otkhta Eklesia)|Artvin
+Y699|Bana Kilisesi|Erzurum
+Y700|Yedi Kilise (Varak Manastırı)|Van
+Y701|Zernaki Tepe|Van
+Y702|Adilcevaz Kalesi|Bitlis
+Y703|Keçivan Kalesi|Kars
+Y704|Kuruçay Höyük|Burdur
+Y705|Musular|Aksaray
+Y706|Tepecik-Çiftlik Höyüğü|Niğde
+Y707|Ünye Kalesi|Ordu
+Y708|Tirebolu Kalesi (St. Jean)|Giresun
+Y709|Kızlar Manastırı|Trabzon
+Y710|Santa Harabeleri|Gümüşhane
+Y711|Gagai Antik Kenti|Antalya
+Y712|Magydos Antik Kenti|Antalya
+Y713|Faustinopolis|Niğde
+Y714|Bedesten (Ayios Nikolaos Kilisesi)|Lefkoşa
+Y715|Arabahmet Camii|Lefkoşa
+Y716|Haydarpaşa Camii (St. Catherine Kilisesi)|Lefkoşa
+Y717|Büyük Hamam|Lefkoşa
+Y718|Canbulat Burcu ve Müzesi|Gazimağusa
+Y719|Venedik Sarayı (Palazzo del Provveditore)|Gazimağusa
+Y720|Rum Ortodoks St. George Kilisesi|Gazimağusa
+Y721|Akhiropiitos Manastırı|Girne
