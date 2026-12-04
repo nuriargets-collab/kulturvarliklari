@@ -1,7 +1,6 @@
-Y824|38.987|35.795|Sultan Han Kayseri
-Y826|37.92999|32.527315|Horozlu Han
-Y829|37.378444|30.540444|Susuz Han
-Y831|36.69222222|31.72361111|Alara Han
-Y832|37.837|29.127|Ak Han Denizli
-Y833|38.962742|34.196802|Kesikköprü Han
-Y834|35.129|33.9365|Armenian Church Famagusta
+Y835|40.2765|36.2878|Mahperi Hatun Kervansarayı
+Y838|37.8968|32.1647|Kuruçeşme Hanı
+Y839|37.8886|32.3035|Altınapa Hanı
+Y841|38.8160|37.9330|Taşhan Hekimhan
+Y843|38.2790|31.9140|Lala Mustafa Paşa Ilgın
+Y837|38.2397|32.2114|Kadın Han
