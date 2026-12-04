@@ -1,11 +1,10 @@
-Y835|Pazar Han (Hatun Hanı)|Tokat
+Y835|Mahperi Hatun Kervansarayı Pazar|Tokat
 Y836|Çardak Han|Denizli
-Y837|Kadın Han|Konya
-Y838|Kızılören Han|Konya
-Y839|Altınapa Han|Konya
-Y840|Ertokuş Han|Isparta
-Y841|Hekimhan Taşhan|Malatya
+Y837|Kadınhanı|Konya
+Y838|Kuruçeşme Hanı|Konya
+Y839|Altınapa Hanı|Konya
+Y840|Ertokuş Hanı|Isparta
+Y841|Taşhan Hekimhan|Malatya
 Y842|Dündar Bey Medresesi|Isparta
-Y843|Ilgın Lala Mustafa Paşa Külliyesi|Konya
-Y844|Kuruçeşme Han|Konya
-Y845|St. George Latin Kilisesi (Gazimağusa)|Gazimağusa
+Y843|Lala Mustafa Paşa Camii Ilgın|Konya
+Y844|St George of the Latins|Gazimağusa
