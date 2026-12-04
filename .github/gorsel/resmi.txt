@@ -786,3 +786,13 @@ Y860|Şerefiye Külliyesi|Bitlis
 Y861|Kars Taşköprü|Kars
 Y862|El Aman Hanı|Bitlis
 Y863|İplik Pazarı Camii|Lefkoşa
+Y864|Safranbolu Tarihi Kenti|Karabük
+Y865|Gülbahar Hatun Camii|Trabzon
+Y866|Kaymaklı Manastırı|Trabzon
+Y867|Amasya Gök Medrese Camii|Amasya
+Y868|Beyazıt Paşa Camii|Amasya
+Y869|İsmail Fakirullah Türbesi|Siirt
+Y870|Mor Behnam (Kırklar) Kilisesi|Mardin
+Y871|Barhal Kilisesi|Artvin
+Y872|Dolişhane Kilisesi|Artvin
+Y873|Ayios Synesios Kilisesi (Dipkarpaz)|İskele

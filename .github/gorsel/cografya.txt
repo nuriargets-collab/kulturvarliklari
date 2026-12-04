@@ -816,3 +816,13 @@ Y860|38.40250|42.10850|5.0|Şerefiye Külliyesi
 Y861|40.61167|43.08861|5.0|Kars Taşköprü
 Y862|38.49083|42.19323|5.0|El Aman Hanı
 Y863|35.17714|33.36189|5.0|İplik Pazarı Camii
+Y864|41.24100|32.69350|5.0|Safranbolu Tarihi Kenti
+Y865|41.00339|39.71608|5.0|Gülbahar Hatun Camii
+Y866|40.98194|39.74483|5.0|Kaymaklı Manastırı
+Y867|40.64944|35.82009|5.0|Amasya Gök Medrese Camii
+Y868|40.65803|35.83689|5.0|Beyazıt Paşa Camii
+Y869|37.94914|42.00978|5.0|İsmail Fakirullah Türbesi
+Y870|37.31327|40.73236|5.0|Mor Behnam (Kırklar) Kilisesi
+Y871|40.97000|41.38300|5.0|Barhal Kilisesi
+Y872|41.16583|41.95222|5.0|Dolişhane Kilisesi
+Y873|35.59861|34.38006|5.0|Ayios Synesios Kilisesi (Dipkarpaz)
