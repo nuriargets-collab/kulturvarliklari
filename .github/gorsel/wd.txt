@@ -1,12 +1,10 @@
-Y874|Tuzluca|Iğdır
-Y875|Aydıntepe Yeraltı Şehri|Bayburt
-Y876|Şeyh Edebali Türbesi|Bilecik
-Y877|Cizre Ulu Camii|Şırnak
-Y878|Nuh Türbesi|Cizre
-Y879|Mem û Zîn|Cizre
-Y880|Ardahan Kalesi|Ardahan
-Y881|Ahmed-i Hani Türbesi|Doğubayazıt
-Y882|Meteor Çukuru|Doğubayazıt
-Y883|Taş Mescit|Çankırı
-Y884|Rákóczi Museum|Tekirdağ
-Y885|Piri Mehmet Pasha Mosque|Lefka
+Y835|Mahperi Hatun Kervansarayı Pazar|Tokat
+Y836|Çardak Han|Denizli
+Y837|Kadınhanı|Konya
+Y838|Kuruçeşme Hanı|Konya
+Y839|Altınapa Hanı|Konya
+Y840|Ertokuş Hanı|Isparta
+Y841|Taşhan Hekimhan|Malatya
+Y842|Dündar Bey Medresesi|Isparta
+Y843|Lala Mustafa Paşa Camii Ilgın|Konya
+Y844|St George of the Latins|Gazimağusa

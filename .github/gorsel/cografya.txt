@@ -826,3 +826,15 @@ Y870|37.31327|40.73236|5.0|Mor Behnam (Kırklar) Kilisesi
 Y871|40.97000|41.38300|5.0|Barhal Kilisesi
 Y872|41.16583|41.95222|5.0|Dolişhane Kilisesi
 Y873|35.59861|34.38006|5.0|Ayios Synesios Kilisesi (Dipkarpaz)
+Y874|40.04022|43.66379|5.0|Tuzluca Tuz Mağaraları
+Y875|40.38833|40.15056|5.0|Aydıntepe Yeraltı Şehri
+Y876|40.14361|29.98819|5.0|Şeyh Edebali Türbesi
+Y877|37.32156|42.19125|5.0|Cizre Ulu Camii
+Y878|37.32406|42.18826|5.0|Nuh Peygamber Türbesi (Cizre)
+Y879|37.32193|42.18650|5.0|Mem u Zin Türbesi (Abdaliye Medresesi)
+Y880|41.11833|42.70303|5.0|Ardahan Kalesi
+Y881|39.52020|44.13470|5.0|Ahmed-i Hani Türbesi
+Y882|39.42070|44.40201|5.0|Meteor Çukuru (Doğubayazıt)
+Y883|40.60116|33.60325|5.0|Taş Mescit (Cemaleddin Ferruh Darülhadisi)
+Y884|40.97407|27.50995|5.0|Rakoczi Müzesi
+Y885|35.11050|32.84830|5.0|Piri Mehmet Paşa Camii (Lefke)

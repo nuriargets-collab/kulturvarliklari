@@ -796,3 +796,15 @@ Y870|Mor Behnam (Kırklar) Kilisesi|Mardin
 Y871|Barhal Kilisesi|Artvin
 Y872|Dolişhane Kilisesi|Artvin
 Y873|Ayios Synesios Kilisesi (Dipkarpaz)|İskele
+Y874|Tuzluca Tuz Mağaraları|Iğdır
+Y875|Aydıntepe Yeraltı Şehri|Bayburt
+Y876|Şeyh Edebali Türbesi|Bilecik
+Y877|Cizre Ulu Camii|Şırnak
+Y878|Nuh Peygamber Türbesi (Cizre)|Şırnak
+Y879|Mem u Zin Türbesi (Abdaliye Medresesi)|Şırnak
+Y880|Ardahan Kalesi|Ardahan
+Y881|Ahmed-i Hani Türbesi|Ağrı
+Y882|Meteor Çukuru (Doğubayazıt)|Ağrı
+Y883|Taş Mescit (Cemaleddin Ferruh Darülhadisi)|Çankırı
+Y884|Rakoczi Müzesi|Tekirdağ
+Y885|Piri Mehmet Paşa Camii (Lefke)|Lefke
