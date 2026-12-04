@@ -739,3 +739,15 @@ Y783|39.90450|41.27700|5.0|Erzurum Ulu Camii
 Y784|38.70600|39.25600|5.0|Harput Ulu Camii
 Y785|35.34050|33.31850|5.0|Ağa Cafer Paşa Camii
 Y786|35.17600|33.35700|5.0|Samanbahçe Evleri
+Y787|36.53425|31.99876|5.0|Alanya Tersanesi
+Y788|36.54233|31.98822|5.0|Damlataş Mağarası
+Y789|37.41667|41.35306|5.0|Midyat Taş Konakları
+Y790|40.87350|35.46300|5.0|Merzifon Kara Mustafa Paşa Camii
+Y791|40.59400|36.95900|5.0|Niksar Ulu Camii
+Y792|40.59250|36.95550|5.0|Yağıbasan Medresesi
+Y793|40.16600|25.80700|5.0|Zeytinliköy (Gökçeada)
+Y794|37.06298|37.38540|5.0|Zincirli Bedesten
+Y795|37.90940|40.23420|5.0|Behram Paşa Camii
+Y796|37.91200|40.23000|5.0|Meryem Ana Süryani Kilisesi (Diyarbakır)
+Y797|35.12550|33.94250|5.0|Gazimağusa Deniz Kapısı
+Y798|35.12150|33.93700|5.0|Ravelin (Akkule) Burcu

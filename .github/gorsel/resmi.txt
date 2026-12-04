@@ -709,3 +709,15 @@ Y783|Erzurum Ulu Camii|Erzurum
 Y784|Harput Ulu Camii|Elâzığ
 Y785|Ağa Cafer Paşa Camii|Girne
 Y786|Samanbahçe Evleri|Lefkoşa
+Y787|Alanya Tersanesi|Antalya
+Y788|Damlataş Mağarası|Antalya
+Y789|Midyat Taş Konakları|Mardin
+Y790|Merzifon Kara Mustafa Paşa Camii|Amasya
+Y791|Niksar Ulu Camii|Tokat
+Y792|Yağıbasan Medresesi|Tokat
+Y793|Zeytinliköy (Gökçeada)|Çanakkale
+Y794|Zincirli Bedesten|Gaziantep
+Y795|Behram Paşa Camii|Diyarbakır
+Y796|Meryem Ana Süryani Kilisesi (Diyarbakır)|Diyarbakır
+Y797|Gazimağusa Deniz Kapısı|Gazimağusa
+Y798|Ravelin (Akkule) Burcu|Gazimağusa
