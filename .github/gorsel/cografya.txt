@@ -797,3 +797,14 @@ Y841|38.81600|37.93300|5.0|Hekimhan Taşhan
 Y842|37.87500|30.85062|5.0|Dündar Bey Medresesi
 Y843|38.27900|31.91400|5.0|Ilgın Lala Mustafa Paşa Külliyesi
 Y844|35.12675|33.94288|5.0|St. George Latin Kilisesi (Gazimağusa)
+Y845|38.35558|31.41829|5.0|Nasreddin Hoca Türbesi
+Y846|40.42933|29.72312|5.0|Hacı Özbek Camii
+Y847|40.42920|29.72620|5.0|İznik Yeşil Cami
+Y848|41.68240|26.56480|5.0|Edirne Muradiye Camii
+Y849|41.54979|26.82364|5.0|Havsa Sokullu Mehmet Paşa Külliyesi
+Y850|40.79957|29.43114|5.0|Gebze Çoban Mustafa Paşa Külliyesi
+Y851|41.73581|27.22406|5.0|Hızırbey Külliyesi
+Y852|41.37650|33.77680|5.0|Yakup Ağa Külliyesi
+Y853|40.04204|26.18789|5.0|Seddülbahir Kalesi
+Y854|35.17710|33.35790|5.0|Arap Ahmet Paşa Camii
+Y855|35.12380|33.93720|5.0|Nesturi Kilisesi (Gazimağusa)

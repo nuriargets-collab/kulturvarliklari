@@ -767,3 +767,14 @@ Y841|Hekimhan Taşhan|Malatya
 Y842|Dündar Bey Medresesi|Isparta
 Y843|Ilgın Lala Mustafa Paşa Külliyesi|Konya
 Y844|St. George Latin Kilisesi (Gazimağusa)|Gazimağusa
+Y845|Nasreddin Hoca Türbesi|Konya
+Y846|Hacı Özbek Camii|Bursa
+Y847|İznik Yeşil Cami|Bursa
+Y848|Edirne Muradiye Camii|Edirne
+Y849|Havsa Sokullu Mehmet Paşa Külliyesi|Edirne
+Y850|Gebze Çoban Mustafa Paşa Külliyesi|Kocaeli
+Y851|Hızırbey Külliyesi|Kırklareli
+Y852|Yakup Ağa Külliyesi|Kastamonu
+Y853|Seddülbahir Kalesi|Çanakkale
+Y854|Arap Ahmet Paşa Camii|Lefkoşa
+Y855|Nesturi Kilisesi (Gazimağusa)|Gazimağusa

@@ -1,6 +1,7 @@
-Y845|38.355585|31.418294|Nasreddin Hoca Türbesi
-Y847|40.4292|29.7262|Yeşil Cami İznik
-Y851|41.7357|27.2243|Hızırbey Camii Kırklareli
-Y852|41.3765|33.7768|Yakup Ağa Külliyesi
-Y853|40.042039|26.187887|Seddülbahir Kalesi
-Y855|35.1238|33.9372|Nestorian church Famagusta
+Y824|38.987|35.795|Sultan Han Kayseri
+Y826|37.92999|32.527315|Horozlu Han
+Y829|37.378444|30.540444|Susuz Han
+Y831|36.69222222|31.72361111|Alara Han
+Y832|37.837|29.127|Ak Han Denizli
+Y833|38.962742|34.196802|Kesikköprü Han
+Y834|35.129|33.9365|Armenian Church Famagusta

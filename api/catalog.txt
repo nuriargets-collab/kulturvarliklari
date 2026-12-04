@@ -1253,3 +1253,14 @@ Y841 | Hekimhan Taşhan | Hekimhan/Malatya | Kale & Tarihi Yapı | Selçuklu |  
 Y842 | Dündar Bey Medresesi | Eğirdir/Isparta | Dini Yapı | Selçuklu / Hamidoğulları |  | 37.88,30.85 | Dündar Bey Medresesi, Isparta'nın Eğirdir ilçesinde, Hamidoğulları Beyi Felekeddin Dündar Bey tarafından 1301'de, II.
 Y843 | Ilgın Lala Mustafa Paşa Külliyesi | Ilgın/Konya | Dini Yapı | Osmanlı |  | 38.28,31.91 | Ilgın Lala Mustafa Paşa Külliyesi, Konya'nın Ilgın ilçesinde, 16.
 Y844 | St. George Latin Kilisesi (Gazimağusa) | Gazimağusa/Gazimağusa | Dini Yapı | Lüzinyan |  | 35.13,33.94 | St.
+Y845 | Nasreddin Hoca Türbesi | Akşehir/Konya | Dini Yapı | Selçuklu |  | 38.36,31.42 | Nasreddin Hoca Türbesi, Konya'nın Akşehir ilçesinde, 13.
+Y846 | Hacı Özbek Camii | İznik/Bursa | Dini Yapı | Osmanlı |  | 40.43,29.72 | Hacı Özbek Camii, Bursa'nın İznik ilçesinde, şehrin Osmanlılarca fethinden kısa süre sonra, 1333'te Hacı Özbek bin Muhammed tarafından yaptırılmıştır.
+Y847 | İznik Yeşil Cami | İznik/Bursa | Dini Yapı | Osmanlı |  | 40.43,29.73 | İznik Yeşil Cami, Bursa'nın İznik ilçesinde, Çandarlı Kara Halil Hayreddin Paşa adına 1378–1391 yılları arasında yapılmıştır.
+Y848 | Edirne Muradiye Camii | Merkez/Edirne | Dini Yapı | Osmanlı |  | 41.68,26.56 | Edirne Muradiye Camii, Sultan II.
+Y849 | Havsa Sokullu Mehmet Paşa Külliyesi | Havsa/Edirne | Dini Yapı | Osmanlı |  | 41.55,26.82 | Havsa Sokullu Mehmet Paşa Külliyesi, Edirne'nin Havsa ilçesinde, Sadrazam Sokullu Mehmet Paşa için Mimar Sinan tarafından 1576–1577'de yapılmıştır.
+Y850 | Gebze Çoban Mustafa Paşa Külliyesi | Gebze/Kocaeli | Dini Yapı | Osmanlı |  | 40.80,29.43 | Gebze Çoban Mustafa Paşa Külliyesi, Kocaeli'nin Gebze ilçesinde, Kanuni döneminin vezirlerinden Çoban Mustafa Paşa tarafından 1523–1524'te…
+Y851 | Hızırbey Külliyesi | Merkez/Kırklareli | Dini Yapı | Osmanlı |  | 41.74,27.22 | Hızırbey Külliyesi, Kırklareli kent merkezinde, cami, hamam ve arastadan oluşan bir Osmanlı külliyesidir.
+Y852 | Yakup Ağa Külliyesi | Merkez/Kastamonu | Dini Yapı | Osmanlı |  | 41.38,33.78 | Yakup Ağa Külliyesi, Kastamonu kent merkezinde, Kanuni Sultan Süleyman'ın kilercibaşısı Yakup Ağa tarafından 1547'de yaptırılmıştır.
+Y853 | Seddülbahir Kalesi | Eceabat/Çanakkale | Kale & Tarihi Yapı | Osmanlı |  | 40.04,26.19 | Seddülbahir Kalesi, Çanakkale'nin Eceabat ilçesinde, Gelibolu Yarımadası'nın güney ucunda, IV.
+Y854 | Arap Ahmet Paşa Camii | Lefkoşa/Lefkoşa | Dini Yapı | Osmanlı |  | 35.18,33.36 | Arap Ahmet Paşa Camii, Lefkoşa'nın surlarla çevrili kentinde, adını verdiği Arap Ahmet Mahallesi'nde yer alır.
+Y855 | Nesturi Kilisesi (Gazimağusa) | Gazimağusa/Gazimağusa | Dini Yapı | Lüzinyan |  | 35.12,33.94 | Nesturi Kilisesi, Gazimağusa'nın surlarla çevrili kentinde, 14.
