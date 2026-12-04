@@ -778,3 +778,11 @@ Y852|Yakup Ağa Külliyesi|Kastamonu
 Y853|Seddülbahir Kalesi|Çanakkale
 Y854|Arap Ahmet Paşa Camii|Lefkoşa
 Y855|Nesturi Kilisesi (Gazimağusa)|Gazimağusa
+Y856|Mama Hatun Külliyesi|Erzincan
+Y857|Hasan Padişah Kümbeti|Bitlis
+Y858|Ahlat Çifte Kümbetler|Bitlis
+Y859|İhlasiye Medresesi|Bitlis
+Y860|Şerefiye Külliyesi|Bitlis
+Y861|Kars Taşköprü|Kars
+Y862|El Aman Hanı|Bitlis
+Y863|İplik Pazarı Camii|Lefkoşa

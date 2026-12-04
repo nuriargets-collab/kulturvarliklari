@@ -1264,3 +1264,11 @@ Y852 | Yakup Ağa Külliyesi | Merkez/Kastamonu | Dini Yapı | Osmanlı |  | 41.
 Y853 | Seddülbahir Kalesi | Eceabat/Çanakkale | Kale & Tarihi Yapı | Osmanlı |  | 40.04,26.19 | Seddülbahir Kalesi, Çanakkale'nin Eceabat ilçesinde, Gelibolu Yarımadası'nın güney ucunda, IV.
 Y854 | Arap Ahmet Paşa Camii | Lefkoşa/Lefkoşa | Dini Yapı | Osmanlı |  | 35.18,33.36 | Arap Ahmet Paşa Camii, Lefkoşa'nın surlarla çevrili kentinde, adını verdiği Arap Ahmet Mahallesi'nde yer alır.
 Y855 | Nesturi Kilisesi (Gazimağusa) | Gazimağusa/Gazimağusa | Dini Yapı | Lüzinyan |  | 35.12,33.94 | Nesturi Kilisesi, Gazimağusa'nın surlarla çevrili kentinde, 14.
+Y856 | Mama Hatun Külliyesi | Tercan/Erzincan | Dini Yapı | Saltuklu |  | 39.78,40.39 | Mama Hatun Külliyesi, Erzincan'ın Tercan ilçesinde, Erzurum–Erzincan kervan yolu üzerinde, Saltuklu hükümdarı II.
+Y857 | Hasan Padişah Kümbeti | Ahlat/Bitlis | Dini Yapı | İlhanlı |  | 38.75,42.45 | Hasan Padişah Kümbeti, Bitlis'in Ahlat ilçesinde, Tahtısüleyman Mahallesi'nde, tarihi mezarlığa bakan bir tepe üzerinde yer alır.
+Y858 | Ahlat Çifte Kümbetler | Ahlat/Bitlis | Dini Yapı | İlhanlı |  | 38.75,42.47 | Ahlat Çifte Kümbetler, Bitlis'in Ahlat ilçesinde, adını bu yapılardan alan İki Kubbe Mahallesi'nde yan yana duran iki kümbettir.
+Y859 | İhlasiye Medresesi | Merkez/Bitlis | Dini Yapı | Selçuklu / Osmanlı |  | 38.41,42.11 | İhlasiye Medresesi, Bitlis kent merkezinde, Bitlis Kalesi'nin karşısında yer alır.
+Y860 | Şerefiye Külliyesi | Merkez/Bitlis | Dini Yapı | Osmanlı |  | 38.40,42.11 | Şerefiye Külliyesi, Bitlis kent merkezinde, Bitlis Kalesi'nin eteklerinde yer alır.
+Y861 | Kars Taşköprü | Merkez/Kars | Kale & Tarihi Yapı | Osmanlı |  | 40.61,43.09 | Kars Taşköprü, Kars Çayı üzerinde, Kars Kalesi'nin hemen güneyinde yer alan üç kemerli bir köprüdür.
+Y862 | El Aman Hanı | Merkez/Bitlis | Kale & Tarihi Yapı | Osmanlı |  | 38.49,42.19 | El Aman Hanı, Bitlis'te Rahva Ovası'nda, 16.
+Y863 | İplik Pazarı Camii | Lefkoşa/Lefkoşa | Dini Yapı | Osmanlı |  | 35.18,33.36 | İplik Pazarı Camii, Lefkoşa'nın surlarla çevrili kentinde, İplik Pazarı–Korkut Efendi Mahallesi'nde yer alan Osmanlı dönemine ait bir camidir.

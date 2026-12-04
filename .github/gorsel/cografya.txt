@@ -808,3 +808,11 @@ Y852|41.37650|33.77680|5.0|Yakup Ağa Külliyesi
 Y853|40.04204|26.18789|5.0|Seddülbahir Kalesi
 Y854|35.17710|33.35790|5.0|Arap Ahmet Paşa Camii
 Y855|35.12380|33.93720|5.0|Nesturi Kilisesi (Gazimağusa)
+Y856|39.77860|40.39170|5.0|Mama Hatun Külliyesi
+Y857|38.74588|42.45211|5.0|Hasan Padişah Kümbeti
+Y858|38.75050|42.46750|5.0|Ahlat Çifte Kümbetler
+Y859|38.40646|42.10654|5.0|İhlasiye Medresesi
+Y860|38.40250|42.10850|5.0|Şerefiye Külliyesi
+Y861|40.61167|43.08861|5.0|Kars Taşköprü
+Y862|38.49083|42.19323|5.0|El Aman Hanı
+Y863|35.17714|33.36189|5.0|İplik Pazarı Camii
