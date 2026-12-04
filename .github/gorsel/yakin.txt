@@ -1,18 +1,16 @@
-Y700|38.44963611|43.460825|Varagavank
-Y701|39.0534515|43.3533363|Zernaki Tepe
-Y702|38.8005|42.735|Adilcevaz Castle
-Y703|40.2758942|42.8642921|Keçivan Castle
-Y704|37.6344|30.167|Kuruçay Höyük
-Y705|38.3472475|34.2262872|Musular
-Y706|38.17194444|34.49361111|Tepecik-Çiftlik
-Y708|41.00744|38.82117|Tirebolu Castle
-Y710|40.6803|39.7842|Santa Gümüşhane
-Y711|36.299|30.3548|Gagae
-Y712|36.852777777777774|30.79361111111111|Magydos
-Y713|37.65833333|34.72361111|Faustinopolis
-Y714|35.1767|33.3647|Bedesten Nicosia
-Y716|35.1785|33.3655|Haydarpasha Mosque
-Y717|35.1755|33.36|Büyük Hamam Nicosia
-Y718|35.1198|33.9446|Canbulat Bastion
-Y719|35.1254|33.9409|Palazzo del Provveditore Famagusta
-Y720|35.124|33.94|St George of the Greeks Famagusta
+Y722|40.653|35.8318|Sultan Bayezid II Mosque Amasya
+Y724|38.723|35.483|Great Mosque of Kayseri
+Y725|39.907|41.273|Lala Mustafa Pasha Mosque Erzurum
+Y727|36.761|36.216|Sokullu Mehmet Pasha Complex Payas
+Y728|37.072|41.216|Mor Yakub Church Nusaybin
+Y730|39.904|41.276|Double Minaret Madrasa Erzurum
+Y731|39.747|37.017|Çifte Minareli Medrese Sivas
+Y732|39.7476|37.0165|Şifaiye Madrasa
+Y733|40.6527|35.829|Tombs of the Kings Amasya
+Y734|41.00371|39.71978|Trabzon Castle
+Y736|40.3175|36.54805556|Tokat Castle
+Y737|36.857|36.988|Ravanda Castle
+Y738|37.146|35.699|Tumlu Castle
+Y740|37.313|40.735|Zinciriye Madrasa
+Y741|35.177|33.357|Lusignan House Nicosia
+Y742|35.125|33.9385|Nestorian Church Famagusta
