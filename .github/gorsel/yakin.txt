@@ -1,13 +1,8 @@
-Y769|37.8732|32.49|Ince Minaret Madrasa
-Y770|39.74424|37.01666|Gök Medrese Sivas
-Y771|38.727|35.486|Gevher Nesibe Hospital
-Y772|39.749094|37.015317|Buruciye Madrasa
-Y773|37.969|34.68|Alaeddin Mosque Niğde
-Y775|39.145|34.162|Ahi Evran Mosque
-Y776|38.4205|38.3668|Great Mosque of Malatya
-Y777|38.727|35.488|Hacı Kılıç Mosque
-Y782|38.7167|35.5105|Köşk Medrese
-Y783|39.9045|41.277|Great Mosque of Erzurum
-Y784|38.706|39.256|Great Mosque of Harput
-Y785|35.3405|33.3185|Ağa Cafer Pasha Mosque
-Y786|35.176|33.357|Samanbahçe Nicosia
+Y790|40.8735|35.463|Kara Mustafa Pasha Mosque Merzifon
+Y791|40.594|36.959|Great Mosque of Niksar
+Y792|40.5925|36.9555|Yağıbasan Madrasa
+Y793|40.166|25.807|Zeytinliköy Gökçeada
+Y794|37.0629807|37.3854027|Zincirli Bedesten
+Y796|37.912|40.23|Virgin Mary Church Diyarbakır
+Y797|35.1255|33.9425|Sea Gate Famagusta
+Y798|35.1215|33.937|Ravelin Famagusta
