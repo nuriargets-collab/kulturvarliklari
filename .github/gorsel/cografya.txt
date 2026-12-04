@@ -763,3 +763,15 @@ Y807|37.72497|41.42269|5.0|Zeynel Bey Türbesi
 Y808|37.18200|33.22200|5.0|Hatuniye Medresesi (Karaman)
 Y809|35.12900|33.93900|5.0|Martinengo Burcu
 Y810|35.12700|33.93950|5.0|Tapınakçılar ve Hastane Şövalyeleri Kiliseleri (İkiz Kiliseler)
+Y811|38.61250|27.42800|5.0|Manisa Muradiye Camii
+Y812|38.61000|27.43200|5.0|Manisa Ulu Camii
+Y813|38.25500|28.06400|5.0|Birgi Ulu Camii
+Y814|37.31500|27.78400|5.0|Firuz Bey Camii
+Y815|42.02600|35.15200|5.0|Sinop Alaaddin Camii
+Y816|42.02550|35.15250|5.0|Pervane Medresesi
+Y817|41.37800|33.77700|5.0|Nasrullah Camii
+Y818|38.75700|30.54200|5.0|Gedik Ahmet Paşa (İmaret) Camii
+Y819|41.40400|27.35700|5.0|Lüleburgaz Sokullu Mehmet Paşa Külliyesi
+Y820|38.77000|42.47500|5.0|Emir Bayındır Kümbeti
+Y821|35.12530|33.94050|5.0|St. Francis Kilisesi (Gazimağusa)
+Y822|35.12850|33.93750|5.0|Karmelit Kilisesi (Gazimağusa)

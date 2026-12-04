@@ -733,3 +733,15 @@ Y807|Zeynel Bey Türbesi|Batman
 Y808|Hatuniye Medresesi (Karaman)|Karaman
 Y809|Martinengo Burcu|Gazimağusa
 Y810|Tapınakçılar ve Hastane Şövalyeleri Kiliseleri (İkiz Kiliseler)|Gazimağusa
+Y811|Manisa Muradiye Camii|Manisa
+Y812|Manisa Ulu Camii|Manisa
+Y813|Birgi Ulu Camii|İzmir
+Y814|Firuz Bey Camii|Muğla
+Y815|Sinop Alaaddin Camii|Sinop
+Y816|Pervane Medresesi|Sinop
+Y817|Nasrullah Camii|Kastamonu
+Y818|Gedik Ahmet Paşa (İmaret) Camii|Afyonkarahisar
+Y819|Lüleburgaz Sokullu Mehmet Paşa Külliyesi|Kırklareli
+Y820|Emir Bayındır Kümbeti|Bitlis
+Y821|St. Francis Kilisesi (Gazimağusa)|Gazimağusa
+Y822|Karmelit Kilisesi (Gazimağusa)|Gazimağusa

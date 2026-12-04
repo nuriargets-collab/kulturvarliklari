@@ -7,6 +7,9 @@ name: Siteyi yayınla
 on:
   push:
     branches: [main]
+    # yalnızca görsel arama listeleri değiştiyse siteyi yeniden yükleme
+    paths-ignore:
+      - '.github/gorsel/**'
   workflow_dispatch:
 # Aynı anda tek yayın: yeni gönderim, süren yüklemenin bitmesini bekler
 concurrency:
