@@ -1,13 +1,13 @@
-Y743|41.0107|28.9681|Grand Bazaar Istanbul
-Y745|41.0168|28.9714|New Mosque Istanbul
-Y749|41.047330729014874|29.026808738806167|Ortaköy Mosque
-Y752|41.0195|28.9496|Fatih Mosque Istanbul
-Y753|41.0103|28.9649|Bayezid II Mosque Istanbul
-Y756|41.677|26.556|Old Mosque Edirne
-Y758|41.6745|26.5555|Ali Pasha Bazaar Edirne
-Y759|40.184|29.062|Orhan Gazi Mosque Bursa
-Y760|40.1915|29.086|Yıldırım Bayezid Mosque
-Y764|38.76|30.539|Great Mosque of Afyonkarahisar
-Y765|39.451|31.537|Sivrihisar Great Mosque
-Y767|35.1775|33.363|Venetian Column Nicosia
-Y768|35.3415|33.32|Kyrenia harbour
+Y769|37.8732|32.49|Ince Minaret Madrasa
+Y770|39.74424|37.01666|Gök Medrese Sivas
+Y771|38.727|35.486|Gevher Nesibe Hospital
+Y772|39.749094|37.015317|Buruciye Madrasa
+Y773|37.969|34.68|Alaeddin Mosque Niğde
+Y775|39.145|34.162|Ahi Evran Mosque
+Y776|38.4205|38.3668|Great Mosque of Malatya
+Y777|38.727|35.488|Hacı Kılıç Mosque
+Y782|38.7167|35.5105|Köşk Medrese
+Y783|39.9045|41.277|Great Mosque of Erzurum
+Y784|38.706|39.256|Great Mosque of Harput
+Y785|35.3405|33.3185|Ağa Cafer Pasha Mosque
+Y786|35.176|33.357|Samanbahçe Nicosia
