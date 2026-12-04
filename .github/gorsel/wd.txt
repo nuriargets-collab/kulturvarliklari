@@ -1,10 +1,301 @@
-Y835|Mahperi Hatun Kervansarayı Pazar|Tokat
-Y836|Çardak Han|Denizli
-Y837|Kadınhanı|Konya
+OTS01|Kahramankazan 15 Temmuz Şehitleri ve Demokrasi Müzesi|Ankara
+ATM01|Alanya Atatürk Evi Müzesi|Antalya
+AEL01|Elmalı Müzesi|Antalya
+NKR02|Antalya Nekropol Müzesi|Antalya
+KDK01|Kadıkalesi Örenyeri|Aydın
+BAT01|Mehmet Cabir Alper Arkeoloji Müzesi|Batman
+BLC01|Bilecik Müzesi|Bilecik
+BET01|Bitlis Etnografya Müzesi|Bitlis
+DTM02|Doğa Tarihi Müzesi|Burdur
+BOS01|Osmanlı Evi Müzesi|Bursa
+CDT01|Çanakkale Destanı Tanıtım Merkezi|Çanakkale
+CHC01|Çanakkale Hilal-i Ahmer Canlandırma Alanı|Çanakkale
+CHT01|Hamidiye Tabyası ve Çanakkale Savaşları Tarihi Müzesi|Çanakkale
+DAM01|Silvan Atatürk Evi Müzesi|Diyarbakır
+HTB02|Edirne Hıdırlık Tabya Balkan Tarihi Müzesi|Edirne
+ELM02|Elazığ Müzesi|Elâzığ
+ERE01|Erzurum Resim Heykel Müzesi|Erzurum
+GMM01|Gümüşhane Müzesi|Gümüşhane
+ISU01|Uluborlu Müzesi|Isparta
+EFS03|Efes Deneyim Müzesi|İzmir
+ODM02|Ödemiş Müzesi|İzmir
+EKM02|Elbistan Şehir Müzesi|Kahramanmaraş
+EMM01|Ermenek Ahmet Keleşoğlu Arkeoloji ve Etnografya Müzesi|Karaman
+KSL01|Livapaşa Konağı Etnografya Müzesi|Kastamonu
+KMU01|Mucur Yeraltı Şehri|Kırşehir
+KRU02|Kırşehir Müzesi|Kırşehir
+AYM01|Alaeddin Yavaşça Müze Evi|Kilis
+KLS02|Kilis Müzesi|Kilis
+KOE01|Ereğli Müzesi|Konya
+MAT01|Malatya Atatürk Anı Evi ve Etnoğrafya Müzesi|Malatya
+MLB01|Beşkonaklar Etnografya Müzesi ve Geleneksel Malatya Evi|Malatya
+ANR01|Anamur Müzesi|Mersin
+MRM01|Marmaris Müzesi|Muğla
+MTE01|Milas Taş Eserler Müzesi|Muğla
+MAL01|Malazgirt Müzesi|Muş
+MMU01|Muş Müzesi|Muş
+MAZ02|Mazı Yeraltı Şehri|Nevşehir
+NHA01|Nevşehir Hacıbektaş Atatürk Evi Müzesi|Nevşehir
+NHC01|Nevşehir Hacıbektaş Arkeoloji ve Etnografya Müzesi|Nevşehir
+ORM01|Ordu Müzesi|Ordu
+OSM01|Osmaniye Müzesi|Osmaniye
+TMA01|Tekirdağ Muratlı Atatürk Evi Müzesi|Tekirdağ
+USA01|Atatürk ve Etnografya Müzesi|Uşak
+ZMM02|Maden Müzesi|Zonguldak
+QKM01|Kral Mezarları Müzesi ve Örenyeri|Gazimağusa
+QAT01|Ayia Trias Bazilikası|İskele
+Y010|Emine Göğüş Mutfak Müzesi|Gaziantep
+Y062|Kandilli Deprem Müzesi|İstanbul
+Y084|Mta Şehvar Doğa Tarihi Müzesi|Ankara
+Y085|Mehmet Akif Ersoy Edebiyat Müze Kütüphanesi|Ankara
+Y103|İnönü Savaşları Karargâh Müzesi|Eskişehir
+Y170|Balbura Antik Kenti|Burdur
+Y201|Adatepe Zeytinyağı Müzesi|Çanakkale
+Y207|Namık Kemal Evi Müzesi|Tekirdağ
+Y216|Alaçam Mübadele Müzesi|Samsun
+Y226|Boğatepe Peynir Müzesi|Kars
+Y241|Şuayb Şehri|Şanlıurfa
+Y271|Hisart Canlı Tarih ve Diorama Müzesi|İstanbul
+Y300|İdyros Antik Kenti|Antalya
+Y306|Tilbaşar Kalesi|Gaziantep
+Y310|Komana Pontika Antik Kenti|Tokat
+Y311|Lambousa (Lapithos) Antik Kenti|Girne
+Y316|Amyzon Antik Kenti|Aydın
+Y321|Etenna Antik Kenti|Antalya
+Y322|Neandreia Antik Kenti|Çanakkale
+Y336|Hyllarima Antik Kenti|Muğla
+Y340|Pednelissos Antik Kenti|Antalya
+Y341|Arneai Antik Kenti|Antalya
+Y344|Havza Atatürk Evi Müzesi|Samsun
+Y346|Gagae Antik Kenti|Antalya
+Y355|Lamos Antik Kenti|Antalya
+Y363|Perperene Antik Kenti|Balıkesir
+Y365|Tahtakuşlar Etnografya Müzesi|Balıkesir
+Y366|Beldibi Mağarası|Antalya
+Y370|Tayfun Talipoğlu Daktilo Müzesi|Eskişehir
+Y371|Ege Üniversitesi Tabiat Tarihi Müzesi|İzmir
+Y372|İskenderun Deniz Müzesi|Hatay
+Y373|Ali Demirsoy Doğal Tarih Müzesi|Erzincan
+Y375|Demirköy Dökümhanesi|Kırklareli
+Y376|Sebastopolis Antik Kenti|Tokat
+Y379|Hilmi Nakipoğlu Fotoğraf Makineleri Müzesi|İstanbul
+Y387|Jandarma Müzesi|Ankara
+Y393|Kandyba Antik Kenti|Antalya
+Y394|Korydalla Antik Kenti|Antalya
+Y396|Isinda Antik Kenti|Antalya
+Y397|Akalissos Antik Kenti|Antalya
+Y414|Hakkari Meydan Medresesi|Hakkari
+JAY01|Ayazma Plajı|Çanakkale
+NJA01|Saklıkent Kayak Merkezi|Antalya
+NJB01|Ergan Dağı Kayak Merkezi|Erzincan
+NJE01|Keltepe Kayak Merkezi|Karabük
+NJF01|Konaklı Kayak Merkezi|Erzurum
+NJL01|Elmadağ Kayak Merkezi|Ankara
+XTK01|Kızılbel ve Karaburun Tümülüsleri|Antalya
+XTS01|Sesönk (Dikilitaş) Tümülüsü|Adıyaman
+Y503|Lystra Antik Kenti|Konya
+Y506|Attouda Antik Kenti|Denizli
+Y507|Trapezopolis Antik Kenti|Denizli
+Y510|Antiokheia (Menderes) Antik Kenti|Aydın
+Y514|Elaia Antik Kenti|İzmir
+Y516|Gargara Antik Kenti|Çanakkale
+Y519|Kinet Höyük (Issos)|Hatay
+Y521|Tavium Antik Kenti|Yozgat
+Y522|Karadeniz Ereğli Kalesi (Herakleia Pontike)|Zonguldak
+Y528|Çankırı Kalesi (Gangra)|Çankırı
+Y529|Eski Malatya (Melitene) Surları|Malatya
+Y530|Palu Kalesi|Elâzığ
+Y532|Malazgirt Kalesi|Muş
+Y535|Aznavurtepe Urartu Kalesi|Ağrı
+Y538|Finik Kalesi ve Kaya Kabartmaları|Şırnak
+Y539|Kızıldağ Hitit Kabartması|Karaman
+Y542|Dorylaion (Şarhöyük)|Eskişehir
+Y544|Sebaste Antik Kenti|Uşak
+Y545|Kalekapı Kaya Mezarı|Kastamonu
+Y548|Lydai Antik Kenti|Muğla
+Y550|Lyrboton Kome Antik Yerleşimi|Antalya
+Y551|Laertes Antik Kenti|Antalya
+Y553|Orthosia Antik Kenti|Aydın
+Y554|Akharaka ve Plutonion|Aydın
+Y556|Atarneus Antik Kenti|İzmir
+Y557|Priapos Antik Kenti|Çanakkale
+Y558|Tios (Filyos) Antik Kenti|Zonguldak
+Y559|Germia Antik Kenti|Eskişehir
+Y561|Zile Kalesi (Zela)|Tokat
+Y562|Nikopolis Antik Kenti|Sivas
+Y563|Toprakkale (Rusahinili)|Van
+Y564|Anzaf Kaleleri|Van
+Y565|Kayalıdere Urartu Kalesi|Muş
+Y567|Sakçagözü (Coba Höyük)|Gaziantep
+Y568|Nagidos Antik Kenti|Mersin
+Y570|Kalynda Antik Kenti|Muğla
+Y571|Pogla Antik Kenti|Antalya
+Y572|Komama Antik Kenti|Burdur
+Y573|Akmonia Antik Kenti|Uşak
+Y574|Eumeneia Antik Kenti|Denizli
+Y575|Kelainai-Apameia Antik Kenti|Afyonkarahisar
+Y576|Theangela Antik Kenti|Muğla
+Y579|Nitovikla Kalesi|İskele
+Y580|Aphendrika Antik Kenti|İskele
+Y581|Petra tou Limniti|Lefke
+Y582|Pigadhes Tunç Çağı Kutsal Alanı|Girne
+Y583|Kelbessos Antik Yerleşimi|Antalya
+Y584|Neapolis (Doyran) Antik Kenti|Antalya
+Y585|Abydos Antik Kenti|Çanakkale
+Y586|Sestos Antik Kenti|Çanakkale
+Y587|Lampsakos Antik Kenti|Çanakkale
+Y588|Dardanos Antik Kenti|Çanakkale
+Y590|Helenopolis Antik Kenti|Yalova
+Y591|Kios Antik Kenti|Bursa
+Y593|Aydos Kalesi|İstanbul
+Y594|Bathonea Antik Yerleşimi|İstanbul
+Y595|Çimpe Kalesi|Çanakkale
+Y596|Turhal Kalesi (Gaziura)|Tokat
+Y601|Pepuza Antik Kenti|Uşak
+Y602|Ziyaret Tepe (Tuşhan)|Diyarbakır
+Y604|Khytri Antik Kenti|Lefkoşa
+Y605|Hypaipa Antik Kenti|İzmir
+Y606|Hacımusalar Höyüğü|Antalya
+Y608|Podalia Antik Kenti|Antalya
+Y609|İnandıktepe|Çankırı
+Y611|Çadır Höyük|Yozgat
+Y613|Gerger Kalesi (Arsameia)|Adıyaman
+Y616|Kolybrassos Antik Kenti|Antalya
+Y617|Synnada Antik Kenti|Afyonkarahisar
+Y618|Dokimeion Antik Kenti ve Mermer Ocakları|Afyonkarahisar
+Y619|Prymnessos Antik Kenti|Afyonkarahisar
+Y620|Kebrene Antik Kenti|Çanakkale
+Y621|Viranşehir Surları (Tella-Konstantina)|Şanlıurfa
+Y622|Abonuteikhos Antik Kenti|Kastamonu
+Y623|Domuztepe Höyüğü|Kahramanmaraş
+Y625|Aphrodision Antik Kenti|Gazimağusa
+Y627|Hadrianoi Antik Kenti|Bursa
+Y628|Saittai Antik Kenti|Manisa
+Y629|Polemonion Antik Kenti|Ordu
+Y632|Kef Kalesi|Bitlis
+Y633|Arsameia (Eski Kale)|Adıyaman
+Y634|Aphrodisias (Kilikya) Antik Kenti|Mersin
+Y635|Seleukeia Sidera Antik Kenti|Isparta
+Y636|Isaura (Zengibar Kalesi)|Konya
+Y637|Harpasa Antik Kenti|Aydın
+Y638|Toprakkale Kalesi (Osmaniye)|Osmaniye
+Y639|Harun Reşit (Haruniye) Kalesi|Osmaniye
+Y646|Hüseyindede Tepesi|Çorum
+Y648|Mokissos (Viranşehir) Antik Kenti|Aksaray
+Y649|Nisa (Likya) Antik Kenti|Antalya
+Y650|Maionia Antik Kenti|Manisa
+Y651|Ophryneion Antik Kenti|Çanakkale
+Y652|Syangela (Alazeytin)|Muğla
+Y653|Körzüt Kalesi|Van
+Y654|Kaleköy Urartu Kaya Mezarı (Mazgirt)|Tunceli
+Y655|Sefertepe|Şanlıurfa
+Y658|İşhan Manastırı|Artvin
+Y660|Haho Manastırı|Erzurum
+Y661|Oltu Kalesi|Erzurum
+Y662|Kastros Neolitik Yerleşimi|İskele
+Y663|Vrysi (Ayios Epiktitos) Neolitik Yerleşimi|Girne
+Y666|Ilıpınar Höyüğü|Bursa
+Y667|Barcın Höyük|Bursa
+Y669|Allianoi Antik Kaplıcası|İzmir
+Y671|Samsat Höyüğü (Samosata)|Adıyaman
+Y672|Hallan Çemi|Batman
+Y673|Körtiktepe|Diyarbakır
+Y674|Norşuntepe|Elâzığ
+Y675|Gürcütepe|Şanlıurfa
+Y676|Lidar Höyük|Şanlıurfa
+Y678|Can Hasan Höyüğü|Karaman
+Y681|Lysimakheia Antik Kenti|Çanakkale
+Y683|Temnos Antik Kenti|İzmir
+Y684|Pygela Antik Kenti|Aydın
+Y685|Mallos Antik Kenti|Adana
+Y686|Arsamosata|Elâzığ
+Y687|Darb-ı Sak Kalesi (Trapessac)|Hatay
+Y690|Ayios Mamas Kilisesi|Güzelyurt
+Y693|Girne Kapısı|Lefkoşa
+Y694|Sinan Paşa Camii (St. Peter ve Paul Kilisesi)|Gazimağusa
+Y696|Gideros Koyu (Kytoros)|Kastamonu
+Y697|Oymaağaç Höyük (Nerik)|Samsun
+Y701|Zernaki Tepe|Van
+Y702|Adilcevaz Kalesi|Bitlis
+Y703|Keçivan Kalesi|Kars
+Y704|Kuruçay Höyük|Burdur
+Y705|Musular|Aksaray
+Y706|Tepecik-Çiftlik Höyüğü|Niğde
+Y708|Tirebolu Kalesi (St. Jean)|Giresun
+Y710|Santa Harabeleri|Gümüşhane
+Y712|Magydos Antik Kenti|Antalya
+Y713|Faustinopolis|Niğde
+Y714|Bedesten (Ayios Nikolaos Kilisesi)|Lefkoşa
+Y716|Haydarpaşa Camii (St. Catherine Kilisesi)|Lefkoşa
+Y717|Büyük Hamam|Lefkoşa
+Y718|Canbulat Burcu ve Müzesi|Gazimağusa
+Y720|Rum Ortodoks St. George Kilisesi|Gazimağusa
+Y722|Sultan Ii. Bayezid Külliyesi|Amasya
+Y724|Kayseri Ulu Camii|Kayseri
+Y727|Payas Sokullu Mehmet Paşa Külliyesi|Hatay
+Y728|Mor Yakup Kilisesi|Mardin
+Y730|Çifte Minareli Medrese (Erzurum)|Erzurum
+Y734|Trabzon Kalesi|Trabzon
+Y737|Ravanda Kalesi|Kilis
+Y738|Tumlu Kalesi|Adana
+Y740|Zinciriye Medresesi (Sultan İsa Medresesi)|Mardin
+Y741|Lüzinyan Evi|Lefkoşa
+Y742|Nesturi Kilisesi|Gazimağusa
+Y743|Kapalıçarşı|İstanbul
+Y752|Fatih Camii|İstanbul
+Y756|Eski Cami (Edirne)|Edirne
+Y758|Ali Paşa Çarşısı|Edirne
+Y759|Orhan Gazi Camii (Bursa)|Bursa
+Y764|Afyonkarahisar Ulu Camii|Afyonkarahisar
+Y767|Venedik Sütunu|Lefkoşa
+Y773|Niğde Alaeddin Camii|Niğde
+Y777|Hacı Kılıç Camii ve Medresesi|Kayseri
+Y782|Köşk Medrese|Kayseri
+Y783|Erzurum Ulu Camii|Erzurum
+Y785|Ağa Cafer Paşa Camii|Girne
+Y786|Samanbahçe Evleri|Lefkoşa
+Y791|Niksar Ulu Camii|Tokat
+Y792|Yağıbasan Medresesi|Tokat
+Y793|Zeytinliköy (Gökçeada)|Çanakkale
+Y794|Zincirli Bedesten|Gaziantep
+Y796|Meryem Ana Süryani Kilisesi (Diyarbakır)|Diyarbakır
+Y797|Gazimağusa Deniz Kapısı|Gazimağusa
+Y798|Ravelin (Akkule) Burcu|Gazimağusa
+Y799|Kemah Kalesi|Erzincan
+Y800|Eshab-ı Kehf Mağarası (Tarsus)|Mersin
+Y802|Yağ Camii (Adana)|Adana
+Y803|Hüsrev Paşa Külliyesi (Eski Van)|Van
+Y804|Sahip Ata Külliyesi|Konya
+Y805|Şems-i Tebrizi Camii ve Türbesi|Konya
+Y808|Hatuniye Medresesi (Karaman)|Karaman
+Y809|Martinengo Burcu|Gazimağusa
+Y810|Tapınakçılar ve Hastane Şövalyeleri Kiliseleri (İkiz Kiliseler)|Gazimağusa
+Y811|Manisa Muradiye Camii|Manisa
+Y813|Birgi Ulu Camii|İzmir
+Y814|Firuz Bey Camii|Muğla
+Y815|Sinop Alaaddin Camii|Sinop
+Y816|Pervane Medresesi|Sinop
+Y817|Nasrullah Camii|Kastamonu
+Y818|Gedik Ahmet Paşa (İmaret) Camii|Afyonkarahisar
+Y819|Lüleburgaz Sokullu Mehmet Paşa Külliyesi|Kırklareli
+Y820|Emir Bayındır Kümbeti|Bitlis
+Y821|St. Francis Kilisesi (Gazimağusa)|Gazimağusa
+Y822|Karmelit Kilisesi (Gazimağusa)|Gazimağusa
+Y824|Sultanhanı Kervansarayı (Kayseri)|Kayseri
+Y832|Ak Han (Denizli)|Denizli
+Y833|Kesikköprü Hanı|Kırşehir
+Y834|Ermeni Kilisesi (Gazimağusa)|Gazimağusa
+Y835|Mahperi Hatun Kervansarayı (Pazar Han)|Tokat
 Y838|Kuruçeşme Hanı|Konya
 Y839|Altınapa Hanı|Konya
-Y840|Ertokuş Hanı|Isparta
-Y841|Taşhan Hekimhan|Malatya
-Y842|Dündar Bey Medresesi|Isparta
-Y843|Lala Mustafa Paşa Camii Ilgın|Konya
-Y844|St George of the Latins|Gazimağusa
+Y841|Hekimhan Taşhan|Malatya
+Y843|Ilgın Lala Mustafa Paşa Külliyesi|Konya
+Y845|Nasreddin Hoca Türbesi|Konya
+Y851|Hızırbey Külliyesi|Kırklareli
+Y852|Yakup Ağa Külliyesi|Kastamonu
+Y856|Mama Hatun Külliyesi|Erzincan
+Y860|Şerefiye Külliyesi|Bitlis
+Y862|El Aman Hanı|Bitlis
+Y867|Amasya Gök Medrese Camii|Amasya
+Y870|Mor Behnam (Kırklar) Kilisesi|Mardin
+Y871|Barhal Kilisesi|Artvin
