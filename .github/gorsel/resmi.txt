@@ -691,3 +691,21 @@ Y765|Sivrihisar Ulu Camii|Eskişehir
 Y766|İsa Bey Camii|İzmir
 Y767|Venedik Sütunu|Lefkoşa
 Y768|Girne Antik Limanı|Girne
+Y769|İnce Minareli Medrese (Taş ve Ahşap Eserler Müzesi)|Konya
+Y770|Gök Medrese (Sivas)|Sivas
+Y771|Gevher Nesibe Şifahanesi (Selçuklu Uygarlığı Müzesi)|Kayseri
+Y772|Buruciye Medresesi|Sivas
+Y773|Niğde Alaeddin Camii|Niğde
+Y774|Sungurbey Camii|Niğde
+Y775|Ahi Evran Camii ve Türbesi|Kırşehir
+Y776|Battalgazi Ulu Camii|Malatya
+Y777|Hacı Kılıç Camii ve Medresesi|Kayseri
+Y778|Burmalı Minare Camii|Amasya
+Y779|Kaleiçi (Antalya)|Antalya
+Y780|Kesik Minare (Korkut Camii)|Antalya
+Y781|Hıdırlık Kulesi|Antalya
+Y782|Köşk Medrese|Kayseri
+Y783|Erzurum Ulu Camii|Erzurum
+Y784|Harput Ulu Camii|Elâzığ
+Y785|Ağa Cafer Paşa Camii|Girne
+Y786|Samanbahçe Evleri|Lefkoşa

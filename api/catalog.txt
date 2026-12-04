@@ -1177,3 +1177,21 @@ Y765 | Sivrihisar Ulu Camii | Sivrihisar/Eskişehir | Dini Yapı | Selçuklu |  
 Y766 | İsa Bey Camii | Selçuk/İzmir | Dini Yapı | Aydınoğulları |  | 37.95,27.37 | İsa Bey Camii, İzmir'in Selçuk ilçesinde, Ayasuluk Tepesi'nin eteğinde, Aydınoğulları Beyi İsa Bey için 1375'te mimar Ali bin Dımışki tarafından…
 Y767 | Venedik Sütunu | Lefkoşa/Lefkoşa | Kale & Tarihi Yapı | Venedik |  | 35.18,33.36 | Venedik Sütunu, Lefkoşa'nın surlarla çevrili eski kentinin merkezindeki Sarayönü (Atatürk) Meydanı'nda yükselen granit bir sütundur.
 Y768 | Girne Antik Limanı | Girne/Girne | Kale & Tarihi Yapı | Ortaçağ / Osmanlı |  | 35.34,33.32 | Girne Antik Limanı, Girne Kalesi'nin hemen yanında, kemerli kıyı evleri ve tarihi depolarla çevrili küçük ve korunaklı bir limandır.
+Y769 | İnce Minareli Medrese (Taş ve Ahşap Eserler Müzesi) | Selçuklu/Konya | Müze | Selçuklu |  | 37.87,32.49 | İnce Minareli Medrese, Konya'nın merkezinde, Selçuklu veziri Sahip Ata Fahreddin Ali tarafından 13.
+Y770 | Gök Medrese (Sivas) | Merkez/Sivas | Dini Yapı | Selçuklu |  | 39.74,37.02 | Gök Medrese, Sivas'ın merkezinde, Selçuklu veziri Sahip Ata Fahreddin Ali tarafından 1271'de yaptırılmıştır.
+Y771 | Gevher Nesibe Şifahanesi (Selçuklu Uygarlığı Müzesi) | Kocasinan/Kayseri | Müze | Selçuklu |  | 38.73,35.49 | Gevher Nesibe Şifahanesi, Kayseri'nin merkezinde, Selçuklu Sultanı II.
+Y772 | Buruciye Medresesi | Merkez/Sivas | Dini Yapı | Selçuklu |  | 39.75,37.02 | Buruciye Medresesi, Sivas'ın merkezindeki Selçuklu Parkı'nda, 1271'de Muzaffer Bürucirdi tarafından yaptırılmıştır.
+Y773 | Niğde Alaeddin Camii | Merkez/Niğde | Dini Yapı | Selçuklu |  | 37.97,34.68 | Niğde Alaeddin Camii, kentin kalesinin yanında yükselen ve Anadolu Selçuklu Sultanı I.
+Y774 | Sungurbey Camii | Merkez/Niğde | Dini Yapı | İlhanlı |  | 37.97,34.68 | Sungurbey Camii, Niğde'nin merkezinde, İlhanlı valisi Sungur Bey tarafından 14.
+Y775 | Ahi Evran Camii ve Türbesi | Merkez/Kırşehir | Dini Yapı | Selçuklu / Ahi |  | 39.15,34.16 | Ahi Evran Camii ve Türbesi, Kırşehir'in merkezinde, Anadolu'daki esnaf ve zanaatkâr örgütü Ahiliğin kurucusu sayılan Ahi Evran'ın (13.
+Y776 | Battalgazi Ulu Camii | Battalgazi/Malatya | Dini Yapı | Selçuklu |  | 38.42,38.37 | Battalgazi Ulu Camii, Malatya'nın Battalgazi ilçesinde, eski Malatya kentinin ortasında yer alır.
+Y777 | Hacı Kılıç Camii ve Medresesi | Kocasinan/Kayseri | Dini Yapı | Selçuklu |  | 38.73,35.49 | Hacı Kılıç Camii ve Medresesi, Kayseri'nin merkezinde, Selçuklu döneminde 1249'da yaptırılmış bir külliyedir.
+Y778 | Burmalı Minare Camii | Merkez/Amasya | Dini Yapı | Selçuklu |  | 40.65,35.83 | Burmalı Minare Camii, Amasya'nın merkezinde, Selçuklu döneminde 1237–1247 yılları arasında yaptırılmıştır.
+Y779 | Kaleiçi (Antalya) | Muratpaşa/Antalya | Kale & Tarihi Yapı | Roma / Selçuklu / Osmanlı |  | 36.88,30.70 | Kaleiçi, Antalya'nın surlarla çevrili tarihi merkezidir.
+Y780 | Kesik Minare (Korkut Camii) | Muratpaşa/Antalya | Dini Yapı | Roma / Bizans / Osmanlı |  | 36.88,30.71 | Kesik Minare, Antalya'nın Kaleiçi semtinde, katmanlı bir geçmişe sahip bir yapıdır.
+Y781 | Hıdırlık Kulesi | Muratpaşa/Antalya | Kale & Tarihi Yapı | Roma |  | 36.88,30.70 | Hıdırlık Kulesi, Antalya'nın Kaleiçi semtinin güney ucunda, denize bakan yalıyarların üzerinde yükselen bir Roma yapısıdır.
+Y782 | Köşk Medrese | Melikgazi/Kayseri | Dini Yapı | Eretna |  | 38.72,35.51 | Köşk Medrese, Kayseri'nin merkezinde, Eretna Beyliği döneminde 1339'da yaptırılmıştır.
+Y783 | Erzurum Ulu Camii | Yakutiye/Erzurum | Dini Yapı | Saltuklu |  | 39.90,41.28 | Erzurum Ulu Camii, kentin merkezinde, Saltuklu hükümdarı Melik Mehmed tarafından 1179'da yaptırılmıştır.
+Y784 | Harput Ulu Camii | Merkez/Elâzığ | Dini Yapı | Artuklu |  | 38.71,39.26 | Harput Ulu Camii, Elâzığ'ın tarihi Harput mahallesinde, Artuklu hükümdarı Fahreddin Karaaslan döneminde 12.
+Y785 | Ağa Cafer Paşa Camii | Girne/Girne | Dini Yapı | Osmanlı |  | 35.34,33.32 | Ağa Cafer Paşa Camii, Girne'nin eski kentinde, Osmanlı döneminde 16.
+Y786 | Samanbahçe Evleri | Lefkoşa/Lefkoşa | Kale & Tarihi Yapı | İngiliz dönemi |  | 35.18,33.36 | Samanbahçe Evleri, Lefkoşa'nın surlarla çevrili eski kentinde, İngiliz yönetimi döneminde 1918–1925 yılları arasında Evkaf İdaresi tarafından…

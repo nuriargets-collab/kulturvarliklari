@@ -721,3 +721,21 @@ Y765|39.45100|31.53700|5.0|Sivrihisar Ulu Camii
 Y766|37.95222|27.36583|5.0|İsa Bey Camii
 Y767|35.17750|33.36300|5.0|Venedik Sütunu
 Y768|35.34150|33.32000|5.0|Girne Antik Limanı
+Y769|37.87320|32.49000|5.0|İnce Minareli Medrese (Taş ve Ahşap Eserler Müzesi)
+Y770|39.74424|37.01666|5.0|Gök Medrese (Sivas)
+Y771|38.72700|35.48600|5.0|Gevher Nesibe Şifahanesi (Selçuklu Uygarlığı Müzesi)
+Y772|39.74909|37.01532|5.0|Buruciye Medresesi
+Y773|37.96900|34.68000|5.0|Niğde Alaeddin Camii
+Y774|37.96565|34.67736|5.0|Sungurbey Camii
+Y775|39.14500|34.16200|5.0|Ahi Evran Camii ve Türbesi
+Y776|38.42050|38.36680|5.0|Battalgazi Ulu Camii
+Y777|38.72700|35.48800|5.0|Hacı Kılıç Camii ve Medresesi
+Y778|40.65025|35.83244|5.0|Burmalı Minare Camii
+Y779|36.88102|30.70367|5.0|Kaleiçi (Antalya)
+Y780|36.88258|30.70606|5.0|Kesik Minare (Korkut Camii)
+Y781|36.88139|30.70361|5.0|Hıdırlık Kulesi
+Y782|38.71670|35.51050|5.0|Köşk Medrese
+Y783|39.90450|41.27700|5.0|Erzurum Ulu Camii
+Y784|38.70600|39.25600|5.0|Harput Ulu Camii
+Y785|35.34050|33.31850|5.0|Ağa Cafer Paşa Camii
+Y786|35.17600|33.35700|5.0|Samanbahçe Evleri
