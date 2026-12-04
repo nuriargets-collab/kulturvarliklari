@@ -1,12 +1,12 @@
-Y799|Kemah Castle|Erzincan
-Y800|Ashab al-Kahf Tarsus|Mersin
-Y801|Great Mosque of Adana|Adana
-Y802|Yağ Mosque Adana|Adana
-Y803|Hüsrev Pasha Mosque Van|Van
-Y804|Sahib Ata complex|Konya
-Y805|Shams Tabrizi Mosque Konya|Konya
-Y806|Latifiye Mosque|Mardin
-Y807|Zeynel Bey Tomb|Batman
-Y808|Hatuniye Madrasa Karaman|Karaman
-Y809|Martinengo Bastion|Gazimağusa
-Y810|Templar and Hospitaller churches Famagusta|Gazimağusa
+Y811|Muradiye Mosque Manisa|Manisa
+Y812|Great Mosque of Manisa|Manisa
+Y813|Birgi Great Mosque|İzmir
+Y814|Firuz Bey Mosque Milas|Muğla
+Y815|Alaeddin Mosque Sinop|Sinop
+Y816|Pervane Madrasa Sinop|Sinop
+Y817|Nasrullah Mosque Kastamonu|Kastamonu
+Y818|Imaret Mosque Afyonkarahisar|Afyonkarahisar
+Y819|Sokollu Mehmed Pasha Mosque Lüleburgaz|Kırklareli
+Y820|Emir Bayındır tomb Ahlat|Bitlis
+Y821|St Francis Church Famagusta|Gazimağusa
+Y822|Carmelite Church Famagusta|Gazimağusa
