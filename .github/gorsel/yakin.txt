@@ -1,10 +1,12 @@
-Y799|39.60333333333333|39.03916666666667|Kemah Castle
-Y800|37.011|34.854|Ashab al-Kahf Tarsus
-Y801|36.985|35.330833|Great Mosque of Adana
-Y802|36.9855|35.327|Yağ Mosque Adana
-Y803|38.5|43.342|Hüsrev Pasha Mosque Van
-Y804|37.8665|32.496|Sahib Ata complex
-Y805|37.873|32.5|Shams Tabrizi Mosque Konya
-Y808|37.182|33.222|Hatuniye Madrasa Karaman
-Y809|35.129|33.939|Martinengo Bastion
-Y810|35.127|33.9395|Templar and Hospitaller churches Famagusta
+Y811|38.6125|27.428|Muradiye Mosque Manisa
+Y812|38.61|27.432|Great Mosque of Manisa
+Y813|38.255|28.064|Birgi Great Mosque
+Y814|37.315|27.784|Firuz Bey Mosque Milas
+Y815|42.026|35.152|Alaeddin Mosque Sinop
+Y816|42.0255|35.1525|Pervane Madrasa Sinop
+Y817|41.378|33.777|Nasrullah Mosque Kastamonu
+Y818|38.757|30.542|Imaret Mosque Afyonkarahisar
+Y819|41.404|27.357|Sokollu Mehmed Pasha Mosque Lüleburgaz
+Y820|38.77|42.475|Emir Bayındır tomb Ahlat
+Y821|35.1253|33.9405|St Francis Church Famagusta
+Y822|35.1285|33.9375|Carmelite Church Famagusta
