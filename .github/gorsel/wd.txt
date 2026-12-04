@@ -1,26 +1,18 @@
-Y743|Grand Bazaar Istanbul|İstanbul
-Y744|Spice Bazaar|İstanbul
-Y745|New Mosque Istanbul|İstanbul
-Y746|Little Hagia Sophia|İstanbul
-Y747|Kılıç Ali Pasha Mosque|İstanbul
-Y748|Zeyrek Mosque|İstanbul
-Y749|Ortaköy Mosque|İstanbul
-Y750|Atik Valide Mosque|İstanbul
-Y751|Büyük Valide Han|İstanbul
-Y752|Fatih Mosque Istanbul|İstanbul
-Y753|Bayezid II Mosque Istanbul|İstanbul
-Y754|Nuruosmaniye Mosque|İstanbul
-Y755|Palace of the Porphyrogenitus|İstanbul
-Y756|Old Mosque Edirne|Edirne
-Y757|Üç Şerefeli Mosque|Edirne
-Y758|Ali Pasha Bazaar Edirne|Edirne
-Y759|Orhan Gazi Mosque Bursa|Bursa
-Y760|Yıldırım Bayezid Mosque|Bursa
-Y761|Hüdavendigar Mosque|Bursa
-Y762|Aslanhane Mosque|Ankara
-Y763|Eşrefoğlu Mosque|Konya
-Y764|Great Mosque of Afyonkarahisar|Afyonkarahisar
-Y765|Sivrihisar Great Mosque|Eskişehir
-Y766|İsa Bey Mosque|İzmir
-Y767|Venetian Column Nicosia|Lefkoşa
-Y768|Kyrenia harbour|Girne
+Y769|Ince Minaret Madrasa|Konya
+Y770|Gök Medrese Sivas|Sivas
+Y771|Gevher Nesibe Hospital|Kayseri
+Y772|Buruciye Madrasa|Sivas
+Y773|Alaeddin Mosque Niğde|Niğde
+Y774|Sungur Bey Mosque|Niğde
+Y775|Ahi Evran Mosque|Kırşehir
+Y776|Great Mosque of Malatya|Malatya
+Y777|Hacı Kılıç Mosque|Kayseri
+Y778|Burmalı Minare Mosque|Amasya
+Y779|Kaleiçi|Antalya
+Y780|Kesik Minare|Antalya
+Y781|Hıdırlık Tower|Antalya
+Y782|Köşk Medrese|Kayseri
+Y783|Great Mosque of Erzurum|Erzurum
+Y784|Great Mosque of Harput|Elâzığ
+Y785|Ağa Cafer Pasha Mosque|Girne
+Y786|Samanbahçe Nicosia|Lefkoşa
