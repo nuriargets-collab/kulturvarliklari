@@ -1,21 +1,26 @@
-Y722|Sultan Bayezid II Mosque Amasya|Amasya
-Y723|Hunat Hatun Complex|Kayseri
-Y724|Great Mosque of Kayseri|Kayseri
-Y725|Lala Mustafa Pasha Mosque Erzurum|Erzurum
-Y726|Great Mosque of Mardin|Mardin
-Y727|Sokullu Mehmet Pasha Complex Payas|Hatay
-Y728|Mor Yakub Church Nusaybin|Mardin
-Y729|Döner Kümbet|Kayseri
-Y730|Double Minaret Madrasa Erzurum|Erzurum
-Y731|Çifte Minareli Medrese Sivas|Sivas
-Y732|Şifaiye Madrasa|Sivas
-Y733|Tombs of the Kings Amasya|Amasya
-Y734|Trabzon Castle|Trabzon
-Y735|Giresun Island|Giresun
-Y736|Tokat Castle|Tokat
-Y737|Ravanda Castle|Kilis
-Y738|Tumlu Castle|Adana
-Y739|Kastamonu Castle|Kastamonu
-Y740|Zinciriye Madrasa|Mardin
-Y741|Lusignan House Nicosia|Lefkoşa
-Y742|Nestorian Church Famagusta|Gazimağusa
+Y743|Grand Bazaar Istanbul|İstanbul
+Y744|Spice Bazaar|İstanbul
+Y745|New Mosque Istanbul|İstanbul
+Y746|Little Hagia Sophia|İstanbul
+Y747|Kılıç Ali Pasha Mosque|İstanbul
+Y748|Zeyrek Mosque|İstanbul
+Y749|Ortaköy Mosque|İstanbul
+Y750|Atik Valide Mosque|İstanbul
+Y751|Büyük Valide Han|İstanbul
+Y752|Fatih Mosque Istanbul|İstanbul
+Y753|Bayezid II Mosque Istanbul|İstanbul
+Y754|Nuruosmaniye Mosque|İstanbul
+Y755|Palace of the Porphyrogenitus|İstanbul
+Y756|Old Mosque Edirne|Edirne
+Y757|Üç Şerefeli Mosque|Edirne
+Y758|Ali Pasha Bazaar Edirne|Edirne
+Y759|Orhan Gazi Mosque Bursa|Bursa
+Y760|Yıldırım Bayezid Mosque|Bursa
+Y761|Hüdavendigar Mosque|Bursa
+Y762|Aslanhane Mosque|Ankara
+Y763|Eşrefoğlu Mosque|Konya
+Y764|Great Mosque of Afyonkarahisar|Afyonkarahisar
+Y765|Sivrihisar Great Mosque|Eskişehir
+Y766|İsa Bey Mosque|İzmir
+Y767|Venetian Column Nicosia|Lefkoşa
+Y768|Kyrenia harbour|Girne
