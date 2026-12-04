@@ -757,3 +757,13 @@ Y831|Alara Han|Antalya
 Y832|Ak Han (Denizli)|Denizli
 Y833|Kesikköprü Hanı|Kırşehir
 Y834|Ermeni Kilisesi (Gazimağusa)|Gazimağusa
+Y835|Mahperi Hatun Kervansarayı (Pazar Han)|Tokat
+Y836|Çardak Han|Denizli
+Y837|Kadın Han|Konya
+Y838|Kuruçeşme Hanı|Konya
+Y839|Altınapa Hanı|Konya
+Y840|Ertokuş Hanı|Isparta
+Y841|Hekimhan Taşhan|Malatya
+Y842|Dündar Bey Medresesi|Isparta
+Y843|Ilgın Lala Mustafa Paşa Külliyesi|Konya
+Y844|St. George Latin Kilisesi (Gazimağusa)|Gazimağusa

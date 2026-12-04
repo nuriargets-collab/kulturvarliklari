@@ -1243,3 +1243,13 @@ Y831 | Alara Han | Alanya/Antalya | Kale & Tarihi Yapı | Selçuklu |  | 36.69,3
 Y832 | Ak Han (Denizli) | Pamukkale/Denizli | Kale & Tarihi Yapı | Selçuklu |  | 37.84,29.13 | Ak Han, Denizli'nin Pamukkale ilçesinde, Laodikeia antik kentinin yakınında, 13.
 Y833 | Kesikköprü Hanı | Merkez/Kırşehir | Kale & Tarihi Yapı | Selçuklu |  | 38.96,34.20 | Kesikköprü Hanı, Kırşehir'de, Kızılırmak üzerindeki tarihi Kesikköprü'nün yakınında, 13.
 Y834 | Ermeni Kilisesi (Gazimağusa) | Gazimağusa/Gazimağusa | Dini Yapı | Lüzinyan |  | 35.13,33.94 | Ermeni Kilisesi, Gazimağusa'nın surlarla çevrili kentinin kuzeybatı kesiminde, 14.
+Y835 | Mahperi Hatun Kervansarayı (Pazar Han) | Pazar/Tokat | Kale & Tarihi Yapı | Selçuklu |  | 40.28,36.29 | Mahperi Hatun Kervansarayı, Tokat'ın Pazar ilçe merkezinde, Selçuklu Sultanı I.
+Y836 | Çardak Han | Çardak/Denizli | Kale & Tarihi Yapı | Selçuklu |  | 37.83,29.67 | Çardak Han, Denizli'nin Çardak ilçesinde, Denizli–Eğirdir kervan yolu üzerinde, Selçuklu emiri Esedüddin Ayas tarafından 1230'da yaptırılmıştır.
+Y837 | Kadın Han | Kadınhanı/Konya | Kale & Tarihi Yapı | Selçuklu |  | 38.24,32.21 | Kadın Han, Konya'nın Kadınhanı ilçesinde, Konya–Akşehir kervan yolu üzerinde, Raziye Hatun tarafından 1223'te yaptırılmıştır.
+Y838 | Kuruçeşme Hanı | Meram/Konya | Kale & Tarihi Yapı | Selçuklu |  | 37.90,32.16 | Kuruçeşme Hanı, Konya'nın Meram ilçesine bağlı Kızılören Mahallesi sınırlarında, eski Konya–Beyşehir yolu üzerinde, 1207'de I.
+Y839 | Altınapa Hanı | Selçuklu/Konya | Kale & Tarihi Yapı | Selçuklu |  | 37.89,32.30 | Altınapa Hanı, Konya'da, eski Konya–Beyşehir yolu üzerinde, Selçuklu komutanı Şemseddin Altınapa tarafından 1201–1202'de yaptırılmıştır.
+Y840 | Ertokuş Hanı | Gelendost/Isparta | Kale & Tarihi Yapı | Selçuklu |  | 37.99,30.97 | Ertokuş Hanı, Isparta'nın Gelendost ilçesinde, Eğirdir Gölü'nün doğusunda, Eğirdir–Konya kervan yolu üzerinde yer alır.
+Y841 | Hekimhan Taşhan | Hekimhan/Malatya | Kale & Tarihi Yapı | Selçuklu |  | 38.82,37.93 | Hekimhan Taşhan, Malatya'nın Hekimhan ilçesinde, Sivas–Malatya yolu üzerinde, Selçuklu Sultanı I.
+Y842 | Dündar Bey Medresesi | Eğirdir/Isparta | Dini Yapı | Selçuklu / Hamidoğulları |  | 37.88,30.85 | Dündar Bey Medresesi, Isparta'nın Eğirdir ilçesinde, Hamidoğulları Beyi Felekeddin Dündar Bey tarafından 1301'de, II.
+Y843 | Ilgın Lala Mustafa Paşa Külliyesi | Ilgın/Konya | Dini Yapı | Osmanlı |  | 38.28,31.91 | Ilgın Lala Mustafa Paşa Külliyesi, Konya'nın Ilgın ilçesinde, 16.
+Y844 | St. George Latin Kilisesi (Gazimağusa) | Gazimağusa/Gazimağusa | Dini Yapı | Lüzinyan |  | 35.13,33.94 | St.

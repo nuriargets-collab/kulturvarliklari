@@ -787,3 +787,13 @@ Y831|36.69222|31.72361|5.0|Alara Han
 Y832|37.83700|29.12700|5.0|Ak Han (Denizli)
 Y833|38.96274|34.19680|5.0|Kesikköprü Hanı
 Y834|35.12900|33.93650|5.0|Ermeni Kilisesi (Gazimağusa)
+Y835|40.27650|36.28780|5.0|Mahperi Hatun Kervansarayı (Pazar Han)
+Y836|37.82855|29.66581|5.0|Çardak Han
+Y837|38.23972|32.21139|5.0|Kadın Han
+Y838|37.89681|32.16472|5.0|Kuruçeşme Hanı
+Y839|37.88860|32.30349|5.0|Altınapa Hanı
+Y840|37.99278|30.97083|5.0|Ertokuş Hanı
+Y841|38.81600|37.93300|5.0|Hekimhan Taşhan
+Y842|37.87500|30.85062|5.0|Dündar Bey Medresesi
+Y843|38.27900|31.91400|5.0|Ilgın Lala Mustafa Paşa Külliyesi
+Y844|35.12675|33.94288|5.0|St. George Latin Kilisesi (Gazimağusa)
