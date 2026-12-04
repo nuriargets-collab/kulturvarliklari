@@ -775,3 +775,15 @@ Y819|41.40400|27.35700|5.0|Lüleburgaz Sokullu Mehmet Paşa Külliyesi
 Y820|38.77000|42.47500|5.0|Emir Bayındır Kümbeti
 Y821|35.12530|33.94050|5.0|St. Francis Kilisesi (Gazimağusa)
 Y822|35.12850|33.93750|5.0|Karmelit Kilisesi (Gazimağusa)
+Y823|38.64400|35.93520|5.0|Karatay Han
+Y824|38.98700|35.79500|5.0|Sultanhanı Kervansarayı (Kayseri)
+Y825|38.17500|33.18306|5.0|Obruk Han
+Y826|37.92999|32.52732|5.0|Horozlu Han
+Y827|36.98861|30.58000|5.0|Evdir Han
+Y828|37.11167|30.58556|5.0|Kırkgöz Han
+Y829|37.37844|30.54044|5.0|Susuz Han
+Y830|37.47858|30.53344|5.0|İncir Han
+Y831|36.69222|31.72361|5.0|Alara Han
+Y832|37.83700|29.12700|5.0|Ak Han (Denizli)
+Y833|38.96274|34.19680|5.0|Kesikköprü Hanı
+Y834|35.12900|33.93650|5.0|Ermeni Kilisesi (Gazimağusa)

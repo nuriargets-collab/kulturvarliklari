@@ -745,3 +745,15 @@ Y819|Lüleburgaz Sokullu Mehmet Paşa Külliyesi|Kırklareli
 Y820|Emir Bayındır Kümbeti|Bitlis
 Y821|St. Francis Kilisesi (Gazimağusa)|Gazimağusa
 Y822|Karmelit Kilisesi (Gazimağusa)|Gazimağusa
+Y823|Karatay Han|Kayseri
+Y824|Sultanhanı Kervansarayı (Kayseri)|Kayseri
+Y825|Obruk Han|Konya
+Y826|Horozlu Han|Konya
+Y827|Evdir Han|Antalya
+Y828|Kırkgöz Han|Antalya
+Y829|Susuz Han|Burdur
+Y830|İncir Han|Burdur
+Y831|Alara Han|Antalya
+Y832|Ak Han (Denizli)|Denizli
+Y833|Kesikköprü Hanı|Kırşehir
+Y834|Ermeni Kilisesi (Gazimağusa)|Gazimağusa

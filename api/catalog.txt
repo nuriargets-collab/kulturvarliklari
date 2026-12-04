@@ -1231,3 +1231,15 @@ Y819 | Lüleburgaz Sokullu Mehmet Paşa Külliyesi | Lüleburgaz/Kırklareli | D
 Y820 | Emir Bayındır Kümbeti | Ahlat/Bitlis | Dini Yapı | Akkoyunlu |  | 38.77,42.48 | Emir Bayındır Kümbeti, Bitlis'in Ahlat ilçesinde, Akkoyunlu emiri Bayındır tarafından 1481'de yaptırılmıştır.
 Y821 | St. Francis Kilisesi (Gazimağusa) | Gazimağusa/Gazimağusa | Dini Yapı | Lüzinyan |  | 35.13,33.94 | St.
 Y822 | Karmelit Kilisesi (Gazimağusa) | Gazimağusa/Gazimağusa | Dini Yapı | Lüzinyan |  | 35.13,33.94 | Karmelit Kilisesi, Gazimağusa'nın surlarla çevrili kentinin kuzeybatı kesiminde, 14.
+Y823 | Karatay Han | Bünyan/Kayseri | Kale & Tarihi Yapı | Selçuklu |  | 38.64,35.94 | Karatay Han, Kayseri'nin Bünyan ilçesine bağlı Karadayı köyünde, Kayseri–Malatya kervan yolu üzerinde yer alır.
+Y824 | Sultanhanı Kervansarayı (Kayseri) | Bünyan/Kayseri | Kale & Tarihi Yapı | Selçuklu |  | 38.99,35.80 | Sultanhanı Kervansarayı (Kayseri), Kayseri'nin Bünyan ilçesinde, Kayseri–Sivas kervan yolu üzerinde, Anadolu Selçuklu Sultanı I.
+Y825 | Obruk Han | Karatay/Konya | Kale & Tarihi Yapı | Selçuklu |  | 38.17,33.18 | Obruk Han, Konya'nın Karatay ilçesinde, Konya–Aksaray kervan yolu üzerinde, 13.
+Y826 | Horozlu Han | Selçuklu/Konya | Kale & Tarihi Yapı | Selçuklu |  | 37.93,32.53 | Horozlu Han, bugün Konya kent merkezi içinde kalan bir Selçuklu kervansarayıdır.
+Y827 | Evdir Han | Döşemealtı/Antalya | Kale & Tarihi Yapı | Selçuklu |  | 36.99,30.58 | Evdir Han, Antalya'nın Döşemealtı ilçesinde, Antalya'yı Isparta'ya bağlayan kervan yolu üzerinde, Selçuklu Sultanı I.
+Y828 | Kırkgöz Han | Döşemealtı/Antalya | Kale & Tarihi Yapı | Selçuklu |  | 37.11,30.59 | Kırkgöz Han, Antalya'nın Döşemealtı ilçesinde, Antalya–Burdur kervan yolu üzerinde, Selçuklu Sultanı II.
+Y829 | Susuz Han | Bucak/Burdur | Kale & Tarihi Yapı | Selçuklu |  | 37.38,30.54 | Susuz Han, Burdur'un Bucak ilçesinde, Antalya–Isparta kervan yolu üzerinde, Selçuklu döneminde 1244–1246 yıllarında yapılmıştır.
+Y830 | İncir Han | Bucak/Burdur | Kale & Tarihi Yapı | Selçuklu |  | 37.48,30.53 | İncir Han, Burdur'un Bucak ilçesinde, Antalya–Isparta kervan yolu üzerinde, Selçuklu Sultanı II.
+Y831 | Alara Han | Alanya/Antalya | Kale & Tarihi Yapı | Selçuklu |  | 36.69,31.72 | Alara Han, Antalya'nın Alanya ilçesinde, Alara Çayı kıyısında, Alara Kalesi'nin eteğinde, Selçuklu Sultanı I.
+Y832 | Ak Han (Denizli) | Pamukkale/Denizli | Kale & Tarihi Yapı | Selçuklu |  | 37.84,29.13 | Ak Han, Denizli'nin Pamukkale ilçesinde, Laodikeia antik kentinin yakınında, 13.
+Y833 | Kesikköprü Hanı | Merkez/Kırşehir | Kale & Tarihi Yapı | Selçuklu |  | 38.96,34.20 | Kesikköprü Hanı, Kırşehir'de, Kızılırmak üzerindeki tarihi Kesikköprü'nün yakınında, 13.
+Y834 | Ermeni Kilisesi (Gazimağusa) | Gazimağusa/Gazimağusa | Dini Yapı | Lüzinyan |  | 35.13,33.94 | Ermeni Kilisesi, Gazimağusa'nın surlarla çevrili kentinin kuzeybatı kesiminde, 14.
