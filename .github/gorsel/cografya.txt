@@ -838,3 +838,15 @@ Y882|39.42070|44.40201|5.0|Meteor Çukuru (Doğubayazıt)
 Y883|40.60116|33.60325|5.0|Taş Mescit (Cemaleddin Ferruh Darülhadisi)
 Y884|40.97407|27.50995|5.0|Rakoczi Müzesi
 Y885|35.11050|32.84830|5.0|Piri Mehmet Paşa Camii (Lefke)
+Y886|39.31060|40.34920|5.0|Kiğı Camii
+Y887|37.75000|43.73000|5.0|Mar Şalita Kilisesi (Konak Köyü)
+Y888|41.75035|32.38461|5.0|Kemere Köprüsü
+Y889|41.73296|32.38544|5.0|Kemerdere Köprüsü
+Y890|39.84667|33.51528|5.0|Kırıkkale Silah Müzesi
+Y891|39.02167|39.60417|5.0|Elti Hatun Camii ve Türbesi
+Y892|39.06260|38.91358|5.0|Yelmaniye Camii
+Y893|38.73011|41.48797|5.0|Muş Ulu Camii
+Y894|38.74400|41.49500|5.0|Alaaddin Bey Camii (Muş)
+Y895|38.71358|41.51494|5.0|Haspet Kalesi
+Y896|40.60374|29.17472|5.0|Termal Atatürk Köşkü
+Y897|35.12450|33.94100|5.0|Kutup Osman Efendi Türbesi

@@ -808,3 +808,15 @@ Y882|Meteor Çukuru (Doğubayazıt)|Ağrı
 Y883|Taş Mescit (Cemaleddin Ferruh Darülhadisi)|Çankırı
 Y884|Rakoczi Müzesi|Tekirdağ
 Y885|Piri Mehmet Paşa Camii (Lefke)|Lefke
+Y886|Kiğı Camii|Bingöl
+Y887|Mar Şalita Kilisesi (Konak Köyü)|Hakkari
+Y888|Kemere Köprüsü|Bartın
+Y889|Kemerdere Köprüsü|Bartın
+Y890|Kırıkkale Silah Müzesi|Kırıkkale
+Y891|Elti Hatun Camii ve Türbesi|Tunceli
+Y892|Yelmaniye Camii|Tunceli
+Y893|Muş Ulu Camii|Muş
+Y894|Alaaddin Bey Camii (Muş)|Muş
+Y895|Haspet Kalesi|Muş
+Y896|Termal Atatürk Köşkü|Yalova
+Y897|Kutup Osman Efendi Türbesi|Gazimağusa
