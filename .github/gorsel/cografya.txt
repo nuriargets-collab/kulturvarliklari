@@ -130,7 +130,7 @@ SDR01|36.99306|28.20611|5.0|Sedir Adası Örenyeri
 CAV01|38.66752|34.84313|5.0|Çavuşin Örenyeri (Çavuşin Kilisesi)
 MAZ02|38.46999|34.83891|3.0|Mazı Yeraltı Şehri
 NVT01|38.62947|34.46487|3.0|Tatlarin Yeraltı Şehri
-SBS01|38.50800|34.96300|5.0|Sobessos Örenyeri
+SBS01|38.47111|34.94750|5.0|Sobessos Örenyeri
 OZK01|38.80667|34.84000|3.0|Özkonak Yeraltı Şehri
 ZPO01|38.67427|34.84958|5.0|Zelve - Paşabağlar Örenyeri
 GMS02|37.99834|34.77202|3.0|Gümüşler Manastırı ve Yeraltı Şehri
@@ -456,7 +456,7 @@ XTS01|37.48514|38.06790|5.0|Sesönk Tümülüsü
 Y501|40.42286|29.71803|5.0|İznik (Nikaia) Surları ve Roma Tiyatrosu
 Y502|40.76250|29.91750|5.0|Nikomedia Antik Kenti
 Y503|37.60170|32.33840|5.0|Lystra Antik Kenti
-Y504|37.83583|29.10750|5.0|Kolossai Höyüğü
+Y504|37.78700|29.26100|5.0|Kolossai Höyüğü
 Y505|37.43114|28.84689|5.0|Tabae Antik Kenti
 Y506|37.84219|28.80588|5.0|Attouda Antik Kenti
 Y507|37.85591|28.93226|5.0|Trapezopolis Antik Kenti
@@ -711,7 +711,7 @@ Y755|41.03389|28.94028|5.0|Tekfur Sarayı Müzesi
 Y756|41.67700|26.55600|5.0|Eski Cami (Edirne)
 Y757|41.67806|26.55350|5.0|Üç Şerefeli Camii
 Y758|41.67450|26.55550|5.0|Ali Paşa Çarşısı
-Y759|40.18400|29.06200|5.0|Orhan Gazi Camii (Bursa)
+Y759|40.18340|29.06390|5.0|Orhan Gazi Camii (Bursa)
 Y760|40.19150|29.08600|5.0|Yıldırım Bayezid Külliyesi
 Y761|40.20242|29.02114|5.0|Hüdavendigar (I. Murad) Camii
 Y762|39.93667|32.86528|5.0|Aslanhane Camii (Ahi Şerafettin)
@@ -773,7 +773,7 @@ Y817|41.37800|33.77700|5.0|Nasrullah Camii
 Y818|38.75700|30.54200|5.0|Gedik Ahmet Paşa (İmaret) Camii
 Y819|41.40400|27.35700|5.0|Lüleburgaz Sokullu Mehmet Paşa Külliyesi
 Y820|38.77000|42.47500|5.0|Emir Bayındır Kümbeti
-Y821|35.12530|33.94050|5.0|St. Francis Kilisesi (Gazimağusa)
+Y821|35.12570|33.93990|5.0|St. Francis Kilisesi (Gazimağusa)
 Y822|35.12850|33.93750|5.0|Karmelit Kilisesi (Gazimağusa)
 Y823|38.64400|35.93520|5.0|Karatay Han
 Y824|38.98700|35.79500|5.0|Sultanhanı Kervansarayı (Kayseri)
