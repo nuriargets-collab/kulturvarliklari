@@ -1,18 +1,12 @@
-Y769|Ince Minaret Madrasa|Konya
-Y770|Gök Medrese Sivas|Sivas
-Y771|Gevher Nesibe Hospital|Kayseri
-Y772|Buruciye Madrasa|Sivas
-Y773|Alaeddin Mosque Niğde|Niğde
-Y774|Sungur Bey Mosque|Niğde
-Y775|Ahi Evran Mosque|Kırşehir
-Y776|Great Mosque of Malatya|Malatya
-Y777|Hacı Kılıç Mosque|Kayseri
-Y778|Burmalı Minare Mosque|Amasya
-Y779|Kaleiçi|Antalya
-Y780|Kesik Minare|Antalya
-Y781|Hıdırlık Tower|Antalya
-Y782|Köşk Medrese|Kayseri
-Y783|Great Mosque of Erzurum|Erzurum
-Y784|Great Mosque of Harput|Elâzığ
-Y785|Ağa Cafer Pasha Mosque|Girne
-Y786|Samanbahçe Nicosia|Lefkoşa
+Y787|Alanya Shipyard|Antalya
+Y788|Damlataş Cave|Antalya
+Y789|Midyat|Mardin
+Y790|Kara Mustafa Pasha Mosque Merzifon|Amasya
+Y791|Great Mosque of Niksar|Tokat
+Y792|Yağıbasan Madrasa|Tokat
+Y793|Zeytinliköy Gökçeada|Çanakkale
+Y794|Zincirli Bedesten|Gaziantep
+Y795|Behram Pasha Mosque|Diyarbakır
+Y796|Virgin Mary Church Diyarbakır|Diyarbakır
+Y797|Sea Gate Famagusta|Gazimağusa
+Y798|Ravelin Famagusta|Gazimağusa
