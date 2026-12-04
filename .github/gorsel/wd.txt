@@ -1,12 +1,12 @@
-Y787|Alanya Shipyard|Antalya
-Y788|Damlataş Cave|Antalya
-Y789|Midyat|Mardin
-Y790|Kara Mustafa Pasha Mosque Merzifon|Amasya
-Y791|Great Mosque of Niksar|Tokat
-Y792|Yağıbasan Madrasa|Tokat
-Y793|Zeytinliköy Gökçeada|Çanakkale
-Y794|Zincirli Bedesten|Gaziantep
-Y795|Behram Pasha Mosque|Diyarbakır
-Y796|Virgin Mary Church Diyarbakır|Diyarbakır
-Y797|Sea Gate Famagusta|Gazimağusa
-Y798|Ravelin Famagusta|Gazimağusa
+Y799|Kemah Castle|Erzincan
+Y800|Ashab al-Kahf Tarsus|Mersin
+Y801|Great Mosque of Adana|Adana
+Y802|Yağ Mosque Adana|Adana
+Y803|Hüsrev Pasha Mosque Van|Van
+Y804|Sahib Ata complex|Konya
+Y805|Shams Tabrizi Mosque Konya|Konya
+Y806|Latifiye Mosque|Mardin
+Y807|Zeynel Bey Tomb|Batman
+Y808|Hatuniye Madrasa Karaman|Karaman
+Y809|Martinengo Bastion|Gazimağusa
+Y810|Templar and Hospitaller churches Famagusta|Gazimağusa
