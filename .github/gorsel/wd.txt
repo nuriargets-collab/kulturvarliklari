@@ -1,12 +1,11 @@
-Y823|Karatay Han|Kayseri
-Y824|Sultan Han Kayseri|Kayseri
-Y825|Obruk Han|Konya
-Y826|Horozlu Han|Konya
-Y827|Evdir Han|Antalya
-Y828|Kırkgöz Han|Antalya
-Y829|Susuz Han|Burdur
-Y830|İncir Han|Burdur
-Y831|Alara Han|Antalya
-Y832|Ak Han Denizli|Denizli
-Y833|Kesikköprü Han|Kırşehir
-Y834|Armenian Church Famagusta|Gazimağusa
+Y835|Pazar Han (Hatun Hanı)|Tokat
+Y836|Çardak Han|Denizli
+Y837|Kadın Han|Konya
+Y838|Kızılören Han|Konya
+Y839|Altınapa Han|Konya
+Y840|Ertokuş Han|Isparta
+Y841|Hekimhan Taşhan|Malatya
+Y842|Dündar Bey Medresesi|Isparta
+Y843|Ilgın Lala Mustafa Paşa Külliyesi|Konya
+Y844|Kuruçeşme Han|Konya
+Y845|St. George Latin Kilisesi (Gazimağusa)|Gazimağusa
