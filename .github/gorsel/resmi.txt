@@ -721,3 +721,15 @@ Y795|Behram Paşa Camii|Diyarbakır
 Y796|Meryem Ana Süryani Kilisesi (Diyarbakır)|Diyarbakır
 Y797|Gazimağusa Deniz Kapısı|Gazimağusa
 Y798|Ravelin (Akkule) Burcu|Gazimağusa
+Y799|Kemah Kalesi|Erzincan
+Y800|Eshab-ı Kehf Mağarası (Tarsus)|Mersin
+Y801|Adana Ulu Camii|Adana
+Y802|Yağ Camii (Adana)|Adana
+Y803|Hüsrev Paşa Külliyesi (Eski Van)|Van
+Y804|Sahip Ata Külliyesi|Konya
+Y805|Şems-i Tebrizi Camii ve Türbesi|Konya
+Y806|Latifiye Camii|Mardin
+Y807|Zeynel Bey Türbesi|Batman
+Y808|Hatuniye Medresesi (Karaman)|Karaman
+Y809|Martinengo Burcu|Gazimağusa
+Y810|Tapınakçılar ve Hastane Şövalyeleri Kiliseleri (İkiz Kiliseler)|Gazimağusa

@@ -751,3 +751,15 @@ Y795|37.90940|40.23420|5.0|Behram Paşa Camii
 Y796|37.91200|40.23000|5.0|Meryem Ana Süryani Kilisesi (Diyarbakır)
 Y797|35.12550|33.94250|5.0|Gazimağusa Deniz Kapısı
 Y798|35.12150|33.93700|5.0|Ravelin (Akkule) Burcu
+Y799|39.60333|39.03917|5.0|Kemah Kalesi
+Y800|37.01100|34.85400|5.0|Eshab-ı Kehf Mağarası (Tarsus)
+Y801|36.98500|35.33083|5.0|Adana Ulu Camii
+Y802|36.98550|35.32700|5.0|Yağ Camii (Adana)
+Y803|38.50000|43.34200|5.0|Hüsrev Paşa Külliyesi (Eski Van)
+Y804|37.86650|32.49600|5.0|Sahip Ata Külliyesi
+Y805|37.87300|32.50000|5.0|Şems-i Tebrizi Camii ve Türbesi
+Y806|37.31267|40.73454|5.0|Latifiye Camii
+Y807|37.72497|41.42269|5.0|Zeynel Bey Türbesi
+Y808|37.18200|33.22200|5.0|Hatuniye Medresesi (Karaman)
+Y809|35.12900|33.93900|5.0|Martinengo Burcu
+Y810|35.12700|33.93950|5.0|Tapınakçılar ve Hastane Şövalyeleri Kiliseleri (İkiz Kiliseler)
