@@ -665,3 +665,29 @@ Y739|Kastamonu Kalesi|Kastamonu
 Y740|Zinciriye Medresesi (Sultan İsa Medresesi)|Mardin
 Y741|Lüzinyan Evi|Lefkoşa
 Y742|Nesturi Kilisesi|Gazimağusa
+Y743|Kapalıçarşı|İstanbul
+Y744|Mısır Çarşısı|İstanbul
+Y745|Yeni Cami|İstanbul
+Y746|Küçük Ayasofya Camii|İstanbul
+Y747|Kılıç Ali Paşa Camii|İstanbul
+Y748|Zeyrek Camii (Pantokrator Manastırı)|İstanbul
+Y749|Ortaköy Camii|İstanbul
+Y750|Atik Valide Külliyesi|İstanbul
+Y751|Büyük Valide Han|İstanbul
+Y752|Fatih Camii|İstanbul
+Y753|Beyazıt Camii|İstanbul
+Y754|Nuruosmaniye Camii|İstanbul
+Y755|Tekfur Sarayı Müzesi|İstanbul
+Y756|Eski Cami (Edirne)|Edirne
+Y757|Üç Şerefeli Camii|Edirne
+Y758|Ali Paşa Çarşısı|Edirne
+Y759|Orhan Gazi Camii (Bursa)|Bursa
+Y760|Yıldırım Bayezid Külliyesi|Bursa
+Y761|Hüdavendigar (I. Murad) Camii|Bursa
+Y762|Aslanhane Camii (Ahi Şerafettin)|Ankara
+Y763|Eşrefoğlu Camii|Konya
+Y764|Afyonkarahisar Ulu Camii|Afyonkarahisar
+Y765|Sivrihisar Ulu Camii|Eskişehir
+Y766|İsa Bey Camii|İzmir
+Y767|Venedik Sütunu|Lefkoşa
+Y768|Girne Antik Limanı|Girne

@@ -695,3 +695,29 @@ Y739|41.37444|33.76972|5.0|Kastamonu Kalesi
 Y740|37.31300|40.73500|5.0|Zinciriye Medresesi (Sultan İsa Medresesi)
 Y741|35.17700|33.35700|5.0|Lüzinyan Evi
 Y742|35.12500|33.93850|5.0|Nesturi Kilisesi
+Y743|41.01070|28.96810|5.0|Kapalıçarşı
+Y744|41.01639|28.97056|5.0|Mısır Çarşısı
+Y745|41.01680|28.97140|5.0|Yeni Cami
+Y746|41.00278|28.97194|5.0|Küçük Ayasofya Camii
+Y747|41.02637|28.98093|5.0|Kılıç Ali Paşa Camii
+Y748|41.01972|28.95722|5.0|Zeyrek Camii (Pantokrator Manastırı)
+Y749|41.04733|29.02681|5.0|Ortaköy Camii
+Y750|41.01894|29.02364|5.0|Atik Valide Külliyesi
+Y751|41.01381|28.96842|5.0|Büyük Valide Han
+Y752|41.01950|28.94960|5.0|Fatih Camii
+Y753|41.01030|28.96490|5.0|Beyazıt Camii
+Y754|41.01028|28.97028|5.0|Nuruosmaniye Camii
+Y755|41.03389|28.94028|5.0|Tekfur Sarayı Müzesi
+Y756|41.67700|26.55600|5.0|Eski Cami (Edirne)
+Y757|41.67806|26.55350|5.0|Üç Şerefeli Camii
+Y758|41.67450|26.55550|5.0|Ali Paşa Çarşısı
+Y759|40.18400|29.06200|5.0|Orhan Gazi Camii (Bursa)
+Y760|40.19150|29.08600|5.0|Yıldırım Bayezid Külliyesi
+Y761|40.20242|29.02114|5.0|Hüdavendigar (I. Murad) Camii
+Y762|39.93667|32.86528|5.0|Aslanhane Camii (Ahi Şerafettin)
+Y763|37.68320|31.71970|5.0|Eşrefoğlu Camii
+Y764|38.76000|30.53900|5.0|Afyonkarahisar Ulu Camii
+Y765|39.45100|31.53700|5.0|Sivrihisar Ulu Camii
+Y766|37.95222|27.36583|5.0|İsa Bey Camii
+Y767|35.17750|33.36300|5.0|Venedik Sütunu
+Y768|35.34150|33.32000|5.0|Girne Antik Limanı

@@ -1151,3 +1151,29 @@ Y739 | Kastamonu Kalesi | Merkez/Kastamonu | Kale & Tarihi Yapı | Bizans / Çan
 Y740 | Zinciriye Medresesi (Sultan İsa Medresesi) | Artuklu/Mardin | Dini Yapı | Artuklu |  | 37.31,40.73 | Zinciriye Medresesi, Mardin'in eski kentinde, yamaçta yükselen ve iki yivli kubbesiyle dikkat çeken bir Artuklu medresesidir.
 Y741 | Lüzinyan Evi | Lefkoşa/Lefkoşa | Kale & Tarihi Yapı | Lüzinyan / Osmanlı |  | 35.18,33.36 | Lüzinyan Evi, Lefkoşa'nın surlarla çevrili eski kentinde, Arabahmet Mahallesi yakınında bulunan tarihi bir konaktır.
 Y742 | Nesturi Kilisesi | Gazimağusa/Gazimağusa | Dini Yapı | Lüzinyan |  | 35.12,33.94 | Nesturi Kilisesi, Gazimağusa'nın surlarla çevrili kentinde, 14.
+Y743 | Kapalıçarşı | Fatih/İstanbul | Kale & Tarihi Yapı | Osmanlı |  | 41.01,28.97 | Kapalıçarşı, İstanbul'un tarihi yarımadasında, dünyanın en eski ve en büyük kapalı çarşılarından biridir.
+Y744 | Mısır Çarşısı | Fatih/İstanbul | Kale & Tarihi Yapı | Osmanlı |  | 41.02,28.97 | Mısır Çarşısı, İstanbul'un Eminönü semtinde, Yeni Cami külliyesinin bir parçası olarak 17.
+Y745 | Yeni Cami | Fatih/İstanbul | Dini Yapı | Osmanlı |  | 41.02,28.97 | Yeni Cami, İstanbul'un Eminönü meydanında, Haliç'in ağzında yükselen büyük bir selatin camisidir.
+Y746 | Küçük Ayasofya Camii | Fatih/İstanbul | Dini Yapı | Bizans / Osmanlı |  | 41.00,28.97 | Küçük Ayasofya Camii, İstanbul'un Sultanahmet semtinde, İmparator Justinianus döneminde 527–536 yılları arasında Azizler Sergios ve Bakkhos Kilisesi…
+Y747 | Kılıç Ali Paşa Camii | Beyoğlu/İstanbul | Dini Yapı | Osmanlı |  | 41.03,28.98 | Kılıç Ali Paşa Camii, İstanbul'un Tophane semtinde, Osmanlı Kaptan-ı Deryası Kılıç Ali Paşa için 1580 yılında Mimar Sinan tarafından yapılmıştır.
+Y748 | Zeyrek Camii (Pantokrator Manastırı) | Fatih/İstanbul | Dini Yapı | Bizans / Osmanlı |  | 41.02,28.96 | Zeyrek Camii, İstanbul'un Fatih ilçesinde, 12.
+Y749 | Ortaköy Camii | Beşiktaş/İstanbul | Dini Yapı | Osmanlı |  | 41.05,29.03 | Ortaköy Camii (Büyük Mecidiye Camii), İstanbul'un Beşiktaş ilçesinde, Boğaz kıyısında 1854–1856 yıllarında Sultan Abdülmecid için mimar Nikoğos…
+Y750 | Atik Valide Külliyesi | Üsküdar/İstanbul | Dini Yapı | Osmanlı |  | 41.02,29.02 | Atik Valide Külliyesi, İstanbul'un Üsküdar ilçesinde, Sultan III.
+Y751 | Büyük Valide Han | Fatih/İstanbul | Kale & Tarihi Yapı | Osmanlı |  | 41.01,28.97 | Büyük Valide Han, İstanbul'da Kapalıçarşı'nın hemen yanında, 1651 yılında Kösem Sultan tarafından yaptırılmış büyük bir Osmanlı hanıdır.
+Y752 | Fatih Camii | Fatih/İstanbul | Dini Yapı | Osmanlı |  | 41.02,28.95 | Fatih Camii, İstanbul'un Fatih ilçesinde, Fatih Sultan Mehmet'in fetihten sonra 1463–1470 yıllarında yaptırdığı büyük külliyenin merkezidir.
+Y753 | Beyazıt Camii | Fatih/İstanbul | Dini Yapı | Osmanlı |  | 41.01,28.96 | Beyazıt Camii, İstanbul'un Beyazıt Meydanı'nda, Sultan II.
+Y754 | Nuruosmaniye Camii | Fatih/İstanbul | Dini Yapı | Osmanlı |  | 41.01,28.97 | Nuruosmaniye Camii, İstanbul'da Kapalıçarşı'nın girişinde, 1748'de Sultan I.
+Y755 | Tekfur Sarayı Müzesi | Fatih/İstanbul | Kale & Tarihi Yapı | Bizans / Osmanlı |  | 41.03,28.94 | Tekfur Sarayı, İstanbul'un Fatih ilçesinde, kara surlarının yanında yükselen geç Bizans dönemine ait bir saray yapısıdır.
+Y756 | Eski Cami (Edirne) | Merkez/Edirne | Dini Yapı | Osmanlı |  | 41.68,26.56 | Eski Cami, Edirne'nin merkezinde, Osmanlı'nın bu kenti başkent yaptığı dönemde, 1403'te Emir Süleyman tarafından başlatılıp 1414'te Çelebi Mehmed…
+Y757 | Üç Şerefeli Camii | Merkez/Edirne | Dini Yapı | Osmanlı |  | 41.68,26.55 | Üç Şerefeli Camii, Edirne'nin merkezinde, Sultan II.
+Y758 | Ali Paşa Çarşısı | Merkez/Edirne | Kale & Tarihi Yapı | Osmanlı |  | 41.67,26.56 | Ali Paşa Çarşısı, Edirne'nin merkezinde, Sadrazam Semiz Ali Paşa için 1569'da Mimar Sinan tarafından yapılmış uzun, kapalı bir çarşıdır.
+Y759 | Orhan Gazi Camii (Bursa) | Osmangazi/Bursa | Dini Yapı | Osmanlı |  | 40.18,29.06 | Orhan Gazi Camii, Bursa'nın tarihi çarşı bölgesinde, Osmanlı'nın ikinci hükümdarı Orhan Bey tarafından 1339'da yaptırılmıştır.
+Y760 | Yıldırım Bayezid Külliyesi | Yıldırım/Bursa | Dini Yapı | Osmanlı |  | 40.19,29.09 | Yıldırım Bayezid Külliyesi, Bursa'nın doğusunda, Sultan I.
+Y761 | Hüdavendigar (I. Murad) Camii | Osmangazi/Bursa | Dini Yapı | Osmanlı |  | 40.20,29.02 | Hüdavendigar Camii, Bursa'nın Çekirge semtinde, Sultan I.
+Y762 | Aslanhane Camii (Ahi Şerafettin) | Altındağ/Ankara | Dini Yapı | Selçuklu / Ahi |  | 39.94,32.87 | Aslanhane Camii (Ahi Şerafettin Camii), Ankara Kalesi'nin eteğinde, 1290 yılında Ahi Şerafettin tarafından yaptırılmıştır.
+Y763 | Eşrefoğlu Camii | Beyşehir/Konya | Dini Yapı | Beylikler |  | 37.68,31.72 | Eşrefoğlu Camii, Konya'nın Beyşehir ilçesinde, Eşrefoğulları Beyi Süleyman Bey tarafından 1296–1299 yıllarında yaptırılmıştır.
+Y764 | Afyonkarahisar Ulu Camii | Merkez/Afyonkarahisar | Dini Yapı | Selçuklu |  | 38.76,30.54 | Afyonkarahisar Ulu Camii, kentin kalesinin eteğindeki eski mahallelerde, 1272–1273 yıllarında Selçuklu döneminde yaptırılmıştır.
+Y765 | Sivrihisar Ulu Camii | Sivrihisar/Eskişehir | Dini Yapı | Selçuklu |  | 39.45,31.54 | Sivrihisar Ulu Camii, Eskişehir'in Sivrihisar ilçesinde, 1274 yılında Selçuklu döneminde bugünkü biçimini almıştır.
+Y766 | İsa Bey Camii | Selçuk/İzmir | Dini Yapı | Aydınoğulları |  | 37.95,27.37 | İsa Bey Camii, İzmir'in Selçuk ilçesinde, Ayasuluk Tepesi'nin eteğinde, Aydınoğulları Beyi İsa Bey için 1375'te mimar Ali bin Dımışki tarafından…
+Y767 | Venedik Sütunu | Lefkoşa/Lefkoşa | Kale & Tarihi Yapı | Venedik |  | 35.18,33.36 | Venedik Sütunu, Lefkoşa'nın surlarla çevrili eski kentinin merkezindeki Sarayönü (Atatürk) Meydanı'nda yükselen granit bir sütundur.
+Y768 | Girne Antik Limanı | Girne/Girne | Kale & Tarihi Yapı | Ortaçağ / Osmanlı |  | 35.34,33.32 | Girne Antik Limanı, Girne Kalesi'nin hemen yanında, kemerli kıyı evleri ve tarihi depolarla çevrili küçük ve korunaklı bir limandır.
