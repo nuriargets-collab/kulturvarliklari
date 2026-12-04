@@ -644,3 +644,24 @@ Y718|Canbulat Burcu ve Müzesi|Gazimağusa
 Y719|Venedik Sarayı (Palazzo del Provveditore)|Gazimağusa
 Y720|Rum Ortodoks St. George Kilisesi|Gazimağusa
 Y721|Akhiropiitos Manastırı|Girne
+Y722|Sultan II. Bayezid Külliyesi|Amasya
+Y723|Hunat Hatun Külliyesi|Kayseri
+Y724|Kayseri Ulu Camii|Kayseri
+Y725|Lala Mustafa Paşa Camii (Erzurum)|Erzurum
+Y726|Mardin Ulu Camii|Mardin
+Y727|Payas Sokullu Mehmet Paşa Külliyesi|Hatay
+Y728|Mor Yakup Kilisesi|Mardin
+Y729|Döner Kümbet|Kayseri
+Y730|Çifte Minareli Medrese (Erzurum)|Erzurum
+Y731|Çifte Minareli Medrese (Sivas)|Sivas
+Y732|Şifaiye Medresesi|Sivas
+Y733|Kral Kaya Mezarları|Amasya
+Y734|Trabzon Kalesi|Trabzon
+Y735|Giresun Adası (Aretias)|Giresun
+Y736|Tokat Kalesi|Tokat
+Y737|Ravanda Kalesi|Kilis
+Y738|Tumlu Kalesi|Adana
+Y739|Kastamonu Kalesi|Kastamonu
+Y740|Zinciriye Medresesi (Sultan İsa Medresesi)|Mardin
+Y741|Lüzinyan Evi|Lefkoşa
+Y742|Nesturi Kilisesi|Gazimağusa

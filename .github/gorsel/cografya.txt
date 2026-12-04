@@ -674,3 +674,24 @@ Y718|35.11980|33.94460|5.0|Canbulat Burcu ve Müzesi
 Y719|35.12540|33.94090|5.0|Venedik Sarayı (Palazzo del Provveditore)
 Y720|35.12400|33.94000|5.0|Rum Ortodoks St. George Kilisesi
 Y721|35.35319|33.19093|5.0|Akhiropiitos Manastırı
+Y722|40.65300|35.83180|5.0|Sultan II. Bayezid Külliyesi
+Y723|38.72070|35.49140|5.0|Hunat Hatun Külliyesi
+Y724|38.72300|35.48300|5.0|Kayseri Ulu Camii
+Y725|39.90700|41.27300|5.0|Lala Mustafa Paşa Camii (Erzurum)
+Y726|37.31272|40.73931|5.0|Mardin Ulu Camii
+Y727|36.76100|36.21600|5.0|Payas Sokullu Mehmet Paşa Külliyesi
+Y728|37.07200|41.21600|5.0|Mor Yakup Kilisesi
+Y729|38.71412|35.49574|5.0|Döner Kümbet
+Y730|39.90400|41.27600|5.0|Çifte Minareli Medrese (Erzurum)
+Y731|39.74700|37.01700|5.0|Çifte Minareli Medrese (Sivas)
+Y732|39.74760|37.01650|5.0|Şifaiye Medresesi
+Y733|40.65270|35.82900|5.0|Kral Kaya Mezarları
+Y734|41.00371|39.71978|5.0|Trabzon Kalesi
+Y735|40.92889|38.43611|5.0|Giresun Adası (Aretias)
+Y736|40.31750|36.54806|5.0|Tokat Kalesi
+Y737|36.85700|36.98800|5.0|Ravanda Kalesi
+Y738|37.14600|35.69900|5.0|Tumlu Kalesi
+Y739|41.37444|33.76972|5.0|Kastamonu Kalesi
+Y740|37.31300|40.73500|5.0|Zinciriye Medresesi (Sultan İsa Medresesi)
+Y741|35.17700|33.35700|5.0|Lüzinyan Evi
+Y742|35.12500|33.93850|5.0|Nesturi Kilisesi

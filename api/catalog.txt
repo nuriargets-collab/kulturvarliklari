@@ -1130,3 +1130,24 @@ Y718 | Canbulat Burcu ve Müzesi | Gazimağusa/Gazimağusa | Kale & Tarihi Yapı
 Y719 | Venedik Sarayı (Palazzo del Provveditore) | Gazimağusa/Gazimağusa | Kale & Tarihi Yapı | Lüzinyan / Venedik |  | 35.13,33.94 | Venedik Sarayı, Gazimağusa'nın merkezinde, Lala Mustafa Paşa Camii'nin karşısında bulunan Lüzinyan kraliyet sarayının kalıntılarıdır.
 Y720 | Rum Ortodoks St. George Kilisesi | Gazimağusa/Gazimağusa | Dini Yapı | Lüzinyan / Bizans |  | 35.12,33.94 | Rum Ortodoks St.
 Y721 | Akhiropiitos Manastırı | Alsancak/Girne | Dini Yapı | Bizans |  | 35.35,33.19 | Akhiropiitos Manastırı, Girne'nin Alsancak bölgesinde, antik Lambousa kentinin yakınında, deniz kıyısında bulunan bir Bizans manastırıdır.
+Y722 | Sultan Ii. Bayezid Külliyesi | Merkez/Amasya | Dini Yapı | Osmanlı |  | 40.65,35.83 | Sultan II.
+Y723 | Hunat Hatun Külliyesi | Melikgazi/Kayseri | Dini Yapı | Selçuklu |  | 38.72,35.49 | Hunat Hatun Külliyesi, Kayseri'nin merkezinde, Anadolu Selçuklu Sultanı I.
+Y724 | Kayseri Ulu Camii | Melikgazi/Kayseri | Dini Yapı | Danişmendli / Selçuklu |  | 38.72,35.48 | Kayseri Ulu Camii, kentin tarihi çarşısının yanında bulunan, Anadolu'nun en eski camilerinden biridir.
+Y725 | Lala Mustafa Paşa Camii (Erzurum) | Yakutiye/Erzurum | Dini Yapı | Osmanlı |  | 39.91,41.27 | Lala Mustafa Paşa Camii, Erzurum'un merkezinde, kentin Osmanlı döneminden kalan en önemli camilerinden biridir.
+Y726 | Mardin Ulu Camii | Artuklu/Mardin | Dini Yapı | Artuklu |  | 37.31,40.74 | Mardin Ulu Camii, eski Mardin'in taş evleri arasında, yivli kubbesi ve uzaktan görülen minaresiyle kentin en tanınmış yapılarından biridir.
+Y727 | Payas Sokullu Mehmet Paşa Külliyesi | Payas/Hatay | Kale & Tarihi Yapı | Osmanlı |  | 36.76,36.22 | Payas Sokullu Mehmet Paşa Külliyesi, Hatay'ın Payas ilçesinde, sadrazam Sokullu Mehmet Paşa tarafından 1574'te tamamlatılan büyük bir yol…
+Y728 | Mor Yakup Kilisesi | Nusaybin/Mardin | Dini Yapı | Geç Antik Çağ |  | 37.07,41.22 | Mor Yakup Kilisesi, Mardin'in Nusaybin ilçesinde, antik Nisibis kentinin merkezinde bulunan erken Hristiyanlık dönemine ait bir yapıdır.
+Y729 | Döner Kümbet | Melikgazi/Kayseri | Dini Yapı | Selçuklu |  | 38.71,35.50 | Döner Kümbet, Kayseri'nin merkezinde, Selçuklu döneminde 13.
+Y730 | Çifte Minareli Medrese (Erzurum) | Yakutiye/Erzurum | Dini Yapı | Selçuklu |  | 39.90,41.28 | Çifte Minareli Medrese, Erzurum'un merkezinde, kentin simgesi olan iki minareli taç kapısıyla tanınan büyük bir Selçuklu medresesidir.
+Y731 | Çifte Minareli Medrese (Sivas) | Merkez/Sivas | Dini Yapı | İlhanlı / Selçuklu |  | 39.75,37.02 | Sivas Çifte Minareli Medrese, kentin merkezindeki Selçuklu Parkı'nda, 1271'de İlhanlı veziri Şemseddin Cüveyni tarafından yaptırılmıştır.
+Y732 | Şifaiye Medresesi | Merkez/Sivas | Dini Yapı | Selçuklu |  | 39.75,37.02 | Şifaiye Medresesi, Sivas'ın merkezinde, Anadolu Selçuklu Sultanı I.
+Y733 | Kral Kaya Mezarları | Merkez/Amasya | Ören Yeri | Pontus |  | 40.65,35.83 | Kral Kaya Mezarları, Amasya'da Harşena Dağı'nın Yeşilırmak'a bakan sarp kayalıklarına oyulmuş anıtsal mezarlardır.
+Y734 | Trabzon Kalesi | Ortahisar/Trabzon | Kale & Tarihi Yapı | Bizans / Trabzon İmparatorluğu / Osmanlı |  | 41.00,39.72 | Trabzon Kalesi, kentin tarihi merkezini çevreleyen ve Aşağı, Orta ve Yukarı Hisar olarak üç bölümden oluşan sur sistemidir.
+Y735 | Giresun Adası (Aretias) | Merkez/Giresun | Ören Yeri | Antik / Bizans |  | 40.93,38.44 | Giresun Adası, Giresun kıyısının yaklaşık 1,5 km açığında, Doğu Karadeniz'in tek adasıdır.
+Y736 | Tokat Kalesi | Merkez/Tokat | Kale & Tarihi Yapı | Pontus / Bizans / Selçuklu |  | 40.32,36.55 | Tokat Kalesi, kentin ortasında yükselen sarp bir kayalığın üzerinde yer alır.
+Y737 | Ravanda Kalesi | Merkez/Kilis | Kale & Tarihi Yapı | Haçlı / Eyyubi |  | 36.86,36.99 | Ravanda Kalesi, Kilis'in kuzeyinde, geniş bir ovaya hâkim bir tepenin üzerinde yükselir.
+Y738 | Tumlu Kalesi | Ceyhan/Adana | Kale & Tarihi Yapı | Kilikya Ermeni Krallığı |  | 37.15,35.70 | Tumlu Kalesi, Adana'nın Ceyhan ilçesinde, Çukurova'nın düzlüğünden aniden yükselen kayalık bir tepenin üzerindedir.
+Y739 | Kastamonu Kalesi | Merkez/Kastamonu | Kale & Tarihi Yapı | Bizans / Çandaroğulları |  | 41.37,33.77 | Kastamonu Kalesi, kentin merkezine hâkim bir kayalık tepenin üzerinde yer alır.
+Y740 | Zinciriye Medresesi (Sultan İsa Medresesi) | Artuklu/Mardin | Dini Yapı | Artuklu |  | 37.31,40.73 | Zinciriye Medresesi, Mardin'in eski kentinde, yamaçta yükselen ve iki yivli kubbesiyle dikkat çeken bir Artuklu medresesidir.
+Y741 | Lüzinyan Evi | Lefkoşa/Lefkoşa | Kale & Tarihi Yapı | Lüzinyan / Osmanlı |  | 35.18,33.36 | Lüzinyan Evi, Lefkoşa'nın surlarla çevrili eski kentinde, Arabahmet Mahallesi yakınında bulunan tarihi bir konaktır.
+Y742 | Nesturi Kilisesi | Gazimağusa/Gazimağusa | Dini Yapı | Lüzinyan |  | 35.12,33.94 | Nesturi Kilisesi, Gazimağusa'nın surlarla çevrili kentinde, 14.
