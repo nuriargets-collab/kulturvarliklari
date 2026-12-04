@@ -1,1 +1,10 @@
-AME01|Antalya Mevlevihanesi|Antalya
+Y835|Mahperi Hatun Kervansarayı Pazar|Tokat
+Y836|Çardak Han|Denizli
+Y837|Kadınhanı|Konya
+Y838|Kuruçeşme Hanı|Konya
+Y839|Altınapa Hanı|Konya
+Y840|Ertokuş Hanı|Isparta
+Y841|Taşhan Hekimhan|Malatya
+Y842|Dündar Bey Medresesi|Isparta
+Y843|Lala Mustafa Paşa Camii Ilgın|Konya
+Y844|St George of the Latins|Gazimağusa
