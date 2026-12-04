@@ -1,16 +1,13 @@
-Y722|40.653|35.8318|Sultan Bayezid II Mosque Amasya
-Y724|38.723|35.483|Great Mosque of Kayseri
-Y725|39.907|41.273|Lala Mustafa Pasha Mosque Erzurum
-Y727|36.761|36.216|Sokullu Mehmet Pasha Complex Payas
-Y728|37.072|41.216|Mor Yakub Church Nusaybin
-Y730|39.904|41.276|Double Minaret Madrasa Erzurum
-Y731|39.747|37.017|Çifte Minareli Medrese Sivas
-Y732|39.7476|37.0165|Şifaiye Madrasa
-Y733|40.6527|35.829|Tombs of the Kings Amasya
-Y734|41.00371|39.71978|Trabzon Castle
-Y736|40.3175|36.54805556|Tokat Castle
-Y737|36.857|36.988|Ravanda Castle
-Y738|37.146|35.699|Tumlu Castle
-Y740|37.313|40.735|Zinciriye Madrasa
-Y741|35.177|33.357|Lusignan House Nicosia
-Y742|35.125|33.9385|Nestorian Church Famagusta
+Y743|41.0107|28.9681|Grand Bazaar Istanbul
+Y745|41.0168|28.9714|New Mosque Istanbul
+Y749|41.047330729014874|29.026808738806167|Ortaköy Mosque
+Y752|41.0195|28.9496|Fatih Mosque Istanbul
+Y753|41.0103|28.9649|Bayezid II Mosque Istanbul
+Y756|41.677|26.556|Old Mosque Edirne
+Y758|41.6745|26.5555|Ali Pasha Bazaar Edirne
+Y759|40.184|29.062|Orhan Gazi Mosque Bursa
+Y760|40.1915|29.086|Yıldırım Bayezid Mosque
+Y764|38.76|30.539|Great Mosque of Afyonkarahisar
+Y765|39.451|31.537|Sivrihisar Great Mosque
+Y767|35.1775|33.363|Venetian Column Nicosia
+Y768|35.3415|33.32|Kyrenia harbour
