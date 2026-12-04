@@ -1,24 +1,21 @@
-Y698|Otkhta Eklesia|Artvin
-Y699|Bana Cathedral|Erzurum
-Y700|Varagavank|Van
-Y701|Zernaki Tepe|Van
-Y702|Adilcevaz Castle|Bitlis
-Y703|Keçivan Castle|Kars
-Y704|Kuruçay Höyük|Burdur
-Y705|Musular|Aksaray
-Y706|Tepecik-Çiftlik|Niğde
-Y707|Ünye Castle|Ordu
-Y708|Tirebolu Castle|Giresun
-Y709|Kızlar Monastery|Trabzon
-Y710|Santa Gümüşhane|Gümüşhane
-Y711|Gagae|Antalya
-Y712|Magydos|Antalya
-Y713|Faustinopolis|Niğde
-Y714|Bedesten Nicosia|Lefkoşa
-Y715|Arab Ahmet Mosque|Lefkoşa
-Y716|Haydarpasha Mosque|Lefkoşa
-Y717|Büyük Hamam Nicosia|Lefkoşa
-Y718|Canbulat Bastion|Gazimağusa
-Y719|Palazzo del Provveditore Famagusta|Gazimağusa
-Y720|St George of the Greeks Famagusta|Gazimağusa
-Y721|Acheiropoietos Monastery|Girne
+Y722|Sultan Bayezid II Mosque Amasya|Amasya
+Y723|Hunat Hatun Complex|Kayseri
+Y724|Great Mosque of Kayseri|Kayseri
+Y725|Lala Mustafa Pasha Mosque Erzurum|Erzurum
+Y726|Great Mosque of Mardin|Mardin
+Y727|Sokullu Mehmet Pasha Complex Payas|Hatay
+Y728|Mor Yakub Church Nusaybin|Mardin
+Y729|Döner Kümbet|Kayseri
+Y730|Double Minaret Madrasa Erzurum|Erzurum
+Y731|Çifte Minareli Medrese Sivas|Sivas
+Y732|Şifaiye Madrasa|Sivas
+Y733|Tombs of the Kings Amasya|Amasya
+Y734|Trabzon Castle|Trabzon
+Y735|Giresun Island|Giresun
+Y736|Tokat Castle|Tokat
+Y737|Ravanda Castle|Kilis
+Y738|Tumlu Castle|Adana
+Y739|Kastamonu Castle|Kastamonu
+Y740|Zinciriye Madrasa|Mardin
+Y741|Lusignan House Nicosia|Lefkoşa
+Y742|Nestorian Church Famagusta|Gazimağusa
