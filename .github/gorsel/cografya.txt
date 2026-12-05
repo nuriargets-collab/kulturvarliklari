@@ -862,3 +862,13 @@ Y905|38.73750|34.66306|5.0|Açıksaray Örenyeri
 Y906|38.30120|34.25943|5.0|Selime Katedrali
 Y907|37.97030|34.67860|5.0|Hüdavend Hatun Türbesi
 Y908|37.96910|34.67820|5.0|Ak Medrese (Niğde)
+Y909|35.17106|33.37006|5.0|Lefkoşa Venedik Surları
+Y910|35.12077|33.51402|5.0|Kırklar Tekkesi
+Y911|38.31064|43.11725|5.0|Halime Hatun Kümbeti
+Y912|40.46360|31.20610|5.0|Mudurnu Yıldırım Bayezid Camii
+Y913|37.02700|37.97700|5.0|Birecik Kalesi
+Y914|40.02550|30.17940|5.0|Ertuğrul Gazi Türbesi
+Y915|40.39845|30.78580|5.0|Akşemseddin Türbesi
+Y916|38.74700|42.47800|5.0|Ahlat Ulu Kümbet
+Y917|39.37569|38.12239|5.0|Divriği Kalesi
+Y918|40.48387|40.99644|5.0|İspir Kalesi
