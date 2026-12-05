@@ -1,11 +1,10 @@
-Y898|Sultan Mahmud II Library|Lefkoşa
-Y899|Tomb of Hazrat Omar|Girne
-Y900|Taşkınpaşa Camii|Nevşehir
-Y901|Üçayak Byzantine Church|Kırşehir
-Y902|Kızıl Kilise|Aksaray
-Y903|Çobandede Bridge|Erzurum
-Y904|Eurymedon Bridge Aspendos|Antalya
-Y905|Açıksaray|Nevşehir
-Y906|Selime Cathedral|Aksaray
-Y907|Hüdavend Hatun Türbesi|Niğde
-Y908|Ak Medrese Niğde|Niğde
+Y909|Venetian Walls of Nicosia|Lefkoşa
+Y910|Kırklar Tekke|Lefkoşa
+Y911|Halime Hatun Kümbeti|Van
+Y912|Yıldırım Bayezid Camii Mudurnu|Bolu
+Y913|Birecik Castle|Şanlıurfa
+Y914|Ertuğrul Gazi Türbesi|Bilecik
+Y915|Akşemseddin Türbesi|Bolu
+Y916|Ulu Kümbet|Bitlis
+Y917|Divriği Kalesi|Sivas
+Y918|İspir Castle|Erzurum
