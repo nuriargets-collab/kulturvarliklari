@@ -1319,3 +1319,12 @@ Y915 | Akşemseddin Türbesi | Göynük/Bolu | Dini Yapı | Osmanlı |  | 40.40,
 Y916 | Ahlat Ulu Kümbet | Ahlat/Bitlis | Dini Yapı | Selçuklu |  | 38.75,42.48 | Ulu Kümbet, Bitlis'in Ahlat ilçesinde, Van Gölü kıyısına yakın Selçuklu meydan mezarlığının güneyinde yer alır.
 Y917 | Divriği Kalesi | Divriği/Sivas | Kale & Tarihi Yapı | Mengücekli |  | 39.38,38.12 | Divriği Kalesi, Sivas'ın Divriği ilçesinde, kente ve Çaltı Çayı vadisine hâkim sarp bir tepenin üzerinde yer alır.
 Y918 | İspir Kalesi | İspir/Erzurum | Kale & Tarihi Yapı | Orta Çağ |  | 40.48,41.00 | İspir Kalesi, Erzurum'un İspir ilçesinde, Çoruh Nehri'nin sol kıyısında, kente hâkim bir kayalığın üzerinde yer alır.
+Y919 | Panagia Apsinthiotissa Manastırı | Kaynakköy/Girne | Dini Yapı | Bizans |  | 35.28,33.39 | Panagia Apsinthiotissa Manastırı, Girne bölgesinde Beşparmak Dağları'nın güney eteğinde, Kaynakköy ile Taşkent arasında yer alır.
+Y920 | Sırçalı Medrese | Merkez/Konya | Dini Yapı | Selçuklu |  | 37.87,32.49 | Sırçalı Medrese, Konya'da Alaeddin Tepesi'nin güneyinde yer alır.
+Y921 | Kölük Camii | Melikgazi/Kayseri | Dini Yapı | Danişmendli / Selçuklu |  | 38.72,35.48 | Kölük Camii, Kayseri'de tarihî kent surlarının güneybatısında yer alan bir külliyenin parçasıdır.
+Y922 | Develi Ulu Camii (Sivasi Hatun Camii) | Develi/Kayseri | Dini Yapı | Selçuklu |  | 38.36,35.49 | Develi Ulu Camii, Kayseri'nin Develi ilçesinde, Sivasi Hatun Camii adıyla da bilinir.
+Y923 | Çapanoğlu Camii | Merkez/Yozgat | Dini Yapı | Osmanlı |  | 39.82,34.81 | Çapanoğlu Camii, Yozgat kent merkezinde yer alır.
+Y924 | Aşık Paşa Türbesi | Merkez/Kırşehir | Dini Yapı | Beylikler / İlhanlı |  | 39.15,34.17 | Aşık Paşa Türbesi, Kırşehir kent merkezinde yer alır.
+Y925 | Karavezir Külliyesi | Gülşehir/Nevşehir | Dini Yapı | Osmanlı |  | 38.74,34.62 | Karavezir Külliyesi, Nevşehir'in Gülşehir ilçesinin merkezinde yer alır.
+Y926 | Sultan Sazlığı Milli Parkı | Develi/Kayseri | Doğal Alan | Doğal |  | 38.34,35.27 | Sultan Sazlığı, Kayseri'nin güneyinde, Develi, Yahyalı ve Yeşilhisar ilçeleri arasındaki kapalı havzada yer alan büyük bir sulak alandır.
+Y927 | Ballıca Mağarası | Pazar/Tokat | Doğal Alan | Doğal |  | 40.23,36.30 | Ballıca Mağarası, Tokat'ın Pazar ilçesine bağlı Ballıca köyünün yakınında, yaklaşık 1085 metre yükseklikteki bir tepede yer alan bir damlataş…

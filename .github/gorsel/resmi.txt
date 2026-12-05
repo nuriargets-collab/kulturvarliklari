@@ -841,3 +841,12 @@ Y915|Akşemseddin Türbesi|Bolu
 Y916|Ahlat Ulu Kümbet|Bitlis
 Y917|Divriği Kalesi|Sivas
 Y918|İspir Kalesi|Erzurum
+Y919|Panagia Apsinthiotissa Manastırı|Girne
+Y920|Sırçalı Medrese|Konya
+Y921|Kölük Camii|Kayseri
+Y922|Develi Ulu Camii (Sivasi Hatun Camii)|Kayseri
+Y923|Çapanoğlu Camii|Yozgat
+Y924|Aşık Paşa Türbesi|Kırşehir
+Y925|Karavezir Külliyesi|Nevşehir
+Y926|Sultan Sazlığı Milli Parkı|Kayseri
+Y927|Ballıca Mağarası|Tokat
