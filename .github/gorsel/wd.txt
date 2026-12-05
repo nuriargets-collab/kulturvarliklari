@@ -1,15 +1,11 @@
-Y943|Achilleion|Çanakkale
-Y944|Percote|Çanakkale
-Y945|Thebe|Balıkesir
-Y946|Myriandrus|Hatay
-Y947|Antigonia|Hatay
-Y948|Cromna|Bartın
-Y949|Elegeia|Erzurum
-Y950|Apros|Tekirdağ
-Y951|Pordoselene|Balıkesir
-Y952|Leucae|İzmir
-Y953|Assesos|Aydın
-Y954|Carambis|Kastamonu
-Y955|Arzen|Siirt
-Y957|Pactya|Çanakkale
-Y956|Chrysokava|Girne
+Y898|Sultan Mahmud II Library|Lefkoşa
+Y899|Tomb of Hazrat Omar|Girne
+Y900|Taşkınpaşa Camii|Nevşehir
+Y901|Üçayak Byzantine Church|Kırşehir
+Y902|Kızıl Kilise|Aksaray
+Y903|Çobandede Bridge|Erzurum
+Y904|Eurymedon Bridge Aspendos|Antalya
+Y905|Açıksaray|Nevşehir
+Y906|Selime Cathedral|Aksaray
+Y907|Hüdavend Hatun Türbesi|Niğde
+Y908|Ak Medrese Niğde|Niğde

@@ -850,3 +850,18 @@ Y924|Aşık Paşa Türbesi|Kırşehir
 Y925|Karavezir Külliyesi|Nevşehir
 Y926|Sultan Sazlığı Milli Parkı|Kayseri
 Y927|Ballıca Mağarası|Tokat
+Y928|Aigospotamoi Savaş Alanı|Çanakkale
+Y929|Kardia Antik Kenti|Çanakkale
+Y930|Narekavank (Narek Manastırı) Kalıntıları|Van
+Y931|Arabissos Antik Kenti|Kahramanmaraş
+Y932|Zeleia Antik Kenti|Balıkesir
+Y933|Astakos Antik Kenti|Kocaeli
+Y934|Çandır Kalesi (Paperon)|Mersin
+Y935|Cafer Höyük|Malatya
+Y936|Değirmentepe Höyüğü|Malatya
+Y937|Drizipara Antik Kenti|Kırklareli
+Y938|İpsos Savaş Alanı|Afyonkarahisar
+Y939|Loulon Kalesi|Niğde
+Y940|Karussa Antik Kenti|Sinop
+Y941|Kypsela Antik Kenti|Edirne
+Y942|Ayia Irini Kutsal Alanı|Girne
