@@ -148,7 +148,11 @@ jobs:
           [ -z "$KEY" ] && { echo "IndexNow anahtarı yok"; exit 0; }
           B=https://kulturvarliklari.com.tr
           if echo "$MSG" | grep -q "\[tum-indeks\]"; then
-            grep -o '<loc>[^<]*</loc>' sitemap.xml | sed 's#</\?loc>##g' > urls.txt
+            # sitemap.xml bir dizin: içindeki asıl haritalardaki sayfa adresleri (il haritası önce)
+            cat sitemap-iller.xml sitemap-tr.xml sitemap-en.xml sitemap-de.xml sitemap-es.xml sitemap-ar.xml sitemap-zh.xml sitemap-hi.xml sitemap-ja.xml 2>/dev/null \
+              | grep -o '<loc>[^<]*</loc>' | sed 's#</\?loc>##g' | awk '!s[$0]++' > urls.txt
+          elif echo "$MSG" | grep -q "\[iller-indeks\]"; then
+            grep -o '<loc>[^<]*</loc>' sitemap-iller.xml | sed 's#</\?loc>##g' > urls.txt
           else
             git diff --name-only HEAD~1 HEAD -- '*.html' | grep -v '^\.github' | grep -v -E '^(404|offline)\.html$' \
               | sed -E 's#(^|/)index\.html$#\1#' | sed "s#^#$B/#" > urls.txt || true

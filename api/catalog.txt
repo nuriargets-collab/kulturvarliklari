@@ -1298,3 +1298,14 @@ Y894 | Alaaddin Bey Camii (Muş) | Merkez/Muş | Dini Yapı | Osmanlı |  | 38.7
 Y895 | Haspet Kalesi | Merkez/Muş | Kale & Tarihi Yapı | Orta Çağ |  | 38.71,41.51 | Haspet Kalesi, Muş merkeze bağlı Donatım köyü yakınlarında, dağ yamacında yer alan tarihi bir kaledir.
 Y896 | Termal Atatürk Köşkü | Termal/Yalova | Müze | Cumhuriyet |  | 40.60,29.17 | Termal Atatürk Köşkü, Yalova'nın Termal ilçesinde, kaplıcalar bölgesinde Atatürk'ün isteğiyle 1929'da Mimar Seyfi Hakkı Eldem tarafından 38 günde…
 Y897 | Kutup Osman Efendi Türbesi | Gazimağusa/Gazimağusa | Dini Yapı | Osmanlı |  | 35.12,33.94 | Kutup Osman Efendi Türbesi, Gazimağusa'da, Celvetî tarikatının önde gelen şeyhlerinden Atpazarî Osman Fazlî'nin mezarının bulunduğu türbedir.
+Y898 | Sultan Ii. Mahmut Kütüphanesi | Lefkoşa/Lefkoşa | Müze | Osmanlı |  | 35.18,33.36 | Sultan II.
+Y899 | Hz. Ömer Türbesi | Çatalköy/Girne | Dini Yapı | Osmanlı |  | 35.34,33.39 | Hz.
+Y900 | Taşkınpaşa Camii | Ürgüp/Nevşehir | Dini Yapı | Karamanoğulları |  | 38.49,34.95 | Taşkınpaşa Camii, Nevşehir'in Ürgüp ilçesine bağlı Taşkınpaşa köyündedir.
+Y901 | Üçayak Kilisesi | Merkez/Kırşehir | Dini Yapı | Bizans |  | 39.41,34.17 | Üçayak Kilisesi, Kırşehir'in kuzeyinde, Taburoğlu köyü yakınındaki bozkırda yer alır.
+Y902 | Kızıl Kilise (Sivrihisar) | Güzelyurt/Aksaray | Dini Yapı | Bizans |  | 38.26,34.43 | Kızıl Kilise, Aksaray'ın Güzelyurt ilçesine bağlı Sivrihisar köyü yakınında, Hasan Dağı'nın eteğindeki düzlükte tek başına yükselir.
+Y903 | Çobandede Köprüsü | Köprüköy/Erzurum | Kale & Tarihi Yapı | İlhanlı |  | 39.97,41.89 | Çobandede Köprüsü, Erzurum'un Köprüköy ilçesinde, Aras Nehri'nin Hasankale (Pasinler) ovasından aktığı yerde bulunur.
+Y904 | Aspendos (Köprüpazarı) Köprüsü | Serik/Antalya | Kale & Tarihi Yapı | Roma / Selçuklu |  | 36.91,31.16 | Aspendos Köprüsü, Antalya'nın Serik ilçesinde, Aspendos antik kentinin yakınında Köprüçay'ın (antik Eurymedon) üzerindedir.
+Y905 | Açıksaray Örenyeri | Gülşehir/Nevşehir | Ören Yeri | Bizans |  | 38.74,34.66 | Açıksaray Örenyeri, Nevşehir'in Gülşehir ilçesinin yaklaşık 3 km güneyinde, Nevşehir yolunun kenarında yer alır.
+Y906 | Selime Katedrali | Güzelyurt/Aksaray | Dini Yapı | Bizans |  | 38.30,34.26 | Selime Katedrali, Aksaray'ın Güzelyurt ilçesine bağlı Selime kasabasında, Ihlara Vadisi'nin Melendiz Çayı boyunca açıldığı ucunda yer alır.
+Y907 | Hüdavend Hatun Türbesi | Merkez/Niğde | Dini Yapı | Selçuklu / İlhanlı |  | 37.97,34.68 | Hüdavend Hatun Türbesi, Niğde kent merkezinde, kalenin eteğinde yer alır.
+Y908 | Ak Medrese (Niğde) | Merkez/Niğde | Dini Yapı | Karamanoğulları |  | 37.97,34.68 | Ak Medrese, Niğde kent merkezinde yer alır.

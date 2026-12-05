@@ -820,3 +820,14 @@ Y894|Alaaddin Bey Camii (Muş)|Muş
 Y895|Haspet Kalesi|Muş
 Y896|Termal Atatürk Köşkü|Yalova
 Y897|Kutup Osman Efendi Türbesi|Gazimağusa
+Y898|Sultan II. Mahmut Kütüphanesi|Lefkoşa
+Y899|Hz. Ömer Türbesi|Girne
+Y900|Taşkınpaşa Camii|Nevşehir
+Y901|Üçayak Kilisesi|Kırşehir
+Y902|Kızıl Kilise (Sivrihisar)|Aksaray
+Y903|Çobandede Köprüsü|Erzurum
+Y904|Aspendos (Köprüpazarı) Köprüsü|Antalya
+Y905|Açıksaray Örenyeri|Nevşehir
+Y906|Selime Katedrali|Aksaray
+Y907|Hüdavend Hatun Türbesi|Niğde
+Y908|Ak Medrese (Niğde)|Niğde
