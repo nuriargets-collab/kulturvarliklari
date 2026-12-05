@@ -865,3 +865,18 @@ Y939|Loulon Kalesi|Niğde
 Y940|Karussa Antik Kenti|Sinop
 Y941|Kypsela Antik Kenti|Edirne
 Y942|Ayia Irini Kutsal Alanı|Girne
+Y943|Akhilleion Antik Kenti|Çanakkale
+Y944|Perkote Antik Kenti|Çanakkale
+Y945|Thebe (Hypoplakia) Antik Kenti|Balıkesir
+Y946|Myriandos Antik Kenti|Hatay
+Y947|Antigonia Antik Kenti|Hatay
+Y948|Kromna Antik Kenti|Bartın
+Y949|Elegeia Antik Kenti|Erzurum
+Y950|Apros Antik Kenti|Tekirdağ
+Y951|Pordoselene Antik Kenti|Balıkesir
+Y952|Leukai Antik Kenti|İzmir
+Y953|Assesos Antik Kenti|Aydın
+Y954|Karambis (Kerempe Burnu)|Kastamonu
+Y955|Arzen Antik Kenti|Siirt
+Y956|Krizokava Antik Taş Ocağı ve Ayia Mavra|Girne
+Y957|Paktye Antik Kenti|Çanakkale
