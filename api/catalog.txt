@@ -1309,3 +1309,13 @@ Y905 | Açıksaray Örenyeri | Gülşehir/Nevşehir | Ören Yeri | Bizans |  | 3
 Y906 | Selime Katedrali | Güzelyurt/Aksaray | Dini Yapı | Bizans |  | 38.30,34.26 | Selime Katedrali, Aksaray'ın Güzelyurt ilçesine bağlı Selime kasabasında, Ihlara Vadisi'nin Melendiz Çayı boyunca açıldığı ucunda yer alır.
 Y907 | Hüdavend Hatun Türbesi | Merkez/Niğde | Dini Yapı | Selçuklu / İlhanlı |  | 37.97,34.68 | Hüdavend Hatun Türbesi, Niğde kent merkezinde, kalenin eteğinde yer alır.
 Y908 | Ak Medrese (Niğde) | Merkez/Niğde | Dini Yapı | Karamanoğulları |  | 37.97,34.68 | Ak Medrese, Niğde kent merkezinde yer alır.
+Y909 | Lefkoşa Venedik Surları | Lefkoşa/Lefkoşa | Kale & Tarihi Yapı | Venedik |  | 35.17,33.37 | Lefkoşa Venedik Surları, Lefkoşa'nın tarihi kent merkezini daire biçiminde çevreler.
+Y910 | Kırklar Tekkesi | Kırklar/Lefkoşa | Dini Yapı | Osmanlı |  | 35.12,33.51 | Kırklar Tekkesi, Lefkoşa'nın doğusunda, Ercan Havalimanı'nın güneyindeki Kırklar köyü yakınında yer alır.
+Y911 | Halime Hatun Kümbeti | Gevaş/Van | Dini Yapı | Orta Çağ |  | 38.31,43.12 | Halime Hatun Kümbeti, Van'ın Gevaş ilçesinde, Van Gölü kıyısındaki tarihi mezarlığın doğu ucunda yükselir.
+Y912 | Mudurnu Yıldırım Bayezid Camii | Mudurnu/Bolu | Dini Yapı | Osmanlı |  | 40.46,31.21 | Yıldırım Bayezid Camii, Bolu'nun Mudurnu ilçesinin merkezinde yer alır.
+Y913 | Birecik Kalesi | Birecik/Şanlıurfa | Kale & Tarihi Yapı | Orta Çağ |  | 37.03,37.98 | Birecik Kalesi, Şanlıurfa'nın Birecik ilçesinde, Fırat Nehri'nin sol kıyısında yükselen sarp bir kayalığın üzerinde yer alır.
+Y914 | Ertuğrul Gazi Türbesi | Söğüt/Bilecik | Dini Yapı | Osmanlı |  | 40.03,30.18 | Ertuğrul Gazi Türbesi, Bilecik'in Söğüt ilçesinde, Osmanlı Beyliği'nin kurucusu Osman Gazi'nin babası Ertuğrul Gazi'nin yattığı yerdir.
+Y915 | Akşemseddin Türbesi | Göynük/Bolu | Dini Yapı | Osmanlı |  | 40.40,30.79 | Akşemseddin Türbesi, Bolu'nun Göynük ilçesinde, Gazi Süleyman Paşa Camii'nin yanında yer alır.
+Y916 | Ahlat Ulu Kümbet | Ahlat/Bitlis | Dini Yapı | Selçuklu |  | 38.75,42.48 | Ulu Kümbet, Bitlis'in Ahlat ilçesinde, Van Gölü kıyısına yakın Selçuklu meydan mezarlığının güneyinde yer alır.
+Y917 | Divriği Kalesi | Divriği/Sivas | Kale & Tarihi Yapı | Mengücekli |  | 39.38,38.12 | Divriği Kalesi, Sivas'ın Divriği ilçesinde, kente ve Çaltı Çayı vadisine hâkim sarp bir tepenin üzerinde yer alır.
+Y918 | İspir Kalesi | İspir/Erzurum | Kale & Tarihi Yapı | Orta Çağ |  | 40.48,41.00 | İspir Kalesi, Erzurum'un İspir ilçesinde, Çoruh Nehri'nin sol kıyısında, kente hâkim bir kayalığın üzerinde yer alır.

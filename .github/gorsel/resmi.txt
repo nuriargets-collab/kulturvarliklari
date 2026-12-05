@@ -831,3 +831,13 @@ Y905|Açıksaray Örenyeri|Nevşehir
 Y906|Selime Katedrali|Aksaray
 Y907|Hüdavend Hatun Türbesi|Niğde
 Y908|Ak Medrese (Niğde)|Niğde
+Y909|Lefkoşa Venedik Surları|Lefkoşa
+Y910|Kırklar Tekkesi|Lefkoşa
+Y911|Halime Hatun Kümbeti|Van
+Y912|Mudurnu Yıldırım Bayezid Camii|Bolu
+Y913|Birecik Kalesi|Şanlıurfa
+Y914|Ertuğrul Gazi Türbesi|Bilecik
+Y915|Akşemseddin Türbesi|Bolu
+Y916|Ahlat Ulu Kümbet|Bitlis
+Y917|Divriği Kalesi|Sivas
+Y918|İspir Kalesi|Erzurum
