@@ -1,29 +1,5 @@
-Y387|Jandarma_Müzesi
-Y397|Acalissus
-Y341|Arneae
-Y366|Beldibi_Mağarası
-Y321|Etenna
-Y346|Gagae
-Y396|Isinda_(Pisidia)
-Y393|Kandyba
-Y394|Corydala
-Y355|Lamos_(Cilicia)
-Y340|Pednelissus
-Y300|Idyros
-Y316|Amyzon_(city)
-Y363|Perperene
-Y365|Tahtakuşlar_Ethnography_Museum
-Y373|Ali_Demirsoy_Natural_History_Museum
-Y370|Tayfun_Talipoğlu_Typewriter_Museum
-Y306|Turbessel
-Y311|Lapathus_(Cyprus)
-Y372|İskenderun_Naval_Museum
-Y375|Demirköy_Foundry
-MTM02|Tarsus_Museum
-Y336|Hyllarima
-Y344|Havza_Atatürk's_House_Museum
-Y310|Comana_Pontica
-Y376|Sebastopolis_Antik_Kenti
-Y322|Neandreia
-Y379|Camera_Museum,_Istanbul
-Y371|Natural_History_Museum_of_Ege_University
+Y919|Panagia Apsinthiotissa
+Y920|Sırçalı Medrese
+Y923|Çapanoğlu Mosque
+Y926|Sultan Marshes
+Y927|Ballıca Cave
