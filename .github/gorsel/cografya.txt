@@ -896,3 +896,18 @@ Y939|37.58300|34.69900|5.0|Loulon Kalesi
 Y940|41.80300|35.19600|5.0|Karussa Antik Kenti
 Y941|40.92500|26.39200|5.0|Kypsela Antik Kenti
 Y942|35.29868|32.96304|5.0|Ayia Irini Kutsal Alanı
+Y943|39.91300|26.15600|5.0|Akhilleion Antik Kenti
+Y944|40.27400|26.58900|5.0|Perkote Antik Kenti
+Y945|39.59700|27.02000|5.0|Thebe (Hypoplakia) Antik Kenti
+Y946|36.56600|36.11100|5.0|Myriandos Antik Kenti
+Y947|36.26300|36.23000|5.0|Antigonia Antik Kenti
+Y948|41.83000|32.67100|5.0|Kromna Antik Kenti
+Y949|39.94700|41.12000|5.0|Elegeia Antik Kenti
+Y950|40.92700|27.10700|5.0|Apros Antik Kenti
+Y951|39.33700|26.65500|5.0|Pordoselene Antik Kenti
+Y952|38.54700|26.85700|5.0|Leukai Antik Kenti
+Y953|37.48900|27.33700|5.0|Assesos Antik Kenti
+Y954|42.02000|33.34500|5.0|Karambis (Kerempe Burnu)
+Y955|37.97800|41.38400|5.0|Arzen Antik Kenti
+Y956|35.33880|33.32220|5.0|Krizokava Antik Taş Ocağı ve Ayia Mavra
+Y957|40.48500|26.78100|5.0|Paktye Antik Kenti
