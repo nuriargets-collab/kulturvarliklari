@@ -1,15 +1,15 @@
-Y928|Aegospotami|Çanakkale
-Y929|Cardia|Çanakkale
-Y930|Narekavank|Van
-Y931|Arabissus|Kahramanmaraş
-Y932|Zeleia|Balıkesir
-Y933|Astacus in Bithynia|Kocaeli
-Y934|Çandır Castle|Mersin
-Y935|Cafer Höyük|Malatya
-Y936|Değirmentepe|Malatya
-Y937|Drusipara|Kırklareli
-Y938|Ipsos|Afyonkarahisar
-Y939|Loulon|Niğde
-Y940|Carussa|Sinop
-Y941|Cypsela|Edirne
-Y942|Ayia Irini|Girne
+Y943|Achilleion|Çanakkale
+Y944|Percote|Çanakkale
+Y945|Thebe|Balıkesir
+Y946|Myriandrus|Hatay
+Y947|Antigonia|Hatay
+Y948|Cromna|Bartın
+Y949|Elegeia|Erzurum
+Y950|Apros|Tekirdağ
+Y951|Pordoselene|Balıkesir
+Y952|Leucae|İzmir
+Y953|Assesos|Aydın
+Y954|Carambis|Kastamonu
+Y955|Arzen|Siirt
+Y957|Pactya|Çanakkale
+Y956|Chrysokava|Girne
