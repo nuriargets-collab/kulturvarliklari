@@ -881,3 +881,18 @@ Y924|39.15129|34.16945|5.0|Aşık Paşa Türbesi
 Y925|38.74480|34.62370|5.0|Karavezir Külliyesi
 Y926|38.34000|35.27000|5.0|Sultan Sazlığı Milli Parkı
 Y927|40.22720|36.30140|5.0|Ballıca Mağarası
+Y928|40.36400|26.63100|5.0|Aigospotamoi Savaş Alanı
+Y929|40.54700|26.74100|5.0|Kardia Antik Kenti
+Y930|38.29700|42.92800|5.0|Narekavank (Narek Manastırı) Kalıntıları
+Y931|38.23900|36.90600|5.0|Arabissos Antik Kenti
+Y932|40.20400|27.59500|5.0|Zeleia Antik Kenti
+Y933|40.71500|29.92900|5.0|Astakos Antik Kenti
+Y934|37.01900|34.61500|5.0|Çandır Kalesi (Paperon)
+Y935|38.41700|38.75000|5.0|Cafer Höyük
+Y936|38.46000|38.46600|5.0|Değirmentepe Höyüğü
+Y937|41.30800|27.60700|5.0|Drizipara Antik Kenti
+Y938|38.85600|30.54900|5.0|İpsos Savaş Alanı
+Y939|37.58300|34.69900|5.0|Loulon Kalesi
+Y940|41.80300|35.19600|5.0|Karussa Antik Kenti
+Y941|40.92500|26.39200|5.0|Kypsela Antik Kenti
+Y942|35.29868|32.96304|5.0|Ayia Irini Kutsal Alanı
