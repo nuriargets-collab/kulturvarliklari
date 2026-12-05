@@ -872,3 +872,12 @@ Y915|40.39845|30.78580|5.0|Akşemseddin Türbesi
 Y916|38.74700|42.47800|5.0|Ahlat Ulu Kümbet
 Y917|39.37569|38.12239|5.0|Divriği Kalesi
 Y918|40.48387|40.99644|5.0|İspir Kalesi
+Y919|35.28333|33.38750|5.0|Panagia Apsinthiotissa Manastırı
+Y920|37.87003|32.49393|5.0|Sırçalı Medrese
+Y921|38.71880|35.48098|5.0|Kölük Camii
+Y922|38.36093|35.49163|5.0|Develi Ulu Camii (Sivasi Hatun Camii)
+Y923|39.82181|34.80564|5.0|Çapanoğlu Camii
+Y924|39.15129|34.16945|5.0|Aşık Paşa Türbesi
+Y925|38.74480|34.62370|5.0|Karavezir Külliyesi
+Y926|38.34000|35.27000|5.0|Sultan Sazlığı Milli Parkı
+Y927|40.22720|36.30140|5.0|Ballıca Mağarası
