@@ -850,3 +850,4 @@ Y894|38.74400|41.49500|5.0|Alaaddin Bey Camii (Muş)
 Y895|38.71358|41.51494|5.0|Haspet Kalesi
 Y896|40.60374|29.17472|5.0|Termal Atatürk Köşkü
 Y897|35.12450|33.94100|5.0|Kutup Osman Efendi Türbesi
+ISP02|38.30611|31.18972|5.0|Antiocheia Örenyeri
