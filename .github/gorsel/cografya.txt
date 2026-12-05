@@ -851,3 +851,14 @@ Y895|38.71358|41.51494|5.0|Haspet Kalesi
 Y896|40.60374|29.17472|5.0|Termal Atatürk Köşkü
 Y897|35.12450|33.94100|5.0|Kutup Osman Efendi Türbesi
 ISP02|38.30611|31.18972|5.0|Antiocheia Örenyeri
+Y898|35.17607|33.36428|5.0|Sultan II. Mahmut Kütüphanesi
+Y899|35.33593|33.38663|5.0|Hz. Ömer Türbesi
+Y900|38.48710|34.95390|5.0|Taşkınpaşa Camii
+Y901|39.41278|34.17083|5.0|Üçayak Kilisesi
+Y902|38.25983|34.42850|5.0|Kızıl Kilise (Sivrihisar)
+Y903|39.96985|41.88863|5.0|Çobandede Köprüsü
+Y904|36.91423|31.16300|5.0|Aspendos (Köprüpazarı) Köprüsü
+Y905|38.73750|34.66306|5.0|Açıksaray Örenyeri
+Y906|38.30120|34.25943|5.0|Selime Katedrali
+Y907|37.97030|34.67860|5.0|Hüdavend Hatun Türbesi
+Y908|37.96910|34.67820|5.0|Ak Medrese (Niğde)
