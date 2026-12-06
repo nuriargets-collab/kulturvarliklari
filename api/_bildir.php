@@ -1,16 +1,17 @@
 <?php
 /**
  * Formlardan gelen yeni kayıtlar için site sahibine kısa e-posta bildirimi.
- * Alıcı: kv_config.php > BILDIRIM_EPOSTA (yoksa YONETICI_EPOSTA, o da yoksa iletisim@kulturvarliklari.com.tr)
+ * Alıcı: her zaman iletisim@kulturvarliklari.com.tr (kv_config.php > BILDIRIM_EPOSTA varsa ona da kopya)
  * Gönderen: BULTEN_GONDEREN (yoksa bulten@kulturvarliklari.com.tr)
  * Günde en fazla 60 bildirim (spam ya da saldırı durumunda posta kutusu dolmasın).
  * E-postada parola yer almaz; bağlantıya parolayı siz eklersiniz.
  */
 declare(strict_types=1);
 function kv_bildir(array $CONFIG, string $konu, string $govde, string $replyTo = ''): void {
-    $to = (string)($CONFIG['BILDIRIM_EPOSTA'] ?? ($CONFIG['YONETICI_EPOSTA'] ?? ''));
-    if ($to === '') $to = 'iletisim@kulturvarliklari.com.tr';
-    if (!filter_var($to, FILTER_VALIDATE_EMAIL)) return;
+    // Tüm bildirimler her zaman iletisim@ adresine gider; ayarda başka bir adres varsa ona da kopya gider.
+    $to = 'iletisim@kulturvarliklari.com.tr';
+    $ek = (string)($CONFIG['BILDIRIM_EPOSTA'] ?? ($CONFIG['YONETICI_EPOSTA'] ?? ''));
+    if ($ek !== '' && strcasecmp($ek, $to) !== 0 && filter_var($ek, FILTER_VALIDATE_EMAIL)) $to .= ', ' . $ek;
     $from = (string)($CONFIG['BULTEN_GONDEREN'] ?? 'bulten@kulturvarliklari.com.tr');
     $tmp = sys_get_temp_dir() . '/kv_rehber';
     if (!is_dir($tmp)) @mkdir($tmp, 0700, true);

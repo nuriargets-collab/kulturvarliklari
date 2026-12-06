@@ -13,6 +13,7 @@
  */
 declare(strict_types=1);
 require_once __DIR__ . '/_ip.php';
+require_once __DIR__ . '/_yetki.php';
 header('X-Content-Type-Options: nosniff');
 header('Cache-Control: no-store');
 date_default_timezone_set('Europe/Istanbul');
@@ -82,7 +83,7 @@ header('Content-Type: text/html; charset=utf-8');
 header('X-Robots-Tag: noindex');
 $key = (string)($CONFIG['SAYAC_RAPOR_ANAHTARI'] ?? ($CONFIG['ERISIM_RAPOR_ANAHTARI'] ?? ($CONFIG['REKLAM_RAPOR_ANAHTARI'] ?? '')));
 $girilen = (string)($_POST['rapor'] ?? ($_GET['rapor'] ?? ''));
-if ($key === '' || !hash_equals($key, $girilen)) {
+if (!kv_yetki($key, $girilen)) {
     if ($girilen !== '') http_response_code(403);
     echo '<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ziyaretçi raporu</title>'
        . '<form method="post" style="font:16px system-ui;padding:40px;max-width:420px"><h1 style="font-size:20px">Ziyaretçi raporu</h1>'

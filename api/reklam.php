@@ -7,6 +7,7 @@
  * Kişisel veri tutulmaz; yalnızca reklam kimliği, gün ve sayılar saklanır.
  */
 declare(strict_types=1);
+require_once __DIR__ . '/_yetki.php';
 $CONFIG = [];
 foreach ([dirname(__DIR__, 2) . '/kv_config.php', __DIR__ . '/config.php'] as $f) {
     if (is_file($f)) { $c = include $f; if (is_array($c)) { $CONFIG = $c; break; } }
@@ -30,7 +31,7 @@ function bump(string $file, array $keys): void {
 if (isset($_GET['rapor'])) {
     header('Content-Type: text/html; charset=utf-8'); header('Cache-Control: no-store');
     $key = (string)($CONFIG['REKLAM_RAPOR_ANAHTARI'] ?? '');
-    if ($key === '' || !hash_equals($key, (string)$_GET['rapor'])) { http_response_code(403); exit('Yetkisiz'); }
+    if (!kv_yetki($key, $_GET['rapor'])) { http_response_code(403); exit('Yetkisiz'); }
     $d = json_decode((string)@file_get_contents($statFile), true) ?: [];
     echo '<meta name="robots" content="noindex"><style>body{font:14px system-ui;padding:20px}td,th{border:1px solid #ccc;padding:6px 10px}</style><h1>Reklam istatistikleri</h1><table><tr><th>Reklam</th><th>Ay</th><th>Görüntülenme</th><th>Web</th><th>Telefon</th><th>Yol tarifi</th></tr>';
     foreach ($d as $id => $months) foreach ($months as $m => $c)

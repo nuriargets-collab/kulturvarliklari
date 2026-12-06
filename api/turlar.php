@@ -10,6 +10,7 @@
  */
 declare(strict_types=1);
 require_once __DIR__ . '/_ip.php';
+require_once __DIR__ . '/_yetki.php';
 header('X-Content-Type-Options: nosniff');
 header('Cache-Control: no-store');
 date_default_timezone_set('Europe/Istanbul');
@@ -26,7 +27,8 @@ if (!is_dir($DIR)) @mkdir($DIR, 0755, true);
 $DB = $DIR . '/ilanlar.json';
 $SITE = 'https://kulturvarliklari.com.tr';
 $FROM = (string)($CONFIG['ILAN_GONDEREN'] ?? ($CONFIG['BULTEN_GONDEREN'] ?? 'bulten@kulturvarliklari.com.tr'));
-$ADMIN = (string)($CONFIG['BILDIRIM_EPOSTA'] ?? ($CONFIG['YONETICI_EPOSTA'] ?? 'iletisim@kulturvarliklari.com.tr'));
+$ADMIN = 'iletisim@kulturvarliklari.com.tr'; // tüm tur ilanı bildirimleri buraya
+$ADMIN_EK = (string)($CONFIG['BILDIRIM_EPOSTA'] ?? ($CONFIG['YONETICI_EPOSTA'] ?? ''));
 
 function load_db(): array { global $DB; $d = json_decode((string)@file_get_contents($DB), true); return is_array($d) ? $d : []; }
 function save_db(array $d): void { global $DB; @file_put_contents($DB, json_encode($d, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT), LOCK_EX); }
@@ -71,7 +73,7 @@ if (isset($_GET['liste'])) {
 /* ---------- yönetim ---------- */
 if (isset($_GET['yonet'])) {
     $pw = (string)($CONFIG['SAYAC_RAPOR_ANAHTARI'] ?? '');
-    if ($pw === '' || !hash_equals($pw, (string)$_GET['yonet'])) { http_response_code(403); exit('Yetkisiz'); }
+    if (!kv_yetki($pw, $_GET['yonet'])) { http_response_code(403); exit('Yetkisiz'); }
     $db = load_db(); $msg = '';
     foreach (['onayla' => 'onayli', 'gizle' => 'gizli', 'sil' => null] as $act => $state) {
         if (!isset($_GET[$act])) continue;
@@ -134,6 +136,7 @@ if (($in['a'] ?? '') === 'ilan') {
     $db[] = $r; save_db($db);
     send_mail($r['eposta'], 'İlanınız alındı: ' . $r['baslik'], "Merhaba {$r['yetkili']},\n\n\"{$r['baslik']}\" ilanınız Kültür Varlıkları'na ulaştı. İnceleme sonrası yayınlandığında size bilgi vereceğiz.\n\nKabul ettiğiniz ilan koşulları (sürüm " . KOSUL_SURUM . "): $SITE/ilan-kosullari.html\n\nBu başvuruyu siz yapmadıysanız bu e-postayı yanıtlayarak bildirin.");
     if ($ADMIN !== '') send_mail($ADMIN, 'Yeni tur ilanı: ' . $r['baslik'], "Yeni ilan onay bekliyor.\nFirma: {$r['firma']}\nBelge: {$r['belge']}\nE-posta: {$r['eposta']}\n\nYönetim: $SITE/api/turlar.php?yonet=PAROLANIZ");
+    if ($ADMIN_EK !== '' && strcasecmp($ADMIN_EK, $ADMIN) !== 0 && filter_var($ADMIN_EK, FILTER_VALIDATE_EMAIL)) send_mail($ADMIN_EK, 'Yeni tur ilanı: ' . $r['baslik'], "Yeni ilan onay bekliyor.\nFirma: {$r['firma']}\nBelge: {$r['belge']}\nE-posta: {$r['eposta']}\n\nYönetim: $SITE/api/turlar.php?yonet=PAROLANIZ");
     out(200, ['ok' => 1]);
 }
 

@@ -8,6 +8,7 @@
  */
 declare(strict_types=1);
 require_once __DIR__ . '/_ip.php';
+require_once __DIR__ . '/_yetki.php';
 require_once __DIR__ . '/_bildir.php';
 header('X-Content-Type-Options: nosniff');
 header('Cache-Control: no-store');
@@ -30,7 +31,7 @@ $h = fn($s) => htmlspecialchars((string)$s, ENT_QUOTES, 'UTF-8');
 $ALAN = ['saat' => 'Açılış saati / ücret', 'kapali' => 'Kapandı / restorasyonda', 'konum' => 'Konum / adres', 'bilgi' => 'Tarihî bilgi', 'foto' => 'Fotoğraf', 'diger' => 'Diğer', 'kazi_yayin' => 'Kazı: yayın önerisi (akademik)', 'kazi_duz' => 'Kazı: bilgi düzeltmesi (akademik)'];
 
 if ($_SERVER['REQUEST_METHOD'] === 'GET' && isset($_GET['rapor'])) {
-    if ($KEY === '' || !hash_equals($KEY, (string)$_GET['rapor'])) { http_response_code(403); exit('Parola hatalı ya da tanımlı değil.'); }
+    if (!kv_yetki($KEY, $_GET['rapor'])) { http_response_code(403); exit('Parola hatalı ya da tanımlı değil.'); }
     header('Content-Type: text/html; charset=utf-8'); header('X-Robots-Tag: noindex');
     $rows = $read();
     echo '<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Bilgi düzeltme bildirimleri</title>';
@@ -48,7 +49,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET' && isset($_GET['rapor'])) {
 }
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') jout(405, ['error' => 'method']);
 if (isset($_POST['islem'])) {
-    if ($KEY === '' || !hash_equals($KEY, (string)($_POST['parola'] ?? ''))) { http_response_code(403); exit('Parola hatalı.'); }
+    if (!kv_yetki($KEY, $_POST['parola'] ?? '')) { http_response_code(403); exit('Parola hatalı.'); }
     $id = (string)($_POST['id'] ?? ''); $rows = $read(); $out = [];
     foreach ($rows as $r) {
         if (($r['id'] ?? '') === $id) { if ($_POST['islem'] === 'sil') continue; $r['cozuldu'] = date('c'); $r['eposta'] = ''; }

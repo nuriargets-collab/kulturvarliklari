@@ -9,6 +9,7 @@
  */
 declare(strict_types=1);
 require_once __DIR__ . '/_ip.php';
+require_once __DIR__ . '/_yetki.php';
 require_once __DIR__ . '/_bildir.php';
 header('X-Content-Type-Options: nosniff');
 header('Cache-Control: no-store');
@@ -28,7 +29,7 @@ $texts = json_decode((string)@file_get_contents(__DIR__ . '/texts.json'), true) 
 $clean = fn($s, $n) => mb_substr(trim(preg_replace('/[\x00-\x1F\x7F]/u', '', (string)$s)), 0, $n);
 $read = fn(): array => is_file($log) ? array_values(array_filter(array_map(fn($l) => json_decode($l, true), file($log, FILE_IGNORE_NEW_LINES)))) : [];
 $h = fn($s) => htmlspecialchars((string)$s, ENT_QUOTES, 'UTF-8');
-$auth = fn($p) => $KEY !== '' && hash_equals($KEY, (string)$p);
+$auth = fn($p) => kv_yetki($KEY, $p);
 
 if ($_SERVER['REQUEST_METHOD'] === 'GET' && isset($_GET['rapor'])) {
     if (!$auth($_GET['rapor'])) { http_response_code(403); exit('Parola hatalı ya da tanımlı değil.'); }

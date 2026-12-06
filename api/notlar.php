@@ -10,6 +10,7 @@
  */
 declare(strict_types=1);
 require_once __DIR__ . '/_ip.php';
+require_once __DIR__ . '/_yetki.php';
 require_once __DIR__ . '/_bildir.php';
 header('X-Content-Type-Options: nosniff');
 header('Cache-Control: no-store');
@@ -47,7 +48,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET' && isset($_GET['sid'])) {
 
 // ---------- site sahibi: onay sayfası ----------
 if ($_SERVER['REQUEST_METHOD'] === 'GET' && isset($_GET['yonet'])) {
-    if ($KEY === '' || !hash_equals($KEY, (string)$_GET['yonet'])) { http_response_code(403); exit('Parola hatalı ya da tanımlı değil.'); }
+    if (!kv_yetki($KEY, $_GET['yonet'])) { http_response_code(403); exit('Parola hatalı ya da tanımlı değil.'); }
     header('Content-Type: text/html; charset=utf-8');
     header('X-Robots-Tag: noindex');
     $rows = $readPending();
@@ -70,7 +71,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') jout(405, ['error' => 'method']);
 
 // ---------- site sahibi: onayla / sil ----------
 if (isset($_POST['islem'])) {
-    if ($KEY === '' || !hash_equals($KEY, (string)($_POST['parola'] ?? ''))) { http_response_code(403); exit('Parola hatalı.'); }
+    if (!kv_yetki($KEY, $_POST['parola'] ?? '')) { http_response_code(403); exit('Parola hatalı.'); }
     $id = (string)($_POST['id'] ?? '');
     $rows = $readPending(); $keep = []; $hit = null;
     foreach ($rows as $r) { if (($r['id'] ?? '') === $id) $hit = $r; else $keep[] = $r; }

@@ -2,6 +2,7 @@ User-agent: *
 Allow: /
 Disallow: /qr/
 Disallow: /api/
+Disallow: /yonetim/
 
 Sitemap: https://kulturvarliklari.com.tr/sitemap.xml
 Sitemap: https://kulturvarliklari.com.tr/sitemap-iller.xml

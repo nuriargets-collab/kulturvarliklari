@@ -8,6 +8,7 @@
  */
 declare(strict_types=1);
 require_once __DIR__ . '/_ip.php';
+require_once __DIR__ . '/_yetki.php';
 require_once __DIR__ . '/_bildir.php';
 header('Content-Type: application/json; charset=utf-8');
 header('X-Content-Type-Options: nosniff');
@@ -27,7 +28,7 @@ $file = $dir . '/bildirimler.jsonl';
 // ---------- site sahibi raporu ----------
 if ($_SERVER['REQUEST_METHOD'] === 'GET') {
     $key = (string)($CONFIG['ERISIM_RAPOR_ANAHTARI'] ?? ($CONFIG['REKLAM_RAPOR_ANAHTARI'] ?? ''));
-    if ($key === '' || !hash_equals($key, (string)($_GET['rapor'] ?? ''))) out(403, ['error' => 'parola']);
+    if (!kv_yetki($key, $_GET['rapor'] ?? '')) out(403, ['error' => 'parola']);
     $rows = is_file($file) ? array_values(array_filter(array_map(fn($l) => json_decode($l, true), file($file, FILE_IGNORE_NEW_LINES)))) : [];
     out(200, ['adet' => count($rows), 'bildirimler' => $rows]);
 }

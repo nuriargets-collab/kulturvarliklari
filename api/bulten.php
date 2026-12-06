@@ -11,6 +11,7 @@
  */
 declare(strict_types=1);
 require_once __DIR__ . '/_ip.php';
+require_once __DIR__ . '/_yetki.php';
 header('X-Content-Type-Options: nosniff');
 header('Cache-Control: no-store');
 date_default_timezone_set('Europe/Istanbul');
@@ -46,7 +47,7 @@ function tx(string $l, int $i): string { global $T; return ($T[$l] ?? $T['en'])[
 /* ---------- abone listesi (site sahibi) ---------- */
 if (isset($_GET['liste'])) {
     $pw = (string)($CONFIG['SAYAC_RAPOR_ANAHTARI'] ?? '');
-    if ($pw === '' || !hash_equals($pw, (string)$_GET['liste'])) { http_response_code(403); page('Yetkisiz', 'Parola gerekli.'); }
+    if (!kv_yetki($pw, $_GET['liste'])) { http_response_code(403); page('Yetkisiz', 'Parola gerekli.'); }
     header('Content-Type: text/csv; charset=utf-8');
     header('Content-Disposition: attachment; filename="bulten-aboneler.csv"');
     echo "eposta,dil,tarih\n";
