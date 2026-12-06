@@ -920,3 +920,15 @@ Y994|Kenan Tepe|Diyarbakır
 Y995|Gedikli Karahöyük|Gaziantep
 Y996|Hacıtuğrul Höyüğü|Ankara
 Y997|Bitik Höyüğü|Ankara
+Y998|Tell Kurdu|Hatay
+Y999|Mezraa-Teleilat Höyüğü|Şanlıurfa
+Y1000|Tavşanlı Höyük|Kütahya
+Y1001|Dilkaya Höyüğü|Van
+Y1002|Sos Höyük|Erzurum
+Y1003|Kusura Höyüğü|Afyonkarahisar
+Y1004|Resuloğlu Höyüğü ve Mezarlığı|Çorum
+Y1005|Korucutepe|Elâzığ
+Y1006|Panaztepe|İzmir
+Y1007|Bakla Tepe|İzmir
+Y1008|Yassıhöyük|Kırşehir
+Y1009|Çakmaktepe|Şanlıurfa
