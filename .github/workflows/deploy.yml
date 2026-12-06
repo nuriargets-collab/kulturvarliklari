@@ -19,6 +19,9 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     timeout-minutes: 350
+    permissions:
+      contents: read
+      actions: read
     steps:
       - uses: actions/checkout@v4
         with:
@@ -52,8 +55,91 @@ jobs:
           echo "::add-mask::$HOST"
           echo "host=$HOST" >> "$GITHUB_OUTPUT"
           echo "Ayarlar tamam."
+      - name: Yükleme yolunu seç (R18)
+        id: yol
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HOST: ${{ steps.ayar.outputs.host }}
+          FU: ${{ steps.ayar.outputs.user }}
+          FP: ${{ steps.ayar.outputs.pass }}
+        run: |
+          # Son başarılı yayının sürümünü bul; değişen dosyaları ona göre hesapla.
+          BASE=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/deploy.yml/runs?status=success&branch=main&per_page=1" -q '.workflow_runs[0].head_sha' 2>/dev/null || true)
+          mod=eski
+          if [ -n "$BASE" ] && [ "$BASE" != "$GITHUB_SHA" ] && git fetch -q --depth=1 origin "$BASE" 2>/dev/null; then
+            ex='^(\.git|\.github/|\.cpanel\.yml$|README\.md$|KURULUM\.md$|api/config\.php$|ses/)'
+            git diff --no-renames --name-only --diff-filter=ACMT "$BASE" "$GITHUB_SHA" | grep -Ev "$ex" > degisen.txt || true
+            git diff --no-renames --name-only --diff-filter=D "$BASE" "$GITHUB_SHA" | grep -Ev "$ex" > silinen.txt || true
+            N=$(wc -l < degisen.txt); D=$(wc -l < silinen.txt)
+            echo "Son başarılı yayından bu yana değişen: $N dosya, silinen: $D dosya."
+            nabiz=$(curl -s --max-time 60 --user "$FU:$FP" "ftp://$HOST/kv_paket/nabiz.txt" || true)
+            simdi=$(date +%s)
+            if [[ "$nabiz" =~ ^[0-9]+$ ]] && [ $((simdi - nabiz)) -lt 1200 ]; then cron=evet; else cron=hayir; fi
+            echo "Sunucu paket açıcısı çalışıyor mu: $cron"
+            if [ "$N" -ge 300 ] && [ "$cron" = evet ]; then mod=paket; else mod=tek; fi
+          else
+            echo "Son başarılı yayın bulunamadı; eski FTP eşitleme yöntemi kullanılacak."
+          fi
+          echo "Seçilen yol: $mod"
+          echo "mod=$mod" >> "$GITHUB_OUTPUT"
+      - name: Hızlı yükleme — tek paket (R18)
+        id: paket
+        if: steps.yol.outputs.mod == 'paket'
+        env:
+          HOST: ${{ steps.ayar.outputs.host }}
+          FU: ${{ steps.ayar.outputs.user }}
+          FP: ${{ steps.ayar.outputs.pass }}
+        run: |
+          ID=$(date +%Y%m%d%H%M%S)-${GITHUB_SHA::7}
+          zip -q -X "paket-$ID.zip" -@ < degisen.txt
+          BOYUT=$(stat -c%s "paket-$ID.zip")
+          echo "Paket: $(wc -l < degisen.txt) dosya, $((BOYUT/1024/1024)) MB"
+          python3 - "$ID" "$BOYUT" "$GITHUB_SHA" <<'PY'
+          import json,sys
+          sil=[l.strip() for l in open("silinen.txt") if l.strip()]
+          json.dump({"id":sys.argv[1],"boyut":int(sys.argv[2]),"sha":sys.argv[3],"sil":sil},open(f"paket-{sys.argv[1]}.json","w"))
+          PY
+          curl -sS --retry 5 --retry-delay 30 --max-time 3000 --ftp-create-dirs --user "$FU:$FP" -T "paket-$ID.zip" "ftp://$HOST/kv_paket/"
+          curl -sS --retry 5 --retry-delay 10 --max-time 120 --user "$FU:$FP" -T "paket-$ID.json" "ftp://$HOST/kv_paket/"
+          echo "Paket yüklendi; sunucu birkaç dakika içinde açacak."
+      - name: Hızlı yükleme — yalnız değişen dosyalar (R18)
+        id: tek
+        if: steps.yol.outputs.mod == 'tek'
+        continue-on-error: true
+        env:
+          HOST: ${{ steps.ayar.outputs.host }}
+          FU: ${{ steps.ayar.outputs.user }}
+          FP: ${{ steps.ayar.outputs.pass }}
+        run: |
+          sudo apt-get -qq install -y lftp >/dev/null
+          python3 - <<'PY'
+          import os
+          q=lambda p:'"'+p.replace('\\','\\\\').replace('"','\\"')+'"'
+          deg=[l.strip() for l in open("degisen.txt") if l.strip()]
+          sil=[l.strip() for l in open("silinen.txt") if l.strip()]
+          L=["set ftp:ssl-allow no","set net:timeout 60","set net:max-retries 5","set net:reconnect-interval-base 10","set cmd:fail-exit no",
+             'open -u "$FU","$FP" "$HOST"'.replace("$FU",os.environ["FU"].replace('"','\\"')).replace("$FP",os.environ["FP"].replace('"','\\"')).replace("$HOST",os.environ["HOST"]),
+             "cd public_html"]
+          for d in sorted({os.path.dirname(p) for p in deg if os.path.dirname(p)}): L.append("mkdir -p -f "+q(d))
+          for p in deg: L.append("put -O "+q(os.path.dirname(p) or ".")+" "+q(p))
+          for p in sil: L.append("rm -f "+q(p))
+          open("yukle.lftp","w").write("\n".join(L)+"\n")
+          PY
+          echo "$(wc -l < degisen.txt) dosya tek tek yükleniyor, $(wc -l < silinen.txt) dosya siliniyor…"
+          lftp -f yukle.lftp > lftp.log 2>&1 || true
+          rm -f yukle.lftp
+          H=$(grep -ciE "access failed|login failed|fatal error|not connected|could not" lftp.log || true)
+          echo "Hata satırı: $H"; grep -iE "access failed|login failed|fatal error|not connected|could not" lftp.log | grep -v "rm: " | head -5 || true
+          # silme hataları (dosya zaten yoksa) önemsizdir; yükleme hatası varsa eski yönteme geç
+          Y=$(grep -iE "access failed|login failed|fatal error|not connected|could not" lftp.log | grep -vc "rm: " || true)
+          [ "$Y" -gt 0 ] && { echo "::warning::Bazı dosyalar yüklenemedi; eski yöntem çalışacak."; exit 1; }
+          echo "Tamam."
+      - name: Hızlı yükleme olmadıysa eski yönteme geç
+        if: steps.yol.outputs.mod == 'tek' && steps.tek.outcome == 'failure'
+        run: echo "Tek tek yükleme hata verdi; eski FTP eşitleme yöntemi çalışacak."
       - name: FTP yükleme (deneme 1)
         id: f1
+        if: steps.yol.outputs.mod == 'eski' || steps.tek.outcome == 'failure'
         continue-on-error: true
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
@@ -131,7 +217,8 @@ jobs:
       - name: Canlı sitede yeni sürümü doğrula
         run: |
           beklenen=$(grep -o "const V = '[^']*'" sw.js)
-          for i in 1 2 3 4 5 6 7 8 9 10 11 12; do
+          SAY=12; [ "${{ steps.yol.outputs.mod }}" = paket ] && SAY=90   # paket: sunucunun açması 15 dakikaya kadar sürebilir
+          for i in $(seq 1 $SAY); do
             canli=$(curl -s --max-time 30 -A "kv-izleme" "https://kulturvarliklari.com.tr/sw.js?t=$(date +%s)" | grep -o "const V = '[^']*'" || true)
             [ "$canli" = "$beklenen" ] && { echo "Canlı site güncel: $canli"; exit 0; }
             echo "Bekleniyor… canlı: ${canli:-yok}, beklenen: $beklenen"; sleep 10
