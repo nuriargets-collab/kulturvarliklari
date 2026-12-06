@@ -27,7 +27,7 @@ $clean = fn($s, $n) => mb_substr(trim(preg_replace('/[\x00-\x08\x0B\x0C\x0E-\x1F
 $read = fn(): array => is_file($file) ? array_values(array_filter(array_map(fn($l) => json_decode($l, true), file($file, FILE_IGNORE_NEW_LINES)))) : [];
 $write = function (array $rows) use ($file): void { @file_put_contents($file, implode('', array_map(fn($r) => json_encode($r, JSON_UNESCAPED_UNICODE) . "\n", $rows)), LOCK_EX); };
 $h = fn($s) => htmlspecialchars((string)$s, ENT_QUOTES, 'UTF-8');
-$ALAN = ['saat' => 'Açılış saati / ücret', 'kapali' => 'Kapandı / restorasyonda', 'konum' => 'Konum / adres', 'bilgi' => 'Tarihî bilgi', 'foto' => 'Fotoğraf', 'diger' => 'Diğer'];
+$ALAN = ['saat' => 'Açılış saati / ücret', 'kapali' => 'Kapandı / restorasyonda', 'konum' => 'Konum / adres', 'bilgi' => 'Tarihî bilgi', 'foto' => 'Fotoğraf', 'diger' => 'Diğer', 'kazi_yayin' => 'Kazı: yayın önerisi (akademik)', 'kazi_duz' => 'Kazı: bilgi düzeltmesi (akademik)'];
 
 if ($_SERVER['REQUEST_METHOD'] === 'GET' && isset($_GET['rapor'])) {
     if ($KEY === '' || !hash_equals($KEY, (string)$_GET['rapor'])) { http_response_code(403); exit('Parola hatalı ya da tanımlı değil.'); }
