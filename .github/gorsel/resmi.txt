@@ -907,3 +907,16 @@ Y981|Lamponeia Antik Kenti|Çanakkale
 Y982|Evciler Kalesi (Kızılbağ Kalesi)|Mersin
 Y983|Ciha Kalesi|Rize
 Y984|Melia Antik Kenti|Aydın
+Y985|Tilbeş Höyük|Şanlıurfa
+Y986|Akarçay Tepe|Şanlıurfa
+Y987|Bademağacı Höyüğü|Antalya
+Y988|Yenibademli Höyük|Çanakkale
+Y989|Erbaba Höyüğü|Konya
+Y990|Başur Höyük|Siirt
+Y991|Titriş Höyük|Şanlıurfa
+Y992|Çine-Tepecik Höyüğü|Aydın
+Y993|Kurban Höyük|Şanlıurfa
+Y994|Kenan Tepe|Diyarbakır
+Y995|Gedikli Karahöyük|Gaziantep
+Y996|Hacıtuğrul Höyüğü|Ankara
+Y997|Bitik Höyüğü|Ankara
