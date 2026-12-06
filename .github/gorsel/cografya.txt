@@ -911,3 +911,17 @@ Y954|42.02000|33.34500|5.0|Karambis (Kerempe Burnu)
 Y955|37.97800|41.38400|5.0|Arzen Antik Kenti
 Y956|35.33880|33.32220|5.0|Krizokava Antik Taş Ocağı ve Ayia Mavra
 Y957|40.48500|26.78100|5.0|Paktye Antik Kenti
+Y958|41.00500|27.69000|5.0|Heraion Teikhos Antik Kenti
+Y959|36.51700|34.05000|5.0|Mancınık Kalesi
+Y960|36.70639|34.25500|5.0|Dağlı Kalesi
+Y961|36.62639|34.13028|5.0|Yeniyurt Kalesi
+Y962|36.71700|34.45000|5.0|Tece Kalesi
+Y963|36.80250|34.45278|5.0|Cemilli Kalesi
+Y964|36.53300|34.10000|5.0|Emirzeli Ören Yeri
+Y965|36.10390|36.19280|5.0|Koz Kalesi (Kürşat Kalesi)
+Y966|39.68972|26.16333|5.0|Kolonai Antik Kenti
+Y967|40.20170|43.65470|5.0|Bagaran Antik Kenti (Kilittaşı)
+Y968|40.47528|43.54167|5.0|Mağazberd Kalesi
+Y969|38.97222|41.45111|5.0|Aştişat Ören Yeri (Yücetepe)
+Y970|36.62300|33.02600|5.0|Philadelphia Antik Kenti (Gökçeseki)
+Y971|36.26750|36.58667|5.0|Tell Cüdeyde Höyüğü

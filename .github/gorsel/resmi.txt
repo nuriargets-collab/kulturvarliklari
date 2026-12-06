@@ -880,3 +880,17 @@ Y954|Karambis (Kerempe Burnu)|Kastamonu
 Y955|Arzen Antik Kenti|Siirt
 Y956|Krizokava Antik Taş Ocağı ve Ayia Mavra|Girne
 Y957|Paktye Antik Kenti|Çanakkale
+Y958|Heraion Teikhos Antik Kenti|Tekirdağ
+Y959|Mancınık Kalesi|Mersin
+Y960|Dağlı Kalesi|Mersin
+Y961|Yeniyurt Kalesi|Mersin
+Y962|Tece Kalesi|Mersin
+Y963|Cemilli Kalesi|Mersin
+Y964|Emirzeli Ören Yeri|Mersin
+Y965|Koz Kalesi (Kürşat Kalesi)|Hatay
+Y966|Kolonai Antik Kenti|Çanakkale
+Y967|Bagaran Antik Kenti (Kilittaşı)|Kars
+Y968|Mağazberd Kalesi|Kars
+Y969|Aştişat Ören Yeri (Yücetepe)|Muş
+Y970|Philadelphia Antik Kenti (Gökçeseki)|Karaman
+Y971|Tell Cüdeyde Höyüğü|Hatay
