@@ -894,3 +894,16 @@ Y968|Mağazberd Kalesi|Kars
 Y969|Aştişat Ören Yeri (Yücetepe)|Muş
 Y970|Philadelphia Antik Kenti (Gökçeseki)|Karaman
 Y971|Tell Cüdeyde Höyüğü|Hatay
+Y972|Küllüoba Höyüğü|Eskişehir
+Y973|Hirbemerdon Tepe|Diyarbakır
+Y974|Üçtepe Höyüğü (Kurkh)|Diyarbakır
+Y975|Türkmen-Karahöyük|Konya
+Y976|Ayanlar Höyük (Gre Hut)|Şanlıurfa
+Y977|Harbetsuvan Tepesi|Şanlıurfa
+Y978|Horoztepe|Tokat
+Y979|Tille Höyük|Adıyaman
+Y980|Taş Kule (Pers Mezar Anıtı)|İzmir
+Y981|Lamponeia Antik Kenti|Çanakkale
+Y982|Evciler Kalesi (Kızılbağ Kalesi)|Mersin
+Y983|Ciha Kalesi|Rize
+Y984|Melia Antik Kenti|Aydın

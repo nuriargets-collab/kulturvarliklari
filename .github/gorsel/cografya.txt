@@ -925,3 +925,16 @@ Y968|40.47528|43.54167|5.0|Mağazberd Kalesi
 Y969|38.97222|41.45111|5.0|Aştişat Ören Yeri (Yücetepe)
 Y970|36.62300|33.02600|5.0|Philadelphia Antik Kenti (Gökçeseki)
 Y971|36.26750|36.58667|5.0|Tell Cüdeyde Höyüğü
+Y972|39.55600|30.74400|5.0|Küllüoba Höyüğü
+Y973|37.77800|41.01400|5.0|Hirbemerdon Tepe
+Y974|37.82000|40.53000|5.0|Üçtepe Höyüğü (Kurkh)
+Y975|37.62300|33.02900|5.0|Türkmen-Karahöyük
+Y976|37.18500|38.56100|5.0|Ayanlar Höyük (Gre Hut)
+Y977|37.04900|39.25200|5.0|Harbetsuvan Tepesi
+Y978|40.66300|36.54600|5.0|Horoztepe
+Y979|37.73300|38.88300|5.0|Tille Höyük
+Y980|38.66044|26.82258|5.0|Taş Kule (Pers Mezar Anıtı)
+Y981|39.53583|26.40889|5.0|Lamponeia Antik Kenti
+Y982|37.04056|34.49278|5.0|Evciler Kalesi (Kızılbağ Kalesi)
+Y983|41.10400|40.90000|5.0|Ciha Kalesi
+Y984|37.70900|27.21800|5.0|Melia Antik Kenti
