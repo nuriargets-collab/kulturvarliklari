@@ -3,7 +3,7 @@
  * kulturvarliklari.com.tr — Yönetim paneli (R17)
  *  Tek parolayla giriş (form; parola adres satırında görünmez), tüm form gönderileri tek ekranda,
  *  ilgili yönetim sayfalarına parolasız geçiş (oturum çerezi, yalnızca /api/ yolunda).
- *  Parola: kv_config.php > YONETIM_PAROLA (yoksa NOTLAR_ANAHTARI, o da yoksa ERISIM_RAPOR_ANAHTARI).
+ *  Parola: kv_config.php > YONETIM_PAROLA; tanımlı değilse NOTLAR / SAYAC_RAPOR / ERISIM_RAPOR / REKLAM_RAPOR anahtarlarından herhangi biri.
  *  Yanlış parola: aynı IP'den 15 dakikada en fazla 5 deneme.
  */
 declare(strict_types=1);
@@ -21,7 +21,12 @@ $CONFIG = [];
 foreach ([dirname(__DIR__, 2) . '/kv_config.php', __DIR__ . '/config.php'] as $f) {
     if (is_file($f)) { $c = include $f; if (is_array($c)) { $CONFIG = $c; break; } }
 }
-$PAROLA = (string)($CONFIG['YONETIM_PAROLA'] ?? ($CONFIG['NOTLAR_ANAHTARI'] ?? ($CONFIG['ERISIM_RAPOR_ANAHTARI'] ?? '')));
+// YONETIM_PAROLA tanımlıysa yalnız o geçerli; tanımlı değilse mevcut yönetim parolalarından herhangi biri kabul edilir.
+$PAROLALAR = [];
+if (!empty($CONFIG['YONETIM_PAROLA'])) $PAROLALAR = [(string)$CONFIG['YONETIM_PAROLA']];
+else foreach (['NOTLAR_ANAHTARI', 'SAYAC_RAPOR_ANAHTARI', 'ERISIM_RAPOR_ANAHTARI', 'REKLAM_RAPOR_ANAHTARI'] as $k) if (!empty($CONFIG[$k])) $PAROLALAR[] = (string)$CONFIG[$k];
+$PAROLA = $PAROLALAR ? 'var' : '';
+$dogru = function (string $g) use ($PAROLALAR): bool { $ok = false; foreach ($PAROLALAR as $p) if (hash_equals($p, $g)) $ok = true; return $ok; };
 $cacheRoot = dirname(__DIR__, 2) . '/kv_cache';
 if (!is_dir($cacheRoot)) $cacheRoot = __DIR__ . '/cache';
 $texts = json_decode((string)@file_get_contents(__DIR__ . '/texts.json'), true) ?: [];
@@ -57,7 +62,7 @@ if (!kv_yonetici()) {
         $den = array_values(array_filter(json_decode((string)@file_get_contents($ipf), true) ?: [], fn($t) => $t > time() - 900));
         if (count($den) >= 5) {
             $hata = 'Çok fazla yanlış deneme. 15 dakika sonra yeniden deneyin.';
-        } elseif ($PAROLA !== '' && hash_equals($PAROLA, (string)$_POST['parola'])) {
+        } elseif ($PAROLA !== '' && $dogru((string)$_POST['parola'])) {
             @unlink($ipf);
             kv_oturum_baslat(); session_regenerate_id(true);
             $_SESSION['kvy'] = 1; $_SESSION['son'] = time();
