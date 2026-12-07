@@ -944,3 +944,14 @@ Y1018|Seyitömer Höyük|Kütahya
 Y1019|Demircihöyük|Eskişehir
 Y1020|Köşk Höyük|Niğde
 Y1021|Aktopraklık Höyük ve Arkeopark|Bursa
+Y1022|Menteşe Höyük|Bursa
+Y1023|Kumtepe|Çanakkale
+Y1024|Topaklı Höyük|Nevşehir
+Y1025|Höyücek Höyük|Burdur
+Y1026|Karataş-Semayük|Antalya
+Y1027|Çeşme-Bağlararası|İzmir
+Y1028|Kululu Höyük ve Stelleri|Kayseri
+Y1029|Direkli Mağarası|Kahramanmaraş
+Y1030|Girmeler Mağarası|Muğla
+Y1031|Ege Gübre Neolitik Yerleşimi|İzmir
+Y1032|Süberde Höyük (Görüklük Tepe)|Konya

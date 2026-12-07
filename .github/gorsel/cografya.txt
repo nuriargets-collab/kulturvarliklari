@@ -975,3 +975,14 @@ Y1018|39.58100|29.86350|5.0|Seyitömer Höyük
 Y1019|39.85035|30.27052|5.0|Demircihöyük
 Y1020|37.84750|34.61222|5.0|Köşk Höyük
 Y1021|40.17323|28.77105|5.0|Aktopraklık Höyük ve Arkeopark
+Y1022|40.27669|29.52401|5.0|Menteşe Höyük
+Y1023|39.97892|26.19597|5.0|Kumtepe
+Y1024|39.00728|34.82677|5.0|Topaklı Höyük
+Y1025|37.45000|30.58330|5.0|Höyücek Höyük
+Y1026|36.75000|29.96667|5.0|Karataş-Semayük
+Y1027|38.31952|26.30498|5.0|Çeşme-Bağlararası
+Y1028|38.97600|36.14100|5.0|Kululu Höyük ve Stelleri
+Y1029|37.86308|36.64427|5.0|Direkli Mağarası
+Y1030|36.58879|29.38235|5.0|Girmeler Mağarası
+Y1031|38.74727|26.93255|5.0|Ege Gübre Neolitik Yerleşimi
+Y1032|37.34972|31.94528|5.0|Süberde Höyük (Görüklük Tepe)
