@@ -1,0 +1,32 @@
+name: koord
+on: push
+permissions:
+  contents: write
+jobs:
+  k:
+    runs-on: ubuntu-latest
+    steps:
+      - name: sorgula
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request, urllib.parse, time
+          H={"User-Agent":"kulturvarliklari-koord/1.0 (iletisim@kulturvarliklari.com.tr)"}
+          def get(u):
+              try: return json.load(urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=30))
+              except Exception as e: return {"err":str(e)}
+          Q=["Tatarlı Höyük","Kınık Höyük","Akalan","Dündartepe","Kaledoruğu","Büyük Güllücek","Sozopolis Pisidia","Apollonia Pisidia","Uluborlu Kalesi","Tymbrias","Timbriada","Prostanna","Conana","Vounous","Karmi Palealona","Karmi"]
+          for q in Q:
+              r=get("https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&limit=4&language=en&search="+urllib.parse.quote(q))
+              for e in r.get("search",[]):
+                  c=get("https://www.wikidata.org/w/api.php?action=wbgetclaims&format=json&property=P625&entity="+e["id"])
+                  v=c.get("claims",{}).get("P625",[])
+                  ll=v[0]["mainsnak"]["datavalue"]["value"] if v else None
+                  print("WD|",q,"|",e["id"],"|",e.get("label"),"|",e.get("description"),"|",ll and (ll["latitude"],ll["longitude"]))
+              n=get("https://nominatim.openstreetmap.org/search?format=json&limit=3&countrycodes=tr,cy&q="+urllib.parse.quote(q))
+              for x in (n if isinstance(n,list) else []):
+                  print("OSM|",q,"|",x.get("display_name")[:90],"|",x.get("lat"),x.get("lon"),"|",x.get("class"),x.get("type"))
+              time.sleep(1.2)
+          PY
+      - name: dali sil
+        if: always()
+        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete koord-z33 || true
