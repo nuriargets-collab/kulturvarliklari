@@ -996,3 +996,15 @@ Y1039|38.43640|43.45082|5.0|Yoncatepe Kalesi ve Nekropolü
 Y1040|40.26807|34.70857|5.0|Kalehisar Ören Yeri
 Y1041|39.73450|32.83020|5.0|Karaoğlan Höyüğü
 Y1042|40.59611|35.60389|5.0|Doğantepe Höyüğü
+Y1043|37.12276|36.05130|5.0|Tatarlı Höyük
+Y1044|37.93700|34.38000|5.0|Kınık Höyük
+Y1045|41.27194|36.15694|5.0|Akalan Kalesi
+Y1046|41.26952|36.33998|5.0|Dündartepe Höyüğü
+Y1047|41.08022|36.04180|5.0|Kaledoruğu Höyüğü
+Y1048|40.34070|34.74550|5.0|Büyük Güllücek Kaletepe Yerleşimi
+Y1049|38.07247|30.46989|5.0|Uluborlu Kalesi (Apollonia – Sozopolis)
+Y1050|37.80625|31.06309|5.0|Timbriada Antik Kenti
+Y1051|37.85278|30.82742|5.0|Prostanna Antik Kenti
+Y1052|37.95600|30.51500|5.0|Konane (Conana) Antik Kenti
+Y1053|35.30400|33.37602|5.0|Vounous Tunç Çağı Mezarlığı
+Y1054|35.31539|33.26667|5.0|Karmi (Karaman) Tunç Çağı Mezarlıkları

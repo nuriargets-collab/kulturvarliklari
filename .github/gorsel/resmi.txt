@@ -965,3 +965,15 @@ Y1039|Yoncatepe Kalesi ve Nekropolü|Van
 Y1040|Kalehisar Ören Yeri|Çorum
 Y1041|Karaoğlan Höyüğü|Ankara
 Y1042|Doğantepe Höyüğü|Amasya
+Y1043|Tatarlı Höyük|Adana
+Y1044|Kınık Höyük|Niğde
+Y1045|Akalan Kalesi|Samsun
+Y1046|Dündartepe Höyüğü|Samsun
+Y1047|Kaledoruğu Höyüğü|Samsun
+Y1048|Büyük Güllücek Kaletepe Yerleşimi|Çorum
+Y1049|Uluborlu Kalesi (Apollonia – Sozopolis)|Isparta
+Y1050|Timbriada Antik Kenti|Isparta
+Y1051|Prostanna Antik Kenti|Isparta
+Y1052|Konane (Conana) Antik Kenti|Isparta
+Y1053|Vounous Tunç Çağı Mezarlığı|Girne
+Y1054|Karmi (Karaman) Tunç Çağı Mezarlıkları|Girne
