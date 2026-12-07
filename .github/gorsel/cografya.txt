@@ -986,3 +986,13 @@ Y1029|37.86308|36.64427|5.0|Direkli Mağarası
 Y1030|36.58879|29.38235|5.0|Girmeler Mağarası
 Y1031|38.74727|26.93255|5.0|Ege Gübre Neolitik Yerleşimi
 Y1032|37.34972|31.94528|5.0|Süberde Höyük (Görüklük Tepe)
+Y1033|41.72167|27.22528|5.0|Aşağı Pınar Höyüğü ve Açık Hava Müzesi
+Y1034|41.71766|27.22114|5.0|Kanlıgeçit Höyüğü ve Açık Hava Müzesi
+Y1035|40.72108|26.09841|5.0|Hoca Çeşme Höyüğü
+Y1036|40.98960|29.04790|5.0|Fikirtepe Höyüğü
+Y1037|38.08422|29.53371|5.0|Ekşi Höyük
+Y1038|38.28178|34.57129|5.0|Kaletepe Deresi 3
+Y1039|38.43640|43.45082|5.0|Yoncatepe Kalesi ve Nekropolü
+Y1040|40.26807|34.70857|5.0|Kalehisar Ören Yeri
+Y1041|39.73450|32.83020|5.0|Karaoğlan Höyüğü
+Y1042|40.59611|35.60389|5.0|Doğantepe Höyüğü

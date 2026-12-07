@@ -955,3 +955,13 @@ Y1029|Direkli Mağarası|Kahramanmaraş
 Y1030|Girmeler Mağarası|Muğla
 Y1031|Ege Gübre Neolitik Yerleşimi|İzmir
 Y1032|Süberde Höyük (Görüklük Tepe)|Konya
+Y1033|Aşağı Pınar Höyüğü ve Açık Hava Müzesi|Kırklareli
+Y1034|Kanlıgeçit Höyüğü ve Açık Hava Müzesi|Kırklareli
+Y1035|Hoca Çeşme Höyüğü|Edirne
+Y1036|Fikirtepe Höyüğü|İstanbul
+Y1037|Ekşi Höyük|Denizli
+Y1038|Kaletepe Deresi 3|Niğde
+Y1039|Yoncatepe Kalesi ve Nekropolü|Van
+Y1040|Kalehisar Ören Yeri|Çorum
+Y1041|Karaoğlan Höyüğü|Ankara
+Y1042|Doğantepe Höyüğü|Amasya
