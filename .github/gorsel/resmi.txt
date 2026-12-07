@@ -932,3 +932,15 @@ Y1006|Panaztepe|İzmir
 Y1007|Bakla Tepe|İzmir
 Y1008|Yassıhöyük|Kırşehir
 Y1009|Çakmaktepe|Şanlıurfa
+Y1010|Uçhisar Kalesi|Nevşehir
+Y1011|Ortahisar Kalesi|Nevşehir
+Y1012|Öşk Vank Manastırı (Oşki)|Erzurum
+Y1013|Yeni Rabat Kilisesi|Artvin
+Y1014|Tbeti (Tibeti) Kilisesi|Artvin
+Y1015|Çukuriçi Höyük|İzmir
+Y1016|Ulucak Höyük|İzmir
+Y1017|Liman Tepe|İzmir
+Y1018|Seyitömer Höyük|Kütahya
+Y1019|Demircihöyük|Eskişehir
+Y1020|Köşk Höyük|Niğde
+Y1021|Aktopraklık Höyük ve Arkeopark|Bursa
