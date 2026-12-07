@@ -1,5 +1,11 @@
 name: koord
-on: push
+on:
+  workflow_dispatch:
+    inputs:
+      sadece:
+        required: false
+      dal:
+        required: false
 permissions:
   contents: write
 jobs:
