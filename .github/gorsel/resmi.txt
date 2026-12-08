@@ -977,3 +977,15 @@ Y1051|Prostanna Antik Kenti|Isparta
 Y1052|Konane (Conana) Antik Kenti|Isparta
 Y1053|Vounous Tunç Çağı Mezarlığı|Girne
 Y1054|Karmi (Karaman) Tunç Çağı Mezarlıkları|Girne
+Y1055|Öresin Han (Tepesidelik Han)|Aksaray
+Y1056|İshaklı (Sahip Ata) Kervansarayı|Afyonkarahisar
+Y1057|Durak Han|Sinop
+Y1058|Ezinepazar Hanı|Amasya
+Y1059|Kargı Han|Antalya
+Y1060|Eğirdir Han (II. Gıyaseddin Keyhüsrev Kervansarayı)|Isparta
+Y1061|Alacahan Kervansarayı|Sivas
+Y1062|Kızılören Han (Kandemir Han)|Konya
+Y1063|Çay Taş Medrese|Afyonkarahisar
+Y1064|Idyros Antik Kenti|Antalya
+Y1065|Neoklaudiopolis (Andrapa) Antik Kenti|Samsun
+Y1066|Arap Ahmet Paşa Camii|Lefkoşa

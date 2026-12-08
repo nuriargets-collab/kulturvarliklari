@@ -1008,3 +1008,15 @@ Y1051|37.85278|30.82742|5.0|Prostanna Antik Kenti
 Y1052|37.95600|30.51500|5.0|Konane (Conana) Antik Kenti
 Y1053|35.30400|33.37602|5.0|Vounous Tunç Çağı Mezarlığı
 Y1054|35.31539|33.26667|5.0|Karmi (Karaman) Tunç Çağı Mezarlıkları
+Y1055|38.47083|34.20306|5.0|Öresin Han (Tepesidelik Han)
+Y1056|38.53278|31.22833|5.0|İshaklı (Sahip Ata) Kervansarayı
+Y1057|41.41448|35.05613|5.0|Durak Han
+Y1058|40.56866|36.05566|5.0|Ezinepazar Hanı
+Y1059|37.00480|31.38017|5.0|Kargı Han
+Y1060|37.85062|30.85555|5.0|Eğirdir Han (II. Gıyaseddin Keyhüsrev Kervansarayı)
+Y1061|39.10585|37.59752|5.0|Alacahan Kervansarayı
+Y1062|37.87349|32.07641|5.0|Kızılören Han (Kandemir Han)
+Y1063|38.59296|31.02248|5.0|Çay Taş Medrese
+Y1064|36.59667|30.57333|5.0|Idyros Antik Kenti
+Y1065|41.14286|35.46160|5.0|Neoklaudiopolis (Andrapa) Antik Kenti
+Y1066|35.17710|33.35790|5.0|Arap Ahmet Paşa Camii
