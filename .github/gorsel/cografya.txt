@@ -965,7 +965,6 @@ Y1008|39.31900|34.07500|5.0|Yassıhöyük
 Y1009|37.08600|38.63000|5.0|Çakmaktepe
 Y1010|38.63033|34.80556|5.0|Uçhisar Kalesi
 Y1011|38.61994|34.86433|5.0|Ortahisar Kalesi
-Y1012|40.61371|41.54211|5.0|Öşk Vank Manastırı (Oşki)
 Y1013|41.07444|42.16611|5.0|Yeni Rabat Kilisesi
 Y1014|41.30444|42.38917|5.0|Tbeti (Tibeti) Kilisesi
 Y1015|37.92920|27.35940|5.0|Çukuriçi Höyük
@@ -1017,6 +1016,4 @@ Y1060|37.85062|30.85555|5.0|Eğirdir Han (II. Gıyaseddin Keyhüsrev Kervansaray
 Y1061|39.10585|37.59752|5.0|Alacahan Kervansarayı
 Y1062|37.87349|32.07641|5.0|Kızılören Han (Kandemir Han)
 Y1063|38.59296|31.02248|5.0|Çay Taş Medrese
-Y1064|36.59667|30.57333|5.0|Idyros Antik Kenti
 Y1065|41.14286|35.46160|5.0|Neoklaudiopolis (Andrapa) Antik Kenti
-Y1066|35.17710|33.35790|5.0|Arap Ahmet Paşa Camii

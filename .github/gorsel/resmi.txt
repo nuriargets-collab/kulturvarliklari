@@ -934,7 +934,6 @@ Y1008|Yassıhöyük|Kırşehir
 Y1009|Çakmaktepe|Şanlıurfa
 Y1010|Uçhisar Kalesi|Nevşehir
 Y1011|Ortahisar Kalesi|Nevşehir
-Y1012|Öşk Vank Manastırı (Oşki)|Erzurum
 Y1013|Yeni Rabat Kilisesi|Artvin
 Y1014|Tbeti (Tibeti) Kilisesi|Artvin
 Y1015|Çukuriçi Höyük|İzmir
@@ -986,6 +985,4 @@ Y1060|Eğirdir Han (II. Gıyaseddin Keyhüsrev Kervansarayı)|Isparta
 Y1061|Alacahan Kervansarayı|Sivas
 Y1062|Kızılören Han (Kandemir Han)|Konya
 Y1063|Çay Taş Medrese|Afyonkarahisar
-Y1064|Idyros Antik Kenti|Antalya
 Y1065|Neoklaudiopolis (Andrapa) Antik Kenti|Samsun
-Y1066|Arap Ahmet Paşa Camii|Lefkoşa
