@@ -1,11 +1,6 @@
-name: koord
+name: gorselqid
 on:
   workflow_dispatch:
-    inputs:
-      sadece:
-        required: false
-      dal:
-        required: false
 permissions:
   contents: write
 jobs:
@@ -14,25 +9,55 @@ jobs:
     steps:
       - name: sorgula
         run: |
+          mkdir -p out/t
           python3 - <<'PY'
-          import json, urllib.request, urllib.parse, time
-          H={"User-Agent":"kulturvarliklari-koord/1.0 (iletisim@kulturvarliklari.com.tr)"}
-          def get(u):
-              try: return json.load(urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=30))
-              except Exception as e: return {"err":str(e)}
-          Q=["Öresin Han","Tepesidelik Han","İshaklı Kervansarayı","Sahip Ata Han Sultandağı","Durak Han","Durağan Kervansarayı","Ezinepazar Hanı","Kargı Han","Eğirdir Han","Alacahan Kervansarayı","Kızılören Han","Çay Taş Medrese","Çay Medresesi","Idyros","Neoklaudiopolis","Arap Ahmet Camii","Arabahmet Mosque"]
-          for q in Q:
-              r=get("https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&limit=4&language=en&search="+urllib.parse.quote(q))
-              for e in r.get("search",[]):
-                  c=get("https://www.wikidata.org/w/api.php?action=wbgetclaims&format=json&property=P625&entity="+e["id"])
-                  v=c.get("claims",{}).get("P625",[])
-                  ll=v[0]["mainsnak"]["datavalue"]["value"] if v else None
-                  print("WD|",q,"|",e["id"],"|",e.get("label"),"|",e.get("description"),"|",ll and (ll["latitude"],ll["longitude"]))
-              n=get("https://nominatim.openstreetmap.org/search?format=json&limit=3&countrycodes=tr,cy&q="+urllib.parse.quote(q))
-              for x in (n if isinstance(n,list) else []):
-                  print("OSM|",q,"|",x.get("display_name")[:90],"|",x.get("lat"),x.get("lon"),"|",x.get("class"),x.get("type"))
-              time.sleep(1.2)
+          import json, urllib.request, urllib.parse, time, re
+          H={"User-Agent":"kulturvarliklari-gorsel/1.0 (iletisim@kulturvarliklari.com.tr)"}
+          def get(u, raw=False):
+              for i in range(3):
+                  try:
+                      b=urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=40).read()
+                      return b if raw else json.loads(b)
+                  except Exception as e: time.sleep(3)
+              return None if raw else {}
+          OK=re.compile(r"^(CC BY(-SA)? ?[0-9.]*|CC0( 1.0)?|Public domain|PD.*)$", re.I)
+          L=[["Y685", "Q1425353"], ["Y397", "Q415525"], ["Y341", "Q692995"], ["Y987", "Q798881"], ["Y366", "Q6073348"], ["AEL01", "Q109520172"], ["Y321", "Q1370995"], ["Y346", "Q6029441"], ["Y606", "Q6097357"], ["Y396", "Q1673973"], ["Y393", "Q681096"], ["Y1026", "Q138544005"], ["Y1059", "Q6024089"], ["Y583", "Q65056490"], ["Y616", "Q138603"], ["Y394", "Q6006985"], ["XTK01", "Q139433271"], ["Y355", "Q1609020"], ["Y550", "Q132716939"], ["Y712", "Q6732591"], ["Y340", "Q948459"], ["Y608", "Q1116048"], ["Y571", "Q1458167"], ["Y300", "Q19568927"], ["Y170", "Q804692"], ["DTM02", "Q109518867"], ["Y572", "Q1779768"], ["Y704", "Q1269403"], ["Y947", "Q2853228"], ["Y687", "Q3078440"], ["Y519", "Q6100243"], ["Y965", "Q1785767"], ["Y946", "Q3869131"], ["Y971", "Q6098593"], ["Y998", "Q11036281"], ["Y372", "Q28221546"], ["Y1060", "Q47463359"], ["Y635", "Q7447932"], ["Y1050", "Q2434483"], ["ISU01", "Q131901874"], ["Y931", "Q372545"], ["Y1029", "Q118955996"], ["ANR01", "Q28220948"], ["Y963", "Q16829084"], ["Y960", "Q5243719"], ["Y964", "Q15216608"], ["Y982", "Q65049581"], ["Y959", "Q6747679"], ["Y962", "Q28220761"], ["Y961", "Q51078176"], ["Y639", "Q11925259"], ["OSM01", "Q28221558"], ["Y881", "Q131390482"], ["Y535", "Q132182783"], ["BET01", "Q109518777"], ["Y862", "Q132752839"], ["Y632", "Q15823298"], ["Y686", "Q646120"], ["ELM02", "Q28221154"], ["Y1005", "Q6098662"], ["Y674", "Q2001555"], ["Y530", "Q88273428"], ["Y373", "Q28221511"], ["Y799", "Q6098580"], ["Y949", "Q3050629"], ["Y660", "Q1568966"], ["Y1002", "Q6097131"], ["Y874", "Q1000871"], ["Y967", "Q16372234"], ["Y226", "Q48741681"], ["Y703", "Q131902065"], ["Y968", "Q18785722"], ["Y936", "Q6098528"], ["Y529", "Q135035137"], ["Y969", "Q85743277"], ["Y565", "Q3670153"], ["Y532", "Q122938178"], ["Y891", "Q111529932"], ["Y892", "Q127788328"], ["Y564", "Q1914639"], ["Y1001", "Q6100842"], ["Y653", "Q133236759"], ["Y1039", "Q132182784"], ["Y701", "Q139432081"], ["Y618", "Q15806224"], ["Y1003", "Q6099931"], ["Y619", "Q29310814"], ["Y617", "Q616079"], ["Y1063", "Q131741445"], ["Y938", "Q2732880"], ["Y1056", "Q6099232"], ["Y554", "Q12874234"], ["Y316", "Q482135"], ["Y953", "Q4808759"], ["Y637", "Q1586010"], ["KDK01", "Q17621054"], ["Y984", "Q65070125"], ["Y553", "Q85791288"], ["Y684", "Q17266554"], ["Y992", "Q6098985"], ["Y506", "Q758257"], ["Y1037", "Q132182808"], ["Y574", "Q25711472"], ["Y507", "Q1302343"], ["Y1018", "Q6100614"], ["Y1000", "Q132182512"], ["Y650", "Q127430670"], ["Y628", "Q6007637"], ["Y1030", "Q132182799"], ["Y336", "Q1640541"], ["Y570", "Q5024669"], ["Y548", "Q56294628"], ["MRM01", "Q109521301"], ["Y652", "Q11950409"], ["Y576", "Q3990170"], ["Y601", "Q1293474"], ["Y669", "Q1758695"], ["Y556", "Q194810"], ["Y1007", "Q6103584"], ["Y1031", "Q139430785"], ["Y371", "Q28222005"], ["Y605", "Q5957170"], ["Y952", "Q1743491"], ["Y1017", "Q4261739"], ["Y1006", "Q6055963"], ["Y980", "Q108608426"], ["Y683", "Q135581841"], ["Y1016", "Q2477844"], ["Y1027", "Q132182360"], ["Y1015", "Q272932"], ["ODM02", "Q28220992"], ["Y613", "Q20473427"], ["Y671", "Q1026347"], ["XTS01", "Q25389006"], ["Y979", "Q6096173"], ["Y672", "Q1340632"], ["Y973", "Q6097390"], ["Y994", "Q6098540"], ["Y673", "Q959497"], ["Y974", "Q6099391"], ["Y010", "Q56260284"], ["Y995", "Q6096416"], ["Y567", "Q13651499"], ["Y306", "Q767968"], ["Y794", "Q139435661"], ["KLS02", "Q28136223"], ["Y955", "Q2866118"], ["Y990", "Q6100419"], ["Y986", "Q416103"], ["Y976", "Q132182828"], ["Y675", "Q1117607"], ["Y977", "Q108784502"], ["Y993", "Q6098962"], ["Y999", "Q1492821"], ["Y985", "Q6097368"], ["Y991", "Q6100053"], ["Y621", "Q4775050"], ["Y1009", "Q119166486"], ["Y538", "Q131902063"], ["Y311", "Q1329990"], ["Y581", "Q6053740"], ["Y604", "Q2967764"], ["Y910", "Q138647835"], ["Y579", "Q1993923"], ["Y867", "Q131741225"], ["Y1042", "Q5303878"], ["Y1058", "Q132752967"], ["Y1014", "Q111825"], ["Y1013", "Q1507787"], ["Y948", "Q17057722"], ["Y875", "Q28219863"], ["Y915", "Q109366855"], ["Y708", "Q6035004"], ["Y696", "Q5201382"], ["Y545", "Q134728192"], ["KSL01", "Q28221136"], ["ORM01", "Q28221100"], ["Y629", "Q128996554"], ["Y983", "Q61076505"], ["Y1045", "Q6081680"], ["Y216", "Q25475482"], ["Y1046", "Q6099102"], ["Y344", "Q6101856"], ["Y1047", "Q132182680"], ["Y1065", "Q12328532"], ["Y1057", "Q132752972"], ["Y940", "Q20667612"], ["Y978", "Q3140708"], ["Y310", "Q2140586"], ["Y376", "Q20191364"], ["Y596", "Q2635905"], ["Y561", "Q21527391"], ["Y522", "Q302511"], ["ZMM02", "Q118958363"], ["Y558", "Q11951926"], ["Y646", "Q15664482"], ["Y1040", "Q133236708"], ["Y1004", "Q6098698"], ["Y363", "Q7169524"], ["Y365", "Q6086521"], ["Y945", "Q2723626"], ["Y932", "Q3177640"], ["BLC01", "Q28220994"], ["Y1021", "Q6099398"], ["Y667", "Q6099594"], ["Y627", "Q1567560"], ["Y591", "Q377863"], ["Y1022", "Q1920950"], ["BOS01", "Q6025120"], ["Y1035", "Q1621624"], ["Y941", "Q6452298"], ["Y933", "Q4810504"], ["Y1033", "Q794733"], ["Y375", "Q20717664"], ["Y937", "Q928318"], ["Y1034", "Q6101067"], ["Y950", "Q4896286"], ["Y958", "Q5732571"], ["Y207", "Q6962152"], ["TMA01", "Q132681936"], ["Y590", "Q1462894"], ["Y896", "Q8047515"], ["Y201", "Q39057885"], ["Y928", "Q404513"], ["Y943", "Q340272"], ["Y588", "Q6003193"], ["Y516", "Q568043"], ["CHT01", "Q133259811"], ["Y929", "Q965581"], ["Y620", "Q3566306"], ["Y966", "Q6427503"], ["Y1023", "Q1132958"], ["Y981", "Q15241433"], ["Y587", "Q1229422"], ["Y322", "Q6984286"], ["Y651", "Q17155146"], ["Y957", "Q7123145"], ["Y944", "Q3558595"], ["Y586", "Q593737"], ["Y988", "Q6101700"], ["Y594", "Q810796"], ["Y1036", "Q6101929"], ["Y379", "Q132681961"], ["Y062", "Q3663033"], ["Y648", "Q1943168"], ["Y705", "Q134960776"], ["Y1055", "Q59260319"], ["Y997", "Q6092349"], ["Y996", "Q6094970"], ["Y387", "Q56440031"], ["Y1041", "Q6368563"], ["Y085", "Q16334461"], ["Y1019", "Q6099936"], ["Y542", "Q1250866"], ["Y559", "Q1513790"], ["Y972", "Q6101388"], ["Y370", "Q29831898"], ["Y103", "Q12812959"], ["Y678", "Q4159913"], ["Y970", "Q607993"], ["Y922", "Q97947246"], ["Y1028", "Q6604629"], ["Y782", "Q123532217"], ["Y839", "Q118947584"], ["Y989", "Q6100491"], ["Y838", "Q109863137"], ["Y1062", "Q94442833"], ["Y503", "Q139437152"], ["Y1032", "Q6100345"], ["Y975", "Q98115862"], ["Y890", "Q28136374"], ["Y833", "Q132752962"], ["KRU02", "Q28136202"], ["Y1008", "Q6098644"], ["MAZ02", "Q16889342"], ["NHC01", "Q109520382"], ["NHA01", "Q109520387"], ["Y1011", "Q95640040"], ["Y1024", "Q132182649"], ["Y1010", "Q112865630"], ["Y713", "Q165377"], ["Y1020", "Q1796799"], ["Y939", "Q16894345"], ["Y706", "Q2404102"], ["Y1061", "Q132752854"], ["Y521", "Q1413514"], ["Y923", "Q16256444"], ["Y528", "Q131901863"], ["Y609", "Q14751553"]]
+          C="https://commons.wikimedia.org/w/api.php?"
+          def info(titles):
+              j=get(C+urllib.parse.urlencode({"action":"query","format":"json","prop":"imageinfo","iiprop":"url|size|extmetadata|mime","iiurlwidth":500,"titles":"|".join(titles)}))
+              return list((j.get("query") or {}).get("pages",{}).values())
+          res={}
+          for sid,q in L:
+              e=get("https://www.wikidata.org/w/api.php?"+urllib.parse.urlencode({"action":"wbgetentities","format":"json","ids":q,"props":"claims|labels","languages":"tr|en"})).get("entities",{}).get(q,{})
+              cl=e.get("claims",{})
+              titles=["File:"+c["mainsnak"]["datavalue"]["value"] for c in cl.get("P18",[])[:2] if c["mainsnak"].get("datavalue")]
+              cat=[c["mainsnak"]["datavalue"]["value"] for c in cl.get("P373",[])[:1] if c["mainsnak"].get("datavalue")]
+              if cat:
+                  j=get(C+urllib.parse.urlencode({"action":"query","format":"json","list":"categorymembers","cmtitle":"Category:"+cat[0],"cmtype":"file","cmlimit":30}))
+                  for m in (j.get("query") or {}).get("categorymembers",[]):
+                      if m["title"] not in titles and re.search(r"\.jpe?g$",m["title"],re.I): titles.append(m["title"])
+              cands=[]
+              for i in range(0,len(titles),20):
+                  for pg in info(titles[i:i+20]):
+                      ii=(pg.get("imageinfo") or [{}])[0]; m=ii.get("extmetadata") or {}
+                      lic=(m.get("LicenseShortName") or {}).get("value","").strip()
+                      if not OK.match(lic) or ii.get("width",0)<1200 or ii.get("width",0)<ii.get("height",1): continue
+                      art=re.sub("<[^>]+>","",(m.get("Artist") or {}).get("value","")).strip()[:80]
+                      cands.append({"title":pg["title"],"p18":pg["title"] in titles[:2],"lic":lic,"artist":art,"page":ii.get("descriptionurl"),"thumb":ii.get("thumburl"),"url":ii.get("url"),"w":ii.get("width"),"h":ii.get("height")})
+              cands.sort(key=lambda c:(not c["p18"],-c["w"]))
+              cands=cands[:4]
+              for k,c in enumerate(cands):
+                  b=get(c["thumb"],raw=True)
+                  if b: open(f"out/t/{sid}_{k}.jpg","wb").write(b)
+              res[sid]={"q":q,"label":(e.get("labels",{}).get("tr") or e.get("labels",{}).get("en") or {}).get("value",""),"c":cands}
+              print(sid,q,len(cands),flush=True)
+              time.sleep(0.4)
+          json.dump(res,open("out/aday.json","w"),ensure_ascii=False,indent=1)
           PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: aday
+          path: out
       - name: dali sil
         if: always()
-        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete koord-z34 || true
+        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete gorsel-qid1 || true
