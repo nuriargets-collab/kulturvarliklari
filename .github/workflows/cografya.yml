@@ -1,30 +1,20 @@
-name: gorselindir
+name: teshis
 on:
   workflow_dispatch:
-permissions:
-  contents: write
 jobs:
   k:
     runs-on: ubuntu-latest
     steps:
-      - name: indir
+      - name: paket durumu
+        env:
+          HOST: ${{ secrets.FTP_SERVER }}
+          FU: ${{ secrets.FTP_USERNAME }}
+          FP: ${{ secrets.FTP_PASSWORD }}
         run: |
-          mkdir -p out/full
-          python3 - <<'PY'
-          import urllib.request, time
-          H={"User-Agent":"kulturvarliklari-gorsel/1.0 (iletisim@kulturvarliklari.com.tr)"}
-          for s,u in [["Y1067", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Uzunk%C3%B6pr%C3%BC_the_Long_Bridge_approach_from_north_6365.jpg/1920px-Uzunk%C3%B6pr%C3%BC_the_Long_Bridge_approach_from_north_6365.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y1068", "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Edirne_Gazi_Mihal_Bridge.JPG/1920px-Edirne_Gazi_Mihal_Bridge.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y1069", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/B%C3%BCy%C3%BCk%C3%A7ekmeceBridge_%2810%29.jpg/1920px-B%C3%BCy%C3%BCk%C3%A7ekmeceBridge_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y1071", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Cesnigir_paradise3.jpg/1920px-Cesnigir_paradise3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y1072", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/MisisBr%C3%BCcke.jpg/1920px-MisisBr%C3%BCcke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y1074", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Firtina_Deresi_%40_CamliHemsin.JPG/1920px-Firtina_Deresi_%40_CamliHemsin.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y1075", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Antiphonitis_1973_Kodachrome_35_mm.jpg/1920px-Antiphonitis_1973_Kodachrome_35_mm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"]]:
-              for i in range(3):
-                  try:
-                      open(f"out/full/{s}.jpg","wb").write(urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=60).read()); print(s,"ok"); break
-                  except Exception as e: print(s,e); time.sleep(5)
-              time.sleep(1)
-          PY
-      - name: sonucu dala yaz
-        run: |
-          cd out && git init -q && git checkout -q -b gorsel-veri-qid6 && git add -A
-          git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm full
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" gorsel-veri-qid6
+          echo "--- kv_paket listesi"; curl -s --max-time 60 --user "$FU:$FP" "ftp://$HOST/kv_paket/" | awk '{print $5, $6, $7, $8, $9}'
+          echo "--- son.json"; curl -s --max-time 60 --user "$FU:$FP" "ftp://$HOST/kv_paket/son.json"; echo
+          echo "--- nabiz"; n=$(curl -s --max-time 60 --user "$FU:$FP" "ftp://$HOST/kv_paket/nabiz.txt"); echo "$n simdi=$(date +%s) fark=$(( $(date +%s) - n ))"
+          for f in $(curl -s --max-time 60 --user "$FU:$FP" -l "ftp://$HOST/kv_paket/" | grep -E "ilerleme|hata|bozuk|\.json$" ); do echo "--- $f"; curl -s --max-time 60 --user "$FU:$FP" "ftp://$HOST/kv_paket/$f" | head -c 600; echo; done
       - name: dali sil
         if: always()
-        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete gorsel-qid5 || true
+        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete teshis1 || true
