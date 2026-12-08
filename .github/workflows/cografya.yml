@@ -1,11 +1,6 @@
-name: koord
+name: gorselqid
 on:
   workflow_dispatch:
-    inputs:
-      sadece:
-        required: false
-      dal:
-        required: false
 permissions:
   contents: write
 jobs:
@@ -14,25 +9,59 @@ jobs:
     steps:
       - name: sorgula
         run: |
+          mkdir -p out/t
           python3 - <<'PY'
-          import json, urllib.request, urllib.parse, time
-          H={"User-Agent":"kulturvarliklari-koord/1.0 (iletisim@kulturvarliklari.com.tr)"}
-          def get(u):
-              try: return json.load(urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=30))
-              except Exception as e: return {"err":str(e)}
-          Q=['Uzunköprü Bridge', 'Gazi Mihal Bridge', 'Kanuni Sultan Suleiman bridge', 'Alpullu Köprüsü', 'Sinanlı Köprüsü', 'Sokullu Mehmet Paşa Köprüsü Alpullu', 'Çeşnigir Bridge', 'Misis Bridge', 'Eurymedon Bridge Selge', 'Şenyuva Köprüsü', 'Şenyuva Bridge', 'Antiphonitis', 'Monastery of Saint Barnabas', 'Apostolos Varnavas', 'Aphendrika', 'Afendrika']
-          for q in Q:
-              r=get("https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&limit=4&language=en&search="+urllib.parse.quote(q))
-              for e in r.get("search",[]):
-                  c=get("https://www.wikidata.org/w/api.php?action=wbgetclaims&format=json&property=P625&entity="+e["id"])
-                  v=c.get("claims",{}).get("P625",[])
-                  ll=v[0]["mainsnak"]["datavalue"]["value"] if v else None
-                  print("WD|",q,"|",e["id"],"|",e.get("label"),"|",e.get("description"),"|",ll and (ll["latitude"],ll["longitude"]))
-              n=get("https://nominatim.openstreetmap.org/search?format=json&limit=3&countrycodes=tr,cy&q="+urllib.parse.quote(q))
-              for x in (n if isinstance(n,list) else []):
-                  print("OSM|",q,"|",x.get("display_name")[:90],"|",x.get("lat"),x.get("lon"),"|",x.get("class"),x.get("type"))
-              time.sleep(1.2)
+          import json, urllib.request, urllib.parse, time, re
+          H={"User-Agent":"kulturvarliklari-gorsel/1.0 (iletisim@kulturvarliklari.com.tr)"}
+          def get(u, raw=False):
+              for i in range(3):
+                  try:
+                      b=urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=40).read()
+                      return b if raw else json.loads(b)
+                  except Exception as e: time.sleep(3)
+              return None if raw else {}
+          OK=re.compile(r"^(CC BY(-SA)? ?[0-9.]*|CC0( 1.0)?|Public domain|PD.*)$", re.I)
+          L=[["Y1067", "Q6053470"], ["Y1068", "Q16838524"], ["Y1069", "Q1394625"], ["Y1070", "Q127060253"], ["Y1071", "Q19613355"], ["Y1072", "?Misis Bridge"], ["Y1073", "?Eurymedon Bridge (Selge)"], ["Y1074", "Q61076454"], ["Y1075", "Q4775105"], ["Y1076", "?Monastery of Saint Barnabas"], ["Y1077", "Q98650933"]]
+          C="https://commons.wikimedia.org/w/api.php?"
+          def info(titles):
+              j=get(C+urllib.parse.urlencode({"action":"query","format":"json","prop":"imageinfo","iiprop":"url|size|extmetadata|mime","iiurlwidth":500,"titles":"|".join(titles)}))
+              return list((j.get("query") or {}).get("pages",{}).values())
+          res={}
+          for sid,q in L:
+              if q.startswith("?"):
+                  r=get("https://www.wikidata.org/w/api.php?"+urllib.parse.urlencode({"action":"wbsearchentities","format":"json","language":"en","limit":1,"search":q[1:]}))
+                  q=(r.get("search") or [{"id":"Q0"}])[0]["id"]
+              e=get("https://www.wikidata.org/w/api.php?"+urllib.parse.urlencode({"action":"wbgetentities","format":"json","ids":q,"props":"claims|labels","languages":"tr|en"})).get("entities",{}).get(q,{})
+              cl=e.get("claims",{})
+              titles=["File:"+c["mainsnak"]["datavalue"]["value"] for c in cl.get("P18",[])[:2] if c["mainsnak"].get("datavalue")]
+              cat=[c["mainsnak"]["datavalue"]["value"] for c in cl.get("P373",[])[:1] if c["mainsnak"].get("datavalue")]
+              if cat:
+                  j=get(C+urllib.parse.urlencode({"action":"query","format":"json","list":"categorymembers","cmtitle":"Category:"+cat[0],"cmtype":"file","cmlimit":30}))
+                  for m in (j.get("query") or {}).get("categorymembers",[]):
+                      if m["title"] not in titles and re.search(r"\.jpe?g$",m["title"],re.I): titles.append(m["title"])
+              cands=[]
+              for i in range(0,len(titles),20):
+                  for pg in info(titles[i:i+20]):
+                      ii=(pg.get("imageinfo") or [{}])[0]; m=ii.get("extmetadata") or {}
+                      lic=(m.get("LicenseShortName") or {}).get("value","").strip()
+                      if not OK.match(lic) or ii.get("width",0)<1200 or ii.get("width",0)<ii.get("height",1): continue
+                      art=re.sub("<[^>]+>","",(m.get("Artist") or {}).get("value","")).strip()[:80]
+                      cands.append({"title":pg["title"],"p18":pg["title"] in titles[:2],"lic":lic,"artist":art,"page":ii.get("descriptionurl"),"thumb":ii.get("thumburl"),"url":ii.get("url"),"w":ii.get("width"),"h":ii.get("height")})
+              cands.sort(key=lambda c:(not c["p18"],-c["w"]))
+              cands=cands[:4]
+              for k,c in enumerate(cands):
+                  b=get(c["thumb"],raw=True)
+                  if b: open(f"out/t/{sid}_{k}.jpg","wb").write(b)
+              res[sid]={"q":q,"label":(e.get("labels",{}).get("tr") or e.get("labels",{}).get("en") or {}).get("value",""),"c":cands}
+              print(sid,q,len(cands),flush=True)
+              time.sleep(0.4)
+          json.dump(res,open("out/aday.json","w"),ensure_ascii=False,indent=1)
           PY
+      - name: sonucu dala yaz
+        run: |
+          cd out && git init -q && git checkout -q -b gorsel-veri-qid && git add -A
+          git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm aday
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" gorsel-veri-qid5
       - name: dali sil
         if: always()
-        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete koord-z35 || true
+        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete gorsel-qid4 || true
