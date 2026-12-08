@@ -7,14 +7,16 @@ jobs:
     steps:
       - name: paket durumu
         env:
-          HOST: ${{ secrets.FTP_SERVER }}
-          FU: ${{ secrets.FTP_USERNAME }}
-          FP: ${{ secrets.FTP_PASSWORD }}
+          FU0: ${{ secrets.FTP_USERNAME || secrets.USERNAME || vars.FTP_USERNAME }}
+          FP0: ${{ secrets.FTP_PASSWORD || secrets.PASSWORD || vars.FTP_PASSWORD }}
         run: |
+          HOST=ftp.kulturvarliklari.com.tr
+          FU=$(printf '%s' "$FU0" | sed -E 's/^[[:space:]]+//; s/[[:space:]]+$//'); FP=$(printf '%s' "$FP0" | sed -E 's/^[[:space:]]+//; s/[[:space:]]+$//')
+          echo "::add-mask::$FU"; echo "::add-mask::$FP"
           echo "--- kv_paket listesi"; curl -s --max-time 60 --user "$FU:$FP" "ftp://$HOST/kv_paket/" | awk '{print $5, $6, $7, $8, $9}'
           echo "--- son.json"; curl -s --max-time 60 --user "$FU:$FP" "ftp://$HOST/kv_paket/son.json"; echo
           echo "--- nabiz"; n=$(curl -s --max-time 60 --user "$FU:$FP" "ftp://$HOST/kv_paket/nabiz.txt"); echo "$n simdi=$(date +%s) fark=$(( $(date +%s) - n ))"
           for f in $(curl -s --max-time 60 --user "$FU:$FP" -l "ftp://$HOST/kv_paket/" | grep -E "ilerleme|hata|bozuk|\.json$" ); do echo "--- $f"; curl -s --max-time 60 --user "$FU:$FP" "ftp://$HOST/kv_paket/$f" | head -c 600; echo; done
       - name: dali sil
         if: always()
-        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete teshis1 || true
+        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete teshis2 || true
