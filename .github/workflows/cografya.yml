@@ -1,4 +1,4 @@
-name: gorselqid
+name: gorselindir
 on:
   workflow_dispatch:
 permissions:
@@ -7,61 +7,24 @@ jobs:
   k:
     runs-on: ubuntu-latest
     steps:
-      - name: sorgula
+      - name: indir
         run: |
-          mkdir -p out/t
+          mkdir -p out/full
           python3 - <<'PY'
-          import json, urllib.request, urllib.parse, time, re
+          import urllib.request, time
           H={"User-Agent":"kulturvarliklari-gorsel/1.0 (iletisim@kulturvarliklari.com.tr)"}
-          def get(u, raw=False):
+          for s,u in [["Y1067", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Uzunk%C3%B6pr%C3%BC_the_Long_Bridge_approach_from_north_6365.jpg/1920px-Uzunk%C3%B6pr%C3%BC_the_Long_Bridge_approach_from_north_6365.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y1068", "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Edirne_Gazi_Mihal_Bridge.JPG/1920px-Edirne_Gazi_Mihal_Bridge.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y1069", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/B%C3%BCy%C3%BCk%C3%A7ekmeceBridge_%2810%29.jpg/1920px-B%C3%BCy%C3%BCk%C3%A7ekmeceBridge_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y1071", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Cesnigir_paradise3.jpg/1920px-Cesnigir_paradise3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y1072", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/MisisBr%C3%BCcke.jpg/1920px-MisisBr%C3%BCcke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y1074", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Firtina_Deresi_%40_CamliHemsin.JPG/1920px-Firtina_Deresi_%40_CamliHemsin.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y1075", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Antiphonitis_1973_Kodachrome_35_mm.jpg/1920px-Antiphonitis_1973_Kodachrome_35_mm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"]]:
               for i in range(3):
                   try:
-                      b=urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=40).read()
-                      return b if raw else json.loads(b)
-                  except Exception as e: time.sleep(3)
-              return None if raw else {}
-          OK=re.compile(r"^(CC BY(-SA)? ?[0-9.]*|CC0( 1.0)?|Public domain|PD.*)$", re.I)
-          L=[["Y1067", "Q6053470"], ["Y1068", "Q16838524"], ["Y1069", "Q1394625"], ["Y1070", "Q127060253"], ["Y1071", "Q19613355"], ["Y1072", "?Misis Bridge"], ["Y1073", "?Eurymedon Bridge (Selge)"], ["Y1074", "Q61076454"], ["Y1075", "Q4775105"], ["Y1076", "?Monastery of Saint Barnabas"], ["Y1077", "Q98650933"]]
-          C="https://commons.wikimedia.org/w/api.php?"
-          def info(titles):
-              j=get(C+urllib.parse.urlencode({"action":"query","format":"json","prop":"imageinfo","iiprop":"url|size|extmetadata|mime","iiurlwidth":500,"titles":"|".join(titles)}))
-              return list((j.get("query") or {}).get("pages",{}).values())
-          res={}
-          for sid,q in L:
-              if q.startswith("?"):
-                  r=get("https://www.wikidata.org/w/api.php?"+urllib.parse.urlencode({"action":"wbsearchentities","format":"json","language":"en","limit":1,"search":q[1:]}))
-                  q=(r.get("search") or [{"id":"Q0"}])[0]["id"]
-              e=get("https://www.wikidata.org/w/api.php?"+urllib.parse.urlencode({"action":"wbgetentities","format":"json","ids":q,"props":"claims|labels","languages":"tr|en"})).get("entities",{}).get(q,{})
-              cl=e.get("claims",{})
-              titles=["File:"+c["mainsnak"]["datavalue"]["value"] for c in cl.get("P18",[])[:2] if c["mainsnak"].get("datavalue")]
-              cat=[c["mainsnak"]["datavalue"]["value"] for c in cl.get("P373",[])[:1] if c["mainsnak"].get("datavalue")]
-              if cat:
-                  j=get(C+urllib.parse.urlencode({"action":"query","format":"json","list":"categorymembers","cmtitle":"Category:"+cat[0],"cmtype":"file","cmlimit":30}))
-                  for m in (j.get("query") or {}).get("categorymembers",[]):
-                      if m["title"] not in titles and re.search(r"\.jpe?g$",m["title"],re.I): titles.append(m["title"])
-              cands=[]
-              for i in range(0,len(titles),20):
-                  for pg in info(titles[i:i+20]):
-                      ii=(pg.get("imageinfo") or [{}])[0]; m=ii.get("extmetadata") or {}
-                      lic=(m.get("LicenseShortName") or {}).get("value","").strip()
-                      if not OK.match(lic) or ii.get("width",0)<1200 or ii.get("width",0)<ii.get("height",1): continue
-                      art=re.sub("<[^>]+>","",(m.get("Artist") or {}).get("value","")).strip()[:80]
-                      cands.append({"title":pg["title"],"p18":pg["title"] in titles[:2],"lic":lic,"artist":art,"page":ii.get("descriptionurl"),"thumb":ii.get("thumburl"),"url":ii.get("url"),"w":ii.get("width"),"h":ii.get("height")})
-              cands.sort(key=lambda c:(not c["p18"],-c["w"]))
-              cands=cands[:4]
-              for k,c in enumerate(cands):
-                  b=get(c["thumb"],raw=True)
-                  if b: open(f"out/t/{sid}_{k}.jpg","wb").write(b)
-              res[sid]={"q":q,"label":(e.get("labels",{}).get("tr") or e.get("labels",{}).get("en") or {}).get("value",""),"c":cands}
-              print(sid,q,len(cands),flush=True)
-              time.sleep(0.4)
-          json.dump(res,open("out/aday.json","w"),ensure_ascii=False,indent=1)
+                      open(f"out/full/{s}.jpg","wb").write(urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=60).read()); print(s,"ok"); break
+                  except Exception as e: print(s,e); time.sleep(5)
+              time.sleep(1)
           PY
       - name: sonucu dala yaz
         run: |
-          cd out && git init -q && git checkout -q -b gorsel-veri-qid5 && git add -A
-          git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm aday
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" gorsel-veri-qid5
+          cd out && git init -q && git checkout -q -b gorsel-veri-qid6 && git add -A
+          git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm full
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" gorsel-veri-qid6
       - name: dali sil
         if: always()
-        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete gorsel-qid4 || true
+        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete gorsel-qid5 || true
