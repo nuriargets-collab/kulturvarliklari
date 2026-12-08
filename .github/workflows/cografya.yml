@@ -59,7 +59,7 @@ jobs:
           PY
       - name: sonucu dala yaz
         run: |
-          cd out && git init -q && git checkout -q -b gorsel-veri-qid && git add -A
+          cd out && git init -q && git checkout -q -b gorsel-veri-qid5 && git add -A
           git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm aday
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" gorsel-veri-qid5
       - name: dali sil
