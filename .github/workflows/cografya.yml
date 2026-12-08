@@ -1,30 +1,38 @@
-name: gorselindir
+name: koord
 on:
   workflow_dispatch:
+    inputs:
+      sadece:
+        required: false
+      dal:
+        required: false
 permissions:
   contents: write
 jobs:
   k:
     runs-on: ubuntu-latest
     steps:
-      - name: indir
+      - name: sorgula
         run: |
-          mkdir -p out/full
           python3 - <<'PY'
-          import urllib.request, time
-          H={"User-Agent":"kulturvarliklari-gorsel/1.0 (iletisim@kulturvarliklari.com.tr)"}
-          for s,u in [["Y1059", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Karg%C4%B1_Han%2C_April_2024_01.jpg/1920px-Karg%C4%B1_Han%2C_April_2024_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y616", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Colyabrassos2_-_panoramio.jpg/1920px-Colyabrassos2_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y1060", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/E%C4%9Firdir-Han_Nordseite%2C_von_1237.jpg/1920px-E%C4%9Firdir-Han_Nordseite%2C_von_1237.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y963", "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Cemilli_Castle.JPG/1920px-Cemilli_Castle.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y960", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Da%C4%9Fl%C4%B1_Castle%2C_Mersin_Province.jpg/1920px-Da%C4%9Fl%C4%B1_Castle%2C_Mersin_Province.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y964", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Emirzeli%2C_Church%2C_Mersin_Province%2C_Turkey.JPG/1920px-Emirzeli%2C_Church%2C_Mersin_Province%2C_Turkey.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y982", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Evciler_Kalesi_2026-10-25_17.54.19_1792949094.jpeg/1920px-Evciler_Kalesi_2026-10-25_17.54.19_1792949094.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y959", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Mancinikkale_Akropolis.jpg/1920px-Mancinikkale_Akropolis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y961", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Yeniyurt_Kale_03.jpg/1920px-Yeniyurt_Kale_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y660", "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Hahuli_manast%C4%B1r%C4%B1.jpg/1920px-Hahuli_manast%C4%B1r%C4%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y874", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Devasa_Tuz_Ma%C4%9Faralar%C4%B1_01.jpg/1920px-Devasa_Tuz_Ma%C4%9Faralar%C4%B1_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y1063", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/%C3%87ay%3B_Ta%C5%9F_Medrese_%28heute_Moschee%29_von_1278%3B_S%C3%BCdseite.jpg/1920px-%C3%87ay%3B_Ta%C5%9F_Medrese_%28heute_Moschee%29_von_1278%3B_S%C3%BCdseite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y554", "https://upload.wikimedia.org/wikipedia/commons/4/4f/Acharaca%2C_the_sanctuary_of_Pluto_and_Kore%2C_the_underground.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"], ["Y548", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Turecko_-_Afroditiny_L%C3%A1zn%C4%9B_-_panoramio.jpg/1920px-Turecko_-_Afroditiny_L%C3%A1zn%C4%9B_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y1017", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Limantepe.jpg/1920px-Limantepe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y980", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Ta%C5%9F_Kule_1.jpg/1920px-Ta%C5%9F_Kule_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y1027", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Ba%C4%9Flararas%C4%B1%2C_%C3%87e%C5%9Fme_2024-09-04_16.08.09_1793279756.JPG/1920px-Ba%C4%9Flararas%C4%B1%2C_%C3%87e%C5%9Fme_2024-09-04_16.08.09_1793279756.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y1015", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/01_Cukurici_H%C3%B6y%C3%BCk.tif/lossy-page1-500px-01_Cukurici_H%C3%B6y%C3%BCk.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y1009", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/%C3%87akmaktepe.jpg/1920px-%C3%87akmaktepe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y581", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Ye%C5%9Fil%C4%B1rmak_Kayal%C4%B1%C4%9F%C4%B1.jpg/1920px-Ye%C5%9Fil%C4%B1rmak_Kayal%C4%B1%C4%9F%C4%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y867", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Amasya_G%C3%B6kmedrese_complex_Mosque_exterior_2284.jpg/1920px-Amasya_G%C3%B6kmedrese_complex_Mosque_exterior_2284.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y1014", "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Tbeti%2Csouth-in.jpg/1920px-Tbeti%2Csouth-in.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y1013", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/YeniRabat%2Csouth.jpg/1920px-YeniRabat%2Csouth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y915", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Ak%C5%9Femseddin_20240425_135950.jpg/1920px-Ak%C5%9Femseddin_20240425_135950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y696", "https://upload.wikimedia.org/wikipedia/commons/7/74/Gideros_Bay2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"], ["Y983", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/DJI_20250725143651_0085_D.jpg/1920px-DJI_20250725143651_0085_D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y522", "https://upload.wikimedia.org/wikipedia/commons/2/24/An_ancient_Greek_colony_Chersonesos_%282005-08-070%29_%28186658508%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"], ["Y1021", "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Aktoprakl%C4%B1k_Mound_7426.jpeg/1920px-Aktoprakl%C4%B1k_Mound_7426.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y972", "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Eski%C5%9Fehir_Archaeological_Museum_Early_Bronze_Age_finds_from_probably_K%C3%BCll%C3%BCoba_in_2012_1329.jpg/1920px-Eski%C5%9Fehir_Archaeological_Museum_Early_Bronze_Age_finds_from_probably_K%C3%BCll%C3%BCoba_in_2012_1329.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y1062", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/K%C4%B1z%C4%B1l%C3%B6ren_Han%2C_S%C3%BCdmauer.jpg/1920px-K%C4%B1z%C4%B1l%C3%B6ren_Han%2C_S%C3%BCdmauer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y1011", "https://upload.wikimedia.org/wikipedia/commons/f/f3/Cappadocia_March_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"], ["Y1010", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Kapadokya_U%C3%A7hisar.jpg/1920px-Kapadokya_U%C3%A7hisar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y1020", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/K%C3%B6skH%C3%BCy%C3%BCk1.jpg/1920px-K%C3%B6skH%C3%BCy%C3%BCk1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y609", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/%C3%87ank%C4%B1r%C4%B1_M%C3%BCzesi_%C4%B0nand%C4%B1ktepe_ev_yap%C4%B1s%C4%B1.jpg/1920px-%C3%87ank%C4%B1r%C4%B1_M%C3%BCzesi_%C4%B0nand%C4%B1ktepe_ev_yap%C4%B1s%C4%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"]]:
-              for i in range(3):
-                  try:
-                      open(f"out/full/{s}.jpg","wb").write(urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=60).read()); print(s,"ok"); break
-                  except Exception as e: print(s,e); time.sleep(5)
-              time.sleep(1)
+          import json, urllib.request, urllib.parse, time
+          H={"User-Agent":"kulturvarliklari-koord/1.0 (iletisim@kulturvarliklari.com.tr)"}
+          def get(u):
+              try: return json.load(urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=30))
+              except Exception as e: return {"err":str(e)}
+          Q=['Uzunköprü Bridge', 'Gazi Mihal Bridge', 'Kanuni Sultan Suleiman bridge', 'Alpullu Köprüsü', 'Sinanlı Köprüsü', 'Sokullu Mehmet Paşa Köprüsü Alpullu', 'Çeşnigir Bridge', 'Misis Bridge', 'Eurymedon Bridge Selge', 'Şenyuva Köprüsü', 'Şenyuva Bridge', 'Antiphonitis', 'Monastery of Saint Barnabas', 'Apostolos Varnavas', 'Aphendrika', 'Afendrika']
+          for q in Q:
+              r=get("https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&limit=4&language=en&search="+urllib.parse.quote(q))
+              for e in r.get("search",[]):
+                  c=get("https://www.wikidata.org/w/api.php?action=wbgetclaims&format=json&property=P625&entity="+e["id"])
+                  v=c.get("claims",{}).get("P625",[])
+                  ll=v[0]["mainsnak"]["datavalue"]["value"] if v else None
+                  print("WD|",q,"|",e["id"],"|",e.get("label"),"|",e.get("description"),"|",ll and (ll["latitude"],ll["longitude"]))
+              n=get("https://nominatim.openstreetmap.org/search?format=json&limit=3&countrycodes=tr,cy&q="+urllib.parse.quote(q))
+              for x in (n if isinstance(n,list) else []):
+                  print("OSM|",q,"|",x.get("display_name")[:90],"|",x.get("lat"),x.get("lon"),"|",x.get("class"),x.get("type"))
+              time.sleep(1.2)
           PY
-      - name: sonucu dala yaz
-        run: |
-          cd out && git init -q && git checkout -q -b gorsel-veri-qid2 && git add -A
-          git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm full
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" gorsel-veri-qid2
       - name: dali sil
         if: always()
-        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete gorsel-qid3 || true
+        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete koord-z35 || true
