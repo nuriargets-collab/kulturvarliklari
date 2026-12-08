@@ -20,7 +20,7 @@ jobs:
           def get(u):
               try: return json.load(urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=30))
               except Exception as e: return {"err":str(e)}
-          Q=["Tatarlı Höyük","Kınık Höyük","Akalan","Dündartepe","Kaledoruğu","Büyük Güllücek","Sozopolis Pisidia","Apollonia Pisidia","Uluborlu Kalesi","Tymbrias","Timbriada","Prostanna","Conana","Vounous","Karmi Palealona","Karmi"]
+          Q=["Öresin Han","Tepesidelik Han","İshaklı Kervansarayı","Sahip Ata Han Sultandağı","Durak Han","Durağan Kervansarayı","Ezinepazar Hanı","Kargı Han","Eğirdir Han","Alacahan Kervansarayı","Kızılören Han","Çay Taş Medrese","Çay Medresesi","Idyros","Neoklaudiopolis","Arap Ahmet Camii","Arabahmet Mosque"]
           for q in Q:
               r=get("https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&limit=4&language=en&search="+urllib.parse.quote(q))
               for e in r.get("search",[]):
@@ -35,4 +35,4 @@ jobs:
           PY
       - name: dali sil
         if: always()
-        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete koord-z33 || true
+        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete koord-z34 || true
