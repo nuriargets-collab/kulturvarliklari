@@ -1,22 +1,16 @@
-name: teshis
+name: canli-kontrol
 on:
   workflow_dispatch:
 jobs:
   k:
     runs-on: ubuntu-latest
     steps:
-      - name: paket durumu
-        env:
-          FU0: ${{ secrets.FTP_USERNAME || secrets.USERNAME || vars.FTP_USERNAME }}
-          FP0: ${{ secrets.FTP_PASSWORD || secrets.PASSWORD || vars.FTP_PASSWORD }}
+      - name: kontrol
         run: |
-          HOST=ftp.kulturvarliklari.com.tr
-          FU=$(printf '%s' "$FU0" | sed -E 's/^[[:space:]]+//; s/[[:space:]]+$//'); FP=$(printf '%s' "$FP0" | sed -E 's/^[[:space:]]+//; s/[[:space:]]+$//')
-          echo "::add-mask::$FU"; echo "::add-mask::$FP"
-          echo "--- kv_paket listesi"; curl -s --max-time 60 --user "$FU:$FP" "ftp://$HOST/kv_paket/" | awk '{print $5, $6, $7, $8, $9}'
-          echo "--- son.json"; curl -s --max-time 60 --user "$FU:$FP" "ftp://$HOST/kv_paket/son.json"; echo
-          echo "--- nabiz"; n=$(curl -s --max-time 60 --user "$FU:$FP" "ftp://$HOST/kv_paket/nabiz.txt"); echo "$n simdi=$(date +%s) fark=$(( $(date +%s) - n ))"
-          for f in $(curl -s --max-time 60 --user "$FU:$FP" -l "ftp://$HOST/kv_paket/" | grep -E "ilerleme|hata|bozuk|\.json$" ); do echo "--- $f"; curl -s --max-time 60 --user "$FU:$FP" "ftp://$HOST/kv_paket/$f" | head -c 600; echo; done
+          for u in destek.html en/destek.html index.html; do
+            s=$(curl -s -4 --max-time 30 -A "Mozilla/5.0" "https://kulturvarliklari.com.tr/$u?t=$(date +%s)")
+            echo "$u http-boyut=${#s} destek-baglanti=$(echo "$s" | grep -c 'destek.html') patreon=$(echo "$s" | grep -c 'patreon.com/c/kulturvarliklari') baslik=$(echo "$s" | grep -o '<h1>[^<]*' | head -1)"
+          done
       - name: dali sil
         if: always()
-        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete teshis4 || true
+        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete canli1 || true
