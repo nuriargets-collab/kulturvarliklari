@@ -10,6 +10,11 @@
  * Bir çalışmada en fazla ~200 saniye çalışır; büyük paketler birkaç çalışmada, kaldığı yerden açılır.
  */
 declare(strict_types=1);
+// PHP 7 uyumluluğu (sunucunun komut satırı PHP'si eski olabilir)
+if (!function_exists('str_contains')) { function str_contains(string $h, string $n): bool { return $n === '' || strpos($h, $n) !== false; } }
+if (!function_exists('str_starts_with')) { function str_starts_with(string $h, string $n): bool { return strncmp($h, $n, strlen($n)) === 0; } }
+if (!function_exists('str_ends_with')) { function str_ends_with(string $h, string $n): bool { return $n === '' || substr($h, -strlen($n)) === $n; } }
+@ini_set('memory_limit', '512M');
 if (PHP_SAPI !== 'cli') { http_response_code(404); exit; }
 
 $HOME = dirname(__DIR__, 2);
@@ -30,6 +35,8 @@ $yasak = fn(string $p) => $p === '' || str_contains($p, '..') || str_starts_with
 if (!class_exists('ZipArchive')) { @file_put_contents("$DIR/son.json", json_encode(['hata' => 'Sunucuda PHP zip eklentisi yok', 'zaman' => date('c')])); exit(1); }
 $jsonlar = glob("$DIR/paket-*.json") ?: [];
 sort($jsonlar);
+// Eski paketler yeni pakete dahil; uygulanmaz, silinmeden .eski olarak kenara alınır
+while (count($jsonlar) > 1) { $e = array_shift($jsonlar); @rename($e, $e . '.eski'); $ez = substr($e, 0, -5) . '.zip'; if (is_file($ez)) @rename($ez, $ez . '.eski'); }
 foreach ($jsonlar as $jf) {
     $m = json_decode((string)@file_get_contents($jf), true);
     if (!is_array($m) || empty($m['id'])) { @rename($jf, $jf . '.bozuk'); continue; }
@@ -49,10 +56,11 @@ foreach ($jsonlar as $jf) {
         $hedef = "$WEB/$ad";
         $kl = dirname($hedef);
         if (!is_dir($kl) && !@mkdir($kl, 0755, true)) { $hata++; continue; }
-        $icerik = $z->getFromIndex($i);
-        if ($icerik === false) { $hata++; continue; }
         $gecici = $hedef . '.kvtmp';
-        if (@file_put_contents($gecici, $icerik) === false || !@rename($gecici, $hedef)) { @unlink($gecici); $hata++; }
+        $oku = $z->getStream($ad); $yaz = $oku ? @fopen($gecici, 'wb') : false;
+        if (!$oku || !$yaz) { if ($oku) fclose($oku); $hata++; continue; }
+        $ok = stream_copy_to_stream($oku, $yaz) !== false; fclose($oku); fclose($yaz);
+        if (!$ok || !@rename($gecici, $hedef)) { @unlink($gecici); $hata++; }
     }
     $z->close();
     $sil = 0;
