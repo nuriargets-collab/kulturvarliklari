@@ -19,4 +19,4 @@ jobs:
           for f in $(curl -s --max-time 60 --user "$FU:$FP" -l "ftp://$HOST/kv_paket/" | grep -E "ilerleme|hata|bozuk|\.json$" ); do echo "--- $f"; curl -s --max-time 60 --user "$FU:$FP" "ftp://$HOST/kv_paket/$f" | head -c 600; echo; done
       - name: dali sil
         if: always()
-        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete teshis2 || true
+        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete teshis3 || true
