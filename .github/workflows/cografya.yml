@@ -54,10 +54,11 @@ jobs:
               time.sleep(0.4)
           json.dump(res,open("out/aday.json","w"),ensure_ascii=False,indent=1)
           PY
-      - uses: actions/upload-artifact@v4
-        with:
-          name: aday
-          path: out
+      - name: sonucu dala yaz
+        run: |
+          cd out && git init -q && git checkout -q -b gorsel-veri-qid && git add -A
+          git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm aday
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" gorsel-veri-qid
       - name: dali sil
         if: always()
-        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete gorsel-qid1 || true
+        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete gorsel-qid2 || true
