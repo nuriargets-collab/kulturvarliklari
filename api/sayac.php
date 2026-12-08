@@ -121,7 +121,7 @@ function ozet(string $DIR, string $day): array {
             $l = $x['l'] ?? ''; if ($l !== '') $O['dil'][$l] = ($O['dil'][$l] ?? 0) + 1;
             if (!isset($S[$k]['ilk'])) { $S[$k]['ilk'] = 1; $O['cihaz'][!empty($x['m']) ? 'mobil' : 'masaustu']++;
                 $src = $x['r'] ?? 'doğrudan';
-                foreach (['google' => 'Google', 'yandex' => 'Yandex', 'bing' => 'Bing', 'instagram' => 'Instagram', 'facebook' => 'Facebook', 'fb.' => 'Facebook', 't.co' => 'X (Twitter)', 'twitter' => 'X (Twitter)', 'whatsapp' => 'WhatsApp', 'duckduckgo' => 'DuckDuckGo', 'chatgpt' => 'ChatGPT', 'claude' => 'Claude'] as $n => $lab)
+                foreach (['gemini.google' => 'Gemini', 'bard.google' => 'Gemini', 'chatgpt' => 'ChatGPT', 'openai' => 'ChatGPT', 'perplexity' => 'Perplexity', 'claude.ai' => 'Claude', 'copilot' => 'Copilot', 'deepseek' => 'DeepSeek', 'meta.ai' => 'Meta AI', 'grok' => 'Grok', 'mistral' => 'Mistral Le Chat', 'poe.com' => 'Poe', 'you.com' => 'You.com', 'google' => 'Google', 'yandex' => 'Yandex', 'bing' => 'Bing', 'instagram' => 'Instagram', 'facebook' => 'Facebook', 'fb.' => 'Facebook', 't.co' => 'X (Twitter)', 'twitter' => 'X (Twitter)', 'whatsapp' => 'WhatsApp', 'duckduckgo' => 'DuckDuckGo'] as $n => $lab)
                     if (strpos($src, $n) !== false) { $src = $lab; break; }
                 $O['kaynak'][$src] = ($O['kaynak'][$src] ?? 0) + 1; }
         } elseif ($x['t'] === 'ev') {
@@ -218,6 +218,17 @@ th,td{padding:8px 10px;border-bottom:1px solid #eee3d0;text-align:left;font-size
 <?php $i = 0; foreach ($YER as $sid => $y): if (++$i > 100) break; ?>
 <tr><td><?= $i ?></td><td><?= $e($names[$sid] ?? $sid) ?></td><td class="n"><?= $y['g'] ?? 0 ?></td><td class="n"><?= $y['k'] ?? 0 ?></td><td class="n"><?= !empty($y['g']) ? $sure(intdiv($y['t'] ?? 0, max(1, $y['g']))) : '—' ?></td><td class="n"><?= $y['e']['dinle'] ?? 0 ?></td><td class="n"><?= $y['e']['yol'] ?? 0 ?></td><td class="n"><?= $y['e']['liste'] ?? 0 ?></td></tr>
 <?php endforeach; if (!$YER): ?><tr><td colspan="8">Henüz kayıt yok.</td></tr><?php endif ?></table>
+
+<?php $AI = ['ChatGPT', 'Gemini', 'Perplexity', 'Claude', 'Copilot', 'DeepSeek', 'Meta AI', 'Grok', 'Mistral Le Chat', 'Poe', 'You.com'];
+$kay = $merge('kaynak'); $aiTop = array_sum(array_intersect_key($kay, array_flip($AI))); $kayTop = max(1, array_sum($kay));
+$aiGun = []; foreach ($D as $d => $o) $aiGun[$d] = array_sum(array_intersect_key($o['kaynak'] ?? [], array_flip($AI))); ?>
+<h2>Yapay zekâ asistanlarından gelenler</h2>
+<div class="kpis"><div class="kpi"><b><?= number_format($aiTop, 0, ',', '.') ?></b><span>ziyaret (son <?= $gun ?> gün)</span></div>
+<div class="kpi"><b><?= $aiTop ? round(100 * $aiTop / $kayTop, 1) . '%' : '0%' ?></b><span>tüm ziyaretler içindeki payı</span></div>
+<div class="kpi"><b><?= $aiGun[end($days)] ?? 0 ?></b><span>bugün</span></div></div>
+<table style="margin-top:10px"><tr><th>Asistan</th><th class="n">Ziyaret</th><th class="n">Pay</th></tr>
+<?php $varAi = false; foreach ($kay as $a => $b): if (!in_array($a, $AI, true)) continue; $varAi = true; ?><tr><td><?= $e($a) ?></td><td class="n"><?= $b ?></td><td class="n"><?= round(100 * $b / max(1, $aiTop)) ?>%</td></tr><?php endforeach; if (!$varAi): ?><tr><td colspan="3">Bu dönemde yapay zekâ asistanlarından gelen ziyaret yok.</td></tr><?php endif ?></table>
+<p class="note" style="margin-top:6px">Kaynak, tarayıcının gönderdiği yönlendiren adresten anlaşılır. Bazı asistanlar bu bilgiyi göndermez; o ziyaretler "doğrudan" görünür, yani gerçek sayı biraz daha yüksek olabilir.</p>
 
 <div class="two">
 <div><h2>Nereden geldiler</h2><table><tr><th>Kaynak</th><th class="n">Ziyaret</th></tr>
