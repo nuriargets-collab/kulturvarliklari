@@ -1017,3 +1017,14 @@ Y1061|39.10585|37.59752|5.0|Alacahan Kervansarayı
 Y1062|37.87349|32.07641|5.0|Kızılören Han (Kandemir Han)
 Y1063|38.59296|31.02248|5.0|Çay Taş Medrese
 Y1065|41.14286|35.46160|5.0|Neoklaudiopolis (Andrapa) Antik Kenti
+Y1067|41.27608|26.67669|5.0|Uzunköprü (Ergene Köprüsü)
+Y1068|41.67670|26.54170|5.0|Gazi Mihal Köprüsü
+Y1069|41.02181|28.57056|5.0|Büyükçekmece Kanuni Sultan Süleyman Köprüsü
+Y1070|41.36439|27.14192|5.0|Alpullu Sokullu Mehmet Paşa Köprüsü
+Y1071|39.58086|33.42939|5.0|Çeşnigir Köprüsü
+Y1072|36.95674|35.62590|5.0|Misis Köprüsü
+Y1073|37.19197|31.18103|5.0|Oluk Köprü (Eurymedon Köprüsü)
+Y1074|40.99749|40.97502|5.0|Şenyuva Köprüsü
+Y1075|35.32738|33.61923|5.0|Antifonitis Kilisesi
+Y1076|35.17446|33.88088|5.0|Apostolos Varnavas Manastırı
+Y1077|35.64759|34.44087|5.0|Afendrika Antik Kenti (Urania)

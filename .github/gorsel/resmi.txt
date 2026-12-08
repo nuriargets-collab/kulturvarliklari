@@ -986,3 +986,14 @@ Y1061|Alacahan Kervansarayı|Sivas
 Y1062|Kızılören Han (Kandemir Han)|Konya
 Y1063|Çay Taş Medrese|Afyonkarahisar
 Y1065|Neoklaudiopolis (Andrapa) Antik Kenti|Samsun
+Y1067|Uzunköprü (Ergene Köprüsü)|Edirne
+Y1068|Gazi Mihal Köprüsü|Edirne
+Y1069|Büyükçekmece Kanuni Sultan Süleyman Köprüsü|İstanbul
+Y1070|Alpullu Sokullu Mehmet Paşa Köprüsü|Kırklareli
+Y1071|Çeşnigir Köprüsü|Kırıkkale
+Y1072|Misis Köprüsü|Adana
+Y1073|Oluk Köprü (Eurymedon Köprüsü)|Antalya
+Y1074|Şenyuva Köprüsü|Rize
+Y1075|Antifonitis Kilisesi|Girne
+Y1076|Apostolos Varnavas Manastırı|Gazimağusa
+Y1077|Afendrika Antik Kenti (Urania)|İskele
