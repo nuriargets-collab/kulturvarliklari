@@ -646,6 +646,8 @@
   /* ---------- Google AdSense + çerez onayı ---------- */
   (function () {
     var A = window.KV_ADS; if (!A || !A.pub) return;
+    /* Öğretmen ve okul sayfalarında reklam yok (öğretmen sayfaları, müfredat, Benim ilim) */
+    if (/\/(ogretmenler|mufredat|teachers)\.html$|\/(ogretmen|ilim)\//.test(location.pathname)) return;
     var K = 'kv_cerez', st = null;
     try { st = localStorage.getItem(K); } catch (x) {}
     function load(np) {
