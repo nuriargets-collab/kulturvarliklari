@@ -1,0 +1,2890 @@
+{
+ "Y685": {
+  "q": "Q1425353",
+  "label": "Mallus",
+  "c": []
+ },
+ "Y397": {
+  "q": "Q415525",
+  "label": "Akalissus",
+  "c": []
+ },
+ "Y341": {
+  "q": "Q692995",
+  "label": "Arneai",
+  "c": []
+ },
+ "Y987": {
+  "q": "Q798881",
+  "label": "Bademağacı Höyüğü",
+  "c": []
+ },
+ "Y366": {
+  "q": "Q6073348",
+  "label": "Beldibi Mağarası",
+  "c": []
+ },
+ "AEL01": {
+  "q": "Q109520172",
+  "label": "Elmalı Müzesi",
+  "c": []
+ },
+ "Y321": {
+  "q": "Q1370995",
+  "label": "Etenna",
+  "c": []
+ },
+ "Y346": {
+  "q": "Q6029441",
+  "label": "Gagae",
+  "c": []
+ },
+ "Y606": {
+  "q": "Q6097357",
+  "label": "Hacımusalar Höyüğü",
+  "c": []
+ },
+ "Y396": {
+  "q": "Q1673973",
+  "label": "Isinda (Pisidya)",
+  "c": []
+ },
+ "Y393": {
+  "q": "Q681096",
+  "label": "Kandyba",
+  "c": []
+ },
+ "Y1026": {
+  "q": "Q138544005",
+  "label": "Karataş-Semayük",
+  "c": []
+ },
+ "Y1059": {
+  "q": "Q6024089",
+  "label": "Kargı Han",
+  "c": [
+   {
+    "title": "File:Beydiğin 13 04 2016 Kargı Hanı Hauptfront.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Volker Höhfeld",
+    "page": "https://commons.wikimedia.org/wiki/File:Beydi%C4%9Fin_13_04_2016_Karg%C4%B1_Han%C4%B1_Hauptfront.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Beydi%C4%9Fin_13_04_2016_Karg%C4%B1_Han%C4%B1_Hauptfront.jpg/500px-Beydi%C4%9Fin_13_04_2016_Karg%C4%B1_Han%C4%B1_Hauptfront.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Beydi%C4%9Fin_13_04_2016_Karg%C4%B1_Han%C4%B1_Hauptfront.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4000,
+    "h": 2438
+   },
+   {
+    "title": "File:Beydiğin 13 04 2015 Kargıhan Winterhalle 2.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Volker Höhfeld",
+    "page": "https://commons.wikimedia.org/wiki/File:Beydi%C4%9Fin_13_04_2015_Karg%C4%B1han_Winterhalle_2.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Beydi%C4%9Fin_13_04_2015_Karg%C4%B1han_Winterhalle_2.jpg/500px-Beydi%C4%9Fin_13_04_2015_Karg%C4%B1han_Winterhalle_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Beydi%C4%9Fin_13_04_2015_Karg%C4%B1han_Winterhalle_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 3916,
+    "h": 2936
+   },
+   {
+    "title": "File:Kargı Han, April 2024 01.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Calistemon",
+    "page": "https://commons.wikimedia.org/wiki/File:Karg%C4%B1_Han,_April_2024_01.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Karg%C4%B1_Han%2C_April_2024_01.jpg/500px-Karg%C4%B1_Han%2C_April_2024_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Karg%C4%B1_Han%2C_April_2024_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4608,
+    "h": 3456
+   },
+   {
+    "title": "File:Kargı Han, April 2024 02.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Calistemon",
+    "page": "https://commons.wikimedia.org/wiki/File:Karg%C4%B1_Han,_April_2024_02.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Karg%C4%B1_Han%2C_April_2024_02.jpg/500px-Karg%C4%B1_Han%2C_April_2024_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Karg%C4%B1_Han%2C_April_2024_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4608,
+    "h": 3456
+   }
+  ]
+ },
+ "Y583": {
+  "q": "Q65056490",
+  "label": "Kelbessos",
+  "c": []
+ },
+ "Y616": {
+  "q": "Q138603",
+  "label": "Colybrassus",
+  "c": [
+   {
+    "title": "File:Colyabrassos2 - panoramio.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 3.0",
+    "artist": "matzi01",
+    "page": "https://commons.wikimedia.org/wiki/File:Colyabrassos2_-_panoramio.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Colyabrassos2_-_panoramio.jpg/500px-Colyabrassos2_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Colyabrassos2_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 2592,
+    "h": 1944
+   },
+   {
+    "title": "File:Colyabrassos3 - panoramio.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 3.0",
+    "artist": "matzi01",
+    "page": "https://commons.wikimedia.org/wiki/File:Colyabrassos3_-_panoramio.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Colyabrassos3_-_panoramio.jpg/500px-Colyabrassos3_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Colyabrassos3_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 2592,
+    "h": 1944
+   }
+  ]
+ },
+ "Y394": {
+  "q": "Q6006985",
+  "label": "Korydalla",
+  "c": []
+ },
+ "XTK01": {
+  "q": "Q139433271",
+  "label": "Kızılbel Tümülüsü",
+  "c": []
+ },
+ "Y355": {
+  "q": "Q1609020",
+  "label": "Lamos",
+  "c": []
+ },
+ "Y550": {
+  "q": "Q132716939",
+  "label": "Lryboton Kome Antik Kenti",
+  "c": []
+ },
+ "Y712": {
+  "q": "Q6732591",
+  "label": "Magydos",
+  "c": []
+ },
+ "Y340": {
+  "q": "Q948459",
+  "label": "Pednelissos",
+  "c": []
+ },
+ "Y608": {
+  "q": "Q1116048",
+  "label": "Podalia (Likya)",
+  "c": []
+ },
+ "Y571": {
+  "q": "Q1458167",
+  "label": "Pogla",
+  "c": []
+ },
+ "Y300": {
+  "q": "Q19568927",
+  "label": "İdyros",
+  "c": []
+ },
+ "Y170": {
+  "q": "Q804692",
+  "label": "Balbura",
+  "c": []
+ },
+ "DTM02": {
+  "q": "Q109518867",
+  "label": "Burdur Doğa Tarihi Müzesi",
+  "c": []
+ },
+ "Y572": {
+  "q": "Q1779768",
+  "label": "Komama",
+  "c": []
+ },
+ "Y704": {
+  "q": "Q1269403",
+  "label": "Kuruçay Höyüğü",
+  "c": []
+ },
+ "Y947": {
+  "q": "Q2853228",
+  "label": "Antigonia",
+  "c": []
+ },
+ "Y687": {
+  "q": "Q3078440",
+  "label": "Darb-ı Sak Kalesi",
+  "c": []
+ },
+ "Y519": {
+  "q": "Q6100243",
+  "label": "Kinet Höyük",
+  "c": []
+ },
+ "Y965": {
+  "q": "Q1785767",
+  "label": "Koz Kalesi",
+  "c": []
+ },
+ "Y946": {
+  "q": "Q3869131",
+  "label": "Myriandos",
+  "c": []
+ },
+ "Y971": {
+  "q": "Q6098593",
+  "label": "Tell el Cüdeyde Höyük",
+  "c": []
+ },
+ "Y998": {
+  "q": "Q11036281",
+  "label": "Tell Kurdu Höyüğü",
+  "c": []
+ },
+ "Y372": {
+  "q": "Q28221546",
+  "label": "İskenderun Deniz Müzesi",
+  "c": []
+ },
+ "Y1060": {
+  "q": "Q47463359",
+  "label": "Eğirdir Hanı",
+  "c": [
+   {
+    "title": "File:Eğirdir-Han Nordseite, von 1237.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Christian1311",
+    "page": "https://commons.wikimedia.org/wiki/File:E%C4%9Firdir-Han_Nordseite,_von_1237.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/E%C4%9Firdir-Han_Nordseite%2C_von_1237.jpg/500px-E%C4%9Firdir-Han_Nordseite%2C_von_1237.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/E%C4%9Firdir-Han_Nordseite%2C_von_1237.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4752,
+    "h": 3168
+   },
+   {
+    "title": "File:Eğirdir-Han seen from Akpınar, March 2024 01.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Calistemon",
+    "page": "https://commons.wikimedia.org/wiki/File:E%C4%9Firdir-Han_seen_from_Akp%C4%B1nar,_March_2024_01.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/E%C4%9Firdir-Han_seen_from_Akp%C4%B1nar%2C_March_2024_01.jpg/500px-E%C4%9Firdir-Han_seen_from_Akp%C4%B1nar%2C_March_2024_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/E%C4%9Firdir-Han_seen_from_Akp%C4%B1nar%2C_March_2024_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4608,
+    "h": 3456
+   },
+   {
+    "title": "File:Eğirdir-Han von 1237.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Christian1311",
+    "page": "https://commons.wikimedia.org/wiki/File:E%C4%9Firdir-Han_von_1237.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/E%C4%9Firdir-Han_von_1237.jpg/500px-E%C4%9Firdir-Han_von_1237.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/E%C4%9Firdir-Han_von_1237.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4752,
+    "h": 3168
+   },
+   {
+    "title": "File:Eğirdir-Han seen from Akpınar, March 2024 02.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Calistemon",
+    "page": "https://commons.wikimedia.org/wiki/File:E%C4%9Firdir-Han_seen_from_Akp%C4%B1nar,_March_2024_02.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/E%C4%9Firdir-Han_seen_from_Akp%C4%B1nar%2C_March_2024_02.jpg/500px-E%C4%9Firdir-Han_seen_from_Akp%C4%B1nar%2C_March_2024_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/E%C4%9Firdir-Han_seen_from_Akp%C4%B1nar%2C_March_2024_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4608,
+    "h": 3456
+   }
+  ]
+ },
+ "Y635": {
+  "q": "Q7447932",
+  "label": "Seleukia Sidera",
+  "c": []
+ },
+ "Y1050": {
+  "q": "Q2434483",
+  "label": "Timbrias",
+  "c": []
+ },
+ "ISU01": {
+  "q": "Q131901874",
+  "label": "Uluborlu Kalesi",
+  "c": []
+ },
+ "Y931": {
+  "q": "Q372545",
+  "label": "Arabissus",
+  "c": []
+ },
+ "Y1029": {
+  "q": "Q118955996",
+  "label": "Direkli Mağarası",
+  "c": []
+ },
+ "ANR01": {
+  "q": "Q28220948",
+  "label": "Anamur Müzesi",
+  "c": []
+ },
+ "Y963": {
+  "q": "Q16829084",
+  "label": "Cemilli Kalesi",
+  "c": [
+   {
+    "title": "File:Cemilli Castle.JPG",
+    "p18": true,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Nedim Ardoğa",
+    "page": "https://commons.wikimedia.org/wiki/File:Cemilli_Castle.JPG",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Cemilli_Castle.JPG/500px-Cemilli_Castle.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Cemilli_Castle.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1928,
+    "h": 1446
+   }
+  ]
+ },
+ "Y960": {
+  "q": "Q5243719",
+  "label": "Dağlı Kalesi",
+  "c": [
+   {
+    "title": "File:Dağlı Castle, Mersin Province.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Nedim Ardoğa",
+    "page": "https://commons.wikimedia.org/wiki/File:Da%C4%9Fl%C4%B1_Castle,_Mersin_Province.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Da%C4%9Fl%C4%B1_Castle%2C_Mersin_Province.jpg/500px-Da%C4%9Fl%C4%B1_Castle%2C_Mersin_Province.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Da%C4%9Fl%C4%B1_Castle%2C_Mersin_Province.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1928,
+    "h": 1446
+   }
+  ]
+ },
+ "Y964": {
+  "q": "Q15216608",
+  "label": "Emirzeli",
+  "c": [
+   {
+    "title": "File:Emirzeli, Church, Mersin Province, Turkey.JPG",
+    "p18": true,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Nedim Ardoğa",
+    "page": "https://commons.wikimedia.org/wiki/File:Emirzeli,_Church,_Mersin_Province,_Turkey.JPG",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Emirzeli%2C_Church%2C_Mersin_Province%2C_Turkey.JPG/500px-Emirzeli%2C_Church%2C_Mersin_Province%2C_Turkey.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Emirzeli%2C_Church%2C_Mersin_Province%2C_Turkey.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 3264,
+    "h": 2448
+   },
+   {
+    "title": "File:Emirzeli Bauten SW.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Klaus-Peter Simon",
+    "page": "https://commons.wikimedia.org/wiki/File:Emirzeli_Bauten_SW.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Emirzeli_Bauten_SW.jpg/500px-Emirzeli_Bauten_SW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Emirzeli_Bauten_SW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "title": "File:Emirzeli Haus Türsturz.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Klaus-Peter Simon",
+    "page": "https://commons.wikimedia.org/wiki/File:Emirzeli_Haus_T%C3%BCrsturz.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Emirzeli_Haus_T%C3%BCrsturz.jpg/500px-Emirzeli_Haus_T%C3%BCrsturz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Emirzeli_Haus_T%C3%BCrsturz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "title": "File:Emirzeli Kirche II Inschrift02.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Ingeborg Simon",
+    "page": "https://commons.wikimedia.org/wiki/File:Emirzeli_Kirche_II_Inschrift02.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Emirzeli_Kirche_II_Inschrift02.jpg/500px-Emirzeli_Kirche_II_Inschrift02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Emirzeli_Kirche_II_Inschrift02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 5184,
+    "h": 3456
+   }
+  ]
+ },
+ "Y982": {
+  "q": "Q65049581",
+  "label": "Evciler Kalesi",
+  "c": [
+   {
+    "title": "File:Evciler Kalesi 2026-10-25 17.54.19 1792949094.jpeg",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Seyfettin33",
+    "page": "https://commons.wikimedia.org/wiki/File:Evciler_Kalesi_2026-10-25_17.54.19_1792949094.jpeg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Evciler_Kalesi_2026-10-25_17.54.19_1792949094.jpeg/500px-Evciler_Kalesi_2026-10-25_17.54.19_1792949094.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Evciler_Kalesi_2026-10-25_17.54.19_1792949094.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4032,
+    "h": 3024
+   }
+  ]
+ },
+ "Y959": {
+  "q": "Q6747679",
+  "label": "Mancınık Kalesi",
+  "c": [
+   {
+    "title": "File:Mancinikkale Akropolis.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Klaus-Peter Simon",
+    "page": "https://commons.wikimedia.org/wiki/File:Mancinikkale_Akropolis.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Mancinikkale_Akropolis.jpg/500px-Mancinikkale_Akropolis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Mancinikkale_Akropolis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 5056,
+    "h": 3396
+   },
+   {
+    "title": "File:Mancınık Castle, Mersin province, Turkey.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Nedim Ardoğa",
+    "page": "https://commons.wikimedia.org/wiki/File:Manc%C4%B1n%C4%B1k_Castle,_Mersin_province,_Turkey.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Manc%C4%B1n%C4%B1k_Castle%2C_Mersin_province%2C_Turkey.jpg/500px-Manc%C4%B1n%C4%B1k_Castle%2C_Mersin_province%2C_Turkey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Manc%C4%B1n%C4%B1k_Castle%2C_Mersin_province%2C_Turkey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 2798,
+    "h": 2098
+   },
+   {
+    "title": "File:Mancinikkale Kline.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Klaus-Peter Simon",
+    "page": "https://commons.wikimedia.org/wiki/File:Mancinikkale_Kline.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Mancinikkale_Kline.jpg/500px-Mancinikkale_Kline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Mancinikkale_Kline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "title": "File:Mancinikkale Plateau.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Klaus-Peter Simon",
+    "page": "https://commons.wikimedia.org/wiki/File:Mancinikkale_Plateau.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Mancinikkale_Plateau.jpg/500px-Mancinikkale_Plateau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Mancinikkale_Plateau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 5184,
+    "h": 3270
+   }
+  ]
+ },
+ "Y962": {
+  "q": "Q28220761",
+  "label": "Tece Kalesi",
+  "c": []
+ },
+ "Y961": {
+  "q": "Q51078176",
+  "label": "Yeniyurt Kalesi",
+  "c": [
+   {
+    "title": "File:Yeniyurt Kale 03.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Ingeborg Simon",
+    "page": "https://commons.wikimedia.org/wiki/File:Yeniyurt_Kale_03.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Yeniyurt_Kale_03.jpg/500px-Yeniyurt_Kale_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Yeniyurt_Kale_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4580,
+    "h": 2548
+   },
+   {
+    "title": "File:Yeniyurt Castle - Yeniyurt Kalesi 01.JPG",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Zeynel Cebeci",
+    "page": "https://commons.wikimedia.org/wiki/File:Yeniyurt_Castle_-_Yeniyurt_Kalesi_01.JPG",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Yeniyurt_Castle_-_Yeniyurt_Kalesi_01.JPG/500px-Yeniyurt_Castle_-_Yeniyurt_Kalesi_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Yeniyurt_Castle_-_Yeniyurt_Kalesi_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1240,
+    "h": 650
+   },
+   {
+    "title": "File:Yeniyurt Kale 04.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Ingeborg Simon",
+    "page": "https://commons.wikimedia.org/wiki/File:Yeniyurt_Kale_04.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Yeniyurt_Kale_04.jpg/500px-Yeniyurt_Kale_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Yeniyurt_Kale_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 5172,
+    "h": 2608
+   },
+   {
+    "title": "File:Yeniyurt Kale 01.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Ingeborg Simon",
+    "page": "https://commons.wikimedia.org/wiki/File:Yeniyurt_Kale_01.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Yeniyurt_Kale_01.jpg/500px-Yeniyurt_Kale_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Yeniyurt_Kale_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 5160,
+    "h": 1744
+   }
+  ]
+ },
+ "Y639": {
+  "q": "Q11925259",
+  "label": "Harun Reşit Kalesi",
+  "c": []
+ },
+ "OSM01": {
+  "q": "Q28221558",
+  "label": "Osmaniye Kent Müzesi",
+  "c": []
+ },
+ "Y881": {
+  "q": "Q131390482",
+  "label": "Ahmed-i Hani Türbesi",
+  "c": []
+ },
+ "Y535": {
+  "q": "Q132182783",
+  "label": "Aznavurtepe",
+  "c": []
+ },
+ "BET01": {
+  "q": "Q109518777",
+  "label": "Bitlis Etnografya Müzesi",
+  "c": []
+ },
+ "Y862": {
+  "q": "Q132752839",
+  "label": "Rahva Kervansarayı",
+  "c": []
+ },
+ "Y632": {
+  "q": "Q15823298",
+  "label": "Kef Kalesi",
+  "c": []
+ },
+ "Y686": {
+  "q": "Q646120",
+  "label": "Arsamosata",
+  "c": []
+ },
+ "ELM02": {
+  "q": "Q28221154",
+  "label": "Elazığ Arkeoloji Ve Etnografya Müzesi",
+  "c": []
+ },
+ "Y1005": {
+  "q": "Q6098662",
+  "label": "Korucutepe Höyüğü",
+  "c": []
+ },
+ "Y674": {
+  "q": "Q2001555",
+  "label": "Norşuntepe Höyüğü",
+  "c": []
+ },
+ "Y530": {
+  "q": "Q88273428",
+  "label": "Palu Kalesi",
+  "c": []
+ },
+ "Y373": {
+  "q": "Q28221511",
+  "label": "Ali Demirsoy Doğal Tarih Müzesi",
+  "c": []
+ },
+ "Y799": {
+  "q": "Q6098580",
+  "label": "Kemah Kalesi",
+  "c": []
+ },
+ "Y949": {
+  "q": "Q3050629",
+  "label": "Elegeia",
+  "c": []
+ },
+ "Y660": {
+  "q": "Q1568966",
+  "label": "Hahuli Manastırı",
+  "c": [
+   {
+    "title": "File:Hahuli manastırı.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Arif miletli",
+    "page": "https://commons.wikimedia.org/wiki/File:Hahuli_manast%C4%B1r%C4%B1.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Hahuli_manast%C4%B1r%C4%B1.jpg/500px-Hahuli_manast%C4%B1r%C4%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Hahuli_manast%C4%B1r%C4%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 5740,
+    "h": 3827
+   },
+   {
+    "title": "File:Animal bas relief Khakhuli.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 3.0",
+    "artist": "This work is created by George Mel during expedition to Tao-Klarjeti. You can re",
+    "page": "https://commons.wikimedia.org/wiki/File:Animal_bas_relief_Khakhuli.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Animal_bas_relief_Khakhuli.jpg/500px-Animal_bas_relief_Khakhuli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Animal_bas_relief_Khakhuli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4272,
+    "h": 2848
+   },
+   {
+    "title": "File:Cross in Khakhuli.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 3.0",
+    "artist": "This work is created by George Mel during expedition to Tao-Klarjeti. You can re",
+    "page": "https://commons.wikimedia.org/wiki/File:Cross_in_Khakhuli.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Cross_in_Khakhuli.jpg/500px-Cross_in_Khakhuli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Cross_in_Khakhuli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4272,
+    "h": 2848
+   },
+   {
+    "title": "File:Eagle and rainbow in Khakhuli (E).jpg",
+    "p18": false,
+    "lic": "CC BY-SA 3.0",
+    "artist": "This work is created by George Mel during expedition to Tao-Klarjeti. You can re",
+    "page": "https://commons.wikimedia.org/wiki/File:Eagle_and_rainbow_in_Khakhuli_(E).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Eagle_and_rainbow_in_Khakhuli_%28E%29.jpg/500px-Eagle_and_rainbow_in_Khakhuli_%28E%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Eagle_and_rainbow_in_Khakhuli_%28E%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4272,
+    "h": 2848
+   }
+  ]
+ },
+ "Y1002": {
+  "q": "Q6097131",
+  "label": "Sos Höyük",
+  "c": []
+ },
+ "Y874": {
+  "q": "Q1000871",
+  "label": "Tuzluca",
+  "c": [
+   {
+    "title": "File:Bagaran-Plateau (Armenien) 26.08 2001 Tal des Arpa Çayı.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Volker Höhfeld",
+    "page": "https://commons.wikimedia.org/wiki/File:Bagaran-Plateau_(Armenien)_26.08_2001_Tal_des_Arpa_%C3%87ay%C4%B1.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Bagaran-Plateau_%28Armenien%29_26.08_2001_Tal_des_Arpa_%C3%87ay%C4%B1.jpg/500px-Bagaran-Plateau_%28Armenien%29_26.08_2001_Tal_des_Arpa_%C3%87ay%C4%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Bagaran-Plateau_%28Armenien%29_26.08_2001_Tal_des_Arpa_%C3%87ay%C4%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 2681,
+    "h": 1748
+   },
+   {
+    "title": "File:Tuzluca manzarası.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Fotoğrafçı Abbas",
+    "page": "https://commons.wikimedia.org/wiki/File:Tuzluca_manzaras%C4%B1.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Tuzluca_manzaras%C4%B1.jpg/500px-Tuzluca_manzaras%C4%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Tuzluca_manzaras%C4%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4928,
+    "h": 3264
+   },
+   {
+    "title": "File:Devasa Tuz Mağaraları 01.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "efalp00",
+    "page": "https://commons.wikimedia.org/wiki/File:Devasa_Tuz_Ma%C4%9Faralar%C4%B1_01.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Devasa_Tuz_Ma%C4%9Faralar%C4%B1_01.jpg/500px-Devasa_Tuz_Ma%C4%9Faralar%C4%B1_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Devasa_Tuz_Ma%C4%9Faralar%C4%B1_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4032,
+    "h": 3024
+   },
+   {
+    "title": "File:Devasa Tuz Mağaraları 02.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "efalp00",
+    "page": "https://commons.wikimedia.org/wiki/File:Devasa_Tuz_Ma%C4%9Faralar%C4%B1_02.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Devasa_Tuz_Ma%C4%9Faralar%C4%B1_02.jpg/500px-Devasa_Tuz_Ma%C4%9Faralar%C4%B1_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Devasa_Tuz_Ma%C4%9Faralar%C4%B1_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4032,
+    "h": 3024
+   }
+  ]
+ },
+ "Y967": {
+  "q": "Q16372234",
+  "label": "Bagaran",
+  "c": []
+ },
+ "Y226": {
+  "q": "Q48741681",
+  "label": "Boğatepe Peynir Müzesi",
+  "c": []
+ },
+ "Y703": {
+  "q": "Q131902065",
+  "label": "Keçivan Kalesi, Kağızman",
+  "c": []
+ },
+ "Y968": {
+  "q": "Q18785722",
+  "label": "Maghasberd",
+  "c": []
+ },
+ "Y936": {
+  "q": "Q6098528",
+  "label": "Değirmentepe Höyüğü",
+  "c": []
+ },
+ "Y529": {
+  "q": "Q135035137",
+  "label": "Battalgazi Surları",
+  "c": []
+ },
+ "Y969": {
+  "q": "Q85743277",
+  "label": "Aşdişad",
+  "c": []
+ },
+ "Y565": {
+  "q": "Q3670153",
+  "label": "Kayalıdere",
+  "c": []
+ },
+ "Y532": {
+  "q": "Q122938178",
+  "label": "Malazgirt Kalesi",
+  "c": []
+ },
+ "Y891": {
+  "q": "Q111529932",
+  "label": "Elti Hatun Camii",
+  "c": []
+ },
+ "Y892": {
+  "q": "Q127788328",
+  "label": "Yelmaniye Camii",
+  "c": []
+ },
+ "Y564": {
+  "q": "Q1914639",
+  "label": "Dereüstü",
+  "c": []
+ },
+ "Y1001": {
+  "q": "Q6100842",
+  "label": "Dilkaya Höyüğü",
+  "c": []
+ },
+ "Y653": {
+  "q": "Q133236759",
+  "label": "Körzüt Kalesi",
+  "c": []
+ },
+ "Y1039": {
+  "q": "Q132182784",
+  "label": "Yoncatepe Yerleşimi",
+  "c": []
+ },
+ "Y701": {
+  "q": "Q139432081",
+  "label": "Zernaki Tepe",
+  "c": []
+ },
+ "Y618": {
+  "q": "Q15806224",
+  "label": "Dokimeion",
+  "c": []
+ },
+ "Y1003": {
+  "q": "Q6099931",
+  "label": "Kusura Höyük",
+  "c": []
+ },
+ "Y619": {
+  "q": "Q29310814",
+  "label": "Prymnessus",
+  "c": []
+ },
+ "Y617": {
+  "q": "Q616079",
+  "label": "Synnada",
+  "c": [
+   {
+    "title": "File:Synnada - Münzkabinett, Berlin - 5476460.jpg",
+    "p18": true,
+    "lic": "Public domain",
+    "artist": "Reinhard Saczewski",
+    "page": "https://commons.wikimedia.org/wiki/File:Synnada_-_M%C3%BCnzkabinett,_Berlin_-_5476460.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Synnada_-_M%C3%BCnzkabinett%2C_Berlin_-_5476460.jpg/500px-Synnada_-_M%C3%BCnzkabinett%2C_Berlin_-_5476460.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Synnada_-_M%C3%BCnzkabinett%2C_Berlin_-_5476460.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1510,
+    "h": 751
+   }
+  ]
+ },
+ "Y1063": {
+  "q": "Q131741445",
+  "label": "Çay Medresesi",
+  "c": [
+   {
+    "title": "File:Çay; Taş Medrese (heute Moschee) von 1278; Westseite.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Christian1311",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%87ay;_Ta%C5%9F_Medrese_(heute_Moschee)_von_1278;_Westseite.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/%C3%87ay%3B_Ta%C5%9F_Medrese_%28heute_Moschee%29_von_1278%3B_Westseite.jpg/500px-%C3%87ay%3B_Ta%C5%9F_Medrese_%28heute_Moschee%29_von_1278%3B_Westseite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/%C3%87ay%3B_Ta%C5%9F_Medrese_%28heute_Moschee%29_von_1278%3B_Westseite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4752,
+    "h": 3168
+   },
+   {
+    "title": "File:Çay; Taş Medrese (heute Moschee) von 1278; Muqarnas-Gewölbe.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Christian1311",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%87ay;_Ta%C5%9F_Medrese_(heute_Moschee)_von_1278;_Muqarnas-Gew%C3%B6lbe.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/%C3%87ay%3B_Ta%C5%9F_Medrese_%28heute_Moschee%29_von_1278%3B_Muqarnas-Gew%C3%B6lbe.jpg/500px-%C3%87ay%3B_Ta%C5%9F_Medrese_%28heute_Moschee%29_von_1278%3B_Muqarnas-Gew%C3%B6lbe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/%C3%87ay%3B_Ta%C5%9F_Medrese_%28heute_Moschee%29_von_1278%3B_Muqarnas-Gew%C3%B6lbe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4752,
+    "h": 3168
+   },
+   {
+    "title": "File:Çay; Taş Medrese (heute Moschee) von 1278; Südseite.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Christian1311",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%87ay;_Ta%C5%9F_Medrese_(heute_Moschee)_von_1278;_S%C3%BCdseite.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/%C3%87ay%3B_Ta%C5%9F_Medrese_%28heute_Moschee%29_von_1278%3B_S%C3%BCdseite.jpg/500px-%C3%87ay%3B_Ta%C5%9F_Medrese_%28heute_Moschee%29_von_1278%3B_S%C3%BCdseite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/%C3%87ay%3B_Ta%C5%9F_Medrese_%28heute_Moschee%29_von_1278%3B_S%C3%BCdseite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4752,
+    "h": 3168
+   }
+  ]
+ },
+ "Y938": {
+  "q": "Q2732880",
+  "label": "İpsos",
+  "c": []
+ },
+ "Y1056": {
+  "q": "Q6099232",
+  "label": "İshaklı Kervansarayı",
+  "c": []
+ },
+ "Y554": {
+  "q": "Q12874234",
+  "label": "Acharaka",
+  "c": [
+   {
+    "title": "File:Acharaca, the sanctuary of Pluto and Kore, another view.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Izabela Miszczak",
+    "page": "https://commons.wikimedia.org/wiki/File:Acharaca,_the_sanctuary_of_Pluto_and_Kore,_another_view.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Acharaca%2C_the_sanctuary_of_Pluto_and_Kore%2C_another_view.jpg/500px-Acharaca%2C_the_sanctuary_of_Pluto_and_Kore%2C_another_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Acharaca%2C_the_sanctuary_of_Pluto_and_Kore%2C_another_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1500,
+    "h": 1001
+   },
+   {
+    "title": "File:Acharaca, the sanctuary of Pluto and Kore, the temple.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Izabela Miszczak",
+    "page": "https://commons.wikimedia.org/wiki/File:Acharaca,_the_sanctuary_of_Pluto_and_Kore,_the_temple.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Acharaca%2C_the_sanctuary_of_Pluto_and_Kore%2C_the_temple.jpg/500px-Acharaca%2C_the_sanctuary_of_Pluto_and_Kore%2C_the_temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Acharaca%2C_the_sanctuary_of_Pluto_and_Kore%2C_the_temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1500,
+    "h": 1001
+   },
+   {
+    "title": "File:Acharaca, the sanctuary of Pluto and Kore, the underground.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Izabela Miszczak",
+    "page": "https://commons.wikimedia.org/wiki/File:Acharaca,_the_sanctuary_of_Pluto_and_Kore,_the_underground.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Acharaca%2C_the_sanctuary_of_Pluto_and_Kore%2C_the_underground.jpg/500px-Acharaca%2C_the_sanctuary_of_Pluto_and_Kore%2C_the_underground.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Acharaca%2C_the_sanctuary_of_Pluto_and_Kore%2C_the_underground.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1500,
+    "h": 1001
+   },
+   {
+    "title": "File:Acharaca, the sanctuary of Pluto and Kore.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Izabela Miszczak",
+    "page": "https://commons.wikimedia.org/wiki/File:Acharaca,_the_sanctuary_of_Pluto_and_Kore.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Acharaca%2C_the_sanctuary_of_Pluto_and_Kore.jpg/500px-Acharaca%2C_the_sanctuary_of_Pluto_and_Kore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Acharaca%2C_the_sanctuary_of_Pluto_and_Kore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1500,
+    "h": 1001
+   }
+  ]
+ },
+ "Y316": {
+  "q": "Q482135",
+  "label": "Amyzon",
+  "c": []
+ },
+ "Y953": {
+  "q": "Q4808759",
+  "label": "Assesos",
+  "c": []
+ },
+ "Y637": {
+  "q": "Q1586010",
+  "label": "Harpasa",
+  "c": []
+ },
+ "KDK01": {
+  "q": "Q17621054",
+  "label": "Kadıkalesi",
+  "c": []
+ },
+ "Y984": {
+  "q": "Q65070125",
+  "label": "Melia (İyonya)",
+  "c": [
+   {
+    "title": "File:Dilek Peninsula.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Can Alkan",
+    "page": "https://commons.wikimedia.org/wiki/File:Dilek_Peninsula.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Dilek_Peninsula.jpg/500px-Dilek_Peninsula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Dilek_Peninsula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "title": "File:Huzr13579 02.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "OSMANLI1453(T.C)",
+    "page": "https://commons.wikimedia.org/wiki/File:Huzr13579_02.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Huzr13579_02.jpg/500px-Huzr13579_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Huzr13579_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4000,
+    "h": 3000
+   },
+   {
+    "title": "File:Sea from mountains.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Esme Ilgın Uçar",
+    "page": "https://commons.wikimedia.org/wiki/File:Sea_from_mountains.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Sea_from_mountains.jpg/500px-Sea_from_mountains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Sea_from_mountains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4727,
+    "h": 3151
+   },
+   {
+    "title": "File:Türkei, Güzelçamlı, Mili - Park.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Rainer5509",
+    "page": "https://commons.wikimedia.org/wiki/File:T%C3%BCrkei,_G%C3%BCzel%C3%A7aml%C4%B1,_Mili_-_Park.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/T%C3%BCrkei%2C_G%C3%BCzel%C3%A7aml%C4%B1%2C_Mili_-_Park.jpg/500px-T%C3%BCrkei%2C_G%C3%BCzel%C3%A7aml%C4%B1%2C_Mili_-_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/T%C3%BCrkei%2C_G%C3%BCzel%C3%A7aml%C4%B1%2C_Mili_-_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4608,
+    "h": 3456
+   }
+  ]
+ },
+ "Y553": {
+  "q": "Q85791288",
+  "label": "Orthosia (Karya)",
+  "c": []
+ },
+ "Y684": {
+  "q": "Q17266554",
+  "label": "Pygela",
+  "c": [
+   {
+    "title": "File:Pygela Antik Kenti Tümülüs .jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Eren Altuntas ben",
+    "page": "https://commons.wikimedia.org/wiki/File:Pygela_Antik_Kenti_T%C3%BCm%C3%BCl%C3%BCs_.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Pygela_Antik_Kenti_T%C3%BCm%C3%BCl%C3%BCs_.jpg/500px-Pygela_Antik_Kenti_T%C3%BCm%C3%BCl%C3%BCs_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Pygela_Antik_Kenti_T%C3%BCm%C3%BCl%C3%BCs_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4032,
+    "h": 3024
+   },
+   {
+    "title": "File:Pygela Antik Kenti Tümülüs İçi.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Eren Altuntas ben",
+    "page": "https://commons.wikimedia.org/wiki/File:Pygela_Antik_Kenti_T%C3%BCm%C3%BCl%C3%BCs_%C4%B0%C3%A7i.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Pygela_Antik_Kenti_T%C3%BCm%C3%BCl%C3%BCs_%C4%B0%C3%A7i.jpg/500px-Pygela_Antik_Kenti_T%C3%BCm%C3%BCl%C3%BCs_%C4%B0%C3%A7i.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Pygela_Antik_Kenti_T%C3%BCm%C3%BCl%C3%BCs_%C4%B0%C3%A7i.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4032,
+    "h": 3024
+   }
+  ]
+ },
+ "Y992": {
+  "q": "Q6098985",
+  "label": "Çine - Tepecik Höyük",
+  "c": []
+ },
+ "Y506": {
+  "q": "Q758257",
+  "label": "Attuda",
+  "c": []
+ },
+ "Y1037": {
+  "q": "Q132182808",
+  "label": "Ekşi Höyük",
+  "c": []
+ },
+ "Y574": {
+  "q": "Q25711472",
+  "label": "Eumania",
+  "c": []
+ },
+ "Y507": {
+  "q": "Q1302343",
+  "label": "Trapezopolis",
+  "c": []
+ },
+ "Y1018": {
+  "q": "Q6100614",
+  "label": "Seyitömer Höyüğü",
+  "c": []
+ },
+ "Y1000": {
+  "q": "Q132182512",
+  "label": "Tavşanlı Höyük",
+  "c": [
+   {
+    "title": "File:Ground-penetrating radar survey at Tavşanlı Höyük (Fidan 2021, Figure 4).jpg",
+    "p18": false,
+    "lic": "CC BY 4.0",
+    "artist": "Erkan Fidan (article author; photographer not separately credited)",
+    "page": "https://commons.wikimedia.org/wiki/File:Ground-penetrating_radar_survey_at_Tav%C5%9Fanl%C4%B1_H%C3%B6y%C3%BCk_(Fidan_2021,_Figure_4).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Ground-penetrating_radar_survey_at_Tav%C5%9Fanl%C4%B1_H%C3%B6y%C3%BCk_%28Fidan_2021%2C_Figure_4%29.jpg/500px-Ground-penetrating_radar_survey_at_Tav%C5%9Fanl%C4%B1_H%C3%B6y%C3%BCk_%28Fidan_2021%2C_Figure_4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Ground-penetrating_radar_survey_at_Tav%C5%9Fanl%C4%B1_H%C3%B6y%C3%BCk_%28Fidan_2021%2C_Figure_4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1486,
+    "h": 1386
+   }
+  ]
+ },
+ "Y650": {
+  "q": "Q127430670",
+  "label": "Maeonia",
+  "c": []
+ },
+ "Y628": {
+  "q": "Q6007637",
+  "label": "Sidas",
+  "c": []
+ },
+ "Y1030": {
+  "q": "Q132182799",
+  "label": "Girmeler Yerleşimi",
+  "c": []
+ },
+ "Y336": {
+  "q": "Q1640541",
+  "label": "Hyllarima",
+  "c": []
+ },
+ "Y570": {
+  "q": "Q5024669",
+  "label": "Calynda",
+  "c": []
+ },
+ "Y548": {
+  "q": "Q56294628",
+  "label": "Lydae",
+  "c": [
+   {
+    "title": "File:Turecko - Afroditiny Lázně - panoramio.jpg",
+    "p18": true,
+    "lic": "CC BY 3.0",
+    "artist": "samsonet dodo",
+    "page": "https://commons.wikimedia.org/wiki/File:Turecko_-_Afroditiny_L%C3%A1zn%C4%9B_-_panoramio.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Turecko_-_Afroditiny_L%C3%A1zn%C4%9B_-_panoramio.jpg/500px-Turecko_-_Afroditiny_L%C3%A1zn%C4%9B_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Turecko_-_Afroditiny_L%C3%A1zn%C4%9B_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 2272,
+    "h": 1704
+   }
+  ]
+ },
+ "MRM01": {
+  "q": "Q109521301",
+  "label": "Marmaris Müzesi",
+  "c": []
+ },
+ "Y652": {
+  "q": "Q11950409",
+  "label": "Syangela",
+  "c": []
+ },
+ "Y576": {
+  "q": "Q3990170",
+  "label": "Theangela",
+  "c": []
+ },
+ "Y601": {
+  "q": "Q1293474",
+  "label": "Pepuza",
+  "c": []
+ },
+ "Y669": {
+  "q": "Q1758695",
+  "label": "Allianoi",
+  "c": []
+ },
+ "Y556": {
+  "q": "Q194810",
+  "label": "Atarneus",
+  "c": []
+ },
+ "Y1007": {
+  "q": "Q6103584",
+  "label": "Bakla Tepe Höyüğü",
+  "c": []
+ },
+ "Y1031": {
+  "q": "Q139430785",
+  "label": "Ege Gübre Yerleşimi",
+  "c": []
+ },
+ "Y371": {
+  "q": "Q28222005",
+  "label": "Ege Üniversitesi Tabiat Tarihi Müzesi",
+  "c": []
+ },
+ "Y605": {
+  "q": "Q5957170",
+  "label": "Hypaipa",
+  "c": []
+ },
+ "Y952": {
+  "q": "Q1743491",
+  "label": "Leukai",
+  "c": []
+ },
+ "Y1017": {
+  "q": "Q4261739",
+  "label": "Limantepe",
+  "c": [
+   {
+    "title": "File:Limantepe.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 2.0",
+    "artist": "Sarah Murray from Lincoln, NE, USA (Αρχικό) Wolfymoza (Ανέβασμα)",
+    "page": "https://commons.wikimedia.org/wiki/File:Limantepe.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Limantepe.jpg/500px-Limantepe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Limantepe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4288,
+    "h": 2848
+   }
+  ]
+ },
+ "Y1006": {
+  "q": "Q6055963",
+  "label": "Panaztepe",
+  "c": []
+ },
+ "Y980": {
+  "q": "Q108608426",
+  "label": "Pers Mezar Anıtı",
+  "c": [
+   {
+    "title": "File:Pers Anıt Mezarı 2024 01.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Satirdan kahraman",
+    "page": "https://commons.wikimedia.org/wiki/File:Pers_An%C4%B1t_Mezar%C4%B1_2024_01.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Pers_An%C4%B1t_Mezar%C4%B1_2024_01.jpg/500px-Pers_An%C4%B1t_Mezar%C4%B1_2024_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Pers_An%C4%B1t_Mezar%C4%B1_2024_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 11840,
+    "h": 5328
+   },
+   {
+    "title": "File:Taş Kule 1.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Isabeau",
+    "page": "https://commons.wikimedia.org/wiki/File:Ta%C5%9F_Kule_1.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Ta%C5%9F_Kule_1.jpg/500px-Ta%C5%9F_Kule_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Ta%C5%9F_Kule_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 2000,
+    "h": 1328
+   },
+   {
+    "title": "File:Pers Anıt Mezarı 2024 02.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Satirdan kahraman",
+    "page": "https://commons.wikimedia.org/wiki/File:Pers_An%C4%B1t_Mezar%C4%B1_2024_02.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Pers_An%C4%B1t_Mezar%C4%B1_2024_02.jpg/500px-Pers_An%C4%B1t_Mezar%C4%B1_2024_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Pers_An%C4%B1t_Mezar%C4%B1_2024_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 11840,
+    "h": 5328
+   },
+   {
+    "title": "File:Pers Anıt Mezarı 2024 03.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Satirdan kahraman",
+    "page": "https://commons.wikimedia.org/wiki/File:Pers_An%C4%B1t_Mezar%C4%B1_2024_03.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Pers_An%C4%B1t_Mezar%C4%B1_2024_03.jpg/500px-Pers_An%C4%B1t_Mezar%C4%B1_2024_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Pers_An%C4%B1t_Mezar%C4%B1_2024_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 11840,
+    "h": 5328
+   }
+  ]
+ },
+ "Y683": {
+  "q": "Q135581841",
+  "label": "Temnos Antik Tiyatrosu",
+  "c": []
+ },
+ "Y1016": {
+  "q": "Q2477844",
+  "label": "Ulucak Höyüğü",
+  "c": []
+ },
+ "Y1027": {
+  "q": "Q132182360",
+  "label": "Bağlararası, Çeşme",
+  "c": [
+   {
+    "title": "File:Bağlararası, Çeşme 2024-09-04 16.08.09 1793279756.JPG",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Canercangul",
+    "page": "https://commons.wikimedia.org/wiki/File:Ba%C4%9Flararas%C4%B1,_%C3%87e%C5%9Fme_2024-09-04_16.08.09_1793279756.JPG",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Ba%C4%9Flararas%C4%B1%2C_%C3%87e%C5%9Fme_2024-09-04_16.08.09_1793279756.JPG/500px-Ba%C4%9Flararas%C4%B1%2C_%C3%87e%C5%9Fme_2024-09-04_16.08.09_1793279756.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Ba%C4%9Flararas%C4%B1%2C_%C3%87e%C5%9Fme_2024-09-04_16.08.09_1793279756.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 3000,
+    "h": 2000
+   }
+  ]
+ },
+ "Y1015": {
+  "q": "Q272932",
+  "label": "Çukuriçi Höyüğü",
+  "c": [
+   {
+    "title": "File:01 Cukurici Höyük.tif",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Cukurici",
+    "page": "https://commons.wikimedia.org/wiki/File:01_Cukurici_H%C3%B6y%C3%BCk.tif",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/01_Cukurici_H%C3%B6y%C3%BCk.tif/lossy-page1-500px-01_Cukurici_H%C3%B6y%C3%BCk.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/01_Cukurici_H%C3%B6y%C3%BCk.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4724,
+    "h": 3543
+   }
+  ]
+ },
+ "ODM02": {
+  "q": "Q28220992",
+  "label": "Ödemiş Müzesi",
+  "c": []
+ },
+ "Y613": {
+  "q": "Q20473427",
+  "label": "Gerger Kalesi",
+  "c": []
+ },
+ "Y671": {
+  "q": "Q1026347",
+  "label": "Samosata",
+  "c": [
+   {
+    "title": "File:Samosata Philipp II Rv.JPG",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "HJunghans",
+    "page": "https://commons.wikimedia.org/wiki/File:Samosata_Philipp_II_Rv.JPG",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Samosata_Philipp_II_Rv.JPG/500px-Samosata_Philipp_II_Rv.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Samosata_Philipp_II_Rv.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 2851,
+    "h": 2661
+   },
+   {
+    "title": "File:The imperial army besieges Samosata.jpg",
+    "p18": false,
+    "lic": "Public domain",
+    "artist": "Unknown, 13th-century author",
+    "page": "https://commons.wikimedia.org/wiki/File:The_imperial_army_besieges_Samosata.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/The_imperial_army_besieges_Samosata.jpg/500px-The_imperial_army_besieges_Samosata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/The_imperial_army_besieges_Samosata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1398,
+    "h": 732
+   }
+  ]
+ },
+ "XTS01": {
+  "q": "Q25389006",
+  "label": "Sesönk Höyüğü",
+  "c": []
+ },
+ "Y979": {
+  "q": "Q6096173",
+  "label": "Tille Höyük",
+  "c": []
+ },
+ "Y672": {
+  "q": "Q1340632",
+  "label": "Hallan Çemi Höyüğü",
+  "c": []
+ },
+ "Y973": {
+  "q": "Q6097390",
+  "label": "Hirbemerdon Tepe",
+  "c": []
+ },
+ "Y994": {
+  "q": "Q6098540",
+  "label": "Kenan Tepe Höyüğü",
+  "c": []
+ },
+ "Y673": {
+  "q": "Q959497",
+  "label": "Körtik Tepe",
+  "c": []
+ },
+ "Y974": {
+  "q": "Q6099391",
+  "label": "Üçtepe Höyük",
+  "c": []
+ },
+ "Y010": {
+  "q": "Q56260284",
+  "label": "Emine Göğüş Mutfak Müzesi",
+  "c": []
+ },
+ "Y995": {
+  "q": "Q6096416",
+  "label": "Gedikli Karahöyük",
+  "c": []
+ },
+ "Y567": {
+  "q": "Q13651499",
+  "label": "Coba Höyük",
+  "c": []
+ },
+ "Y306": {
+  "q": "Q767968",
+  "label": "Tilbaşar Kalesi",
+  "c": []
+ },
+ "Y794": {
+  "q": "Q139435661",
+  "label": "Zincirli Bedesten",
+  "c": []
+ },
+ "KLS02": {
+  "q": "Q28136223",
+  "label": "Kilis Müzesi",
+  "c": []
+ },
+ "Y955": {
+  "q": "Q2866118",
+  "label": "Erzen",
+  "c": []
+ },
+ "Y990": {
+  "q": "Q6100419",
+  "label": "Başur Höyük",
+  "c": []
+ },
+ "Y986": {
+  "q": "Q416103",
+  "label": "Akarçay Tepe Höyük",
+  "c": []
+ },
+ "Y976": {
+  "q": "Q132182828",
+  "label": "Ayanlar",
+  "c": [
+   {
+    "title": "File:Ayanlar Höyük and the hillocks located on it.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "2017 Bahattin Celik",
+    "page": "https://commons.wikimedia.org/wiki/File:Ayanlar_H%C3%B6y%C3%BCk_and_the_hillocks_located_on_it.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Ayanlar_H%C3%B6y%C3%BCk_and_the_hillocks_located_on_it.jpg/500px-Ayanlar_H%C3%B6y%C3%BCk_and_the_hillocks_located_on_it.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Ayanlar_H%C3%B6y%C3%BCk_and_the_hillocks_located_on_it.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1485,
+    "h": 711
+   }
+  ]
+ },
+ "Y675": {
+  "q": "Q1117607",
+  "label": "Gürcütepe",
+  "c": []
+ },
+ "Y977": {
+  "q": "Q108784502",
+  "label": "Harbetsuvan Tepesi",
+  "c": []
+ },
+ "Y993": {
+  "q": "Q6098962",
+  "label": "Kurban Höyük",
+  "c": []
+ },
+ "Y999": {
+  "q": "Q1492821",
+  "label": "Mezraa - Teleilat Höyüğü",
+  "c": []
+ },
+ "Y985": {
+  "q": "Q6097368",
+  "label": "Tilbeş Höyük",
+  "c": []
+ },
+ "Y991": {
+  "q": "Q6100053",
+  "label": "Titriş Höyük",
+  "c": []
+ },
+ "Y621": {
+  "q": "Q4775050",
+  "label": "Mezopotamya Antakyası",
+  "c": []
+ },
+ "Y1009": {
+  "q": "Q119166486",
+  "label": "Çakmaktepe",
+  "c": [
+   {
+    "title": "File:Cakmaktepe aurochs.jpg",
+    "p18": true,
+    "lic": "CC0",
+    "artist": "Fatma Şahin",
+    "page": "https://commons.wikimedia.org/wiki/File:Cakmaktepe_aurochs.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Cakmaktepe_aurochs.jpg/500px-Cakmaktepe_aurochs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Cakmaktepe_aurochs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1600,
+    "h": 1200
+   },
+   {
+    "title": "File:Cakmaktepe building 10.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Ödüllü",
+    "page": "https://commons.wikimedia.org/wiki/File:Cakmaktepe_building_10.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Cakmaktepe_building_10.jpg/500px-Cakmaktepe_building_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Cakmaktepe_building_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1600,
+    "h": 1430
+   },
+   {
+    "title": "File:Çakmaktepe.jpg",
+    "p18": false,
+    "lic": "Public domain",
+    "artist": "Frantisek Trampota",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%87akmaktepe.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/%C3%87akmaktepe.jpg/500px-%C3%87akmaktepe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/%C3%87akmaktepe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 3072,
+    "h": 2304
+   },
+   {
+    "title": "File:Cakmaktepe excavation team.jpg",
+    "p18": false,
+    "lic": "CC0",
+    "artist": "Fatma Şahin",
+    "page": "https://commons.wikimedia.org/wiki/File:Cakmaktepe_excavation_team.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Cakmaktepe_excavation_team.jpg/500px-Cakmaktepe_excavation_team.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Cakmaktepe_excavation_team.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1600,
+    "h": 898
+   }
+  ]
+ },
+ "Y538": {
+  "q": "Q131902063",
+  "label": "Finik Kalesi",
+  "c": []
+ },
+ "Y311": {
+  "q": "Q1329990",
+  "label": "Lapathus",
+  "c": [
+   {
+    "title": "File:Monnaie - Statère, argent, Lapéthos, Chypre, Sidqmelek - btv1b85351446 (2 of 2).jpg",
+    "p18": true,
+    "lic": "Public domain",
+    "artist": "Sidqmelek. Autorité émettrice de monnaie\n\nLapéthos (Chypre ; atelier monétaire).",
+    "page": "https://commons.wikimedia.org/wiki/File:Monnaie_-_Stat%C3%A8re,_argent,_Lap%C3%A9thos,_Chypre,_Sidqmelek_-_btv1b85351446_(2_of_2).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Monnaie_-_Stat%C3%A8re%2C_argent%2C_Lap%C3%A9thos%2C_Chypre%2C_Sidqmelek_-_btv1b85351446_%282_of_2%29.jpg/500px-Monnaie_-_Stat%C3%A8re%2C_argent%2C_Lap%C3%A9thos%2C_Chypre%2C_Sidqmelek_-_btv1b85351446_%282_of_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Monnaie_-_Stat%C3%A8re%2C_argent%2C_Lap%C3%A9thos%2C_Chypre%2C_Sidqmelek_-_btv1b85351446_%282_of_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 2715,
+    "h": 2715
+   }
+  ]
+ },
+ "Y581": {
+  "q": "Q6053740",
+  "label": "Yeşilırmak Kayalığı",
+  "c": [
+   {
+    "title": "File:Yeşilırmak Kayalığı.jpg",
+    "p18": true,
+    "lic": "CC BY 4.0",
+    "artist": "User:ToprakM",
+    "page": "https://commons.wikimedia.org/wiki/File:Ye%C5%9Fil%C4%B1rmak_Kayal%C4%B1%C4%9F%C4%B1.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Ye%C5%9Fil%C4%B1rmak_Kayal%C4%B1%C4%9F%C4%B1.jpg/500px-Ye%C5%9Fil%C4%B1rmak_Kayal%C4%B1%C4%9F%C4%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Ye%C5%9Fil%C4%B1rmak_Kayal%C4%B1%C4%9F%C4%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 16049,
+    "h": 12036
+   }
+  ]
+ },
+ "Y604": {
+  "q": "Q2967764",
+  "label": "Chytri",
+  "c": []
+ },
+ "Y910": {
+  "q": "Q138647835",
+  "label": "Kırklar Tekkesi ve Türbesi",
+  "c": []
+ },
+ "Y579": {
+  "q": "Q1993923",
+  "label": "Nitovikla Kalesi",
+  "c": []
+ },
+ "Y867": {
+  "q": "Q131741225",
+  "label": "Gökmedrese Camii",
+  "c": [
+   {
+    "title": "File:Amasya Gökmedrese complex Mosque exterior 111.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Dosseman",
+    "page": "https://commons.wikimedia.org/wiki/File:Amasya_G%C3%B6kmedrese_complex_Mosque_exterior_111.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Amasya_G%C3%B6kmedrese_complex_Mosque_exterior_111.jpg/500px-Amasya_G%C3%B6kmedrese_complex_Mosque_exterior_111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Amasya_G%C3%B6kmedrese_complex_Mosque_exterior_111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 6431,
+    "h": 4111
+   },
+   {
+    "title": "File:Amasya Gökmedrese complex 113.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Dosseman",
+    "page": "https://commons.wikimedia.org/wiki/File:Amasya_G%C3%B6kmedrese_complex_113.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Amasya_G%C3%B6kmedrese_complex_113.jpg/500px-Amasya_G%C3%B6kmedrese_complex_113.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Amasya_G%C3%B6kmedrese_complex_113.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 6384,
+    "h": 4095
+   },
+   {
+    "title": "File:Amasya Gökmedrese complex Mosque exterior 0500.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Dosseman",
+    "page": "https://commons.wikimedia.org/wiki/File:Amasya_G%C3%B6kmedrese_complex_Mosque_exterior_0500.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Amasya_G%C3%B6kmedrese_complex_Mosque_exterior_0500.jpg/500px-Amasya_G%C3%B6kmedrese_complex_Mosque_exterior_0500.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Amasya_G%C3%B6kmedrese_complex_Mosque_exterior_0500.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 8256,
+    "h": 5504
+   },
+   {
+    "title": "File:Amasya Gökmedrese complex Mosque exterior 2284.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Dosseman",
+    "page": "https://commons.wikimedia.org/wiki/File:Amasya_G%C3%B6kmedrese_complex_Mosque_exterior_2284.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Amasya_G%C3%B6kmedrese_complex_Mosque_exterior_2284.jpg/500px-Amasya_G%C3%B6kmedrese_complex_Mosque_exterior_2284.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Amasya_G%C3%B6kmedrese_complex_Mosque_exterior_2284.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 8256,
+    "h": 5504
+   }
+  ]
+ },
+ "Y1042": {
+  "q": "Q5303878",
+  "label": "Doğantepe",
+  "c": []
+ },
+ "Y1058": {
+  "q": "Q132752967",
+  "label": "Ezinepazar Hanı",
+  "c": []
+ },
+ "Y1014": {
+  "q": "Q111825",
+  "label": "Tbeti Manastırı",
+  "c": [
+   {
+    "title": "File:ტბეთი, 1888 - პავლინოვის ფოტო.jpg",
+    "p18": true,
+    "lic": "Public domain",
+    "artist": "პავლინოვ (Pavlinov)",
+    "page": "https://commons.wikimedia.org/wiki/File:%E1%83%A2%E1%83%91%E1%83%94%E1%83%97%E1%83%98,_1888_-_%E1%83%9E%E1%83%90%E1%83%95%E1%83%9A%E1%83%98%E1%83%9C%E1%83%9D%E1%83%95%E1%83%98%E1%83%A1_%E1%83%A4%E1%83%9D%E1%83%A2%E1%83%9D.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/%E1%83%A2%E1%83%91%E1%83%94%E1%83%97%E1%83%98%2C_1888_-_%E1%83%9E%E1%83%90%E1%83%95%E1%83%9A%E1%83%98%E1%83%9C%E1%83%9D%E1%83%95%E1%83%98%E1%83%A1_%E1%83%A4%E1%83%9D%E1%83%A2%E1%83%9D.jpg/500px-%E1%83%A2%E1%83%91%E1%83%94%E1%83%97%E1%83%98%2C_1888_-_%E1%83%9E%E1%83%90%E1%83%95%E1%83%9A%E1%83%98%E1%83%9C%E1%83%9D%E1%83%95%E1%83%98%E1%83%A1_%E1%83%A4%E1%83%9D%E1%83%A2%E1%83%9D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/%E1%83%A2%E1%83%91%E1%83%94%E1%83%97%E1%83%98%2C_1888_-_%E1%83%9E%E1%83%90%E1%83%95%E1%83%9A%E1%83%98%E1%83%9C%E1%83%9D%E1%83%95%E1%83%98%E1%83%A1_%E1%83%A4%E1%83%9D%E1%83%A2%E1%83%9D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1694,
+    "h": 1146
+   },
+   {
+    "title": "File:Tbeti,window-ne.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Bertramz",
+    "page": "https://commons.wikimedia.org/wiki/File:Tbeti,window-ne.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Tbeti%2Cwindow-ne.jpg/500px-Tbeti%2Cwindow-ne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Tbeti%2Cwindow-ne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 3737,
+    "h": 2400
+   },
+   {
+    "title": "File:Tbeti,south-in.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Bertramz",
+    "page": "https://commons.wikimedia.org/wiki/File:Tbeti,south-in.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Tbeti%2Csouth-in.jpg/500px-Tbeti%2Csouth-in.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Tbeti%2Csouth-in.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 3735,
+    "h": 2500
+   },
+   {
+    "title": "File:Tbeti,east1.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Bertramz",
+    "page": "https://commons.wikimedia.org/wiki/File:Tbeti,east1.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Tbeti%2Ceast1.jpg/500px-Tbeti%2Ceast1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Tbeti%2Ceast1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 3084,
+    "h": 2100
+   }
+  ]
+ },
+ "Y1013": {
+  "q": "Q1507787",
+  "label": "Ahaldaba Kilisesi",
+  "c": [
+   {
+    "title": "File:YeniRabat,northeast.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Bertramz",
+    "page": "https://commons.wikimedia.org/wiki/File:YeniRabat,northeast.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/YeniRabat%2Cnortheast.jpg/500px-YeniRabat%2Cnortheast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/YeniRabat%2Cnortheast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 3033,
+    "h": 2000
+   },
+   {
+    "title": "File:YeniRabat,south-window.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Bertramz",
+    "page": "https://commons.wikimedia.org/wiki/File:YeniRabat,south-window.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/YeniRabat%2Csouth-window.jpg/500px-YeniRabat%2Csouth-window.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/YeniRabat%2Csouth-window.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 2988,
+    "h": 2000
+   },
+   {
+    "title": "File:YeniRabat,south.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Bertramz",
+    "page": "https://commons.wikimedia.org/wiki/File:YeniRabat,south.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/YeniRabat%2Csouth.jpg/500px-YeniRabat%2Csouth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/YeniRabat%2Csouth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 2934,
+    "h": 2000
+   }
+  ]
+ },
+ "Y948": {
+  "q": "Q17057722",
+  "label": "Cromna",
+  "c": []
+ },
+ "Y875": {
+  "q": "Q28219863",
+  "label": "Aydıntepe Yeraltı Şehri",
+  "c": []
+ },
+ "Y915": {
+  "q": "Q109366855",
+  "label": "Akşemseddin Türbesi",
+  "c": [
+   {
+    "title": "File:Akşemseddin 20240425 135950.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Muhsin Kadıoğlu",
+    "page": "https://commons.wikimedia.org/wiki/File:Ak%C5%9Femseddin_20240425_135950.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Ak%C5%9Femseddin_20240425_135950.jpg/500px-Ak%C5%9Femseddin_20240425_135950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Ak%C5%9Femseddin_20240425_135950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4032,
+    "h": 1816
+   },
+   {
+    "title": "File:Akşemseddin 20240425 140927.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Muhsin Kadıoğlu",
+    "page": "https://commons.wikimedia.org/wiki/File:Ak%C5%9Femseddin_20240425_140927.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Ak%C5%9Femseddin_20240425_140927.jpg/500px-Ak%C5%9Femseddin_20240425_140927.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Ak%C5%9Femseddin_20240425_140927.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4032,
+    "h": 1816
+   }
+  ]
+ },
+ "Y708": {
+  "q": "Q6035004",
+  "label": "Tirebolu Kalesi",
+  "c": []
+ },
+ "Y696": {
+  "q": "Q5201382",
+  "label": "Gideros",
+  "c": [
+   {
+    "title": "File:Gideros Bay1.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Makalp",
+    "page": "https://commons.wikimedia.org/wiki/File:Gideros_Bay1.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Gideros_Bay1.jpg/500px-Gideros_Bay1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Gideros_Bay1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1818,
+    "h": 1228
+   },
+   {
+    "title": "File:Gideros Bay2.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Makalp",
+    "page": "https://commons.wikimedia.org/wiki/File:Gideros_Bay2.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Gideros_Bay2.jpg/500px-Gideros_Bay2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Gideros_Bay2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1275,
+    "h": 941
+   }
+  ]
+ },
+ "Y545": {
+  "q": "Q134728192",
+  "label": "Kalekapı Kaya Mezarı",
+  "c": []
+ },
+ "KSL01": {
+  "q": "Q28221136",
+  "label": "Livapaşa Konağı Etnografya Müzesi",
+  "c": []
+ },
+ "ORM01": {
+  "q": "Q28221100",
+  "label": "Ordu Etnografya Müzesi",
+  "c": []
+ },
+ "Y629": {
+  "q": "Q128996554",
+  "label": "Polemonium",
+  "c": []
+ },
+ "Y983": {
+  "q": "Q61076505",
+  "label": "Ciha Kalesi",
+  "c": [
+   {
+    "title": "File:DJI 20250725143442 0079 D.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Csk5353",
+    "page": "https://commons.wikimedia.org/wiki/File:DJI_20250725143442_0079_D.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/DJI_20250725143442_0079_D.jpg/500px-DJI_20250725143442_0079_D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/DJI_20250725143442_0079_D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 8064,
+    "h": 4536
+   },
+   {
+    "title": "File:DJI 20250725143540 0081 D.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Csk5353",
+    "page": "https://commons.wikimedia.org/wiki/File:DJI_20250725143540_0081_D.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/DJI_20250725143540_0081_D.jpg/500px-DJI_20250725143540_0081_D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/DJI_20250725143540_0081_D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 8064,
+    "h": 4536
+   },
+   {
+    "title": "File:DJI 20250725143610 0082 D.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Csk5353",
+    "page": "https://commons.wikimedia.org/wiki/File:DJI_20250725143610_0082_D.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/DJI_20250725143610_0082_D.jpg/500px-DJI_20250725143610_0082_D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/DJI_20250725143610_0082_D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 8064,
+    "h": 4536
+   },
+   {
+    "title": "File:DJI 20250725143651 0085 D.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Csk5353",
+    "page": "https://commons.wikimedia.org/wiki/File:DJI_20250725143651_0085_D.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/DJI_20250725143651_0085_D.jpg/500px-DJI_20250725143651_0085_D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/DJI_20250725143651_0085_D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 8064,
+    "h": 4536
+   }
+  ]
+ },
+ "Y1045": {
+  "q": "Q6081680",
+  "label": "Akalan Kalesi",
+  "c": []
+ },
+ "Y216": {
+  "q": "Q25475482",
+  "label": "Alaçam Mübadele Müzesi",
+  "c": []
+ },
+ "Y1046": {
+  "q": "Q6099102",
+  "label": "Dündartepe Höyüğü",
+  "c": []
+ },
+ "Y344": {
+  "q": "Q6101856",
+  "label": "Havza Atatürk Evi",
+  "c": []
+ },
+ "Y1047": {
+  "q": "Q132182680",
+  "label": "Kaledoruğu Höyüğü, Kavak",
+  "c": []
+ },
+ "Y1065": {
+  "q": "Q12328532",
+  "label": "Neoklaudiopolis",
+  "c": []
+ },
+ "Y1057": {
+  "q": "Q132752972",
+  "label": "Durak Han, Sinop",
+  "c": []
+ },
+ "Y940": {
+  "q": "Q20667612",
+  "label": "Karussa",
+  "c": []
+ },
+ "Y978": {
+  "q": "Q3140708",
+  "label": "Horoztepe",
+  "c": []
+ },
+ "Y310": {
+  "q": "Q2140586",
+  "label": "Komana Pontika",
+  "c": []
+ },
+ "Y376": {
+  "q": "Q20191364",
+  "label": "Sebastapolis Antik Kenti",
+  "c": []
+ },
+ "Y596": {
+  "q": "Q2635905",
+  "label": "Gaziura",
+  "c": []
+ },
+ "Y561": {
+  "q": "Q21527391",
+  "label": "Zile Kalesi",
+  "c": []
+ },
+ "Y522": {
+  "q": "Q302511",
+  "label": "Heraclea Pontica",
+  "c": [
+   {
+    "title": "File:An ancient Greek colony Chersonesos (2005-08-070) (186658508).jpg",
+    "p18": true,
+    "lic": "CC BY 2.0",
+    "artist": "Vyacheslav Argenberg from Seattle, WA, USA",
+    "page": "https://commons.wikimedia.org/wiki/File:An_ancient_Greek_colony_Chersonesos_(2005-08-070)_(186658508).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/An_ancient_Greek_colony_Chersonesos_%282005-08-070%29_%28186658508%29.jpg/500px-An_ancient_Greek_colony_Chersonesos_%282005-08-070%29_%28186658508%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/An_ancient_Greek_colony_Chersonesos_%282005-08-070%29_%28186658508%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1280,
+    "h": 960
+   },
+   {
+    "title": "File:C+B-Galatia-Map.JPG",
+    "p18": false,
+    "lic": "Public domain",
+    "artist": "no idea - see source",
+    "page": "https://commons.wikimedia.org/wiki/File:C%2BB-Galatia-Map.JPG",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/C%2BB-Galatia-Map.JPG/500px-C%2BB-Galatia-Map.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/C%2BB-Galatia-Map.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1643,
+    "h": 1216
+   },
+   {
+    "title": "File:Herakleia Pontike - Münzkabinett, Berlin - 5472018.jpg",
+    "p18": false,
+    "lic": "Public domain",
+    "artist": "Reinhard Saczewski",
+    "page": "https://commons.wikimedia.org/wiki/File:Herakleia_Pontike_-_M%C3%BCnzkabinett,_Berlin_-_5472018.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Herakleia_Pontike_-_M%C3%BCnzkabinett%2C_Berlin_-_5472018.jpg/500px-Herakleia_Pontike_-_M%C3%BCnzkabinett%2C_Berlin_-_5472018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Herakleia_Pontike_-_M%C3%BCnzkabinett%2C_Berlin_-_5472018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1391,
+    "h": 683
+   },
+   {
+    "title": "File:Drachme du royaume de Bithynie à l'effigie d'Héraclée pontique.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 3.0",
+    "artist": "cgb",
+    "page": "https://commons.wikimedia.org/wiki/File:Drachme_du_royaume_de_Bithynie_%C3%A0_l%27effigie_d%27H%C3%A9racl%C3%A9e_pontique.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Drachme_du_royaume_de_Bithynie_%C3%A0_l%27effigie_d%27H%C3%A9racl%C3%A9e_pontique.jpg/500px-Drachme_du_royaume_de_Bithynie_%C3%A0_l%27effigie_d%27H%C3%A9racl%C3%A9e_pontique.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Drachme_du_royaume_de_Bithynie_%C3%A0_l%27effigie_d%27H%C3%A9racl%C3%A9e_pontique.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1200,
+    "h": 614
+   }
+  ]
+ },
+ "ZMM02": {
+  "q": "Q118958363",
+  "label": "Zonguldak Maden Müzesi",
+  "c": []
+ },
+ "Y558": {
+  "q": "Q11951926",
+  "label": "Tieion",
+  "c": []
+ },
+ "Y646": {
+  "q": "Q15664482",
+  "label": "Hüseyindede Höyüğü",
+  "c": []
+ },
+ "Y1040": {
+  "q": "Q133236708",
+  "label": "Kalehisar Kalesi",
+  "c": []
+ },
+ "Y1004": {
+  "q": "Q6098698",
+  "label": "Resuloğlu Höyük",
+  "c": []
+ },
+ "Y363": {
+  "q": "Q7169524",
+  "label": "Perperene",
+  "c": []
+ },
+ "Y365": {
+  "q": "Q6086521",
+  "label": "Tahtakuşlar Etnografya Müzesi",
+  "c": []
+ },
+ "Y945": {
+  "q": "Q2723626",
+  "label": "Tebai",
+  "c": []
+ },
+ "Y932": {
+  "q": "Q3177640",
+  "label": "Zeleia",
+  "c": []
+ },
+ "BLC01": {
+  "q": "Q28220994",
+  "label": "Bilecik Müzesi",
+  "c": []
+ },
+ "Y1021": {
+  "q": "Q6099398",
+  "label": "Aktopraklık Höyüğü",
+  "c": [
+   {
+    "title": "File:Aktopraklk Hy 2026-05-23 14.43.10 1782249226.jpeg",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Aerdemsenturk",
+    "page": "https://commons.wikimedia.org/wiki/File:Aktopraklk_Hy_2026-05-23_14.43.10_1782249226.jpeg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Aktopraklk_Hy_2026-05-23_14.43.10_1782249226.jpeg/500px-Aktopraklk_Hy_2026-05-23_14.43.10_1782249226.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Aktopraklk_Hy_2026-05-23_14.43.10_1782249226.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 5712,
+    "h": 4284
+   },
+   {
+    "title": "File:Aktopraklık Mound 7411.jpeg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Aerdemsenturk",
+    "page": "https://commons.wikimedia.org/wiki/File:Aktoprakl%C4%B1k_Mound_7411.jpeg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Aktoprakl%C4%B1k_Mound_7411.jpeg/500px-Aktoprakl%C4%B1k_Mound_7411.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Aktoprakl%C4%B1k_Mound_7411.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 5712,
+    "h": 4284
+   },
+   {
+    "title": "File:Aktopraklık Mound 7426.jpeg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Aerdemsenturk",
+    "page": "https://commons.wikimedia.org/wiki/File:Aktoprakl%C4%B1k_Mound_7426.jpeg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Aktoprakl%C4%B1k_Mound_7426.jpeg/500px-Aktoprakl%C4%B1k_Mound_7426.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Aktoprakl%C4%B1k_Mound_7426.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 5712,
+    "h": 4284
+   },
+   {
+    "title": "File:Aktopraklık Mound 7448.jpeg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Aerdemsenturk",
+    "page": "https://commons.wikimedia.org/wiki/File:Aktoprakl%C4%B1k_Mound_7448.jpeg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Aktoprakl%C4%B1k_Mound_7448.jpeg/500px-Aktoprakl%C4%B1k_Mound_7448.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Aktoprakl%C4%B1k_Mound_7448.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 5712,
+    "h": 4284
+   }
+  ]
+ },
+ "Y667": {
+  "q": "Q6099594",
+  "label": "Barcın Höyük",
+  "c": []
+ },
+ "Y627": {
+  "q": "Q1567560",
+  "label": "Hadrianoi",
+  "c": []
+ },
+ "Y591": {
+  "q": "Q377863",
+  "label": "Cius",
+  "c": []
+ },
+ "Y1022": {
+  "q": "Q1920950",
+  "label": "Menteşe Höyüğü",
+  "c": []
+ },
+ "BOS01": {
+  "q": "Q6025120",
+  "label": "Osmanlı Evi Müzesi",
+  "c": []
+ },
+ "Y1035": {
+  "q": "Q1621624",
+  "label": "Hoca Çeşme Höyüğü",
+  "c": []
+ },
+ "Y941": {
+  "q": "Q6452298",
+  "label": "Cypsela",
+  "c": []
+ },
+ "Y933": {
+  "q": "Q4810504",
+  "label": "Astakos",
+  "c": []
+ },
+ "Y1033": {
+  "q": "Q794733",
+  "label": "Aşağı Pınar Höyüğü",
+  "c": []
+ },
+ "Y375": {
+  "q": "Q20717664",
+  "label": "Demirköy Dökümhanesi",
+  "c": []
+ },
+ "Y937": {
+  "q": "Q928318",
+  "label": "Drizipara",
+  "c": []
+ },
+ "Y1034": {
+  "q": "Q6101067",
+  "label": "Kanlıgeçit Höyük",
+  "c": []
+ },
+ "Y950": {
+  "q": "Q4896286",
+  "label": "Apros",
+  "c": []
+ },
+ "Y958": {
+  "q": "Q5732571",
+  "label": "Heraion-Teikhos",
+  "c": []
+ },
+ "Y207": {
+  "q": "Q6962152",
+  "label": "Namık Kemal Evi Müzesi",
+  "c": []
+ },
+ "TMA01": {
+  "q": "Q132681936",
+  "label": "Muratlı Atatürk Evi – Etnografya Müzesi",
+  "c": []
+ },
+ "Y590": {
+  "q": "Q1462894",
+  "label": "Helenopolis",
+  "c": []
+ },
+ "Y896": {
+  "q": "Q8047515",
+  "label": "Yalova Atatürk Köşkü",
+  "c": []
+ },
+ "Y201": {
+  "q": "Q39057885",
+  "label": "Adatepe Zeytinyağı Müzesi",
+  "c": []
+ },
+ "Y928": {
+  "q": "Q404513",
+  "label": "Aegospotami",
+  "c": [
+   {
+    "title": "File:Aigospotamoi - Münzkabinett, Berlin - 5539396.jpg",
+    "p18": true,
+    "lic": "Public domain",
+    "artist": "Reinhard Saczewski",
+    "page": "https://commons.wikimedia.org/wiki/File:Aigospotamoi_-_M%C3%BCnzkabinett,_Berlin_-_5539396.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Aigospotamoi_-_M%C3%BCnzkabinett%2C_Berlin_-_5539396.jpg/500px-Aigospotamoi_-_M%C3%BCnzkabinett%2C_Berlin_-_5539396.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Aigospotamoi_-_M%C3%BCnzkabinett%2C_Berlin_-_5539396.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1491,
+    "h": 773
+   },
+   {
+    "title": "File:Aigospotamoi Av.JPG",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "HJunghans",
+    "page": "https://commons.wikimedia.org/wiki/File:Aigospotamoi_Av.JPG",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Aigospotamoi_Av.JPG/500px-Aigospotamoi_Av.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Aigospotamoi_Av.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1875,
+    "h": 1773
+   },
+   {
+    "title": "File:Aigospotamoi Rv.JPG",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "HJunghans",
+    "page": "https://commons.wikimedia.org/wiki/File:Aigospotamoi_Rv.JPG",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Aigospotamoi_Rv.JPG/500px-Aigospotamoi_Rv.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Aigospotamoi_Rv.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1866,
+    "h": 1826
+   }
+  ]
+ },
+ "Y943": {
+  "q": "Q340272",
+  "label": "Akhilleion (Troas)",
+  "c": [
+   {
+    "title": "File:Landscape in the Troad, between Kumkale and Beşika Burnu (anc Achilleion), where according to the legend the Tomb of Ac - Gell William Sir - 1804.jpg",
+    "p18": true,
+    "lic": "Public domain",
+    "artist": "William Gell",
+    "page": "https://commons.wikimedia.org/wiki/File:Landscape_in_the_Troad,_between_Kumkale_and_Be%C5%9Fika_Burnu_(anc_Achilleion),_where_according_to_the_legend_the_Tomb_of_Ac_-_Gell_William_Sir_-_1804.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Landscape_in_the_Troad%2C_between_Kumkale_and_Be%C5%9Fika_Burnu_%28anc_Achilleion%29%2C_where_according_to_the_legend_the_Tomb_of_Ac_-_Gell_William_Sir_-_1804.jpg/500px-Landscape_in_the_Troad%2C_between_Kumkale_and_Be%C5%9Fika_Burnu_%28anc_Achilleion%29%2C_where_according_to_the_legend_the_Tomb_of_Ac_-_Gell_William_Sir_-_1804.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Landscape_in_the_Troad%2C_between_Kumkale_and_Be%C5%9Fika_Burnu_%28anc_Achilleion%29%2C_where_according_to_the_legend_the_Tomb_of_Ac_-_Gell_William_Sir_-_1804.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1500,
+    "h": 354
+   },
+   {
+    "title": "File:View of the Tomb of Achilles (Beşiktepe) in Beşika Burnu (anc Achilleion) - Gell William Sir - 1804.jpg",
+    "p18": false,
+    "lic": "Public domain",
+    "artist": "William Gell",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_the_Tomb_of_Achilles_(Be%C5%9Fiktepe)_in_Be%C5%9Fika_Burnu_(anc_Achilleion)_-_Gell_William_Sir_-_1804.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/View_of_the_Tomb_of_Achilles_%28Be%C5%9Fiktepe%29_in_Be%C5%9Fika_Burnu_%28anc_Achilleion%29_-_Gell_William_Sir_-_1804.jpg/500px-View_of_the_Tomb_of_Achilles_%28Be%C5%9Fiktepe%29_in_Be%C5%9Fika_Burnu_%28anc_Achilleion%29_-_Gell_William_Sir_-_1804.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/View_of_the_Tomb_of_Achilles_%28Be%C5%9Fiktepe%29_in_Be%C5%9Fika_Burnu_%28anc_Achilleion%29_-_Gell_William_Sir_-_1804.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1500,
+    "h": 966
+   },
+   {
+    "title": "File:Vue du Tombeau d'Achille - Choiseul-gouffier Gabriel Florent Auguste De - 1809.jpg",
+    "p18": false,
+    "lic": "Public domain",
+    "artist": "Marie-Gabriel-Florent-Auguste Comte de Choiseul-Gouffier",
+    "page": "https://commons.wikimedia.org/wiki/File:Vue_du_Tombeau_d%27Achille_-_Choiseul-gouffier_Gabriel_Florent_Auguste_De_-_1809.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Vue_du_Tombeau_d%27Achille_-_Choiseul-gouffier_Gabriel_Florent_Auguste_De_-_1809.jpg/500px-Vue_du_Tombeau_d%27Achille_-_Choiseul-gouffier_Gabriel_Florent_Auguste_De_-_1809.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Vue_du_Tombeau_d%27Achille_-_Choiseul-gouffier_Gabriel_Florent_Auguste_De_-_1809.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1500,
+    "h": 865
+   }
+  ]
+ },
+ "Y588": {
+  "q": "Q6003193",
+  "label": "Dardanos",
+  "c": []
+ },
+ "Y516": {
+  "q": "Q568043",
+  "label": "Gargara",
+  "c": []
+ },
+ "CHT01": {
+  "q": "Q133259811",
+  "label": "Çanakkale Hamidiye Tabyası Şehitliği",
+  "c": []
+ },
+ "Y929": {
+  "q": "Q965581",
+  "label": "Kardiya",
+  "c": []
+ },
+ "Y620": {
+  "q": "Q3566306",
+  "label": "Kebrene",
+  "c": []
+ },
+ "Y966": {
+  "q": "Q6427503",
+  "label": "Kolonai",
+  "c": []
+ },
+ "Y1023": {
+  "q": "Q1132958",
+  "label": "Kumtepe",
+  "c": []
+ },
+ "Y981": {
+  "q": "Q15241433",
+  "label": "Lamponeia",
+  "c": []
+ },
+ "Y587": {
+  "q": "Q1229422",
+  "label": "Lampsakos",
+  "c": [
+   {
+    "title": "File:Stater Zeus Lampsacus CdM.jpg",
+    "p18": true,
+    "lic": "Public domain",
+    "artist": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Stater_Zeus_Lampsacus_CdM.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Stater_Zeus_Lampsacus_CdM.jpg/500px-Stater_Zeus_Lampsacus_CdM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Stater_Zeus_Lampsacus_CdM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 2200,
+    "h": 2200
+   },
+   {
+    "title": "File:Moulin à eau de Lampsaque - Castellan Antoine-laurent - 1811.jpg",
+    "p18": true,
+    "lic": "Public domain",
+    "artist": "Antoine-Laurent Castellan",
+    "page": "https://commons.wikimedia.org/wiki/File:Moulin_%C3%A0_eau_de_Lampsaque_-_Castellan_Antoine-laurent_-_1811.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Moulin_%C3%A0_eau_de_Lampsaque_-_Castellan_Antoine-laurent_-_1811.jpg/500px-Moulin_%C3%A0_eau_de_Lampsaque_-_Castellan_Antoine-laurent_-_1811.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Moulin_%C3%A0_eau_de_Lampsaque_-_Castellan_Antoine-laurent_-_1811.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1500,
+    "h": 1018
+   },
+   {
+    "title": "File:Silver Byzantine tray from Lampsakos.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Sefer azeri",
+    "page": "https://commons.wikimedia.org/wiki/File:Silver_Byzantine_tray_from_Lampsakos.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Silver_Byzantine_tray_from_Lampsakos.jpg/500px-Silver_Byzantine_tray_from_Lampsakos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Silver_Byzantine_tray_from_Lampsakos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 2811,
+    "h": 2632
+   },
+   {
+    "title": "File:The India plate, in Istanbul.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Yair-haklai",
+    "page": "https://commons.wikimedia.org/wiki/File:The_India_plate,_in_Istanbul.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/The_India_plate%2C_in_Istanbul.jpg/500px-The_India_plate%2C_in_Istanbul.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/The_India_plate%2C_in_Istanbul.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1842,
+    "h": 1801
+   }
+  ]
+ },
+ "Y322": {
+  "q": "Q6984286",
+  "label": "Neandreia",
+  "c": []
+ },
+ "Y651": {
+  "q": "Q17155146",
+  "label": "Ophryneion",
+  "c": []
+ },
+ "Y957": {
+  "q": "Q7123145",
+  "label": "Paktye",
+  "c": []
+ },
+ "Y944": {
+  "q": "Q3558595",
+  "label": "Perkote",
+  "c": []
+ },
+ "Y586": {
+  "q": "Q593737",
+  "label": "Sestos",
+  "c": [
+   {
+    "title": "File:Sesto - Peeters Jacob - 1690.jpg",
+    "p18": true,
+    "lic": "Public domain",
+    "artist": "Jacob Peeters",
+    "page": "https://commons.wikimedia.org/wiki/File:Sesto_-_Peeters_Jacob_-_1690.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Sesto_-_Peeters_Jacob_-_1690.jpg/500px-Sesto_-_Peeters_Jacob_-_1690.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Sesto_-_Peeters_Jacob_-_1690.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1500,
+    "h": 1068
+   }
+  ]
+ },
+ "Y988": {
+  "q": "Q6101700",
+  "label": "Yenibademli Höyük",
+  "c": []
+ },
+ "Y594": {
+  "q": "Q810796",
+  "label": "Bathonea",
+  "c": []
+ },
+ "Y1036": {
+  "q": "Q6101929",
+  "label": "Fikirtepe Höyüğü",
+  "c": []
+ },
+ "Y379": {
+  "q": "Q132681961",
+  "label": "Hilmi Nakipoğlu Fotoğraf Makineleri Müzesi",
+  "c": []
+ },
+ "Y062": {
+  "q": "Q3663033",
+  "label": "Kandilli Deprem Müzesi",
+  "c": []
+ },
+ "Y648": {
+  "q": "Q1943168",
+  "label": "Mokissos",
+  "c": []
+ },
+ "Y705": {
+  "q": "Q134960776",
+  "label": "Musular Höyük",
+  "c": []
+ },
+ "Y1055": {
+  "q": "Q59260319",
+  "label": "Öresin Han",
+  "c": [
+   {
+    "title": "File:Он же с другого ракурса - panoramio (1).jpg",
+    "p18": true,
+    "lic": "CC BY 3.0",
+    "artist": "karel291",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%BD_%D0%B6%D0%B5_%D1%81_%D0%B4%D1%80%D1%83%D0%B3%D0%BE%D0%B3%D0%BE_%D1%80%D0%B0%D0%BA%D1%83%D1%80%D1%81%D0%B0_-_panoramio_(1).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/%D0%9E%D0%BD_%D0%B6%D0%B5_%D1%81_%D0%B4%D1%80%D1%83%D0%B3%D0%BE%D0%B3%D0%BE_%D1%80%D0%B0%D0%BA%D1%83%D1%80%D1%81%D0%B0_-_panoramio_%281%29.jpg/500px-%D0%9E%D0%BD_%D0%B6%D0%B5_%D1%81_%D0%B4%D1%80%D1%83%D0%B3%D0%BE%D0%B3%D0%BE_%D1%80%D0%B0%D0%BA%D1%83%D1%80%D1%81%D0%B0_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/%D0%9E%D0%BD_%D0%B6%D0%B5_%D1%81_%D0%B4%D1%80%D1%83%D0%B3%D0%BE%D0%B3%D0%BE_%D1%80%D0%B0%D0%BA%D1%83%D1%80%D1%81%D0%B0_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 3648,
+    "h": 2736
+   },
+   {
+    "title": "File:2019 03 17 Öresun Han Kervansaray 511DSC 0026 (48072177471).jpg",
+    "p18": true,
+    "lic": "CC BY-SA 2.0",
+    "artist": "János Korom Dr.  &gt;17 Million views from Wien, Austria",
+    "page": "https://commons.wikimedia.org/wiki/File:2019_03_17_%C3%96resun_Han_Kervansaray_511DSC_0026_(48072177471).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/2019_03_17_%C3%96resun_Han_Kervansaray_511DSC_0026_%2848072177471%29.jpg/500px-2019_03_17_%C3%96resun_Han_Kervansaray_511DSC_0026_%2848072177471%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/2019_03_17_%C3%96resun_Han_Kervansaray_511DSC_0026_%2848072177471%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1618,
+    "h": 820
+   }
+  ]
+ },
+ "Y997": {
+  "q": "Q6092349",
+  "label": "Bitik Höyük",
+  "c": []
+ },
+ "Y996": {
+  "q": "Q6094970",
+  "label": "Hacıtuğrul Höyüğü",
+  "c": []
+ },
+ "Y387": {
+  "q": "Q56440031",
+  "label": "Jandarma Müzesi",
+  "c": []
+ },
+ "Y1041": {
+  "q": "Q6368563",
+  "label": "Karaoğlan",
+  "c": []
+ },
+ "Y085": {
+  "q": "Q16334461",
+  "label": "Mehmet Akif Ersoy Edebiyat Müze Kütüphanesi",
+  "c": []
+ },
+ "Y1019": {
+  "q": "Q6099936",
+  "label": "Demircihöyük",
+  "c": []
+ },
+ "Y542": {
+  "q": "Q1250866",
+  "label": "Şarhöyük",
+  "c": []
+ },
+ "Y559": {
+  "q": "Q1513790",
+  "label": "Germa",
+  "c": []
+ },
+ "Y972": {
+  "q": "Q6101388",
+  "label": "Küllüoba Höyüğü",
+  "c": [
+   {
+    "title": "File:Eskişehir Archaeological Museum Archaeologists at work at Küllüoba Höyük Early Bronze Age site in 2018 8440.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Dosseman",
+    "page": "https://commons.wikimedia.org/wiki/File:Eski%C5%9Fehir_Archaeological_Museum_Archaeologists_at_work_at_K%C3%BCll%C3%BCoba_H%C3%B6y%C3%BCk_Early_Bronze_Age_site_in_2018_8440.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Eski%C5%9Fehir_Archaeological_Museum_Archaeologists_at_work_at_K%C3%BCll%C3%BCoba_H%C3%B6y%C3%BCk_Early_Bronze_Age_site_in_2018_8440.jpg/500px-Eski%C5%9Fehir_Archaeological_Museum_Archaeologists_at_work_at_K%C3%BCll%C3%BCoba_H%C3%B6y%C3%BCk_Early_Bronze_Age_site_in_2018_8440.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Eski%C5%9Fehir_Archaeological_Museum_Archaeologists_at_work_at_K%C3%BCll%C3%BCoba_H%C3%B6y%C3%BCk_Early_Bronze_Age_site_in_2018_8440.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4928,
+    "h": 3280
+   },
+   {
+    "title": "File:Eskişehir Archaeological Museum Early Bronze Age, 3000-2000 BC from Küllüoba in 2012 1331.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Dosseman",
+    "page": "https://commons.wikimedia.org/wiki/File:Eski%C5%9Fehir_Archaeological_Museum_Early_Bronze_Age,_3000-2000_BC_from_K%C3%BCll%C3%BCoba_in_2012_1331.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Eski%C5%9Fehir_Archaeological_Museum_Early_Bronze_Age%2C_3000-2000_BC_from_K%C3%BCll%C3%BCoba_in_2012_1331.jpg/500px-Eski%C5%9Fehir_Archaeological_Museum_Early_Bronze_Age%2C_3000-2000_BC_from_K%C3%BCll%C3%BCoba_in_2012_1331.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Eski%C5%9Fehir_Archaeological_Museum_Early_Bronze_Age%2C_3000-2000_BC_from_K%C3%BCll%C3%BCoba_in_2012_1331.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4928,
+    "h": 3280
+   },
+   {
+    "title": "File:Eskişehir Archaeological Museum Early Bronze Age finds from probably Küllüoba in 2012 1330.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Dosseman",
+    "page": "https://commons.wikimedia.org/wiki/File:Eski%C5%9Fehir_Archaeological_Museum_Early_Bronze_Age_finds_from_probably_K%C3%BCll%C3%BCoba_in_2012_1330.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Eski%C5%9Fehir_Archaeological_Museum_Early_Bronze_Age_finds_from_probably_K%C3%BCll%C3%BCoba_in_2012_1330.jpg/500px-Eski%C5%9Fehir_Archaeological_Museum_Early_Bronze_Age_finds_from_probably_K%C3%BCll%C3%BCoba_in_2012_1330.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Eski%C5%9Fehir_Archaeological_Museum_Early_Bronze_Age_finds_from_probably_K%C3%BCll%C3%BCoba_in_2012_1330.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4928,
+    "h": 3280
+   },
+   {
+    "title": "File:Eskişehir Archaeological Museum Early Bronze Age finds from probably Küllüoba in 2012 1329.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Dosseman",
+    "page": "https://commons.wikimedia.org/wiki/File:Eski%C5%9Fehir_Archaeological_Museum_Early_Bronze_Age_finds_from_probably_K%C3%BCll%C3%BCoba_in_2012_1329.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Eski%C5%9Fehir_Archaeological_Museum_Early_Bronze_Age_finds_from_probably_K%C3%BCll%C3%BCoba_in_2012_1329.jpg/500px-Eski%C5%9Fehir_Archaeological_Museum_Early_Bronze_Age_finds_from_probably_K%C3%BCll%C3%BCoba_in_2012_1329.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Eski%C5%9Fehir_Archaeological_Museum_Early_Bronze_Age_finds_from_probably_K%C3%BCll%C3%BCoba_in_2012_1329.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4778,
+    "h": 3118
+   }
+  ]
+ },
+ "Y370": {
+  "q": "Q29831898",
+  "label": "Tayfun Talipoğlu Daktilo Müzesi",
+  "c": []
+ },
+ "Y103": {
+  "q": "Q12812959",
+  "label": "İnönü Savaşları Karargâh Müzesi",
+  "c": []
+ },
+ "Y678": {
+  "q": "Q4159913",
+  "label": "Can Hasan 1",
+  "c": []
+ },
+ "Y970": {
+  "q": "Q607993",
+  "label": "Philadelphia (Kilikya)",
+  "c": []
+ },
+ "Y922": {
+  "q": "Q97947246",
+  "label": "Develi Ulu Camii",
+  "c": []
+ },
+ "Y1028": {
+  "q": "Q6604629",
+  "label": "Kululu",
+  "c": []
+ },
+ "Y782": {
+  "q": "Q123532217",
+  "label": "Köşk Medresesi",
+  "c": []
+ },
+ "Y839": {
+  "q": "Q118947584",
+  "label": "Altunapa Hanı",
+  "c": []
+ },
+ "Y989": {
+  "q": "Q6100491",
+  "label": "Erbaba Höyüğü",
+  "c": []
+ },
+ "Y838": {
+  "q": "Q109863137",
+  "label": "Kuruçeşme Hanı",
+  "c": []
+ },
+ "Y1062": {
+  "q": "Q94442833",
+  "label": "Kızılören Kandemir Hanı",
+  "c": [
+   {
+    "title": "File:Blick vom Kızılören Küçük Han zum Kızılören Han.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Christian1311",
+    "page": "https://commons.wikimedia.org/wiki/File:Blick_vom_K%C4%B1z%C4%B1l%C3%B6ren_K%C3%BC%C3%A7%C3%BCk_Han_zum_K%C4%B1z%C4%B1l%C3%B6ren_Han.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Blick_vom_K%C4%B1z%C4%B1l%C3%B6ren_K%C3%BC%C3%A7%C3%BCk_Han_zum_K%C4%B1z%C4%B1l%C3%B6ren_Han.jpg/500px-Blick_vom_K%C4%B1z%C4%B1l%C3%B6ren_K%C3%BC%C3%A7%C3%BCk_Han_zum_K%C4%B1z%C4%B1l%C3%B6ren_Han.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Blick_vom_K%C4%B1z%C4%B1l%C3%B6ren_K%C3%BC%C3%A7%C3%BCk_Han_zum_K%C4%B1z%C4%B1l%C3%B6ren_Han.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4752,
+    "h": 3168
+   },
+   {
+    "title": "File:Kızılören Han (auch Yazıönü Han, Atlı Han, Kızılviran Han, Emir Kandemir Han, Yazonu Han und Yaz Han), erbaut von 1205 bis 1206 von Emir Kandehir unter Sultan Kai Chosrau I.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Christian1311",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C4%B1z%C4%B1l%C3%B6ren_Han_(auch_Yaz%C4%B1%C3%B6n%C3%BC_Han,_Atl%C4%B1_Han,_K%C4%B1z%C4%B1lviran_Han,_Emir_Kandemir_Han,_Yazonu_Han_und_Yaz_Han),_erbaut_von_1205_bis_1206_von_Emir_Kandehir_unter_Sultan_Kai_Chosrau_I.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/K%C4%B1z%C4%B1l%C3%B6ren_Han_%28auch_Yaz%C4%B1%C3%B6n%C3%BC_Han%2C_Atl%C4%B1_Han%2C_K%C4%B1z%C4%B1lviran_Han%2C_Emir_Kandemir_Han%2C_Yazonu_Han_und_Yaz_Han%29%2C_erbaut_von_1205_bis_1206_von_Emir_Kandehir_unter_Sultan_Kai_Chosrau_I.jpg/500px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/K%C4%B1z%C4%B1l%C3%B6ren_Han_%28auch_Yaz%C4%B1%C3%B6n%C3%BC_Han%2C_Atl%C4%B1_Han%2C_K%C4%B1z%C4%B1lviran_Han%2C_Emir_Kandemir_Han%2C_Yazonu_Han_und_Yaz_Han%29%2C_erbaut_von_1205_bis_1206_von_Emir_Kandehir_unter_Sultan_Kai_Chosrau_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4752,
+    "h": 3168
+   },
+   {
+    "title": "File:Kızılören Han, Südmauer.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Christian1311",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C4%B1z%C4%B1l%C3%B6ren_Han,_S%C3%BCdmauer.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/K%C4%B1z%C4%B1l%C3%B6ren_Han%2C_S%C3%BCdmauer.jpg/500px-K%C4%B1z%C4%B1l%C3%B6ren_Han%2C_S%C3%BCdmauer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/K%C4%B1z%C4%B1l%C3%B6ren_Han%2C_S%C3%BCdmauer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4752,
+    "h": 3168
+   },
+   {
+    "title": "File:Kızılören Han; Südseite.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Christian1311",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C4%B1z%C4%B1l%C3%B6ren_Han;_S%C3%BCdseite.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/K%C4%B1z%C4%B1l%C3%B6ren_Han%3B_S%C3%BCdseite.jpg/500px-K%C4%B1z%C4%B1l%C3%B6ren_Han%3B_S%C3%BCdseite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/K%C4%B1z%C4%B1l%C3%B6ren_Han%3B_S%C3%BCdseite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4752,
+    "h": 3168
+   }
+  ]
+ },
+ "Y503": {
+  "q": "Q139437152",
+  "label": "Lystra",
+  "c": []
+ },
+ "Y1032": {
+  "q": "Q6100345",
+  "label": "Süberde / Görüklük Tepe Höyüğü",
+  "c": []
+ },
+ "Y975": {
+  "q": "Q98115862",
+  "label": "Türkmen-Karahöyük",
+  "c": []
+ },
+ "Y890": {
+  "q": "Q28136374",
+  "label": "MKE Silahsan Özel Müzesi",
+  "c": []
+ },
+ "Y833": {
+  "q": "Q132752962",
+  "label": "Kesikköprü Hanı",
+  "c": []
+ },
+ "KRU02": {
+  "q": "Q28136202",
+  "label": "Kırşehir Müzesi",
+  "c": []
+ },
+ "Y1008": {
+  "q": "Q6098644",
+  "label": "Yassıhöyük",
+  "c": []
+ },
+ "MAZ02": {
+  "q": "Q16889342",
+  "label": "Mazı Yeraltı Şehri",
+  "c": []
+ },
+ "NHC01": {
+  "q": "Q109520382",
+  "label": "Hacıbektaş Arkeoloji ve Etnografya Müzesi",
+  "c": []
+ },
+ "NHA01": {
+  "q": "Q109520387",
+  "label": "Hacıbektaş Atatürk Evi Müzesi",
+  "c": []
+ },
+ "Y1011": {
+  "q": "Q95640040",
+  "label": "Ortahisar Kalesi",
+  "c": [
+   {
+    "title": "File:Castillo de Ortahisar, Capadocia, Turquía, 2024-10-01, DD 01-03 HDR.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Diego Delso",
+    "page": "https://commons.wikimedia.org/wiki/File:Castillo_de_Ortahisar,_Capadocia,_Turqu%C3%ADa,_2024-10-01,_DD_01-03_HDR.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Castillo_de_Ortahisar%2C_Capadocia%2C_Turqu%C3%ADa%2C_2024-10-01%2C_DD_01-03_HDR.jpg/500px-Castillo_de_Ortahisar%2C_Capadocia%2C_Turqu%C3%ADa%2C_2024-10-01%2C_DD_01-03_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Castillo_de_Ortahisar%2C_Capadocia%2C_Turqu%C3%ADa%2C_2024-10-01%2C_DD_01-03_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 8148,
+    "h": 5432
+   },
+   {
+    "title": "File:Cappadocia March 2006.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Brocken Inaglory",
+    "page": "https://commons.wikimedia.org/wiki/File:Cappadocia_March_2006.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Cappadocia_March_2006.jpg/500px-Cappadocia_March_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Cappadocia_March_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1807,
+    "h": 1527
+   },
+   {
+    "title": "File:Castillo de Ortahisar, Capadocia, Turquía, 2024-10-02, DD 01-03 HDR.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Diego Delso",
+    "page": "https://commons.wikimedia.org/wiki/File:Castillo_de_Ortahisar,_Capadocia,_Turqu%C3%ADa,_2024-10-02,_DD_01-03_HDR.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Castillo_de_Ortahisar%2C_Capadocia%2C_Turqu%C3%ADa%2C_2024-10-02%2C_DD_01-03_HDR.jpg/500px-Castillo_de_Ortahisar%2C_Capadocia%2C_Turqu%C3%ADa%2C_2024-10-02%2C_DD_01-03_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Castillo_de_Ortahisar%2C_Capadocia%2C_Turqu%C3%ADa%2C_2024-10-02%2C_DD_01-03_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 8676,
+    "h": 5784
+   },
+   {
+    "title": "File:Castillo de Ortahisar, Capadocia, Turquía, 2024-10-01, DD 51-53 HDR.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Diego Delso",
+    "page": "https://commons.wikimedia.org/wiki/File:Castillo_de_Ortahisar,_Capadocia,_Turqu%C3%ADa,_2024-10-01,_DD_51-53_HDR.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Castillo_de_Ortahisar%2C_Capadocia%2C_Turqu%C3%ADa%2C_2024-10-01%2C_DD_51-53_HDR.jpg/500px-Castillo_de_Ortahisar%2C_Capadocia%2C_Turqu%C3%ADa%2C_2024-10-01%2C_DD_51-53_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Castillo_de_Ortahisar%2C_Capadocia%2C_Turqu%C3%ADa%2C_2024-10-01%2C_DD_51-53_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 8367,
+    "h": 5578
+   }
+  ]
+ },
+ "Y1024": {
+  "q": "Q132182649",
+  "label": "Topaklı Höyük",
+  "c": []
+ },
+ "Y1010": {
+  "q": "Q112865630",
+  "label": "Uçhisar Kalesi",
+  "c": [
+   {
+    "title": "File:Nevşehir Castle 2026 04.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Gökhan Can",
+    "page": "https://commons.wikimedia.org/wiki/File:Nev%C5%9Fehir_Castle_2026_04.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Nev%C5%9Fehir_Castle_2026_04.jpg/500px-Nev%C5%9Fehir_Castle_2026_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Nev%C5%9Fehir_Castle_2026_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 6240,
+    "h": 4160
+   },
+   {
+    "title": "File:Kapadokya Uçhisar.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Yucelaysal",
+    "page": "https://commons.wikimedia.org/wiki/File:Kapadokya_U%C3%A7hisar.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Kapadokya_U%C3%A7hisar.jpg/500px-Kapadokya_U%C3%A7hisar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Kapadokya_U%C3%A7hisar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 2362,
+    "h": 1575
+   },
+   {
+    "title": "File:Nevşehir, Uçhisar Castle 01.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "DerinGök",
+    "page": "https://commons.wikimedia.org/wiki/File:Nev%C5%9Fehir,_U%C3%A7hisar_Castle_01.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Nev%C5%9Fehir%2C_U%C3%A7hisar_Castle_01.jpg/500px-Nev%C5%9Fehir%2C_U%C3%A7hisar_Castle_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Nev%C5%9Fehir%2C_U%C3%A7hisar_Castle_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 8064,
+    "h": 6048
+   },
+   {
+    "title": "File:Uçhisar Castle.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Proporsiyon",
+    "page": "https://commons.wikimedia.org/wiki/File:U%C3%A7hisar_Castle.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/U%C3%A7hisar_Castle.jpg/500px-U%C3%A7hisar_Castle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/U%C3%A7hisar_Castle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 4608,
+    "h": 3456
+   }
+  ]
+ },
+ "Y713": {
+  "q": "Q165377",
+  "label": "Faustinopolis",
+  "c": []
+ },
+ "Y1020": {
+  "q": "Q1796799",
+  "label": "Köşk Höyük",
+  "c": [
+   {
+    "title": "File:KöskHüyük1.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Klaus-Peter Simon",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6skH%C3%BCy%C3%BCk1.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/K%C3%B6skH%C3%BCy%C3%BCk1.jpg/500px-K%C3%B6skH%C3%BCy%C3%BCk1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/K%C3%B6skH%C3%BCy%C3%BCk1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 5184,
+    "h": 3041
+   },
+   {
+    "title": "File:Nigde museum Kosk Hoyuk house 0880.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Dosseman",
+    "page": "https://commons.wikimedia.org/wiki/File:Nigde_museum_Kosk_Hoyuk_house_0880.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Nigde_museum_Kosk_Hoyuk_house_0880.jpg/500px-Nigde_museum_Kosk_Hoyuk_house_0880.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Nigde_museum_Kosk_Hoyuk_house_0880.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 8256,
+    "h": 5504
+   },
+   {
+    "title": "File:Nigde museum Kosk Hoyuk house 0883.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Dosseman",
+    "page": "https://commons.wikimedia.org/wiki/File:Nigde_museum_Kosk_Hoyuk_house_0883.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Nigde_museum_Kosk_Hoyuk_house_0883.jpg/500px-Nigde_museum_Kosk_Hoyuk_house_0883.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Nigde_museum_Kosk_Hoyuk_house_0883.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 8256,
+    "h": 5504
+   },
+   {
+    "title": "File:NigdeMuseumKöskHaus.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Klaus-Peter Simon",
+    "page": "https://commons.wikimedia.org/wiki/File:NigdeMuseumK%C3%B6skHaus.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/NigdeMuseumK%C3%B6skHaus.jpg/500px-NigdeMuseumK%C3%B6skHaus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/NigdeMuseumK%C3%B6skHaus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 5067,
+    "h": 3327
+   }
+  ]
+ },
+ "Y939": {
+  "q": "Q16894345",
+  "label": "Loulon",
+  "c": []
+ },
+ "Y706": {
+  "q": "Q2404102",
+  "label": "Tepecik – Çiftlik Höyüğü",
+  "c": []
+ },
+ "Y1061": {
+  "q": "Q132752854",
+  "label": "Alacahan Kervansarayı, Kangal",
+  "c": []
+ },
+ "Y521": {
+  "q": "Q1413514",
+  "label": "Tavium",
+  "c": []
+ },
+ "Y923": {
+  "q": "Q16256444",
+  "label": "Çapanoğlu Camii",
+  "c": []
+ },
+ "Y528": {
+  "q": "Q131901863",
+  "label": "Çankırı Kalesi",
+  "c": []
+ },
+ "Y609": {
+  "q": "Q14751553",
+  "label": "İnandıktepe",
+  "c": [
+   {
+    "title": "File:Çankırı Müzesi İnandıktepe ev yapısı.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Cobija",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%87ank%C4%B1r%C4%B1_M%C3%BCzesi_%C4%B0nand%C4%B1ktepe_ev_yap%C4%B1s%C4%B1.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/%C3%87ank%C4%B1r%C4%B1_M%C3%BCzesi_%C4%B0nand%C4%B1ktepe_ev_yap%C4%B1s%C4%B1.jpg/500px-%C3%87ank%C4%B1r%C4%B1_M%C3%BCzesi_%C4%B0nand%C4%B1ktepe_ev_yap%C4%B1s%C4%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/%C3%87ank%C4%B1r%C4%B1_M%C3%BCzesi_%C4%B0nand%C4%B1ktepe_ev_yap%C4%B1s%C4%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 3264,
+    "h": 2448
+   },
+   {
+    "title": "File:Çankırı Müzesi İnandıktepe.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Cobija",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%87ank%C4%B1r%C4%B1_M%C3%BCzesi_%C4%B0nand%C4%B1ktepe.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/%C3%87ank%C4%B1r%C4%B1_M%C3%BCzesi_%C4%B0nand%C4%B1ktepe.jpg/500px-%C3%87ank%C4%B1r%C4%B1_M%C3%BCzesi_%C4%B0nand%C4%B1ktepe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/%C3%87ank%C4%B1r%C4%B1_M%C3%BCzesi_%C4%B0nand%C4%B1ktepe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 3264,
+    "h": 2448
+   }
+  ]
+ }
+}
