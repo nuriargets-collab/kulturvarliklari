@@ -1127,3 +1127,23 @@ Y1179|40.34080|41.47020|5.0|Tortum Kalesi
 Y1180|40.19510|42.36650|5.0|Micingert Kalesi
 Y1181|40.51090|41.52620|5.0|Engüzekkapı Kalesi
 Y1182|35.27440|33.41840|5.0|Ayios Ioannis Khrysostomos Manastırı (Güngör)
+Y1183|40.51970|43.62920|5.0|Horomos Manastırı
+Y1184|40.24210|43.66300|5.0|Mren Katedrali
+Y1185|40.38060|43.37640|5.0|Beşkilise (Khtzkonk) Manastırı
+Y1186|38.96110|41.19170|5.0|Surp Karapet (Çanlı Kilise) Manastırı
+Y1187|38.69580|41.51950|5.0|Arakelots (Arak) Manastırı
+Y1188|41.01030|28.93470|5.0|Mokios Sarnıcı (Altımermer Çukurbostanı)
+Y1189|41.04460|28.96600|5.0|Piyale Paşa Camii
+Y1190|41.00620|28.93500|5.0|Hekimoğlu Ali Paşa Camii
+Y1191|39.95400|32.83240|5.0|Akköprü (Ankara)
+Y1192|39.72630|37.04110|5.0|Eğri Köprü (Sivas)
+Y1193|40.98920|28.77010|5.0|Küçükçekmece (Mimar Sinan) Köprüsü
+Y1194|38.37690|34.02940|5.0|Eğri Minare (Kızıl Minare)
+Y1195|38.37330|34.02920|5.0|Aksaray Ulu Camii (Karamanoğlu Camii)
+Y1196|37.86030|35.95190|5.0|Feke Kalesi (Vahka)
+Y1197|37.58470|36.92670|5.0|Kahramanmaraş Ulu Camii
+Y1198|37.19390|41.43030|5.0|Mor Evgin (Mor Augin) Manastırı
+Y1199|37.05030|38.90610|5.0|Sultantepe Höyüğü
+Y1200|41.19810|36.74320|5.0|Göğceli Camii (Çivisiz Cami)
+Y1201|40.76280|29.93100|5.0|Pertev Paşa (Yeni Cuma) Camii
+Y1202|35.17860|33.36610|5.0|Eski Yenicami Kalıntıları ve Minaresi (Lefkoşa)

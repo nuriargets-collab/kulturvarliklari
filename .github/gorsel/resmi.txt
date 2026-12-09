@@ -1096,3 +1096,23 @@ Y1179|Tortum Kalesi|Erzurum
 Y1180|Micingert Kalesi|Kars
 Y1181|Engüzekkapı Kalesi|Erzurum
 Y1182|Ayios Ioannis Khrysostomos Manastırı (Güngör)|Girne
+Y1183|Horomos Manastırı|Kars
+Y1184|Mren Katedrali|Kars
+Y1185|Beşkilise (Khtzkonk) Manastırı|Kars
+Y1186|Surp Karapet (Çanlı Kilise) Manastırı|Muş
+Y1187|Arakelots (Arak) Manastırı|Muş
+Y1188|Mokios Sarnıcı (Altımermer Çukurbostanı)|İstanbul
+Y1189|Piyale Paşa Camii|İstanbul
+Y1190|Hekimoğlu Ali Paşa Camii|İstanbul
+Y1191|Akköprü (Ankara)|Ankara
+Y1192|Eğri Köprü (Sivas)|Sivas
+Y1193|Küçükçekmece (Mimar Sinan) Köprüsü|İstanbul
+Y1194|Eğri Minare (Kızıl Minare)|Aksaray
+Y1195|Aksaray Ulu Camii (Karamanoğlu Camii)|Aksaray
+Y1196|Feke Kalesi (Vahka)|Adana
+Y1197|Kahramanmaraş Ulu Camii|Kahramanmaraş
+Y1198|Mor Evgin (Mor Augin) Manastırı|Mardin
+Y1199|Sultantepe Höyüğü|Şanlıurfa
+Y1200|Göğceli Camii (Çivisiz Cami)|Samsun
+Y1201|Pertev Paşa (Yeni Cuma) Camii|Kocaeli
+Y1202|Eski Yenicami Kalıntıları ve Minaresi (Lefkoşa)|Lefkoşa
