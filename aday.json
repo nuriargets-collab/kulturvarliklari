@@ -1,0 +1,167 @@
+{
+ "Y1101": {
+  "q": "Q606535",
+  "label": "Daldis",
+  "c": []
+ },
+ "Y1102": {
+  "q": "Q668809",
+  "label": "Hierokaisareia",
+  "c": []
+ },
+ "Y1103": {
+  "q": "Q17623878",
+  "label": "Olimos",
+  "c": []
+ },
+ "Y1104": {
+  "q": "Q2065330",
+  "label": "Belbaşı",
+  "c": []
+ },
+ "Y1105": {
+  "q": "Q2028706",
+  "label": "Orcistus",
+  "c": []
+ },
+ "Y1106": {
+  "q": "Q6021338",
+  "label": "Kisthene",
+  "c": []
+ },
+ "Y1107": {
+  "q": "Q1785368",
+  "label": "Cotenna",
+  "c": []
+ },
+ "Y1108": {
+  "q": "Q5209083",
+  "label": "Daidala",
+  "c": []
+ },
+ "Y1109": {
+  "q": "Q17628183",
+  "label": "Krya (Karya)",
+  "c": []
+ },
+ "Y1110": {
+  "q": "Q6556832",
+  "label": "Termera",
+  "c": []
+ },
+ "Y1111": {
+  "q": "Q6098849",
+  "label": "Girikihaciyan",
+  "c": []
+ },
+ "Y1112": {
+  "q": "Q20717572",
+  "label": "Eukarpia",
+  "c": []
+ },
+ "Y1113": {
+  "q": "Q1740876",
+  "label": "Kidrama",
+  "c": []
+ },
+ "Y1114": {
+  "q": "Q60791436",
+  "label": "Pisilis",
+  "c": []
+ },
+ "Y1115": {
+  "q": "Q17633726",
+  "label": "Hydissus",
+  "c": []
+ },
+ "Y1116": {
+  "q": "Q6090071",
+  "label": "Physkos",
+  "c": []
+ },
+ "Y1117": {
+  "q": "Q364626",
+  "label": "Comba",
+  "c": []
+ },
+ "Y1118": {
+  "q": "Q6095727",
+  "label": "Kuriki Höyük",
+  "c": []
+ },
+ "Y1119": {
+  "q": "Q5519742",
+  "label": "Gambrion",
+  "c": []
+ },
+ "Y1120": {
+  "q": "Q4822608",
+  "label": "Hamaxitos",
+  "c": [
+   {
+    "title": "File:Apollo Smintheion 1.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Leon petrosyan",
+    "page": "https://commons.wikimedia.org/wiki/File:Apollo_Smintheion_1.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Apollo_Smintheion_1.jpg/500px-Apollo_Smintheion_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Apollo_Smintheion_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 5184,
+    "h": 3888
+   },
+   {
+    "title": "File:Apollo Smintheion 2.jpg",
+    "p18": true,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Leon petrosyan",
+    "page": "https://commons.wikimedia.org/wiki/File:Apollo_Smintheion_2.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Apollo_Smintheion_2.jpg/500px-Apollo_Smintheion_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Apollo_Smintheion_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 5184,
+    "h": 3888
+   },
+   {
+    "title": "File:Apollo Smintheion 3.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Leon petrosyan",
+    "page": "https://commons.wikimedia.org/wiki/File:Apollo_Smintheion_3.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Apollo_Smintheion_3.jpg/500px-Apollo_Smintheion_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Apollo_Smintheion_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 5184,
+    "h": 3888
+   },
+   {
+    "title": "File:Apollo Smintheion 5.jpg",
+    "p18": false,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Leon petrosyan",
+    "page": "https://commons.wikimedia.org/wiki/File:Apollo_Smintheion_5.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Apollo_Smintheion_5.jpg/500px-Apollo_Smintheion_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Apollo_Smintheion_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 5184,
+    "h": 3888
+   }
+  ]
+ },
+ "Y1121": {
+  "q": "Q17993738",
+  "label": "Cindye",
+  "c": []
+ },
+ "Y1122": {
+  "q": "Q114243561",
+  "label": "Panamara",
+  "c": []
+ },
+ "Y1123": {
+  "q": "Q0",
+  "label": "",
+  "c": []
+ },
+ "Y1124": {
+  "q": "Q0",
+  "label": "",
+  "c": []
+ }
+}
