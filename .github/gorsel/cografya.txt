@@ -1069,3 +1069,23 @@ Y1121|37.19170|27.65010|5.0|Kindye Antik Kenti
 Y1122|37.26770|28.09890|5.0|Panamara Zeus Kutsal Alanı
 Y1123|35.12280|33.94180|5.0|Ayia Zoni Kilisesi (Gazimağusa)
 Y1124|35.30930|33.07610|5.0|Ayios Panteleimon Manastırı (Çamlıbel)
+Y1125|37.25330|27.89830|5.0|Sinuri Kutsal Alanı
+Y1126|37.36670|28.03330|5.0|Koranza Antik Kenti
+Y1127|37.02200|27.77400|5.0|Bargasa Antik Kenti
+Y1128|36.67450|28.91590|5.0|Telandros Antik Kenti (Tersane Adası)
+Y1129|38.21470|29.28050|5.0|Apollon Lairbenos Kutsal Alanı
+Y1130|38.99080|29.39180|5.0|Kadoi Antik Kenti
+Y1131|40.20980|28.36080|5.0|Miletupolis Antik Kenti
+Y1132|37.90480|31.92430|5.0|Tiberiopolis Antik Kenti
+Y1133|40.37640|28.88330|5.0|Myrleia (Apameia) Antik Kenti
+Y1134|37.74830|38.92280|5.0|Hassek Höyük
+Y1135|37.51950|38.49440|5.0|Hayaz Höyük
+Y1136|37.14000|37.93000|5.0|Horum Höyük
+Y1137|37.82540|40.71720|5.0|Kavuşan Höyük
+Y1138|37.91710|41.30420|5.0|Sumaki Höyük
+Y1139|37.80290|40.74260|5.0|Hakemi Use Höyüğü
+Y1140|36.87890|37.54560|5.0|Tilbeşar Höyüğü (Turbessel)
+Y1141|37.11990|38.84580|5.0|Kazane Höyük
+Y1142|37.52000|38.53000|5.0|Kumartepe
+Y1143|35.12260|33.94210|5.0|Ayios Nikolaos Kilisesi (Gazimağusa)
+Y1144|35.28380|33.89300|5.0|Ayios Iakovos Kilisesi (İskele)

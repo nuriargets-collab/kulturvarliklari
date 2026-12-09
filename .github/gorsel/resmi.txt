@@ -1038,3 +1038,23 @@ Y1121|Kindye Antik Kenti|Muğla
 Y1122|Panamara Zeus Kutsal Alanı|Muğla
 Y1123|Ayia Zoni Kilisesi (Gazimağusa)|Gazimağusa
 Y1124|Ayios Panteleimon Manastırı (Çamlıbel)|Girne
+Y1125|Sinuri Kutsal Alanı|Muğla
+Y1126|Koranza Antik Kenti|Muğla
+Y1127|Bargasa Antik Kenti|Muğla
+Y1128|Telandros Antik Kenti (Tersane Adası)|Muğla
+Y1129|Apollon Lairbenos Kutsal Alanı|Denizli
+Y1130|Kadoi Antik Kenti|Kütahya
+Y1131|Miletupolis Antik Kenti|Bursa
+Y1132|Tiberiopolis Antik Kenti|Konya
+Y1133|Myrleia (Apameia) Antik Kenti|Bursa
+Y1134|Hassek Höyük|Şanlıurfa
+Y1135|Hayaz Höyük|Adıyaman
+Y1136|Horum Höyük|Gaziantep
+Y1137|Kavuşan Höyük|Diyarbakır
+Y1138|Sumaki Höyük|Batman
+Y1139|Hakemi Use Höyüğü|Diyarbakır
+Y1140|Tilbeşar Höyüğü (Turbessel)|Gaziantep
+Y1141|Kazane Höyük|Şanlıurfa
+Y1142|Kumartepe|Şanlıurfa
+Y1143|Ayios Nikolaos Kilisesi (Gazimağusa)|Gazimağusa
+Y1144|Ayios Iakovos Kilisesi (İskele)|İskele
