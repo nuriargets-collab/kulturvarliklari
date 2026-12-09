@@ -1,1 +1,154 @@
-[["KDK01", "Kadıkalesi Örenyeri", "Aydın"], ["QKM01", "Kral Mezarları Müzesi ve Örenyeri", "Gazimağusa"], ["XTK01", "Kızılbel ve Karaburun Tümülüsleri", "Antalya"], ["XTS01", "Sesönk (Dikilitaş) Tümülüsü", "Adıyaman"], ["Y1000", "Tavşanlı Höyük", "Kütahya"], ["Y1001", "Dilkaya Höyüğü", "Van"], ["Y1002", "Sos Höyük", "Erzurum"], ["Y1003", "Kusura Höyüğü", "Afyonkarahisar"], ["Y1004", "Resuloğlu Höyüğü ve Mezarlığı", "Çorum"], ["Y1005", "Korucutepe", "Elâzığ"], ["Y1006", "Panaztepe", "İzmir"], ["Y1007", "Bakla Tepe", "İzmir"], ["Y1008", "Yassıhöyük", "Kırşehir"], ["Y1016", "Ulucak Höyük", "İzmir"], ["Y1018", "Seyitömer Höyük", "Kütahya"], ["Y1019", "Demircihöyük", "Eskişehir"], ["Y1022", "Menteşe Höyük", "Bursa"], ["Y1023", "Kumtepe", "Çanakkale"], ["Y1024", "Topaklı Höyük", "Nevşehir"], ["Y1025", "Höyücek Höyük", "Burdur"], ["Y1026", "Karataş-Semayük", "Antalya"], ["Y1028", "Kululu Höyük ve Stelleri", "Kayseri"], ["Y1029", "Direkli Mağarası", "Kahramanmaraş"], ["Y1030", "Girmeler Mağarası", "Muğla"], ["Y1031", "Ege Gübre Neolitik Yerleşimi", "İzmir"], ["Y1032", "Süberde Höyük (Görüklük Tepe)", "Konya"], ["Y1033", "Aşağı Pınar Höyüğü ve Açık Hava Müzesi", "Kırklareli"], ["Y1034", "Kanlıgeçit Höyüğü ve Açık Hava Müzesi", "Kırklareli"], ["Y1035", "Hoca Çeşme Höyüğü", "Edirne"], ["Y1036", "Fikirtepe Höyüğü", "İstanbul"], ["Y1037", "Ekşi Höyük", "Denizli"], ["Y1038", "Kaletepe Deresi 3", "Niğde"], ["Y1039", "Yoncatepe Kalesi ve Nekropolü", "Van"], ["Y1040", "Kalehisar Ören Yeri", "Çorum"], ["Y1041", "Karaoğlan Höyüğü", "Ankara"], ["Y1042", "Doğantepe Höyüğü", "Amasya"], ["Y1043", "Tatarlı Höyük", "Adana"], ["Y1044", "Kınık Höyük", "Niğde"], ["Y1045", "Akalan Kalesi", "Samsun"], ["Y1046", "Dündartepe Höyüğü", "Samsun"], ["Y1047", "Kaledoruğu Höyüğü", "Samsun"], ["Y1048", "Büyük Güllücek Kaletepe Yerleşimi", "Çorum"], ["Y1050", "Timbriada Antik Kenti", "Isparta"], ["Y1051", "Prostanna Antik Kenti", "Isparta"], ["Y1052", "Konane (Conana) Antik Kenti", "Isparta"], ["Y1053", "Vounous Tunç Çağı Mezarlığı", "Girne"], ["Y1054", "Karmi (Karaman) Tunç Çağı Mezarlıkları", "Girne"], ["Y1065", "Neoklaudiopolis (Andrapa) Antik Kenti", "Samsun"], ["Y1077", "Afendrika Antik Kenti (Urania)", "İskele"], ["Y1079", "Melanippe Antik Kenti", "Antalya"], ["Y1080", "Istlada Antik Kenti", "Antalya"], ["Y1082", "Phoenix Antik Kenti", "Muğla"], ["Y1083", "Bybassos Antik Kenti", "Muğla"], ["Y1084", "Tymnos Antik Kenti", "Muğla"], ["Y1085", "Olbasa Antik Kenti", "Burdur"], ["Y1086", "Lysinia Antik Kenti", "Burdur"], ["Y1087", "Andeda Antik Kenti", "Antalya"], ["Y1088", "Onobara Antik Kenti", "Antalya"], ["Y1090", "Kestros Antik Kenti (Kilisetepe)", "Antalya"], ["Y1091", "Nephelis Antik Kenti", "Antalya"], ["Y1092", "Adrassos Antik Kenti ve Nekropolü", "Mersin"], ["Y1093", "Dalisandos Antik Kenti", "Mersin"], ["Y1095", "Savatra Antik Kenti", "Konya"], ["Y1096", "Sasima Antik Kenti", "Niğde"], ["Y1097", "Girnavaz Höyüğü", "Mardin"], ["Y1098", "Apollonis Antik Kenti", "Manisa"], ["Y1101", "Daldis Antik Kenti", "Manisa"], ["Y1102", "Hierokaisareia Antik Kenti", "Manisa"], ["Y1103", "Olymos Antik Kenti", "Muğla"], ["Y1104", "Belbaşı Kaya Sığınağı", "Antalya"], ["Y1105", "Orkistos Antik Kenti", "Eskişehir"], ["Y1106", "Kisthene Antik Kenti", "Balıkesir"], ["Y1107", "Kotenna Antik Kenti", "Antalya"], ["Y1108", "Daidala Antik Kenti", "Muğla"], ["Y1109", "Krya Antik Kenti", "Muğla"], ["Y1110", "Termera Antik Kenti", "Muğla"], ["Y1111", "Girikihaciyan Höyüğü", "Diyarbakır"], ["Y1112", "Eukarpia Antik Kenti", "Afyonkarahisar"], ["Y1113", "Kidrama Antik Kenti", "Denizli"], ["Y1114", "Pisilis Antik Kenti", "Muğla"], ["Y1115", "Hydisos Antik Kenti", "Muğla"], ["Y1116", "Physkos Antik Kenti (Asartepe)", "Muğla"], ["Y1117", "Komba Antik Kenti", "Antalya"], ["Y1118", "Kuriki Höyük", "Batman"], ["Y1119", "Gambrion Antik Kenti", "İzmir"], ["Y1120", "Hamaksitos Antik Kenti", "Çanakkale"], ["Y1121", "Kindye Antik Kenti", "Muğla"], ["Y1122", "Panamara Zeus Kutsal Alanı", "Muğla"], ["Y1125", "Sinuri Kutsal Alanı", "Muğla"], ["Y1126", "Koranza Antik Kenti", "Muğla"], ["Y1127", "Bargasa Antik Kenti", "Muğla"], ["Y1128", "Telandros Antik Kenti (Tersane Adası)", "Muğla"], ["Y1130", "Kadoi Antik Kenti", "Kütahya"], ["Y1131", "Miletupolis Antik Kenti", "Bursa"], ["Y1132", "Tiberiopolis Antik Kenti", "Konya"], ["Y1133", "Myrleia (Apameia) Antik Kenti", "Bursa"], ["Y1134", "Hassek Höyük", "Şanlıurfa"], ["Y1135", "Hayaz Höyük", "Adıyaman"], ["Y1136", "Horum Höyük", "Gaziantep"], ["Y1137", "Kavuşan Höyük", "Diyarbakır"], ["Y1138", "Sumaki Höyük", "Batman"], ["Y1140", "Tilbeşar Höyüğü (Turbessel)", "Gaziantep"], ["Y1141", "Kazane Höyük", "Şanlıurfa"], ["Y1142", "Kumartepe", "Şanlıurfa"], ["Y1146", "Artake Antik Kenti", "Balıkesir"], ["Y1147", "Kinolis Antik Kenti", "Kastamonu"], ["Y1148", "Kolussa Antik Kenti", "Sinop"], ["Y1149", "Chadisia Antik Kenti", "Samsun"], ["Y1150", "Kordyle Antik Kenti", "Trabzon"], ["Y1151", "Koralla Antik Kenti", "Giresun"], ["Y1152", "Hyssos Antik Kenti", "Trabzon"], ["Y1153", "Marpessos Antik Kenti", "Çanakkale"], ["Y1156", "Abonuteikhos (İonopolis) Antik Kenti", "Kastamonu"], ["Y1157", "Armene Antik Kenti (Akliman)", "Sinop"], ["Y1158", "Kotyora (Bozukkale)", "Ordu"], ["Y1159", "Ophis Antik Kenti", "Trabzon"], ["Y1160", "Athenai Antik Kenti", "Rize"], ["Y1162", "Gergis Antik Kenti", "Çanakkale"], ["Y170", "Balbura Antik Kenti", "Burdur"], ["Y241", "Şuayb Şehri", "Şanlıurfa"], ["Y300", "İdyros Antik Kenti", "Antalya"], ["Y310", "Komana Pontika Antik Kenti", "Tokat"], ["Y311", "Lambousa (Lapithos) Antik Kenti", "Girne"], ["Y316", "Amyzon Antik Kenti", "Aydın"], ["Y321", "Etenna Antik Kenti", "Antalya"], ["Y322", "Neandreia Antik Kenti", "Çanakkale"], ["Y336", "Hyllarima Antik Kenti", "Muğla"], ["Y340", "Pednelissos Antik Kenti", "Antalya"], ["Y341", "Arneai Antik Kenti", "Antalya"], ["Y346", "Gagae Antik Kenti", "Antalya"], ["Y355", "Lamos Antik Kenti", "Antalya"], ["Y363", "Perperene Antik Kenti", "Balıkesir"], ["Y366", "Beldibi Mağarası", "Antalya"], ["Y375", "Demirköy Dökümhanesi", "Kırklareli"], ["Y376", "Sebastopolis Antik Kenti", "Tokat"], ["Y393", "Kandyba Antik Kenti", "Antalya"], ["Y394", "Korydalla Antik Kenti", "Antalya"], ["Y396", "Isinda Antik Kenti", "Antalya"], ["Y397", "Akalissos Antik Kenti", "Antalya"], ["Y503", "Lystra Antik Kenti", "Konya"], ["Y506", "Attouda Antik Kenti", "Denizli"], ["Y507", "Trapezopolis Antik Kenti", "Denizli"], ["Y510", "Antiokheia (Menderes) Antik Kenti", "Aydın"], ["Y514", "Elaia Antik Kenti", "İzmir"], ["Y516", "Gargara Antik Kenti", "Çanakkale"], ["Y519", "Kinet Höyük (Issos)", "Hatay"], ["Y521", "Tavium Antik Kenti", "Yozgat"], ["Y535", "Aznavurtepe Urartu Kalesi", "Ağrı"], ["Y538", "Finik Kalesi ve Kaya Kabartmaları", "Şırnak"], ["Y539", "Kızıldağ Hitit Kabartması", "Karaman"], ["Y542", "Dorylaion (Şarhöyük)", "Eskişehir"], ["Y544", "Sebaste Antik Kenti", "Uşak"], ["Y545", "Kalekapı Kaya Mezarı", "Kastamonu"], ["Y550", "Lyrboton Kome Antik Yerleşimi", "Antalya"], ["Y551", "Laertes Antik Kenti", "Antalya"], ["Y553", "Orthosia Antik Kenti", "Aydın"], ["Y556", "Atarneus Antik Kenti", "İzmir"], ["Y557", "Priapos Antik Kenti", "Çanakkale"], ["Y559", "Germia Antik Kenti", "Eskişehir"], ["Y562", "Nikopolis Antik Kenti", "Sivas"]]
+[
+[
+"Y1008_0",
+"https://commons.wikimedia.org/wiki/Special:FilePath/Yass%C4%B1h%C3%B6y%C3%BCk_01.jpg?width=1920",
+"Yassıhöyük 01",
+"BY-SA 3.0",
+"Ingeborg Simon",
+"https://commons.wikimedia.org/w/index.php?curid=126266158"
+],
+[
+"Y1008_1",
+"https://commons.wikimedia.org/wiki/Special:FilePath/Yass%C4%B1h%C3%B6y%C3%BCk_05.jpg?width=1920",
+"Yassıhöyük 05",
+"BY-SA 3.0",
+"Ingeborg Simon",
+"https://commons.wikimedia.org/w/index.php?curid=126266446"
+],
+[
+"Y1008_2",
+"https://commons.wikimedia.org/wiki/Special:FilePath/Yass%C4%B1h%C3%B6y%C3%BCk_04.jpg?width=1920",
+"Yassıhöyük 04",
+"BY-SA 3.0",
+"Ingeborg Simon",
+"https://commons.wikimedia.org/w/index.php?curid=126266382"
+],
+[
+"Y1008_3",
+"https://commons.wikimedia.org/wiki/Special:FilePath/Yass%C4%B1h%C3%B6y%C3%BCk_02.jpg?width=1920",
+"Yassıhöyük 02",
+"BY-SA 3.0",
+"Ingeborg Simon",
+"https://commons.wikimedia.org/w/index.php?curid=126266289"
+],
+[
+"Y1008_4",
+"https://commons.wikimedia.org/wiki/Special:FilePath/Yass%C4%B1h%C3%B6y%C3%BCk.JPG?width=1920",
+"Yassıhöyük",
+"BY-SA 3.0",
+"Vikiçizer",
+"https://commons.wikimedia.org/w/index.php?curid=33786046"
+],
+[
+"Y1008_5",
+"https://commons.wikimedia.org/wiki/Special:FilePath/Yass%C4%B1h%C3%B6y%C3%BCk_03.jpg?width=1920",
+"Yassıhöyük 03",
+"BY-SA 3.0",
+"Ingeborg Simon",
+"https://commons.wikimedia.org/w/index.php?curid=126266349"
+],
+[
+"Y1042_0",
+"https://commons.wikimedia.org/wiki/Special:FilePath/Do%C4%9Fantepe_02.jpg?width=1920",
+"Doğantepe 02",
+"BY-SA 3.0",
+"Ingeborg Simon",
+"https://commons.wikimedia.org/w/index.php?curid=124737918"
+],
+[
+"Y1042_1",
+"https://commons.wikimedia.org/wiki/Special:FilePath/Do%C4%9Fantepe_04.jpg?width=1920",
+"Doğantepe 04",
+"BY-SA 3.0",
+"Ingeborg Simon",
+"https://commons.wikimedia.org/w/index.php?curid=124737971"
+],
+[
+"Y1042_2",
+"https://commons.wikimedia.org/wiki/Special:FilePath/Do%C4%9Fantepe_01.jpg?width=1920",
+"Doğantepe 01",
+"BY-SA 3.0",
+"Ingeborg Simon",
+"https://commons.wikimedia.org/w/index.php?curid=124737870"
+],
+[
+"Y1042_3",
+"https://commons.wikimedia.org/wiki/Special:FilePath/Do%C4%9Fantepe_03.jpg?width=1920",
+"Doğantepe 03",
+"BY-SA 3.0",
+"Ingeborg Simon",
+"https://commons.wikimedia.org/w/index.php?curid=124737944"
+],
+[
+"Y1044_0",
+"https://commons.wikimedia.org/wiki/Special:FilePath/K%C4%B1n%C4%B1k_H%C3%B6y%C3%BCk_09.jpg?width=1920",
+"Kınık Höyük 09",
+"BY-SA 3.0",
+"Ingeborg Simon",
+"https://commons.wikimedia.org/w/index.php?curid=63565365"
+],
+[
+"Y1044_1",
+"https://commons.wikimedia.org/wiki/Special:FilePath/K%C4%B1n%C4%B1k_H%C3%B6y%C3%BCk_01.jpg?width=1920",
+"Kınık Höyük 01",
+"BY-SA 3.0",
+"Ingeborg Simon",
+"https://commons.wikimedia.org/w/index.php?curid=63565206"
+],
+[
+"Y1044_2",
+"https://commons.wikimedia.org/wiki/Special:FilePath/K%C4%B1n%C4%B1k_H%C3%B6y%C3%BCk_03.jpg?width=1920",
+"Kınık Höyük 03",
+"BY-SA 3.0",
+"Ingeborg Simon",
+"https://commons.wikimedia.org/w/index.php?curid=63565242"
+],
+[
+"Y1044_3",
+"https://commons.wikimedia.org/wiki/Special:FilePath/K%C4%B1n%C4%B1k_H%C3%B6y%C3%BCk_11.jpg?width=1920",
+"Kınık Höyük 11",
+"BY-SA 3.0",
+"Ingeborg Simon",
+"https://commons.wikimedia.org/w/index.php?curid=63565381"
+],
+[
+"Y1044_4",
+"https://commons.wikimedia.org/wiki/Special:FilePath/K%C4%B1n%C4%B1k_H%C3%B6y%C3%BCk_05.jpg?width=1920",
+"Kınık Höyük 05",
+"BY-SA 3.0",
+"Ingeborg Simon",
+"https://commons.wikimedia.org/w/index.php?curid=63565273"
+],
+[
+"Y1044_5",
+"https://commons.wikimedia.org/wiki/Special:FilePath/K%C4%B1n%C4%B1k_H%C3%B6y%C3%BCk_06.jpg?width=1920",
+"Kınık Höyük 06",
+"BY-SA 3.0",
+"Ingeborg Simon",
+"https://commons.wikimedia.org/w/index.php?curid=63565299"
+],
+[
+"Y321_0",
+"https://commons.wikimedia.org/wiki/Special:FilePath/Etenna_Antik_Kenti.jpg?width=1920",
+"Etenna Antik Kenti",
+"BY-SA 4.0",
+"Epiphanesnikophoros",
+"https://commons.wikimedia.org/w/index.php?curid=127520607"
+],
+[
+"Y1000_0",
+"https://commons.wikimedia.org/wiki/Special:FilePath/Ground-penetrating_radar_survey_at_Tav%C5%9Fanl%C4%B1_H%C3%B6y%C3%BCk_%28Fidan_2021%2C_Figure_4%29.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal?width=1920",
+"Ground-penetrating radar survey at Tavşanlı Höyük (Fidan 2021, Figure 4)",
+"BY 4.0",
+"Erkan Fidan (article author; photographer not separately credited)",
+"https://commons.wikimedia.org/w/index.php?curid=202383692"
+],
+[
+"Y1000_1",
+"https://commons.wikimedia.org/wiki/Special:FilePath/43300_Madanlar-Tav%C5%9Fanl%C4%B1-K%C3%BCtahya%2C_Turkey_-_panoramio.jpg?width=1920",
+"File:43300 Madanlar-Tavşanlı-Kütahya, Turkey - panoramio.jpg",
+"BY 3.0",
+"nami yildirim",
+"https://commons.wikimedia.org/w/index.php?curid=53148488"
+]
+]
