@@ -4,7 +4,6 @@ Y900|Taşkınpaşa Camii|Nevşehir
 Y901|Üçayak Byzantine Church|Kırşehir
 Y902|Kızıl Kilise|Aksaray
 Y903|Çobandede Bridge|Erzurum
-Y904|Eurymedon Bridge Aspendos|Antalya
 Y905|Açıksaray|Nevşehir
 Y906|Selime Cathedral|Aksaray
 Y907|Hüdavend Hatun Türbesi|Niğde

@@ -23,6 +23,10 @@ RewriteRule ^(.*/)?yer/gagai-antik-kenti\.html$ /$1yer/gagae-antik-kenti.html [L
 RewriteRule ^(.*/)?yer/sobesos-antik-kenti-sahinefendi\.html$ /$1yer/sobessos-orenyeri.html [L,R=301]
 RewriteRule ^(.*/)?yer/kanlidivane-kanytelis\.html$ /$1yer/kanli-divane-orenyeri.html [L,R=301]
 RewriteRule ^(.*/)?yer/milas-uzunyuva-hekatomnos-anit-mezari\.html$ /$1yer/milas-uzunyuva-anit-mezari-ve-muze-kompleksi.html [L,R=301]
+# mükerrer kayıtlar birleştirildi (2026-12-09)
+RewriteRule ^(.*/)?yer/apostolos-varnavas-manastiri\.html$ /$1yer/st-barnabas-manastiri.html [L,R=301]
+RewriteRule ^(.*/)?yer/aspendos-koprupazari-koprusu\.html$ /$1yer/koprupazar-aspendos-koprusu.html [L,R=301]
+RewriteRule ^(.*/)?yer/tios-filyos-antik-kenti\.html$ /$1yer/filyos-tios-orenyeri.html [L,R=301]
 # mükerrer kayıtlar kaldırıldı (2026-12-08)
 RewriteRule ^(.*/)?yer/osk-vank-manastiri-oski\.html$ /$1yer/osk-vank-oskvank-manastiri.html [L,R=301]
 RewriteRule ^(.*/)?yer/idyros-antik-kenti-antalya\.html$ /$1yer/idyros-antik-kenti.html [L,R=301]

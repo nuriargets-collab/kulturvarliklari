@@ -510,7 +510,6 @@ Y554|37.90000|28.10000|5.0|Akharaka ve Plutonion
 Y555|38.66759|27.03139|5.0|Larisa (Buruncuk) Antik Kenti
 Y556|39.09136|26.92131|5.0|Atarneus Antik Kenti
 Y557|40.40300|27.30500|5.0|Priapos Antik Kenti
-Y558|41.56126|32.02311|5.0|Tios (Filyos) Antik Kenti
 Y559|39.53176|31.62688|5.0|Germia Antik Kenti
 Y560|38.25466|34.54460|5.0|Göllüdağ Geç Hitit Kenti
 Y561|40.30409|35.89005|5.0|Zile Kalesi (Zela)
@@ -857,7 +856,6 @@ Y900|38.48710|34.95390|5.0|Taşkınpaşa Camii
 Y901|39.41278|34.17083|5.0|Üçayak Kilisesi
 Y902|38.25983|34.42850|5.0|Kızıl Kilise (Sivrihisar)
 Y903|39.96985|41.88863|5.0|Çobandede Köprüsü
-Y904|36.91423|31.16300|5.0|Aspendos (Köprüpazarı) Köprüsü
 Y905|38.73750|34.66306|5.0|Açıksaray Örenyeri
 Y906|38.30120|34.25943|5.0|Selime Katedrali
 Y907|37.97030|34.67860|5.0|Hüdavend Hatun Türbesi
@@ -1026,5 +1024,27 @@ Y1072|36.95674|35.62590|5.0|Misis Köprüsü
 Y1073|37.19197|31.18103|5.0|Oluk Köprü (Eurymedon Köprüsü)
 Y1074|40.99749|40.97502|5.0|Şenyuva Köprüsü
 Y1075|35.32738|33.61923|5.0|Antifonitis Kilisesi
-Y1076|35.17446|33.88088|5.0|Apostolos Varnavas Manastırı
 Y1077|35.64759|34.44087|5.0|Afendrika Antik Kenti (Urania)
+Y1078|36.29900|30.35480|5.0|Gagai Antik Kenti
+Y1079|36.25502|30.40708|5.0|Melanippe Antik Kenti
+Y1080|36.21850|29.88770|5.0|Istlada Antik Kenti
+Y1081|36.78437|28.15461|5.0|Kastabos Hemithea Kutsal Alanı
+Y1082|36.61191|28.08723|5.0|Phoenix Antik Kenti
+Y1083|36.79493|28.13487|5.0|Bybassos Antik Kenti
+Y1084|36.69047|28.06224|5.0|Tymnos Antik Kenti
+Y1085|37.30455|29.99573|5.0|Olbasa Antik Kenti
+Y1086|37.70000|30.06670|5.0|Lysinia Antik Kenti
+Y1087|37.27201|30.25993|5.0|Andeda Antik Kenti
+Y1088|36.79422|30.50280|5.0|Onobara Antik Kenti
+Y1089|35.24760|33.48070|5.0|Khytroi Antik Kenti (Değirmenlik)
+Y1090|36.23638|32.32944|5.0|Kestros Antik Kenti (Kilisetepe)
+Y1091|36.17545|32.38274|5.0|Nephelis Antik Kenti
+Y1092|36.64753|33.15725|5.0|Adrassos Antik Kenti ve Nekropolü
+Y1093|36.67769|33.48007|5.0|Dalisandos Antik Kenti
+Y1094|37.43130|33.11710|5.0|Binbirkilise
+Y1095|37.97037|33.11045|5.0|Savatra Antik Kenti
+Y1096|38.22980|34.62920|5.0|Sasima Antik Kenti
+Y1097|37.10514|41.23062|5.0|Girnavaz Höyüğü
+Y1098|38.91473|27.67043|5.0|Apollonis Antik Kenti
+Y1099|37.37306|36.10280|5.0|Alacami (Flaviopolis Bazilikası)
+Y1100|35.46980|34.21400|5.0|Ayios Sergios ve Bakhos Kilisesi (Taşlıca)

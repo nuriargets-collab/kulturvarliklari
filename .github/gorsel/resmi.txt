@@ -480,7 +480,6 @@ Y554|Akharaka ve Plutonion|Aydın
 Y555|Larisa (Buruncuk) Antik Kenti|İzmir
 Y556|Atarneus Antik Kenti|İzmir
 Y557|Priapos Antik Kenti|Çanakkale
-Y558|Tios (Filyos) Antik Kenti|Zonguldak
 Y559|Germia Antik Kenti|Eskişehir
 Y560|Göllüdağ Geç Hitit Kenti|Niğde
 Y561|Zile Kalesi (Zela)|Tokat
@@ -826,7 +825,6 @@ Y900|Taşkınpaşa Camii|Nevşehir
 Y901|Üçayak Kilisesi|Kırşehir
 Y902|Kızıl Kilise (Sivrihisar)|Aksaray
 Y903|Çobandede Köprüsü|Erzurum
-Y904|Aspendos (Köprüpazarı) Köprüsü|Antalya
 Y905|Açıksaray Örenyeri|Nevşehir
 Y906|Selime Katedrali|Aksaray
 Y907|Hüdavend Hatun Türbesi|Niğde
@@ -995,5 +993,27 @@ Y1072|Misis Köprüsü|Adana
 Y1073|Oluk Köprü (Eurymedon Köprüsü)|Antalya
 Y1074|Şenyuva Köprüsü|Rize
 Y1075|Antifonitis Kilisesi|Girne
-Y1076|Apostolos Varnavas Manastırı|Gazimağusa
 Y1077|Afendrika Antik Kenti (Urania)|İskele
+Y1078|Gagai Antik Kenti|Antalya
+Y1079|Melanippe Antik Kenti|Antalya
+Y1080|Istlada Antik Kenti|Antalya
+Y1081|Kastabos Hemithea Kutsal Alanı|Muğla
+Y1082|Phoenix Antik Kenti|Muğla
+Y1083|Bybassos Antik Kenti|Muğla
+Y1084|Tymnos Antik Kenti|Muğla
+Y1085|Olbasa Antik Kenti|Burdur
+Y1086|Lysinia Antik Kenti|Burdur
+Y1087|Andeda Antik Kenti|Antalya
+Y1088|Onobara Antik Kenti|Antalya
+Y1089|Khytroi Antik Kenti (Değirmenlik)|Lefkoşa
+Y1090|Kestros Antik Kenti (Kilisetepe)|Antalya
+Y1091|Nephelis Antik Kenti|Antalya
+Y1092|Adrassos Antik Kenti ve Nekropolü|Mersin
+Y1093|Dalisandos Antik Kenti|Mersin
+Y1094|Binbirkilise|Karaman
+Y1095|Savatra Antik Kenti|Konya
+Y1096|Sasima Antik Kenti|Niğde
+Y1097|Girnavaz Höyüğü|Mardin
+Y1098|Apollonis Antik Kenti|Manisa
+Y1099|Alacami (Flaviopolis Bazilikası)|Osmaniye
+Y1100|Ayios Sergios ve Bakhos Kilisesi (Taşlıca)|İskele
