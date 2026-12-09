@@ -93,5 +93,6 @@ if (!move_uploaded_file($f['tmp_name'], $dir . '/' . $fn)) jout(500, ['error' =>
 $rec = ['id' => $id, 'zaman' => date('c'), 'sid' => $sid, 'ad' => $ad, 'dosya' => $fn, 'tip' => $info['mime'], 'en' => $info[0], 'boy' => $info[1], 'lisans' => 'CC BY-SA 4.0'];
 @file_put_contents($log, json_encode($rec, JSON_UNESCAPED_UNICODE) . "\n", FILE_APPEND | LOCK_EX);
 $yer = $texts[$sid]['name'] ?? $sid;
-kv_bildir($CONFIG, 'Yeni fotoğraf: ' . $yer, "Yer: $yer ($sid)\nÇeken: $ad\nBoyut: {$info[0]}×{$info[1]} px\n\nÖnizleme ve indirme: https://kulturvarliklari.com.tr/api/foto.php?rapor=");
+$kod = 'K-' . strtoupper(substr($id, 0, 6));
+kv_bildir($CONFIG, "[Katkı $kod] Fotoğraf – " . $yer, "Kod: $kod\nYer: $yer ($sid)\nÇeken: $ad\nBoyut: {$info[0]}×{$info[1]} px\n\nÖnizleme ve indirme: https://kulturvarliklari.com.tr/api/foto.php?rapor=");
 jout(200, ['ok' => true]);

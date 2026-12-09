@@ -83,5 +83,6 @@ $dil = preg_match('/^[a-z]{2}$/', (string)($in['dil'] ?? '')) ? (string)$in['dil
 $rec = ['id' => bin2hex(random_bytes(6)), 'zaman' => date('c'), 'sid' => $sid, 'alan' => $alan, 'metin' => $metin, 'eposta' => $ep, 'dil' => $dil];
 if (@file_put_contents($file, json_encode($rec, JSON_UNESCAPED_UNICODE) . "\n", FILE_APPEND | LOCK_EX) === false) jout(500, ['error' => 'yazma']);
 $yer = $texts[$sid]['name'] ?? $sid;
-kv_bildir($CONFIG, 'Bilgi düzeltme: ' . $yer . ' – ' . $ALAN[$alan], "Yer: $yer ($sid)\nKonu: {$ALAN[$alan]}\nDil: $dil\n" . ($ep ? "E-posta: $ep\n" : '') . "\n$metin\n\nTüm bildirimler: https://kulturvarliklari.com.tr/api/duzelt.php?rapor=", $ep);
+$kod = 'K-' . strtoupper(substr($rec['id'], 0, 6));
+kv_bildir($CONFIG, "[Katkı $kod] Düzeltme – " . $yer . ' – ' . $ALAN[$alan], "Kod: $kod\nYer: $yer ($sid)\nKonu: {$ALAN[$alan]}\nDil: $dil\n" . ($ep ? "E-posta: $ep\n" : '') . "\n$metin\n\nTüm bildirimler: https://kulturvarliklari.com.tr/api/duzelt.php?rapor=", $ep);
 jout(200, ['ok' => true]);

@@ -117,5 +117,6 @@ if (is_file($pending) && filesize($pending) > 3 * 1024 * 1024) jout(507, ['error
 $rec = ['id' => bin2hex(random_bytes(6)), 'zaman' => date('c'), 'sid' => $sid, 'ad' => $ad !== '' ? $ad : 'Ziyaretçi', 'tur' => $tur, 'metin' => $metin, 'dil' => $dil];
 if (@file_put_contents($pending, json_encode($rec, JSON_UNESCAPED_UNICODE) . "\n", FILE_APPEND | LOCK_EX) === false) jout(500, ['error' => 'yazma']);
 $yer = $texts[$sid]['name'] ?? $sid;
-kv_bildir($CONFIG, 'Yeni ziyaretçi ' . ($tur === 'soru' ? 'sorusu' : 'notu') . ': ' . $yer, "Yer: $yer ($sid)\nYazan: {$rec['ad']}\nDil: $dil\n\n$metin\n\nOnaylamadan sitede görünmez. Onay sayfası: https://kulturvarliklari.com.tr/api/notlar.php?yonet=");
+$kod = 'K-' . strtoupper(substr($rec['id'], 0, 6));
+kv_bildir($CONFIG, "[Katkı $kod] " . ($tur === 'soru' ? 'Soru' : 'Anı/not') . ' – ' . $yer, "Kod: $kod\nYer: $yer ($sid)\nYazan: {$rec['ad']}\nDil: $dil\n\n$metin\n\nOnaylamadan sitede görünmez. Onay sayfası: https://kulturvarliklari.com.tr/api/notlar.php?yonet=");
 jout(200, ['ok' => true]);
