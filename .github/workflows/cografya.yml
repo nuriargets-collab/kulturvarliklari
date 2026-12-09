@@ -1,0 +1,14 @@
+name: canli-kontrol
+on:
+  workflow_dispatch:
+jobs:
+  k:
+    runs-on: ubuntu-latest
+    steps:
+      - name: kontrol
+        run: |
+          for u in oyun.html en/oyun.html sualti.html en/sualti.html yer/sinuri-kutsal-alani.html; do echo "$u $(curl -s -4 -o /dev/null -w '%{http_code}' --max-time 30 -A Mozilla/5.0 "https://kulturvarliklari.com.tr/$u")"; done
+          curl -s -4 "https://kulturvarliklari.com.tr/oyun.html?t=$(date +%s)" | grep -c "0x6D2B79F5"
+      - name: dali sil
+        if: always()
+        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete canli3 || true
