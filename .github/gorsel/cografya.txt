@@ -1108,3 +1108,22 @@ Y1160|41.18110|40.88890|5.0|Athenai Antik Kenti
 Y1161|41.02750|40.51030|5.0|Rize Kalesi
 Y1162|39.89850|26.60930|5.0|Gergis Antik Kenti
 Y1163|35.40670|33.78300|5.0|Panagia Pergaminiotissa Kilisesi (Tatlısu)
+Y1164|38.78390|27.07250|5.0|Tisna Antik Kenti
+Y1165|38.04560|26.85500|5.0|Myonnesos (Çıfıt Kalesi Adası)
+Y1166|37.03560|27.32300|5.0|Telmissos Antik Kenti (Karya)
+Y1167|37.30330|27.70480|5.0|Hydai Antik Kenti (Damlıboğaz)
+Y1168|37.13730|28.28260|5.0|Thera Antik Kenti (Karya)
+Y1169|39.46250|26.19420|5.0|Polymedion Antik Kenti
+Y1170|40.09550|33.40570|5.0|Kalecik Kalesi
+Y1171|38.61220|28.80340|5.0|Tabala Antik Kenti
+Y1172|35.40500|34.03010|5.0|Panagia Kyra Kilisesi (Sazlıköy)
+Y1173|39.32620|40.37550|5.0|Kiğı Kalesi
+Y1174|39.06290|38.91040|5.0|Çemişgezek İn Delikleri (Kaya Odaları)
+Y1175|37.54140|40.88690|5.0|Savur Kalesi
+Y1176|38.14250|41.00510|5.0|Silvan Ulu Camii
+Y1177|38.40090|42.10910|5.0|Bitlis Ulu Camii
+Y1178|39.02600|43.35300|5.0|Kadem Paşa Hatun Kümbeti
+Y1179|40.34080|41.47020|5.0|Tortum Kalesi
+Y1180|40.19510|42.36650|5.0|Micingert Kalesi
+Y1181|40.51090|41.52620|5.0|Engüzekkapı Kalesi
+Y1182|35.27440|33.41840|5.0|Ayios Ioannis Khrysostomos Manastırı (Güngör)

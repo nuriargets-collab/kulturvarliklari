@@ -1077,3 +1077,22 @@ Y1160|Athenai Antik Kenti|Rize
 Y1161|Rize Kalesi|Rize
 Y1162|Gergis Antik Kenti|Çanakkale
 Y1163|Panagia Pergaminiotissa Kilisesi (Tatlısu)|Gazimağusa
+Y1164|Tisna Antik Kenti|İzmir
+Y1165|Myonnesos (Çıfıt Kalesi Adası)|İzmir
+Y1166|Telmissos Antik Kenti (Karya)|Muğla
+Y1167|Hydai Antik Kenti (Damlıboğaz)|Muğla
+Y1168|Thera Antik Kenti (Karya)|Muğla
+Y1169|Polymedion Antik Kenti|Çanakkale
+Y1170|Kalecik Kalesi|Ankara
+Y1171|Tabala Antik Kenti|Manisa
+Y1172|Panagia Kyra Kilisesi (Sazlıköy)|İskele
+Y1173|Kiğı Kalesi|Bingöl
+Y1174|Çemişgezek İn Delikleri (Kaya Odaları)|Tunceli
+Y1175|Savur Kalesi|Mardin
+Y1176|Silvan Ulu Camii|Diyarbakır
+Y1177|Bitlis Ulu Camii|Bitlis
+Y1178|Kadem Paşa Hatun Kümbeti|Van
+Y1179|Tortum Kalesi|Erzurum
+Y1180|Micingert Kalesi|Kars
+Y1181|Engüzekkapı Kalesi|Erzurum
+Y1182|Ayios Ioannis Khrysostomos Manastırı (Güngör)|Girne
