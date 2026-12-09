@@ -1,4 +1,4 @@
-name: gorselindir
+name: openverse
 on:
   workflow_dispatch:
 permissions:
@@ -6,23 +6,46 @@ permissions:
 jobs:
   k:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - name: indir
+      - name: sorgula
         run: |
-          mkdir -p out/full
+          mkdir -p out/t
           python3 - <<'PY'
-          import urllib.request, time, json
+          import json, urllib.request, urllib.parse, time, re
           H={"User-Agent":"kulturvarliklari-gorsel/1.0 (iletisim@kulturvarliklari.com.tr)"}
-          for s,u,*_ in json.load(open("liste.json")):
+          def get(u, raw=False):
               for i in range(3):
                   try:
-                      open(f"out/full/{s}.jpg","wb").write(urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=90).read()); print(s,"ok"); break
-                  except Exception as e: print(s,e); time.sleep(6)
-              time.sleep(1.5)
+                      b=urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=40).read()
+                      return b if raw else json.loads(b)
+                  except Exception as e: time.sleep(4)
+              return None if raw else {}
+          L=json.loads(open("liste.json").read()); res={}
+          strip=re.compile(r"\b(Antik Kenti|Örenyeri|Ören Yeri|Müzesi|Kalesi|Höyüğü|Höyük)\b")
+          for sid,name,city in L:
+              qs=[name, strip.sub("",name).strip()+" "+city]
+              seen=set(); cands=[]
+              for q in qs:
+                  j=get("https://api.openverse.org/v1/images/?"+urllib.parse.urlencode({"q":q,"license":"by,by-sa,cc0,pdm","page_size":12,"mature":"false"}))
+                  for m in (j.get("results") or []):
+                      if m["id"] in seen: continue
+                      seen.add(m["id"])
+                      w,h=m.get("width") or 0, m.get("height") or 0
+                      if w and (w<1200 or w<h): continue
+                      cands.append({"title":m.get("title"),"lic":(m.get("license") or "").upper()+" "+(m.get("license_version") or ""),"artist":(m.get("creator") or "")[:80],"page":m.get("foreign_landing_url"),"thumb":m.get("thumbnail"),"url":m.get("url"),"w":w,"h":h,"src":m.get("source")})
+                  time.sleep(1.2)
+              cands=cands[:6]
+              for k,c in enumerate(cands):
+                  b=get(c["thumb"],raw=True)
+                  if b: open(f"out/t/{sid}_{k}.jpg","wb").write(b)
+              res[sid]={"q":name+" / "+city,"c":cands}
+              print(sid,len(cands),flush=True)
+          json.dump(res,open("out/aday.json","w"),ensure_ascii=False,indent=1)
           PY
       - name: sonucu dala yaz
         run: |
-          cd out && git init -q && git checkout -q -b gorsel-veri-dl6 && git add -A
-          git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm full
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" gorsel-veri-dl6
+          cd out && git init -q && git checkout -q -b gorsel-veri-ov2 && git add -A
+          git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm aday
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" gorsel-veri-ov2
