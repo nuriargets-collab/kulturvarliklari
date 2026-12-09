@@ -1,38 +1,66 @@
-name: koord
+name: gorselgeo
 on:
   workflow_dispatch:
-    inputs:
-      sadece:
-        required: false
-      dal:
-        required: false
 permissions:
   contents: write
 jobs:
   k:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
+      - uses: actions/checkout@v4
       - name: sorgula
         run: |
+          mkdir -p out/t
           python3 - <<'PY'
-          import json, urllib.request, urllib.parse, time
-          H={"User-Agent":"kulturvarliklari-koord/1.0 (iletisim@kulturvarliklari.com.tr)"}
-          def get(u):
-              try: return json.load(urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=30))
-              except Exception as e: return {"err":str(e)}
-          Q=['Kiğı Kalesi', 'Çemişgezek', 'Savur Kalesi', 'Silvan Ulu Camii', 'Bitlis Ulu Camii', 'Kadem Paşa Hatun Kümbeti', 'Tortum Kalesi', 'Micingert Kalesi', 'İnkaya Sarıkamış', 'Engüzekkapı Kalesi', 'Kalecik Kalesi', 'Nestorian Church Famagusta', 'Thera Caria', 'Okkataş Ula']
-          for q in Q:
-              r=get("https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&limit=4&language=en&search="+urllib.parse.quote(q))
-              for e in r.get("search",[]):
-                  c=get("https://www.wikidata.org/w/api.php?action=wbgetclaims&format=json&property=P625&entity="+e["id"])
-                  v=c.get("claims",{}).get("P625",[])
-                  ll=v[0]["mainsnak"]["datavalue"]["value"] if v else None
-                  print("WD|",q,"|",e["id"],"|",e.get("label"),"|",e.get("description"),"|",ll and (ll["latitude"],ll["longitude"]))
-              n=get("https://nominatim.openstreetmap.org/search?format=json&limit=3&countrycodes=tr,cy&q="+urllib.parse.quote(q))
-              for x in (n if isinstance(n,list) else []):
-                  print("OSM|",q,"|",x.get("display_name")[:90],"|",x.get("lat"),x.get("lon"),"|",x.get("class"),x.get("type"))
-              time.sleep(1.2)
+          import json, urllib.request, urllib.parse, time, re
+          H={"User-Agent":"kulturvarliklari-gorsel/1.0 (iletisim@kulturvarliklari.com.tr)"}
+          def get(u, raw=False):
+              for i in range(3):
+                  try:
+                      b=urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=40).read()
+                      return b if raw else json.loads(b)
+                  except Exception as e: time.sleep(3)
+              return None if raw else {}
+          OK=re.compile(r"^(CC BY(-SA)? ?[0-9.]*|CC0( 1.0)?|Public domain|PD.*)$", re.I)
+          L=json.loads(open("liste.json").read())
+          C="https://commons.wikimedia.org/w/api.php?"
+          def info(titles):
+              j=get(C+urllib.parse.urlencode({"action":"query","format":"json","prop":"imageinfo","iiprop":"url|size|extmetadata|mime","iiurlwidth":500,"titles":"|".join(titles)}))
+              return list((j.get("query") or {}).get("pages",{}).values())
+          res={}
+          for sid,name,city,lat,lng in L:
+              g=get(C+urllib.parse.urlencode({"action":"query","format":"json","list":"geosearch","gscoord":f"{lat}|{lng}","gsradius":800,"gsnamespace":6,"gslimit":25}))
+              gt=[(m["title"],m.get("dist",0)) for m in (g.get("query") or {}).get("geosearch",[])]
+              j=get(C+urllib.parse.urlencode({"action":"query","format":"json","list":"search","srsearch":name+" filetype:bitmap","srnamespace":6,"srlimit":10}))
+              st=[(m["title"],-1) for m in (j.get("query") or {}).get("search",[])]
+              seen=set(); titles=[]
+              for t,dd in gt+st:
+                  if t not in seen: seen.add(t); titles.append((t,dd))
+              dist=dict(titles); cands=[]
+              tl=[t for t,_ in titles]
+              for i in range(0,len(tl),20):
+                  for pg in info(tl[i:i+20]):
+                      ii=(pg.get("imageinfo") or [{}])[0]; m=ii.get("extmetadata") or {}
+                      lic=(m.get("LicenseShortName") or {}).get("value","").strip()
+                      if not OK.match(lic) or ii.get("width",0)<1200 or ii.get("width",0)<ii.get("height",1): continue
+                      art=re.sub("<[^>]+>","",(m.get("Artist") or {}).get("value","")).strip()[:80]
+                      cands.append({"title":pg["title"],"dist":dist.get(pg["title"]),"lic":lic,"artist":art,"page":ii.get("descriptionurl"),"thumb":ii.get("thumburl"),"url":ii.get("url"),"w":ii.get("width"),"h":ii.get("height")})
+              cands.sort(key=lambda c:(c["dist"] is None or c["dist"]<0, c["dist"] if c["dist"] is not None else 9e9))
+              cands=cands[:6]
+              for k,c in enumerate(cands):
+                  b=get(c["thumb"],raw=True)
+                  if b: open(f"out/t/{sid}_{k}.jpg","wb").write(b)
+              res[sid]={"q":name+" / "+city,"c":cands}
+              print(sid,len(cands),flush=True)
+              time.sleep(0.3)
+          json.dump(res,open("out/aday.json","w"),ensure_ascii=False,indent=1)
           PY
+      - name: sonucu dala yaz
+        run: |
+          cd out && git init -q && git checkout -q -b gorsel-veri-geo41 && git add -A
+          git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm aday
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" gorsel-veri-geo41
       - name: dali sil
         if: always()
-        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete koord-z44 || true
+        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete gorsel-geo41 || true
