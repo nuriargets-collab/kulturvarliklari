@@ -1116,3 +1116,23 @@ Y1199|Sultantepe Höyüğü|Şanlıurfa
 Y1200|Göğceli Camii (Çivisiz Cami)|Samsun
 Y1201|Pertev Paşa (Yeni Cuma) Camii|Kocaeli
 Y1202|Eski Yenicami Kalıntıları ve Minaresi (Lefkoşa)|Lefkoşa
+Y1203|Balıklı Meryem Ana Rum Manastırı (Zoodohos Pigi)|İstanbul
+Y1204|Kanlıca İskender Paşa Camii|İstanbul
+Y1205|Anastasios Surları (Uzun Duvar)|İstanbul
+Y1206|Surp Takavor Ermeni Kilisesi|İstanbul
+Y1207|Bebek Camii|İstanbul
+Y1208|Kırkgöz Kemeri (Limyra Köprüsü)|Antalya
+Y1209|Tirilye Fatih Camii (Hagios Stephanos Kilisesi)|Bursa
+Y1210|Sveti Konstantin ve Elena Bulgar Kilisesi|Edirne
+Y1211|Mezit Bey (Yeşilce) Camii|Edirne
+Y1212|Aziz Antuan Latin Katolik Kilisesi (Mersin)|Mersin
+Y1213|Laal Paşa (Lal Ağa) Camii|Mersin
+Y1214|Ermenek Ulu Camii|Karaman
+Y1215|Ali Paşa Camii (Tokat)|Tokat
+Y1216|Güvercin Köprüsü (Aisepos Köprüsü)|Balıkesir
+Y1217|Opiza Manastırı|Artvin
+Y1218|Parehi Manastırı|Artvin
+Y1219|Porta (Handzta) Manastırı|Artvin
+Y1220|Aziz Bartholomeus Manastırı (Albayrak)|Van
+Y1221|Amasya Darüşşifası (Bimarhane)|Amasya
+Y1222|Notre Dame de Tyr (Lefkoşa Ermeni Kilisesi)|Lefkoşa

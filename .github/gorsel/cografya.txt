@@ -1147,3 +1147,23 @@ Y1199|37.05030|38.90610|5.0|Sultantepe Höyüğü
 Y1200|41.19810|36.74320|5.0|Göğceli Camii (Çivisiz Cami)
 Y1201|40.76280|29.93100|5.0|Pertev Paşa (Yeni Cuma) Camii
 Y1202|35.17860|33.36610|5.0|Eski Yenicami Kalıntıları ve Minaresi (Lefkoşa)
+Y1203|41.00650|28.91570|5.0|Balıklı Meryem Ana Rum Manastırı (Zoodohos Pigi)
+Y1204|41.10000|29.06590|5.0|Kanlıca İskender Paşa Camii
+Y1205|41.29110|28.22860|5.0|Anastasios Surları (Uzun Duvar)
+Y1206|40.98990|29.02430|5.0|Surp Takavor Ermeni Kilisesi
+Y1207|41.07670|29.04390|5.0|Bebek Camii
+Y1208|36.34880|30.20750|5.0|Kırkgöz Kemeri (Limyra Köprüsü)
+Y1209|40.39310|28.79690|5.0|Tirilye Fatih Camii (Hagios Stephanos Kilisesi)
+Y1210|41.66340|26.56410|5.0|Sveti Konstantin ve Elena Bulgar Kilisesi
+Y1211|41.66410|26.56320|5.0|Mezit Bey (Yeşilce) Camii
+Y1212|36.80110|34.63390|5.0|Aziz Antuan Latin Katolik Kilisesi (Mersin)
+Y1213|36.64440|33.43610|5.0|Laal Paşa (Lal Ağa) Camii
+Y1214|36.64140|32.89030|5.0|Ermenek Ulu Camii
+Y1215|40.18500|36.33150|5.0|Ali Paşa Camii (Tokat)
+Y1216|40.26750|27.60230|5.0|Güvercin Köprüsü (Aisepos Köprüsü)
+Y1217|41.22360|42.03530|5.0|Opiza Manastırı
+Y1218|41.25190|41.99000|5.0|Parehi Manastırı
+Y1219|41.24640|42.07080|5.0|Porta (Handzta) Manastırı
+Y1220|38.14500|44.21010|5.0|Aziz Bartholomeus Manastırı (Albayrak)
+Y1221|40.65381|35.83577|5.0|Amasya Darüşşifası (Bimarhane)
+Y1222|35.17500|33.35820|5.0|Notre Dame de Tyr (Lefkoşa Ermeni Kilisesi)
