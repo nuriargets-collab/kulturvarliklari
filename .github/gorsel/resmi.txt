@@ -1069,3 +1069,11 @@ Y1152|Hyssos Antik Kenti|Trabzon
 Y1153|Marpessos Antik Kenti|Çanakkale
 Y1154|Tekkadın Ören Yeri|Mersin
 Y1155|Ayios Simeon Kilisesi (Gazimağusa)|Gazimağusa
+Y1156|Abonuteikhos (İonopolis) Antik Kenti|Kastamonu
+Y1157|Armene Antik Kenti (Akliman)|Sinop
+Y1158|Kotyora (Bozukkale)|Ordu
+Y1159|Ophis Antik Kenti|Trabzon
+Y1160|Athenai Antik Kenti|Rize
+Y1161|Rize Kalesi|Rize
+Y1162|Gergis Antik Kenti|Çanakkale
+Y1163|Panagia Pergaminiotissa Kilisesi (Tatlısu)|Gazimağusa

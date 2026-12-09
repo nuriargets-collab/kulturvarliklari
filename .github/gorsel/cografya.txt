@@ -1100,3 +1100,11 @@ Y1152|40.94240|40.03940|5.0|Hyssos Antik Kenti
 Y1153|39.88030|26.52030|5.0|Marpessos Antik Kenti
 Y1154|36.48690|34.00800|5.0|Tekkadın Ören Yeri
 Y1155|35.12200|33.94080|5.0|Ayios Simeon Kilisesi (Gazimağusa)
+Y1156|41.97810|33.76140|5.0|Abonuteikhos (İonopolis) Antik Kenti
+Y1157|42.04920|35.04190|5.0|Armene Antik Kenti (Akliman)
+Y1158|41.01500|37.86540|5.0|Kotyora (Bozukkale)
+Y1159|40.93800|40.26430|5.0|Ophis Antik Kenti
+Y1160|41.18110|40.88890|5.0|Athenai Antik Kenti
+Y1161|41.02750|40.51030|5.0|Rize Kalesi
+Y1162|39.89850|26.60930|5.0|Gergis Antik Kenti
+Y1163|35.40670|33.78300|5.0|Panagia Pergaminiotissa Kilisesi (Tatlısu)
