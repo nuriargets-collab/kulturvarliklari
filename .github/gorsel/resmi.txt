@@ -994,7 +994,6 @@ Y1073|Oluk Köprü (Eurymedon Köprüsü)|Antalya
 Y1074|Şenyuva Köprüsü|Rize
 Y1075|Antifonitis Kilisesi|Girne
 Y1077|Afendrika Antik Kenti (Urania)|İskele
-Y1078|Gagai Antik Kenti|Antalya
 Y1079|Melanippe Antik Kenti|Antalya
 Y1080|Istlada Antik Kenti|Antalya
 Y1081|Kastabos Hemithea Kutsal Alanı|Muğla
@@ -1005,12 +1004,10 @@ Y1085|Olbasa Antik Kenti|Burdur
 Y1086|Lysinia Antik Kenti|Burdur
 Y1087|Andeda Antik Kenti|Antalya
 Y1088|Onobara Antik Kenti|Antalya
-Y1089|Khytroi Antik Kenti (Değirmenlik)|Lefkoşa
 Y1090|Kestros Antik Kenti (Kilisetepe)|Antalya
 Y1091|Nephelis Antik Kenti|Antalya
 Y1092|Adrassos Antik Kenti ve Nekropolü|Mersin
 Y1093|Dalisandos Antik Kenti|Mersin
-Y1094|Binbirkilise|Karaman
 Y1095|Savatra Antik Kenti|Konya
 Y1096|Sasima Antik Kenti|Niğde
 Y1097|Girnavaz Höyüğü|Mardin

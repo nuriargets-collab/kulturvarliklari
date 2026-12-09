@@ -1025,7 +1025,6 @@ Y1073|37.19197|31.18103|5.0|Oluk Köprü (Eurymedon Köprüsü)
 Y1074|40.99749|40.97502|5.0|Şenyuva Köprüsü
 Y1075|35.32738|33.61923|5.0|Antifonitis Kilisesi
 Y1077|35.64759|34.44087|5.0|Afendrika Antik Kenti (Urania)
-Y1078|36.29900|30.35480|5.0|Gagai Antik Kenti
 Y1079|36.25502|30.40708|5.0|Melanippe Antik Kenti
 Y1080|36.21850|29.88770|5.0|Istlada Antik Kenti
 Y1081|36.78437|28.15461|5.0|Kastabos Hemithea Kutsal Alanı
@@ -1036,12 +1035,10 @@ Y1085|37.30455|29.99573|5.0|Olbasa Antik Kenti
 Y1086|37.70000|30.06670|5.0|Lysinia Antik Kenti
 Y1087|37.27201|30.25993|5.0|Andeda Antik Kenti
 Y1088|36.79422|30.50280|5.0|Onobara Antik Kenti
-Y1089|35.24760|33.48070|5.0|Khytroi Antik Kenti (Değirmenlik)
 Y1090|36.23638|32.32944|5.0|Kestros Antik Kenti (Kilisetepe)
 Y1091|36.17545|32.38274|5.0|Nephelis Antik Kenti
 Y1092|36.64753|33.15725|5.0|Adrassos Antik Kenti ve Nekropolü
 Y1093|36.67769|33.48007|5.0|Dalisandos Antik Kenti
-Y1094|37.43130|33.11710|5.0|Binbirkilise
 Y1095|37.97037|33.11045|5.0|Savatra Antik Kenti
 Y1096|38.22980|34.62920|5.0|Sasima Antik Kenti
 Y1097|37.10514|41.23062|5.0|Girnavaz Höyüğü
