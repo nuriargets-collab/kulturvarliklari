@@ -1,4 +1,4 @@
-name: gorselgeo
+name: gorselindir
 on:
   workflow_dispatch:
 permissions:
@@ -6,61 +6,23 @@ permissions:
 jobs:
   k:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - name: sorgula
+      - name: indir
         run: |
-          mkdir -p out/t
+          mkdir -p out/full
           python3 - <<'PY'
-          import json, urllib.request, urllib.parse, time, re
+          import urllib.request, time, json
           H={"User-Agent":"kulturvarliklari-gorsel/1.0 (iletisim@kulturvarliklari.com.tr)"}
-          def get(u, raw=False):
+          for s,u,*_ in json.load(open("liste.json")):
               for i in range(3):
                   try:
-                      b=urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=40).read()
-                      return b if raw else json.loads(b)
-                  except Exception as e: time.sleep(3)
-              return None if raw else {}
-          OK=re.compile(r"^(CC BY(-SA)? ?[0-9.]*|CC0( 1.0)?|Public domain|PD.*)$", re.I)
-          L=json.loads(open("liste.json").read())
-          C="https://commons.wikimedia.org/w/api.php?"
-          def info(titles):
-              j=get(C+urllib.parse.urlencode({"action":"query","format":"json","prop":"imageinfo","iiprop":"url|size|extmetadata|mime","iiurlwidth":500,"titles":"|".join(titles)}))
-              return list((j.get("query") or {}).get("pages",{}).values())
-          res={}
-          for sid,name,city,lat,lng in L:
-              g=get(C+urllib.parse.urlencode({"action":"query","format":"json","list":"geosearch","gscoord":f"{lat}|{lng}","gsradius":800,"gsnamespace":6,"gslimit":25}))
-              gt=[(m["title"],m.get("dist",0)) for m in (g.get("query") or {}).get("geosearch",[])]
-              j=get(C+urllib.parse.urlencode({"action":"query","format":"json","list":"search","srsearch":name+" filetype:bitmap","srnamespace":6,"srlimit":10}))
-              st=[(m["title"],-1) for m in (j.get("query") or {}).get("search",[])]
-              seen=set(); titles=[]
-              for t,dd in gt+st:
-                  if t not in seen: seen.add(t); titles.append((t,dd))
-              dist=dict(titles); cands=[]
-              tl=[t for t,_ in titles]
-              for i in range(0,len(tl),20):
-                  for pg in info(tl[i:i+20]):
-                      ii=(pg.get("imageinfo") or [{}])[0]; m=ii.get("extmetadata") or {}
-                      lic=(m.get("LicenseShortName") or {}).get("value","").strip()
-                      if not OK.match(lic) or ii.get("width",0)<1200 or ii.get("width",0)<ii.get("height",1): continue
-                      art=re.sub("<[^>]+>","",(m.get("Artist") or {}).get("value","")).strip()[:80]
-                      cands.append({"title":pg["title"],"dist":dist.get(pg["title"]),"lic":lic,"artist":art,"page":ii.get("descriptionurl"),"thumb":ii.get("thumburl"),"url":ii.get("url"),"w":ii.get("width"),"h":ii.get("height")})
-              cands.sort(key=lambda c:(c["dist"] is None or c["dist"]<0, c["dist"] if c["dist"] is not None else 9e9))
-              cands=cands[:6]
-              for k,c in enumerate(cands):
-                  b=get(c["thumb"],raw=True)
-                  if b: open(f"out/t/{sid}_{k}.jpg","wb").write(b)
-              res[sid]={"q":name+" / "+city,"c":cands}
-              print(sid,len(cands),flush=True)
-              time.sleep(0.3)
-          json.dump(res,open("out/aday.json","w"),ensure_ascii=False,indent=1)
+                      open(f"out/full/{s}.jpg","wb").write(urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=90).read()); print(s,"ok"); break
+                  except Exception as e: print(s,e); time.sleep(6)
+              time.sleep(1.5)
           PY
       - name: sonucu dala yaz
         run: |
-          cd out && git init -q && git checkout -q -b gorsel-veri-geo41 && git add -A
-          git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm aday
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" gorsel-veri-geo41
-      - name: dali sil
-        if: always()
-        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete gorsel-geo41 || true
+          cd out && git init -q && git checkout -q -b gorsel-veri-dl8 && git add -A
+          git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm full
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" gorsel-veri-dl8
