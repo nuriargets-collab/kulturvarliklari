@@ -1167,3 +1167,22 @@ Y1219|41.24640|42.07080|5.0|Porta (Handzta) Manastırı
 Y1220|38.14500|44.21010|5.0|Aziz Bartholomeus Manastırı (Albayrak)
 Y1221|40.65381|35.83577|5.0|Amasya Darüşşifası (Bimarhane)
 Y1222|35.17500|33.35820|5.0|Notre Dame de Tyr (Lefkoşa Ermeni Kilisesi)
+Y1223|40.90587|29.05024|5.0|Kınalıada Hristos (Metamorfosis) Manastırı
+Y1224|40.99078|29.02509|5.0|Aya Efimia Rum Ortodoks Kilisesi
+Y1225|41.23783|29.11096|5.0|Rumelifeneri Kalesi
+Y1226|39.86528|28.16472|5.0|Makestos (Sultançayır) Köprüsü
+Y1227|38.40785|29.48479|5.0|Clandras (Çandır) Köprüsü
+Y1228|36.92120|34.91870|5.0|Baç (Justinianus) Köprüsü
+Y1229|36.79333|34.62500|5.0|Mersin Ortodoks Kilisesi (Aziz Mihail)
+Y1230|37.18942|34.61137|5.0|Sinap Kalesi (Çamlıyayla)
+Y1231|38.35250|38.30194|5.0|Taşhoron (Üç Horan) Kilisesi
+Y1232|40.31162|38.46991|5.0|Behramşah Camii (Şebinkarahisar)
+Y1233|38.86274|41.51266|5.0|Tarihi Murat Köprüsü
+Y1234|37.48328|41.39669|5.0|Mor Yakup Manastırı (Salah)
+Y1235|41.24889|41.98332|5.0|Berta Manastırı (Ortaköy)
+Y1236|35.94780|35.99330|5.0|Aziz Barlaam Manastırı (Kel Dağı)
+Y1237|41.28333|36.31667|5.0|Mater Dolorosa Katolik Kilisesi
+Y1238|40.21616|29.01284|5.0|Abdal Köprüsü
+Y1239|39.31897|26.69412|5.0|Saatli Camii (Ayios Yannis Kilisesi)
+Y1240|36.88091|30.65935|5.0|Arapsu Köprüsü
+Y1241|35.17820|33.36270|5.0|Laleli Camii (Lefkoşa)

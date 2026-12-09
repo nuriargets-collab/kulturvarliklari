@@ -1136,3 +1136,22 @@ Y1219|Porta (Handzta) Manastırı|Artvin
 Y1220|Aziz Bartholomeus Manastırı (Albayrak)|Van
 Y1221|Amasya Darüşşifası (Bimarhane)|Amasya
 Y1222|Notre Dame de Tyr (Lefkoşa Ermeni Kilisesi)|Lefkoşa
+Y1223|Kınalıada Hristos (Metamorfosis) Manastırı|İstanbul
+Y1224|Aya Efimia Rum Ortodoks Kilisesi|İstanbul
+Y1225|Rumelifeneri Kalesi|İstanbul
+Y1226|Makestos (Sultançayır) Köprüsü|Balıkesir
+Y1227|Clandras (Çandır) Köprüsü|Uşak
+Y1228|Baç (Justinianus) Köprüsü|Mersin
+Y1229|Mersin Ortodoks Kilisesi (Aziz Mihail)|Mersin
+Y1230|Sinap Kalesi (Çamlıyayla)|Mersin
+Y1231|Taşhoron (Üç Horan) Kilisesi|Malatya
+Y1232|Behramşah Camii (Şebinkarahisar)|Giresun
+Y1233|Tarihi Murat Köprüsü|Muş
+Y1234|Mor Yakup Manastırı (Salah)|Mardin
+Y1235|Berta Manastırı (Ortaköy)|Artvin
+Y1236|Aziz Barlaam Manastırı (Kel Dağı)|Hatay
+Y1237|Mater Dolorosa Katolik Kilisesi|Samsun
+Y1238|Abdal Köprüsü|Bursa
+Y1239|Saatli Camii (Ayios Yannis Kilisesi)|Balıkesir
+Y1240|Arapsu Köprüsü|Antalya
+Y1241|Laleli Camii (Lefkoşa)|Lefkoşa
