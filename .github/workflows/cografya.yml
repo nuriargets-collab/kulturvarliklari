@@ -1,0 +1,16 @@
+name: canli-kontrol
+on:
+  workflow_dispatch:
+jobs:
+  k:
+    runs-on: ubuntu-latest
+    steps:
+      - name: kontrol
+        run: |
+          for u in yer/daldis-antik-kenti.html yer/panamara-zeus-kutsal-alani.html yer/ayia-zoni-kilisesi-gazimagusa.html img/Y1124.jpg ogretmen/termera-antik-kenti-zaman.pdf sw.js; do
+            echo "$u $(curl -s -4 -o /dev/null -w '%{http_code} %{redirect_url}' --max-time 30 -A Mozilla/5.0 "https://kulturvarliklari.com.tr/$u")"
+          done
+          curl -s -4 https://kulturvarliklari.com.tr/sw.js | grep -o "kv-[0-9a-f]*" | head -1
+      - name: dali sil
+        if: always()
+        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete canli4 || true
