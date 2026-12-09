@@ -1,0 +1,18 @@
+name: tani
+on:
+  workflow_dispatch:
+jobs:
+  k:
+    runs-on: ubuntu-latest
+    steps:
+      - name: paket durumu
+        env:
+          S1: ${{ secrets.FTP_SERVER || vars.FTP_SERVER }}
+          S2: ${{ secrets.SERVER || vars.SERVER }}
+          U: ${{ secrets.FTP_USERNAME || secrets.USERNAME || vars.FTP_USERNAME }}
+          P: ${{ secrets.FTP_PASSWORD || secrets.PASSWORD || vars.FTP_PASSWORD }}
+        run: |
+          H="${S1:-$S2}"
+          echo "--- kv_paket listesi"; curl -s --max-time 60 --user "$U:$P" "ftp://$H/kv_paket/" | awk '{print $5, $6, $7, $8, $9}'
+          echo "--- son.json"; curl -s --max-time 60 --user "$U:$P" "ftp://$H/kv_paket/son.json"; echo
+          echo "--- nabiz"; n=$(curl -s --max-time 60 --user "$U:$P" "ftp://$H/kv_paket/nabiz.txt"); echo "$n simdi $(date +%s) fark $(( $(date +%s) - n ))"
