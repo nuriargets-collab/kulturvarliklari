@@ -1,4 +1,4 @@
-name: gorselindir
+name: wdliste
 on:
   workflow_dispatch:
 permissions:
@@ -6,23 +6,29 @@ permissions:
 jobs:
   k:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
-      - name: indir
+      - name: sorgula
         run: |
-          mkdir -p out/full
+          mkdir -p out
           python3 - <<'PY'
-          import urllib.request, time, json
-          H={"User-Agent":"kulturvarliklari-gorsel/1.0 (iletisim@kulturvarliklari.com.tr)"}
-          for s,u,*_ in json.load(open("liste.json")):
-              for i in range(3):
+          import json, urllib.request, urllib.parse, time
+          H={"User-Agent":"kulturvarliklari-liste/1.0 (iletisim@kulturvarliklari.com.tr)","Accept":"application/sparql-results+json"}
+          CL={"kale":"Q23413","cami":"Q32815","medrese":"Q132834","kervansaray":"Q190117","antik_kent":"Q15661340","oren":"Q839954","kilise":"Q16970","manastir":"Q44613","turbe":"Q1294580","kopru":"Q12280","hoyuk":"Q1081138","muze":"Q33506","hamam":"Q1060829","kule":"Q12518"}
+          res=[]
+          for k,q in CL.items():
+              s=f"""SELECT ?i ?tr ?en ?c ?sl WHERE {{ VALUES ?ul {{ wd:Q43 wd:Q23681 }} ?i wdt:P31/wdt:P279* wd:{q}; wdt:P17 ?ul; wdt:P625 ?c; wikibase:sitelinks ?sl. FILTER(?sl>=4) OPTIONAL{{?i rdfs:label ?tr FILTER(lang(?tr)='tr')}} OPTIONAL{{?i rdfs:label ?en FILTER(lang(?en)='en')}} }}"""
+              for t in range(3):
                   try:
-                      open(f"out/full/{s}.jpg","wb").write(urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=90).read()); print(s,"ok"); break
-                  except Exception as e: print(s,e); time.sleep(6)
-              time.sleep(1.5)
+                      j=json.load(urllib.request.urlopen(urllib.request.Request("https://query.wikidata.org/sparql?"+urllib.parse.urlencode({"query":s}),headers=H),timeout=120)); break
+                  except Exception as e: print(k,e); time.sleep(10); j={"results":{"bindings":[]}}
+              for b in j["results"]["bindings"]:
+                  res.append({"k":k,"q":b["i"]["value"].rsplit("/",1)[-1],"tr":b.get("tr",{}).get("value",""),"en":b.get("en",{}).get("value",""),"c":b["c"]["value"],"sl":int(b["sl"]["value"])})
+              print(k,len(j["results"]["bindings"]),flush=True); time.sleep(3)
+          json.dump(res,open("out/wd.json","w"),ensure_ascii=False)
           PY
       - name: sonucu dala yaz
         run: |
-          cd out && git init -q && git checkout -q -b gorsel-veri-dl9 && git add -A
-          git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm full
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" gorsel-veri-dl9
+          cd out && git init -q && git checkout -q -b liste-veri-wd1 && git add -A
+          git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm wd
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" liste-veri-wd1
