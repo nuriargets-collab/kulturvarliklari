@@ -1,4 +1,4 @@
-name: gorselgeo
+name: openverse
 on:
   workflow_dispatch:
 permissions:
@@ -20,47 +20,32 @@ jobs:
                   try:
                       b=urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=40).read()
                       return b if raw else json.loads(b)
-                  except Exception as e: time.sleep(3)
+                  except Exception as e: time.sleep(4)
               return None if raw else {}
-          OK=re.compile(r"^(CC BY(-SA)? ?[0-9.]*|CC0( 1.0)?|Public domain|PD.*)$", re.I)
-          L=json.loads(open("liste.json").read())
-          C="https://commons.wikimedia.org/w/api.php?"
-          def info(titles):
-              j=get(C+urllib.parse.urlencode({"action":"query","format":"json","prop":"imageinfo","iiprop":"url|size|extmetadata|mime","iiurlwidth":500,"titles":"|".join(titles)}))
-              return list((j.get("query") or {}).get("pages",{}).values())
-          res={}
-          for sid,name,city,lat,lng in L:
-              g=get(C+urllib.parse.urlencode({"action":"query","format":"json","list":"geosearch","gscoord":f"{lat}|{lng}","gsradius":500,"gsnamespace":6,"gslimit":25}))
-              gt=[(m["title"],m.get("dist",0)) for m in (g.get("query") or {}).get("geosearch",[])]
-              j=get(C+urllib.parse.urlencode({"action":"query","format":"json","list":"search","srsearch":name+" "+city+" filetype:bitmap","srnamespace":6,"srlimit":10}))
-              st=[(m["title"],-1) for m in (j.get("query") or {}).get("search",[])]
-              seen=set(); titles=[]
-              for t,dd in gt+st:
-                  if t not in seen: seen.add(t); titles.append((t,dd))
-              dist=dict(titles); cands=[]
-              tl=[t for t,_ in titles]
-              for i in range(0,len(tl),20):
-                  for pg in info(tl[i:i+20]):
-                      ii=(pg.get("imageinfo") or [{}])[0]; m=ii.get("extmetadata") or {}
-                      lic=(m.get("LicenseShortName") or {}).get("value","").strip()
-                      if not OK.match(lic) or ii.get("width",0)<1200 or ii.get("width",0)<ii.get("height",1): continue
-                      art=re.sub("<[^>]+>","",(m.get("Artist") or {}).get("value","")).strip()[:80]
-                      cands.append({"title":pg["title"],"dist":dist.get(pg["title"]),"lic":lic,"artist":art,"page":ii.get("descriptionurl"),"thumb":ii.get("thumburl"),"url":ii.get("url"),"w":ii.get("width"),"h":ii.get("height")})
-              cands.sort(key=lambda c:(c["dist"] is None or c["dist"]<0, c["dist"] if c["dist"] is not None else 9e9))
+          L=json.loads(open("liste.json").read()); res={}
+          strip=re.compile(r"\b(Antik Kenti|Örenyeri|Ören Yeri|Müzesi|Kalesi|Höyüğü|Höyük)\b")
+          for sid,name,city in L:
+              qs=[name, strip.sub("",name).strip()+" "+city]
+              seen=set(); cands=[]
+              for q in qs:
+                  j=get("https://api.openverse.org/v1/images/?"+urllib.parse.urlencode({"q":q,"license":"by,by-sa,cc0,pdm","page_size":12,"mature":"false"}))
+                  for m in (j.get("results") or []):
+                      if m["id"] in seen: continue
+                      seen.add(m["id"])
+                      w,h=m.get("width") or 0, m.get("height") or 0
+                      if w and (w<1200 or w<h): continue
+                      cands.append({"title":m.get("title"),"lic":(m.get("license") or "").upper()+" "+(m.get("license_version") or ""),"artist":(m.get("creator") or "")[:80],"page":m.get("foreign_landing_url"),"thumb":m.get("thumbnail"),"url":m.get("url"),"w":w,"h":h,"src":m.get("source")})
+                  time.sleep(1.2)
               cands=cands[:6]
               for k,c in enumerate(cands):
                   b=get(c["thumb"],raw=True)
                   if b: open(f"out/t/{sid}_{k}.jpg","wb").write(b)
               res[sid]={"q":name+" / "+city,"c":cands}
               print(sid,len(cands),flush=True)
-              time.sleep(0.3)
           json.dump(res,open("out/aday.json","w"),ensure_ascii=False,indent=1)
           PY
       - name: sonucu dala yaz
         run: |
-          cd out && git init -q && git checkout -q -b gorsel-veri-geo1 && git add -A
+          cd out && git init -q && git checkout -q -b gorsel-veri-ov1 && git add -A
           git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm aday
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" gorsel-veri-geo1
-      - name: dali sil
-        if: always()
-        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete gorsel-geo1 || true
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" gorsel-veri-ov1
