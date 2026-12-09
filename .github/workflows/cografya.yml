@@ -1,0 +1,30 @@
+name: gorselindir
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  k:
+    runs-on: ubuntu-latest
+    steps:
+      - name: indir
+        run: |
+          mkdir -p out/full
+          python3 - <<'PY'
+          import urllib.request, time
+          H={"User-Agent":"kulturvarliklari-gorsel/1.0 (iletisim@kulturvarliklari.com.tr)"}
+          for s,u in [["Y1161", "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Entrance_of_the_Castle_of_Rize%2C_Rize%2C_Turkey.JPG/1920px-Entrance_of_the_Castle_of_Rize%2C_Rize%2C_Turkey.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"], ["Y1163", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Panagia_Pergaminiotissa%2C_Tatlisu.jpg/1920px-Panagia_Pergaminiotissa%2C_Tatlisu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"]]:
+              for i in range(3):
+                  try:
+                      open(f"out/full/{s}.jpg","wb").write(urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=60).read()); print(s,"ok"); break
+                  except Exception as e: print(s,e); time.sleep(5)
+              time.sleep(1)
+          PY
+      - name: sonucu dala yaz
+        run: |
+          cd out && git init -q && git checkout -q -b gorsel-veri-qid17 && git add -A
+          git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm full
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" gorsel-veri-qid17
+      - name: dali sil
+        if: always()
+        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete gorsel-qid16 || true
