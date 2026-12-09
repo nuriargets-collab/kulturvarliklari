@@ -1,28 +1,38 @@
-name: gorselindir
+name: koord
 on:
   workflow_dispatch:
+    inputs:
+      sadece:
+        required: false
+      dal:
+        required: false
 permissions:
   contents: write
 jobs:
   k:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - name: indir
+      - name: sorgula
         run: |
-          mkdir -p out/full
           python3 - <<'PY'
-          import urllib.request, time, json
-          H={"User-Agent":"kulturvarliklari-gorsel/1.0 (iletisim@kulturvarliklari.com.tr)"}
-          for s,u,*_ in json.load(open("liste.json")):
-              for i in range(3):
-                  try:
-                      open(f"out/full/{s}.jpg","wb").write(urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=90).read()); print(s,"ok"); break
-                  except Exception as e: print(s,e); time.sleep(6)
-              time.sleep(1.5)
+          import json, urllib.request, urllib.parse, time
+          H={"User-Agent":"kulturvarliklari-koord/1.0 (iletisim@kulturvarliklari.com.tr)"}
+          def get(u):
+              try: return json.load(urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=30))
+              except Exception as e: return {"err":str(e)}
+          Q=['Kiğı Kalesi', 'Çemişgezek', 'Savur Kalesi', 'Silvan Ulu Camii', 'Bitlis Ulu Camii', 'Kadem Paşa Hatun Kümbeti', 'Tortum Kalesi', 'Micingert Kalesi', 'İnkaya Sarıkamış', 'Engüzekkapı Kalesi', 'Kalecik Kalesi', 'Nestorian Church Famagusta', 'Thera Caria', 'Okkataş Ula']
+          for q in Q:
+              r=get("https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&limit=4&language=en&search="+urllib.parse.quote(q))
+              for e in r.get("search",[]):
+                  c=get("https://www.wikidata.org/w/api.php?action=wbgetclaims&format=json&property=P625&entity="+e["id"])
+                  v=c.get("claims",{}).get("P625",[])
+                  ll=v[0]["mainsnak"]["datavalue"]["value"] if v else None
+                  print("WD|",q,"|",e["id"],"|",e.get("label"),"|",e.get("description"),"|",ll and (ll["latitude"],ll["longitude"]))
+              n=get("https://nominatim.openstreetmap.org/search?format=json&limit=3&countrycodes=tr,cy&q="+urllib.parse.quote(q))
+              for x in (n if isinstance(n,list) else []):
+                  print("OSM|",q,"|",x.get("display_name")[:90],"|",x.get("lat"),x.get("lon"),"|",x.get("class"),x.get("type"))
+              time.sleep(1.2)
           PY
-      - name: sonucu dala yaz
-        run: |
-          cd out && git init -q && git checkout -q -b gorsel-veri-dl7 && git add -A
-          git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm full
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" gorsel-veri-dl7
+      - name: dali sil
+        if: always()
+        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete koord-z44 || true
