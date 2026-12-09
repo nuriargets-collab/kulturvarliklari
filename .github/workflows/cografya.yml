@@ -1,16 +1,38 @@
-name: canli-kontrol
+name: koord
 on:
   workflow_dispatch:
+    inputs:
+      sadece:
+        required: false
+      dal:
+        required: false
+permissions:
+  contents: write
 jobs:
   k:
     runs-on: ubuntu-latest
     steps:
-      - name: kontrol
+      - name: sorgula
         run: |
-          for u in destek.html en/destek.html index.html; do
-            s=$(curl -s -4 --max-time 30 -A "Mozilla/5.0" "https://kulturvarliklari.com.tr/$u?t=$(date +%s)")
-            echo "$u http-boyut=${#s} destek-baglanti=$(echo "$s" | grep -c 'destek.html') patreon=$(echo "$s" | grep -c 'patreon.com/c/kulturvarliklari') baslik=$(echo "$s" | grep -o '<h1>[^<]*' | head -1)"
-          done
+          python3 - <<'PY'
+          import json, urllib.request, urllib.parse, time
+          H={"User-Agent":"kulturvarliklari-koord/1.0 (iletisim@kulturvarliklari.com.tr)"}
+          def get(u):
+              try: return json.load(urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=30))
+              except Exception as e: return {"err":str(e)}
+          Q=['Gagai', 'Kastabos', 'Phoenix (Caria)', 'Daedala', 'Lissa (Lycia)', 'Bybassos', 'Olbasa', 'Lysinia', 'Baris (Pisidia)', 'Andeda', 'Kestros', 'Nephelis', 'Charadrus (Cilicia)', 'Adrassos', 'Flaviopolis (Cilicia)', 'Binbirkilise', 'Savatra', 'Sasima', 'Abonoteichos', 'Kotyora', 'Girnavaz', 'Apollonis', 'Philomelion', 'Kythrea', 'Agios Sergios Church Yeni Erenköy', 'Istlada', 'Onobara', 'Melanippe', 'Kibyra Minor', 'Hyde (Lycaonia)', 'Kybistra', 'Dalisandos', 'Venasa', 'Kryassos', 'Tymnos', 'Akroinon']
+          for q in Q:
+              r=get("https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&limit=4&language=en&search="+urllib.parse.quote(q))
+              for e in r.get("search",[]):
+                  c=get("https://www.wikidata.org/w/api.php?action=wbgetclaims&format=json&property=P625&entity="+e["id"])
+                  v=c.get("claims",{}).get("P625",[])
+                  ll=v[0]["mainsnak"]["datavalue"]["value"] if v else None
+                  print("WD|",q,"|",e["id"],"|",e.get("label"),"|",e.get("description"),"|",ll and (ll["latitude"],ll["longitude"]))
+              n=get("https://nominatim.openstreetmap.org/search?format=json&limit=3&countrycodes=tr,cy&q="+urllib.parse.quote(q))
+              for x in (n if isinstance(n,list) else []):
+                  print("OSM|",q,"|",x.get("display_name")[:90],"|",x.get("lat"),x.get("lon"),"|",x.get("class"),x.get("type"))
+              time.sleep(1.2)
+          PY
       - name: dali sil
         if: always()
-        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete canli2 || true
+        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete koord-z36 || true
