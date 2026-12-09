@@ -119,9 +119,9 @@ if (isset($_GET['bolum']) && $_GET['bolum'] === 'erisim') {
 /* ---------- son gelenler (hepsi bir arada) ---------- */
 $akis = [];
 foreach ($turBek as $r) $akis[] = ['t' => $r['t'] ?? '', 'tur' => 'Tur ilanı', 'yer' => ($r['il'] ?? ''), 'ozet' => ($r['baslik'] ?? '') . ' — ' . ($r['firma'] ?? ''), 'u' => 'turlar.php?yonet=oturum', 'yeni' => 1];
-foreach ($duzAcik as $r) { $a = in_array($r['alan'] ?? '', ['kazi_yayin', 'kazi_duz'], true); $akis[] = ['t' => $r['zaman'] ?? '', 'tur' => $a ? 'Akademik katkı' : 'Bilgi düzeltme', 'yer' => $yer($r['sid'] ?? ''), 'ozet' => mb_substr((string)($r['metin'] ?? ''), 0, 140), 'u' => 'duzelt.php?rapor=oturum', 'yeni' => 1]; }
-foreach ($not as $r) $akis[] = ['t' => $r['zaman'] ?? '', 'tur' => ($r['tur'] ?? '') === 'soru' ? 'Ziyaretçi sorusu' : 'Ziyaretçi notu', 'yer' => $yer($r['sid'] ?? ''), 'ozet' => mb_substr((string)($r['metin'] ?? ''), 0, 140), 'u' => 'notlar.php?yonet=oturum', 'yeni' => 1];
-foreach ($foto as $r) $akis[] = ['t' => $r['zaman'] ?? '', 'tur' => 'Fotoğraf', 'yer' => $yer($r['sid'] ?? ''), 'ozet' => 'Çeken: ' . ($r['ad'] ?? ''), 'u' => 'foto.php?rapor=oturum', 'yeni' => 1];
+foreach ($duzAcik as $r) { $a = in_array($r['alan'] ?? '', ['kazi_yayin', 'kazi_duz'], true); $akis[] = ['t' => $r['zaman'] ?? '', 'tur' => $a ? 'Akademik katkı' : 'Bilgi düzeltme', 'yer' => $yer($r['sid'] ?? ''), 'ozet' => mb_substr((string)($r['metin'] ?? ''), 0, 140), 'u' => 'duzelt.php?rapor=oturum', 'yeni' => 1, 'kod' => $r['id'] ?? '']; }
+foreach ($not as $r) $akis[] = ['t' => $r['zaman'] ?? '', 'tur' => ($r['tur'] ?? '') === 'soru' ? 'Ziyaretçi sorusu' : 'Ziyaretçi notu', 'yer' => $yer($r['sid'] ?? ''), 'ozet' => mb_substr((string)($r['metin'] ?? ''), 0, 140), 'u' => 'notlar.php?yonet=oturum', 'yeni' => 1, 'kod' => $r['id'] ?? ''];
+foreach ($foto as $r) $akis[] = ['t' => $r['zaman'] ?? '', 'tur' => 'Fotoğraf', 'yer' => $yer($r['sid'] ?? ''), 'ozet' => 'Çeken: ' . ($r['ad'] ?? ''), 'u' => 'foto.php?rapor=oturum', 'yeni' => 1, 'kod' => $r['id'] ?? ''];
 foreach ($eri as $r) $akis[] = ['t' => $r['zaman'] ?? '', 'tur' => 'Erişilebilirlik', 'yer' => $r['yer'] ?? $yer($r['sid'] ?? ''), 'ozet' => mb_substr((string)($r['not'] ?? ''), 0, 140), 'u' => 'yonetim.php?bolum=erisim', 'yeni' => 0];
 usort($akis, fn($a, $b) => strcmp((string)$b['t'], (string)$a['t']));
 $akis = array_slice($akis, 0, 40);
@@ -147,7 +147,7 @@ $g = '<div class="ust"><h1>Kültür Varlıkları · Yönetim</h1><form method="p
 if (!$akis) $g .= '<p>Henüz gönderi yok.</p>';
 else {
     $g .= '<table><tr><th>Tarih</th><th>Tür</th><th>Yer</th><th>Özet</th></tr>';
-    foreach ($akis as $a) $g .= '<tr><td class="m">' . $h(str_replace('T', ' ', substr((string)$a['t'], 0, 16))) . '</td><td><span class="e' . ($a['yeni'] ? ' yeni' : '') . '">' . $h($a['tur']) . '</span></td><td>' . $h($a['yer']) . '</td><td><a href="' . $h($a['u']) . '">' . ($h($a['ozet']) ?: '—') . '</a></td></tr>';
+    foreach ($akis as $a) $g .= '<tr><td class="m">' . $h(str_replace('T', ' ', substr((string)$a['t'], 0, 16))) . '</td><td><span class="e' . ($a['yeni'] ? ' yeni' : '') . '">' . $h($a['tur']) . '</span>' . (!empty($a['kod']) ? '<br><small>K-' . $h(strtoupper(substr((string)$a['kod'], 0, 6))) . '</small>' : '') . '</td><td>' . $h($a['yer']) . '</td><td><a href="' . $h($a['u']) . '">' . ($h($a['ozet']) ?: '—') . '</a></td></tr>';
     $g .= '</table>';
 }
 sayfa('Yönetim paneli', $g);
