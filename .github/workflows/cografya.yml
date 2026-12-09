@@ -1,38 +1,44 @@
-name: koord
+name: bilgi
 on:
   workflow_dispatch:
-    inputs:
-      sadece:
-        required: false
-      dal:
-        required: false
-permissions:
-  contents: write
 jobs:
   k:
     runs-on: ubuntu-latest
     steps:
-      - name: sorgula
+      - name: topla
         run: |
+          mkdir -p out
           python3 - <<'PY'
           import json, urllib.request, urllib.parse, time
-          H={"User-Agent":"kulturvarliklari-koord/1.0 (iletisim@kulturvarliklari.com.tr)"}
+          H={"User-Agent":"kulturvarliklari-bilgi/1.0 (iletisim@kulturvarliklari.com.tr)"}
           def get(u):
-              try: return json.load(urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=30))
-              except Exception as e: return {"err":str(e)}
-          Q=['Gagai', 'Kastabos', 'Phoenix (Caria)', 'Daedala', 'Lissa (Lycia)', 'Bybassos', 'Olbasa', 'Lysinia', 'Baris (Pisidia)', 'Andeda', 'Kestros', 'Nephelis', 'Charadrus (Cilicia)', 'Adrassos', 'Flaviopolis (Cilicia)', 'Binbirkilise', 'Savatra', 'Sasima', 'Abonoteichos', 'Kotyora', 'Girnavaz', 'Apollonis', 'Philomelion', 'Kythrea', 'Agios Sergios Church Yeni Erenköy', 'Istlada', 'Onobara', 'Melanippe', 'Kibyra Minor', 'Hyde (Lycaonia)', 'Kybistra', 'Dalisandos', 'Venasa', 'Kryassos', 'Tymnos', 'Akroinon']
+              for i in range(3):
+                  try: return json.loads(urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=40).read())
+                  except Exception: time.sleep(3)
+              return {}
+          Q=["Q1193134x","Q135581884","Q65058814","Q65068372","Q65053537","Q65064494","Q111526683","Q6017722","Q366669","Q1795203","Q863532","Q2092919","Q322910","Q131902112","Q6101667","Q619432","Q1744316","Q21089229","Q490090","Q65067907","Q139428600","Q11954442","Q5211024","Q127431199"]
+          T=["Gagae","Melanippe (Lycia)","Isinda","Kastabos","Bybassus","Savatra","Flaviopolis (Cilicia)","Kadirli","Alacami Kadirli","Chytri","Agios Sergios Church Gialousa","Lyrbe","Baris (Pisidia)","Charadrus (Cilicia)"]
+          out={}
           for q in Q:
-              r=get("https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&limit=4&language=en&search="+urllib.parse.quote(q))
-              for e in r.get("search",[]):
-                  c=get("https://www.wikidata.org/w/api.php?action=wbgetclaims&format=json&property=P625&entity="+e["id"])
-                  v=c.get("claims",{}).get("P625",[])
-                  ll=v[0]["mainsnak"]["datavalue"]["value"] if v else None
-                  print("WD|",q,"|",e["id"],"|",e.get("label"),"|",e.get("description"),"|",ll and (ll["latitude"],ll["longitude"]))
-              n=get("https://nominatim.openstreetmap.org/search?format=json&limit=3&countrycodes=tr,cy&q="+urllib.parse.quote(q))
-              for x in (n if isinstance(n,list) else []):
-                  print("OSM|",q,"|",x.get("display_name")[:90],"|",x.get("lat"),x.get("lon"),"|",x.get("class"),x.get("type"))
-              time.sleep(1.2)
+              e=get("https://www.wikidata.org/w/api.php?"+urllib.parse.urlencode({"action":"wbgetentities","format":"json","ids":q,"props":"sitelinks|labels","languages":"en|tr"})).get("entities",{}).get(q,{})
+              sl=e.get("sitelinks",{})
+              for w,lang in (("enwiki","en"),("trwiki","tr"),("dewiki","de")):
+                  t=sl.get(w,{}).get("title")
+                  if not t: continue
+                  j=get(f"https://{lang}.wikipedia.org/w/api.php?"+urllib.parse.urlencode({"action":"query","format":"json","prop":"extracts","explaintext":1,"exchars":2500,"titles":t,"redirects":1}))
+                  for p in j.get("query",{}).get("pages",{}).values():
+                      out[f"{q}|{lang}|{t}"]=p.get("extract","")
+          for t in T:
+              j=get("https://en.wikipedia.org/w/api.php?"+urllib.parse.urlencode({"action":"query","format":"json","prop":"extracts","explaintext":1,"exchars":2500,"titles":t,"redirects":1}))
+              for p in j.get("query",{}).get("pages",{}).values():
+                  if p.get("extract"): out[f"T|en|{p.get('title')}"]=p["extract"]
+          json.dump(out,open("out/bilgi.json","w"),ensure_ascii=False,indent=1)
+          print(len(out))
           PY
+      - name: dala yaz
+        run: |
+          cd out && git init -q && git checkout -q -b bilgi-veri && git add -A && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm b
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" bilgi-veri
       - name: dali sil
         if: always()
-        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete koord-z36 || true
+        run: git init -q x && cd x && git push "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" --delete bilgi1 || true
