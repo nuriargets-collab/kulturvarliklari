@@ -1089,3 +1089,14 @@ Y1141|37.11990|38.84580|5.0|Kazane Höyük
 Y1142|37.52000|38.53000|5.0|Kumartepe
 Y1143|35.12260|33.94210|5.0|Ayios Nikolaos Kilisesi (Gazimağusa)
 Y1144|35.28380|33.89300|5.0|Ayios Iakovos Kilisesi (İskele)
+Y1145|40.76960|29.53980|5.0|Libyssa (Hannibal'ın Mezarı)
+Y1146|40.40300|27.79630|5.0|Artake Antik Kenti
+Y1147|41.96270|34.15450|5.0|Kinolis Antik Kenti
+Y1148|41.94740|34.27150|5.0|Kolussa Antik Kenti
+Y1149|41.28810|36.57550|5.0|Chadisia Antik Kenti
+Y1150|41.08160|39.49670|5.0|Kordyle Antik Kenti
+Y1151|41.07510|39.16540|5.0|Koralla Antik Kenti
+Y1152|40.94240|40.03940|5.0|Hyssos Antik Kenti
+Y1153|39.88030|26.52030|5.0|Marpessos Antik Kenti
+Y1154|36.48690|34.00800|5.0|Tekkadın Ören Yeri
+Y1155|35.12200|33.94080|5.0|Ayios Simeon Kilisesi (Gazimağusa)

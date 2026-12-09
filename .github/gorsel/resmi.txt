@@ -1058,3 +1058,14 @@ Y1141|Kazane Höyük|Şanlıurfa
 Y1142|Kumartepe|Şanlıurfa
 Y1143|Ayios Nikolaos Kilisesi (Gazimağusa)|Gazimağusa
 Y1144|Ayios Iakovos Kilisesi (İskele)|İskele
+Y1145|Libyssa (Hannibal'ın Mezarı)|Kocaeli
+Y1146|Artake Antik Kenti|Balıkesir
+Y1147|Kinolis Antik Kenti|Kastamonu
+Y1148|Kolussa Antik Kenti|Sinop
+Y1149|Chadisia Antik Kenti|Samsun
+Y1150|Kordyle Antik Kenti|Trabzon
+Y1151|Koralla Antik Kenti|Giresun
+Y1152|Hyssos Antik Kenti|Trabzon
+Y1153|Marpessos Antik Kenti|Çanakkale
+Y1154|Tekkadın Ören Yeri|Mersin
+Y1155|Ayios Simeon Kilisesi (Gazimağusa)|Gazimağusa
