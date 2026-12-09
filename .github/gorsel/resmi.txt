@@ -1175,3 +1175,24 @@ Y1258|Hisar Camii (İzmir)|İzmir
 Y1259|Kale Camii (Sivas)|Sivas
 Y1260|Kalenderhane Camii (Kyriotissa Kilisesi)|İstanbul
 Y1261|Turunçlu Fethiye Camii (Lefkoşa)|Lefkoşa
+Y1262|Molla Çelebi (Fındıklı) Camii|İstanbul
+Y1263|Azapkapı Sokollu Mehmet Paşa Camii|İstanbul
+Y1264|Kara Ahmet Paşa Camii|İstanbul
+Y1265|Mesih Mehmet Paşa Camii|İstanbul
+Y1266|Nişancı Mehmet Paşa Camii|İstanbul
+Y1267|Haseki Hürrem Sultan Külliyesi|İstanbul
+Y1268|Fenari İsa Camii (Lips Manastırı)|İstanbul
+Y1269|Bodrum Camii (Myrelaion Kilisesi)|İstanbul
+Y1270|Eski İmaret Camii (Pantepoptes Kilisesi)|İstanbul
+Y1271|Atik Ali Paşa Camii|İstanbul
+Y1272|Mahmut Paşa Camii|İstanbul
+Y1273|Rum Mehmet Paşa Camii|İstanbul
+Y1274|Yeni Valide Camii (Üsküdar)|İstanbul
+Y1275|Çinili Camii (Üsküdar)|İstanbul
+Y1276|Cerrahpaşa Camii|İstanbul
+Y1277|Ayazma Camii|İstanbul
+Y1278|Aziziye Camii (Konya)|Konya
+Y1279|Selimiye Camii (Konya)|Konya
+Y1280|Pertevniyal Valide Sultan Camii|İstanbul
+Y1281|Hırka-i Şerif Camii|İstanbul
+Y1282|Sarayönü Camii (Lefkoşa)|Lefkoşa

@@ -1206,3 +1206,24 @@ Y1258|38.42147|27.13358|5.0|Hisar Camii (İzmir)
 Y1259|39.74760|37.01700|5.0|Kale Camii (Sivas)
 Y1260|41.01313|28.96030|5.0|Kalenderhane Camii (Kyriotissa Kilisesi)
 Y1261|35.17592|33.36103|5.0|Turunçlu Fethiye Camii (Lefkoşa)
+Y1262|41.03210|28.99060|5.0|Molla Çelebi (Fındıklı) Camii
+Y1263|41.02500|28.96778|5.0|Azapkapı Sokollu Mehmet Paşa Camii
+Y1264|41.02112|28.92922|5.0|Kara Ahmet Paşa Camii
+Y1265|41.02195|28.94343|5.0|Mesih Mehmet Paşa Camii
+Y1266|41.02414|28.94492|5.0|Nişancı Mehmet Paşa Camii
+Y1267|41.00860|28.94180|5.0|Haseki Hürrem Sultan Külliyesi
+Y1268|41.01538|28.94400|5.0|Fenari İsa Camii (Lips Manastırı)
+Y1269|41.00869|28.95539|5.0|Bodrum Camii (Myrelaion Kilisesi)
+Y1270|41.02167|28.95500|5.0|Eski İmaret Camii (Pantepoptes Kilisesi)
+Y1271|41.00860|28.97170|5.0|Atik Ali Paşa Camii
+Y1272|41.01180|28.97180|5.0|Mahmut Paşa Camii
+Y1273|41.02465|29.01086|5.0|Rum Mehmet Paşa Camii
+Y1274|41.02479|29.01511|5.0|Yeni Valide Camii (Üsküdar)
+Y1275|41.01990|29.02920|5.0|Çinili Camii (Üsküdar)
+Y1276|41.00791|28.94489|5.0|Cerrahpaşa Camii
+Y1277|41.02266|29.00888|5.0|Ayazma Camii
+Y1278|37.86994|32.50078|5.0|Aziziye Camii (Konya)
+Y1279|37.87042|32.50411|5.0|Selimiye Camii (Konya)
+Y1280|41.00981|28.95280|5.0|Pertevniyal Valide Sultan Camii
+Y1281|41.02182|28.94178|5.0|Hırka-i Şerif Camii
+Y1282|35.17760|33.36070|5.0|Sarayönü Camii (Lefkoşa)
