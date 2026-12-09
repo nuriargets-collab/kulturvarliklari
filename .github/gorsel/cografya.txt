@@ -1186,3 +1186,23 @@ Y1238|40.21616|29.01284|5.0|Abdal Köprüsü
 Y1239|39.31897|26.69412|5.0|Saatli Camii (Ayios Yannis Kilisesi)
 Y1240|36.88091|30.65935|5.0|Arapsu Köprüsü
 Y1241|35.17820|33.36270|5.0|Laleli Camii (Lefkoşa)
+Y1242|40.88222|29.09500|5.0|Heybeliada Aya Triada Manastırı (Ruhban Okulu)
+Y1243|41.00440|28.97060|5.0|Kadırga Sokollu Mehmet Paşa Camii
+Y1244|41.04478|28.93582|5.0|Zal Mahmut Paşa Camii
+Y1245|41.02594|29.01137|5.0|Şemsi Ahmet Paşa Camii
+Y1246|41.02733|28.98316|5.0|Nusretiye Camii
+Y1247|41.01000|28.95667|5.0|Laleli Camii (İstanbul)
+Y1248|36.92800|35.88600|5.0|Kurtkulağı Kervansarayı
+Y1249|40.60095|43.09940|5.0|Fethiye Camii (Aleksandr Nevski Kilisesi)
+Y1250|41.37850|33.77480|5.0|İsmail Bey Külliyesi
+Y1251|39.93601|32.86359|5.0|Ahi Elvan Camii
+Y1252|39.41950|29.98600|5.0|Kütahya Ulu Camii
+Y1253|39.90889|41.27389|5.0|Rüstem Paşa Kervansarayı (Taşhan, Erzurum)
+Y1254|41.67556|26.55556|5.0|Rüstem Paşa Kervansarayı (Edirne)
+Y1255|38.61064|27.42731|5.0|Sultan Camii (Hafsa Sultan Külliyesi)
+Y1256|38.72250|35.48750|5.0|Kurşunlu (Hacı Ahmet Paşa) Camii
+Y1257|39.93690|32.87020|5.0|Cenabi Ahmet Paşa Camii
+Y1258|38.42147|27.13358|5.0|Hisar Camii (İzmir)
+Y1259|39.74760|37.01700|5.0|Kale Camii (Sivas)
+Y1260|41.01313|28.96030|5.0|Kalenderhane Camii (Kyriotissa Kilisesi)
+Y1261|35.17592|33.36103|5.0|Turunçlu Fethiye Camii (Lefkoşa)

@@ -1155,3 +1155,23 @@ Y1238|Abdal Köprüsü|Bursa
 Y1239|Saatli Camii (Ayios Yannis Kilisesi)|Balıkesir
 Y1240|Arapsu Köprüsü|Antalya
 Y1241|Laleli Camii (Lefkoşa)|Lefkoşa
+Y1242|Heybeliada Aya Triada Manastırı (Ruhban Okulu)|İstanbul
+Y1243|Kadırga Sokollu Mehmet Paşa Camii|İstanbul
+Y1244|Zal Mahmut Paşa Camii|İstanbul
+Y1245|Şemsi Ahmet Paşa Camii|İstanbul
+Y1246|Nusretiye Camii|İstanbul
+Y1247|Laleli Camii (İstanbul)|İstanbul
+Y1248|Kurtkulağı Kervansarayı|Adana
+Y1249|Fethiye Camii (Aleksandr Nevski Kilisesi)|Kars
+Y1250|İsmail Bey Külliyesi|Kastamonu
+Y1251|Ahi Elvan Camii|Ankara
+Y1252|Kütahya Ulu Camii|Kütahya
+Y1253|Rüstem Paşa Kervansarayı (Taşhan, Erzurum)|Erzurum
+Y1254|Rüstem Paşa Kervansarayı (Edirne)|Edirne
+Y1255|Sultan Camii (Hafsa Sultan Külliyesi)|Manisa
+Y1256|Kurşunlu (Hacı Ahmet Paşa) Camii|Kayseri
+Y1257|Cenabi Ahmet Paşa Camii|Ankara
+Y1258|Hisar Camii (İzmir)|İzmir
+Y1259|Kale Camii (Sivas)|Sivas
+Y1260|Kalenderhane Camii (Kyriotissa Kilisesi)|İstanbul
+Y1261|Turunçlu Fethiye Camii (Lefkoşa)|Lefkoşa
