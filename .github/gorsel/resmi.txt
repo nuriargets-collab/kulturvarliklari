@@ -1014,3 +1014,27 @@ Y1097|Girnavaz Höyüğü|Mardin
 Y1098|Apollonis Antik Kenti|Manisa
 Y1099|Alacami (Flaviopolis Bazilikası)|Osmaniye
 Y1100|Ayios Sergios ve Bakhos Kilisesi (Taşlıca)|İskele
+Y1101|Daldis Antik Kenti|Manisa
+Y1102|Hierokaisareia Antik Kenti|Manisa
+Y1103|Olymos Antik Kenti|Muğla
+Y1104|Belbaşı Kaya Sığınağı|Antalya
+Y1105|Orkistos Antik Kenti|Eskişehir
+Y1106|Kisthene Antik Kenti|Balıkesir
+Y1107|Kotenna Antik Kenti|Antalya
+Y1108|Daidala Antik Kenti|Muğla
+Y1109|Krya Antik Kenti|Muğla
+Y1110|Termera Antik Kenti|Muğla
+Y1111|Girikihaciyan Höyüğü|Diyarbakır
+Y1112|Eukarpia Antik Kenti|Afyonkarahisar
+Y1113|Kidrama Antik Kenti|Denizli
+Y1114|Pisilis Antik Kenti|Muğla
+Y1115|Hydisos Antik Kenti|Muğla
+Y1116|Physkos Antik Kenti (Asartepe)|Muğla
+Y1117|Komba Antik Kenti|Antalya
+Y1118|Kuriki Höyük|Batman
+Y1119|Gambrion Antik Kenti|İzmir
+Y1120|Hamaksitos Antik Kenti|Çanakkale
+Y1121|Kindye Antik Kenti|Muğla
+Y1122|Panamara Zeus Kutsal Alanı|Muğla
+Y1123|Ayia Zoni Kilisesi (Gazimağusa)|Gazimağusa
+Y1124|Ayios Panteleimon Manastırı (Çamlıbel)|Girne

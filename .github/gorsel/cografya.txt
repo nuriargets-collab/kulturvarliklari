@@ -1045,3 +1045,27 @@ Y1097|37.10514|41.23062|5.0|Girnavaz Höyüğü
 Y1098|38.91473|27.67043|5.0|Apollonis Antik Kenti
 Y1099|37.37306|36.10280|5.0|Alacami (Flaviopolis Bazilikası)
 Y1100|35.46980|34.21400|5.0|Ayios Sergios ve Bakhos Kilisesi (Taşlıca)
+Y1101|38.66840|28.07520|5.0|Daldis Antik Kenti
+Y1102|38.79750|27.79190|5.0|Hierokaisareia Antik Kenti
+Y1103|37.37860|27.73560|5.0|Olymos Antik Kenti
+Y1104|36.77000|30.50500|5.0|Belbaşı Kaya Sığınağı
+Y1105|39.25560|31.25730|5.0|Orkistos Antik Kenti
+Y1106|39.39320|26.81320|5.0|Kisthene Antik Kenti
+Y1107|37.02420|31.64790|5.0|Kotenna Antik Kenti
+Y1108|36.75170|28.97690|5.0|Daidala Antik Kenti
+Y1109|36.69750|28.86860|5.0|Krya Antik Kenti
+Y1110|36.99590|27.29840|5.0|Termera Antik Kenti
+Y1111|38.17000|39.93000|5.0|Girikihaciyan Höyüğü
+Y1112|38.47230|30.11970|5.0|Eukarpia Antik Kenti
+Y1113|37.34520|29.11430|5.0|Kidrama Antik Kenti
+Y1114|36.70300|28.69790|5.0|Pisilis Antik Kenti
+Y1115|37.13880|27.81150|5.0|Hydisos Antik Kenti
+Y1116|36.86600|28.26200|5.0|Physkos Antik Kenti (Asartepe)
+Y1117|36.55130|29.66940|5.0|Komba Antik Kenti
+Y1118|37.79130|41.01280|5.0|Kuriki Höyük
+Y1119|39.08760|27.35100|5.0|Gambrion Antik Kenti
+Y1120|39.53830|26.09310|5.0|Hamaksitos Antik Kenti
+Y1121|37.19170|27.65010|5.0|Kindye Antik Kenti
+Y1122|37.26770|28.09890|5.0|Panamara Zeus Kutsal Alanı
+Y1123|35.12280|33.94180|5.0|Ayia Zoni Kilisesi (Gazimağusa)
+Y1124|35.30930|33.07610|5.0|Ayios Panteleimon Manastırı (Çamlıbel)
