@@ -1236,3 +1236,23 @@ Y1319|Dönenler Camii (Kütahya Mevlevihanesi)|Kütahya
 Y1320|Alaeddin Camii (Ankara Kalesi)|Ankara
 Y1321|Çifte Kümbet (Melike Adile Hatun Kümbeti)|Kayseri
 Y1322|Ayios Thyrsos Kilisesi (Karpaz)|İskele
+Y1323|Yılanlı Darüşşifası (Kastamonu)|Kastamonu
+Y1324|Gümüşlü Kümbet (Erzurum)|Erzurum
+Y1325|Yeni Cuma Camii (Hagios Eugenios Kilisesi)|Trabzon
+Y1326|Ortahisar Fatih Camii (Panagia Chrysokephalos)|Trabzon
+Y1327|Taşbaşı Kilisesi (Ordu)|Ordu
+Y1328|İzzet Mehmet Paşa Camii (Safranbolu)|Karabük
+Y1329|Köprülü Mehmet Paşa Camii (Safranbolu)|Karabük
+Y1330|Çorum Ulu Camii|Çorum
+Y1331|Kurşunlu Camii ve Külliyesi (Eskişehir)|Eskişehir
+Y1332|Zağanos Paşa Camii (Balıkesir)|Balıkesir
+Y1333|Kurşunlu Han (Manisa)|Manisa
+Y1334|Firdevs Bey Bedesteni (Isparta)|Isparta
+Y1335|Karaman Kalesi|Karaman
+Y1336|Tarsus Eski Cami (Kilise Camii)|Mersin
+Y1337|Ramazanoğlu Konağı (Adana)|Adana
+Y1338|Sarahatun Camii (Harput)|Elâzığ
+Y1339|Behram Paşa Hanı (Sivas)|Sivas
+Y1340|Kapı Camii (Konya)|Konya
+Y1341|Şerafettin Camii (Konya)|Konya
+Y1342|Ayia Anna Kilisesi (Gazimağusa)|Gazimağusa
