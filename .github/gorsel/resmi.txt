@@ -1216,3 +1216,23 @@ Y1299|İskender Paşa Camii (Diyarbakır)|Diyarbakır
 Y1300|Ali Paşa Camii (Diyarbakır)|Diyarbakır
 Y1301|Nasuh Paşa Camii|Diyarbakır
 Y1302|Ayios Loukas Kilisesi (Lefkoşa)|Lefkoşa
+Y1303|Veysel Karani Türbesi|Siirt
+Y1304|Hatuniye Camii (Manisa)|Manisa
+Y1305|Bazda Mağaraları (Antik Taş Ocağı)|Şanlıurfa
+Y1306|Atabey Gazi (Kırkdirekli) Camii|Kastamonu
+Y1307|Gök Medrese (Tokat)|Tokat
+Y1308|Hatuniye (Gülbahar Hatun) Camii|Tokat
+Y1309|Çankırı Ulu Camii (Sultan Süleyman Camii)|Çankırı
+Y1310|Bayburt Ulu Camii|Bayburt
+Y1311|Mengücek Gazi Kümbeti|Erzincan
+Y1312|Çobankale (Kserigordos)|Yalova
+Y1313|Zinciriye Medresesi (Aksaray)|Aksaray
+Y1314|Silahtar Mustafa Paşa Kervansarayı|Malatya
+Y1315|İplikçi Camii (Ebülfazl Mescidi)|Konya
+Y1316|İlyas Bey Camii ve Külliyesi (Balat)|Aydın
+Y1317|Pirinç Hanı|Bursa
+Y1318|Sivas Ulu Camii|Sivas
+Y1319|Dönenler Camii (Kütahya Mevlevihanesi)|Kütahya
+Y1320|Alaeddin Camii (Ankara Kalesi)|Ankara
+Y1321|Çifte Kümbet (Melike Adile Hatun Kümbeti)|Kayseri
+Y1322|Ayios Thyrsos Kilisesi (Karpaz)|İskele

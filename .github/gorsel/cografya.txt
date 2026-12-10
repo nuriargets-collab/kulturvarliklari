@@ -1247,3 +1247,23 @@ Y1299|37.91000|40.22900|5.0|İskender Paşa Camii (Diyarbakır)
 Y1300|37.90800|40.23200|5.0|Ali Paşa Camii (Diyarbakır)
 Y1301|37.91344|40.24162|5.0|Nasuh Paşa Camii
 Y1302|35.18000|33.36528|5.0|Ayios Loukas Kilisesi (Lefkoşa)
+Y1303|38.10300|41.66500|5.0|Veysel Karani Türbesi
+Y1304|38.61500|27.42700|5.0|Hatuniye Camii (Manisa)
+Y1305|36.82550|39.21957|5.0|Bazda Mağaraları (Antik Taş Ocağı)
+Y1306|41.37550|33.77450|5.0|Atabey Gazi (Kırkdirekli) Camii
+Y1307|40.31700|36.55300|5.0|Gök Medrese (Tokat)
+Y1308|40.31760|36.55210|5.0|Hatuniye (Gülbahar Hatun) Camii
+Y1309|40.60150|33.61550|5.0|Çankırı Ulu Camii (Sultan Süleyman Camii)
+Y1310|40.25850|40.22750|5.0|Bayburt Ulu Camii
+Y1311|39.60050|39.03350|5.0|Mengücek Gazi Kümbeti
+Y1312|40.65500|29.49700|5.0|Çobankale (Kserigordos)
+Y1313|38.37150|34.02550|5.0|Zinciriye Medresesi (Aksaray)
+Y1314|38.41930|38.36580|5.0|Silahtar Mustafa Paşa Kervansarayı
+Y1315|37.87194|32.49667|5.0|İplikçi Camii (Ebülfazl Mescidi)
+Y1316|37.52642|27.27786|5.0|İlyas Bey Camii ve Külliyesi (Balat)
+Y1317|40.18570|29.06024|5.0|Pirinç Hanı
+Y1318|39.74714|37.01758|5.0|Sivas Ulu Camii
+Y1319|39.41900|29.98550|5.0|Dönenler Camii (Kütahya Mevlevihanesi)
+Y1320|39.94080|32.86450|5.0|Alaeddin Camii (Ankara Kalesi)
+Y1321|38.73386|35.53046|5.0|Çifte Kümbet (Melike Adile Hatun Kümbeti)
+Y1322|35.56981|34.25648|5.0|Ayios Thyrsos Kilisesi (Karpaz)
