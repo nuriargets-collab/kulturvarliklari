@@ -111,7 +111,7 @@ jobs:
           FU: ${{ steps.ayar.outputs.user }}
           FP: ${{ steps.ayar.outputs.pass }}
         run: |
-          sudo apt-get -qq install -y lftp >/dev/null
+          sudo apt-get -qq install -y lftp >/dev/null 2>&1 || { sudo apt-get -qq update >/dev/null 2>&1; sudo apt-get -qq install -y lftp >/dev/null; }
           python3 - <<'PY'
           import os
           q=lambda p:'"'+p.replace('\\','\\\\').replace('"','\\"')+'"'
