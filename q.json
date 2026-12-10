@@ -1,1 +1,13 @@
-{"Y1343": {"nom": ["Büyük Cami, Bolu", "Yıldırım Beyazıt Camii, Bolu", "Büyükcami Mahallesi, Bolu"], "wd": []}, "Y1344": {"nom": ["Kurşunlu Camii, Rize", "İslampaşa, Rize", "Kurşunlu Cami Rize"], "wd": []}, "Y1347": {"nom": ["Gümrük Han, Şanlıurfa", "Gümrük Hanı, Eyyübiye", "Kazzaz Pazarı, Şanlıurfa"], "wd": ["Gümrük Hanı"]}, "Y1362": {"nom": ["Tabakhane Mescidi, Gazimağusa", "Carmelite Church, Famagusta"], "wd": []}}
+{"Y1366":{"nom":["Sümbül Efendi Camii, Fatih, İstanbul","Koca Mustafa Paşa Camii, İstanbul"],"wd":["Koca Mustafa Paşa Camii"]},
+"Y1367":{"nom":["Gül Camii, Fatih, İstanbul","Gül Camii, Ayakapı"],"wd":["Gül Camii"]},
+"Y1368":{"nom":["Mimar Sinan Türbesi, Fatih, İstanbul","Mimar Sinan Türbesi"],"wd":["Mimar Sinan Türbesi"]},
+"Y1372":{"nom":["Sadreddin Konevi Camii, Meram, Konya","Sadrettin Konevi Camii, Konya"],"wd":["Sadreddin Konevi Camii"]},
+"Y1373":{"nom":["Hasbey Darülhuffazı, Konya","Hasbey Dar'ül Huffazı, Karatay, Konya"],"wd":["Hasbey Darülhuffazı"]},
+"Y1375":{"nom":["Tahmis Kahvesi, Şahinbey, Gaziantep","Tahmis Kahvesi, Gaziantep"],"wd":["Tahmis Kahvesi"]},
+"Y1376":{"nom":["Bayazhan, Şahinbey, Gaziantep","Bayazhan Gaziantep Kent Müzesi"],"wd":["Bayazhan"]},
+"Y1377":{"nom":["İsmail Fakirullah Türbesi, Tillo, Siirt","Tillo, Siirt"],"wd":["İsmail Fakirullah Türbesi"]},
+"Y1378":{"nom":["Torumtay Türbesi, Amasya","Gökmedrese Camii, Amasya"],"wd":["Torumtay Türbesi"]},
+"Y1379":{"nom":["Seyyid Burhaneddin Türbesi, Kayseri","Seyyid Burhaneddin Mezarlığı, Melikgazi, Kayseri"],"wd":["Seyyid Burhaneddin Türbesi"]},
+"Y1380":{"nom":["Kossuth Evi Müzesi, Kütahya","Macar Sokak, Kütahya"],"wd":["Kossuth Evi"]},
+"Y1382":{"nom":["Chrysopolitissa, Kyrenia","Panagia Chrysopolitissa, Girne","Erdal Akça Sokak, Girne"],"wd":["Chrysopolitissa Kyrenia"]},
+"Y1370":{"nom":["Cağaloğlu Hamamı, Fatih, İstanbul"],"wd":["Cağaloğlu Hamamı"]}}
