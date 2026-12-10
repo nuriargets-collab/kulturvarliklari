@@ -41,7 +41,7 @@ header nav a{font-weight:600}
 .pcard b,.etx b,.tvx h3,.suk b,.rcard h2,.stop b,.card h3{font-family:var(--f-b)!important;font-size:16.5px!important;font-weight:700!important;line-height:1.3!important;letter-spacing:0}
 .pcard small,.etx i,.etx small,.suk small,.tvx p,.stop small,.stop p,.rcard p{font-size:var(--t-s)!important;line-height:1.5!important}
 .etx i,.stop small{color:var(--terra)!important;font-style:normal;font-weight:600}
-.pcard p,.etx small,.tvx p,.stop p,.rcard p,.ecard p,.suk small{text-align:start!important}
+.pcard p,.etx small,.tvx p,.stop p,.rcard p,.ecard p,.suk small,.card p,.card .desc,.cards p,#grid p,.grid p{text-align:start!important;hyphens:manual!important}
 /* Yan sütun */
 aside.pside>.box>h2,aside.pside .dzbox>summary,aside.pside .nlbox b:first-of-type,aside.pside .tourbox b:first-of-type{font-size:25px!important}
 /* Alt bilgi */
@@ -55,5 +55,38 @@ footer .flinks.fcols{display:grid!important;grid-template-columns:repeat(4,minma
 .bnav a i,.bnav a svg{display:block;margin:0 auto 2px}.bnav a{font-weight:600;font-size:11.5px}
 /* Çerez şeridi ve bildirimler */
 #ck,.ckbar{border-radius:var(--r)!important}
+/* Yer sayfası araç çubuğu: eşit boyutlu düğmeler */
+.actions{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(168px,1fr))!important;gap:8px!important;margin:14px 0!important}
+.actions .act{display:flex!important;align-items:center;justify-content:center;text-align:center;min-height:42px;padding:8px 12px!important;border-radius:var(--r-s)!important;font-size:14px!important;font-weight:600!important;border:1px solid var(--line)!important;background:var(--white)!important;color:var(--ink)!important;margin:0!important;white-space:normal;line-height:1.25}
+.actions .act.primary{background:var(--terra)!important;border-color:var(--terra)!important;color:#fff!important}
+.actions .act:hover{border-color:var(--terra)!important}
+@media(max-width:600px){.actions{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+/* Sayfa dili seçimi: tek satır, bölümlü düğme */
+.langbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.langbar .tabs{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto;gap:0!important;border:1px solid var(--line);border-radius:999px;background:var(--white);padding:3px;scrollbar-width:none;max-width:100%}
+.langbar .tab{border:0!important;background:none!important;border-radius:999px!important;padding:6px 11px!important;font-size:13px!important;font-weight:700;white-space:nowrap;min-width:0!important;color:var(--stone)!important}
+.langbar .tab.on{background:var(--ink)!important;color:#fff!important}
+.langbar select{border:0;background:none;font:600 13px var(--f-b);color:var(--stone);padding:0 8px}
+/* Yer tutucular */
+.etile .eph,.ilc .ilph{display:block;aspect-ratio:4/3;background:linear-gradient(160deg,#e9dfcd,#d8c7a8) center/42px no-repeat}
+.etile .eph{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%239a4324' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 10 12 4l9 6'/%3E%3Cpath d='M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18'/%3E%3C/svg%3E"),linear-gradient(160deg,#efe6d6,#ddcdb0);background-position:center,0 0;background-size:44px,cover}
+/* İl kartları */
+.ilgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.ilc{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-decoration:none;box-shadow:var(--sh);transition:transform .15s,border-color .15s}
+.ilc:hover{transform:translateY(-2px);border-color:#cdbb9c}
+.ilc img{aspect-ratio:16/10;width:100%;height:auto;object-fit:cover;display:block}.ilc .ilph{aspect-ratio:16/10}
+.ilc b{font-size:16px;padding:10px 12px 0;font-weight:700}.ilc span:last-child{font-size:13px;color:var(--stone);padding:2px 12px 12px}
+@media(max-width:520px){.ilgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+/* Telefonda menünün kaydırılabildiğini göster */
+@media(max-width:760px){.mainnav{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent);padding-right:24px}
+header nav{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}}
+/* Bölüm aralıkları: daha sıkı */
+main>section,main>.box,main>div>section,.box{margin-top:0!important;margin-bottom:16px!important}
+main{padding-top:clamp(18px,3vw,28px)!important;padding-bottom:clamp(24px,4vw,40px)!important}
+.box{padding:clamp(18px,2.4vw,24px)!important}
+section.hs,.home-sec,main .sec{padding-top:clamp(22px,3.5vw,40px)!important;padding-bottom:clamp(14px,2.5vw,24px)!important}
+.hero.sm{padding-top:clamp(30px,5vw,52px)!important;padding-bottom:clamp(24px,4vw,40px)!important}
+.tsec,.suh{margin-top:18px!important}
+.features,.how{margin-top:40px!important}.ihd{margin:24px 0 12px!important}.tbwrap{margin:28px 0 0!important}body>main,main.wide{padding-top:28px!important;padding-bottom:48px!important}.sug,.tvg{margin-bottom:18px!important}
 .dilone{top:72px!important;bottom:auto!important;width:min(560px,calc(100% - 24px))!important}.dilone span{flex:1}
 .more,header .more{background:none!important;border:0!important;padding:0!important}
