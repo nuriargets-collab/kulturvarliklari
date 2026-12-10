@@ -1,0 +1,556 @@
+{
+"Y1323": {
+"nom": [
+[
+"Yılanlı Darüşşifa, Kastamonu",
+[]
+],
+[
+"Yılanlı Külliyesi Kastamonu",
+[]
+]
+],
+"wd": [
+[
+"Yılanlı Darüşşifası",
+"Q139429284",
+"Yılanlı Darüşşifası",
+41.3769212287554,
+33.7745098322207
+],
+[
+"Yılanlı Külliyesi",
+"Q132134402",
+"Yılanlı Külliyesi",
+41.3767853,
+33.7747345
+]
+]
+},
+"Y1324": {
+"nom": [
+[
+"Gümüşlü Kümbet, Erzurum",
+[]
+]
+],
+"wd": [
+[
+"Gümüşlü Kümbet",
+"Q135582823",
+"Gümüşlü Kümbet",
+39.9059525,
+41.2937164
+]
+]
+},
+"Y1325": {
+"nom": [
+[
+"Yeni Cuma Camii, Trabzon",
+[
+[
+"Yeni Cuma Cami, Yenicuma Camii Sokak, Yenicuma Mahallesi, Trabzon, Ortahisar, Trabzon, Karadeniz Bölgesi, 61030, Türkiye",
+"41.0010307",
+"39.7221416",
+"place_of_worship"
+]
+]
+]
+],
+"wd": [
+[
+"Yeni Cuma Camii",
+"Q8052263",
+"Yeni Cuma Camii",
+41.0011,
+39.7225
+],
+[
+"Yeni Cuma Camii",
+"Q18209673",
+"Pertev Paşa Camii",
+40.7628,
+29.931
+]
+]
+},
+"Y1326": {
+"nom": [
+[
+"Ortahisar Fatih Camii, Trabzon",
+[
+[
+"Ortahisar Fatih Büyük Camii, Fatih Camii Sokak, Ortahisar Mahallesi, Trabzon, Ortahisar, Trabzon, Karadeniz Bölgesi, 61110, Türkiye",
+"41.0045452",
+"39.7195024",
+"place_of_worship"
+]
+]
+],
+[
+"Fatih Büyük Camii, Trabzon",
+[
+[
+"Ortahisar Fatih Büyük Camii, Fatih Camii Sokak, Ortahisar Mahallesi, Trabzon, Ortahisar, Trabzon, Karadeniz Bölgesi, 61110, Türkiye",
+"41.0045452",
+"39.7195024",
+"place_of_worship"
+]
+]
+]
+],
+"wd": [
+[
+"Ortahisar Camii",
+"Q127643056",
+"Ortahisar Camii",
+41.00466,
+39.719639
+]
+]
+},
+"Y1327": {
+"nom": [
+[
+"Taşbaşı Kilisesi, Ordu",
+[
+[
+"Taşbaşı Kilisesi, Menekşe Sokak, Taşbaşı Mahallesi, Ordu, Altınordu, Ordu, Karadeniz Bölgesi, 52100, Türkiye",
+"40.9919324",
+"37.8751876",
+"place_of_worship"
+]
+]
+],
+[
+"Taşbaşı Kültür Merkezi, Ordu",
+[]
+]
+],
+"wd": [
+[
+"Taşbaşı Kilisesi",
+"Q25474761",
+"Taşbaşı Kilisesi",
+40.99186111,
+37.87544444
+]
+]
+},
+"Y1328": {
+"nom": [
+[
+"İzzet Mehmet Paşa Camii, Safranbolu",
+[
+[
+"İzzet Mehmet Paşa Camii, 78-04, Atatürk, Safranbolu, Karabük, Karadeniz Bölgesi, 78600, Türkiye",
+"41.2438764",
+"32.6931122",
+"place_of_worship"
+]
+]
+]
+],
+"wd": [
+[
+"İzzet Mehmet Paşa Camii",
+"Q8080272",
+"İzzet Mehmet Paşa Camii",
+41.24833,
+32.68594
+],
+[
+"İzzet Mehmet Paşa Camii",
+"Q130722407",
+"İzzet Mehmet Paşa Camii Çeşmeleri",
+41.2440987,
+32.6931038
+]
+]
+},
+"Y1329": {
+"nom": [
+[
+"Köprülü Mehmet Paşa Camii, Safranbolu",
+[]
+]
+],
+"wd": [
+[
+"Köprülü Mehmet Paşa Camii",
+"Q132133943",
+"Yalı Camii (Bozcaada)",
+39.8337936,
+26.0717468
+],
+[
+"Köprülü Mehmet Paşa Camii",
+"Q112717779",
+"Köprülü Camii",
+41.00828297179937,
+28.971733268296003
+],
+[
+"Köprülü Mehmet Paşa Camii",
+"Q132134446",
+"Vezirhan Camii",
+40.2434502,
+30.0223026
+],
+[
+"Köprülü Mehmet Paşa Camii",
+"Q132134224",
+"Köprülü Mehmet Paşa Camii, Safranbolu",
+41.2447166,
+32.6926918
+],
+[
+"Köprülü Mehmet Paşa Camii",
+"Q130722338",
+"Köprülü Mehmet Paşa Camii Çeşmesi",
+41.2447472,
+32.6928253
+]
+]
+},
+"Y1330": {
+"nom": [
+[
+"Ulu Camii, Çorum",
+[
+[
+"İskilip Ulu Camii, Dikiciler Sokak, Tabakhane, Şehirkuruçay, İskilip, Çorum, Karadeniz Bölgesi, 19400, Türkiye",
+"40.7334731",
+"34.4733557",
+"place_of_worship"
+],
+[
+"Çorum Ulu Cami, Osmancık Caddesi, Çöplü Mahallesi, Çorum Merkez, Çorum, Karadeniz Bölgesi, 19040, Türkiye",
+"40.5512456",
+"34.9526132",
+"place_of_worship"
+],
+[
+"Seburullah Ulu Camii, Zile Cd., Alaca, Çorum, Karadeniz Bölgesi, 19600, Türkiye",
+"40.1697713",
+"34.8455903",
+"place_of_worship"
+]
+]
+]
+],
+"wd": [
+[
+"Çorum Ulu Camii",
+"Q61072563",
+"Çorum Ulu Camii",
+40.55122222222222,
+34.95247222222222
+]
+]
+},
+"Y1331": {
+"nom": [
+[
+"Kurşunlu Camii, Eskişehir",
+[]
+]
+],
+"wd": []
+},
+"Y1332": {
+"nom": [
+[
+"Zağnos Paşa Camii, Balıkesir",
+[
+[
+"Zağnos Paşa Camii, Turan Caddesi, Balıkesir, Hisariçi Mahallesi, Balıkesir, Karesi, Balıkesir, Marmara Bölgesi, 10010, Türkiye",
+"39.6487607",
+"27.8799872",
+"place_of_worship"
+]
+]
+]
+],
+"wd": [
+[
+"Zağanos Paşa Camii",
+"Q6043606",
+"Zağnos Paşa Camii",
+39.64861111,
+27.87972222
+],
+[
+"Zağanos Paşa Camii",
+"Q132134592",
+"Zağanos Paşa Mescidi",
+41.6804314,
+26.5521049
+],
+[
+"Zağanos Paşa Camii",
+"Q130718640",
+"Zağanos Paşa Camii Çeşmesi",
+39.6489182,
+27.8801575
+]
+]
+},
+"Y1333": {
+"nom": [
+[
+"Kurşunlu Han, Manisa",
+[
+[
+"Kurşunlu Han Avlu, Ege Mahallesi, Manisa, Şehzadeler, Manisa, Ege Bölgesi, Türkiye",
+"38.6123574",
+"27.4344908",
+"park"
+]
+]
+]
+],
+"wd": []
+},
+"Y1334": {
+"nom": [
+[
+"Firdevs Bey Bedesteni, Isparta",
+[]
+],
+[
+"Bedesten, Isparta",
+[
+[
+"Firdevs Bey Bedesten Kapalı Çarşısı, Istasyon Caddesi, Kafeler, Kutlubey Mahallesi, Isparta Belediyesi, Isparta Merkez, Isparta, Akdeniz Böl",
+"37.7637830",
+"30.5556116",
+"marketplace"
+]
+]
+]
+],
+"wd": [
+[
+"Firdevs Bey Bedesteni",
+"Q139437071",
+"Firdevs Bey Bedesteni",
+37.7637103399295,
+30.5556192245866
+]
+]
+},
+"Y1335": {
+"nom": [
+[
+"Karaman Kalesi, Karaman",
+[
+[
+"Karaman Kalesi, Behçet Kemal Çağlar Caddesi, Hisar Mahallesi, Karaman Merkez, Karaman, İç Anadolu Bölgesi, 70100, Türkiye",
+"37.1820307",
+"33.2064648",
+"castle"
+],
+[
+"Karaman Kalesi, Hisar Mahallesi, Karaman Merkez, Karaman, İç Anadolu Bölgesi, Türkiye",
+"37.1821109",
+"33.2062767",
+"park"
+]
+]
+]
+],
+"wd": [
+[
+"Karaman Kalesi",
+"Q14623443",
+"Karaman Kalesi",
+37.18194444,
+33.20611111
+]
+]
+},
+"Y1336": {
+"nom": [
+[
+"Eski Cami, Tarsus",
+[
+[
+"Eski Camii, Adana Bulvarı, Reşadiye Mahallesi, Tarsus, Mersin, Akdeniz Bölgesi, 33460, Türkiye",
+"36.9177441",
+"34.8978316",
+"place_of_worship"
+]
+]
+]
+],
+"wd": [
+[
+"Tarsus Eski Cami",
+"Q43634803",
+"Tarsus Eski Cami",
+36.917778,
+34.897778
+]
+]
+},
+"Y1337": {
+"nom": [
+[
+"Ramazanoğlu Konağı, Adana",
+[
+[
+"Ramazanoğlu Konağı, Ulucami Yolu, Ulucamii, Ulucamii Mahallesi, Seyhan, Adana, Akdeniz Bölgesi, 01010, Türkiye",
+"36.9841970",
+"35.3309896",
+"monument"
+]
+]
+]
+],
+"wd": [
+[
+"Ramazanoğlu Konağı",
+"Q7289156",
+"Ramazanoğlu Konağı",
+36.98472222,
+35.33166667
+]
+]
+},
+"Y1338": {
+"nom": [
+[
+"Sarahatun Camii, Harput",
+[]
+],
+[
+"Sara Hatun Camii, Elazığ",
+[
+[
+"Sara Hatun Camii, Ahmet Kabaklı Sk., Harput, Elâzığ Merkez, Elâzığ, Doğu Anadolu Bölgesi, 23280, Türkiye",
+"38.7046129",
+"39.2530220",
+"place_of_worship"
+]
+]
+]
+],
+"wd": [
+[
+"Sara Hatun Camii",
+"Q127788029",
+"Sara Hatun Camii",
+38.7046585,
+39.2530823
+]
+]
+},
+"Y1339": {
+"nom": [
+[
+"Behrampaşa Hanı, Sivas",
+[]
+],
+[
+"Behram Paşa Hanı, Sivas",
+[]
+]
+],
+"wd": [
+[
+"Behram Paşa Hanı",
+"Q132752950",
+"Behram Paşa Hanı",
+39.7472725,
+37.0213089
+]
+]
+},
+"Y1340": {
+"nom": [
+[
+"Kapu Camii, Konya",
+[]
+],
+[
+"Kapı Camii, Konya",
+[]
+]
+],
+"wd": [
+[
+"Kapu Camii",
+"Q20471532",
+"Kapu Camii",
+37.86988888888889,
+32.49927777777778
+],
+[
+"Kapu Camii",
+"Q140912484",
+"Kapu Camii (Giresun)",
+null,
+null
+],
+[
+"Kapu Camii",
+"Q132134014",
+"Kapu Camii, Giresun",
+40.918646,
+38.38696
+]
+]
+},
+"Y1341": {
+"nom": [
+[
+"Şerafettin Camii, Konya",
+[]
+]
+],
+"wd": [
+[
+"Şerafettin Camii",
+"Q112865618",
+"Şerâfeddin Câmi",
+37.87236111111111,
+32.49861111111111
+],
+[
+"Şerafettin Camii",
+"Q139422806",
+"Şerafettin Camii Haziresi",
+37.8721279176936,
+32.4986375832278
+]
+]
+},
+"Y1342": {
+"nom": [
+[
+"St. Anne Church, Famagusta",
+[
+[
+"Azize Anna Kilisesi, Server Somuncuoğlu Sokak, Suriçi, Suriçi Mahallesi, Gazimağusa, Gazimağusa Belediyesi, Gazimağusa ilçesi, Kuzey Kıbrıs,",
+"35.1257121",
+"33.9375284",
+"church"
+],
+[
+"Azize Anna Kilisesi, Server Somuncuoğlu Sokak, Suriçi, Suriçi Mahallesi, Gazimağusa, Gazimağusa Belediyesi, Gazimağusa ilçesi, Kuzey Kıbrıs,",
+"35.1257550",
+"33.9374817",
+"church"
+]
+]
+],
+[
+"Saint Anna Church, Gazimağusa",
+[]
+]
+],
+"wd": []
+}
+}
