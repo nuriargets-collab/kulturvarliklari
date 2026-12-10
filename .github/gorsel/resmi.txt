@@ -1256,3 +1256,23 @@ Y1339|Behram Paşa Hanı (Sivas)|Sivas
 Y1340|Kapı Camii (Konya)|Konya
 Y1341|Şerafettin Camii (Konya)|Konya
 Y1342|Ayia Anna Kilisesi (Gazimağusa)|Gazimağusa
+Y1343|Yıldırım Bayezid Camii (Bolu)|Bolu
+Y1344|Kurşunlu (İslampaşa) Camii (Rize)|Rize
+Y1345|Tekke (Canbolat Bey) Camii (Kilis)|Kilis
+Y1346|Şeyh Fethullah Külliyesi (Gaziantep)|Gaziantep
+Y1347|Gümrük Hanı (Şanlıurfa)|Şanlıurfa
+Y1348|Deliller (Hüsrev Paşa) Hanı|Diyarbakır
+Y1349|Kızlarağası Hanı|İzmir
+Y1350|Kurşunlu Camii (Muğla)|Muğla
+Y1351|Milas Ulu (Ahmed Gazi) Camii|Muğla
+Y1352|Rüstem Paşa Camii (Tekirdağ)|Tekirdağ
+Y1353|Fatih Camii (Amasra)|Bartın
+Y1354|Kurşunlu (Kasım Paşa) Camii (Kütahya)|Kütahya
+Y1355|Damat İbrahim Paşa Külliyesi (Nevşehir)|Nevşehir
+Y1356|Aktekke (Mader-i Mevlana) Camii|Karaman
+Y1357|Şehidiye Camii (Mardin)|Mardin
+Y1358|Bursa Bedesteni|Bursa
+Y1359|Fidan Han (Bursa)|Bursa
+Y1360|Kaya Çelebi Camii (Eski Van)|Van
+Y1361|Burdur Ulu Camii|Burdur
+Y1362|Tabakhane Mescidi (Gazimağusa)|Gazimağusa

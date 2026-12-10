@@ -1287,3 +1287,23 @@ Y1339|39.74727|37.02131|5.0|Behram Paşa Hanı (Sivas)
 Y1340|37.86989|32.49928|5.0|Kapı Camii (Konya)
 Y1341|37.87236|32.49861|5.0|Şerafettin Camii (Konya)
 Y1342|35.12572|33.93753|5.0|Ayia Anna Kilisesi (Gazimağusa)
+Y1343|40.73323|31.60894|5.0|Yıldırım Bayezid Camii (Bolu)
+Y1344|41.03745|40.56551|5.0|Kurşunlu (İslampaşa) Camii (Rize)
+Y1345|36.71480|37.11443|5.0|Tekke (Canbolat Bey) Camii (Kilis)
+Y1346|37.05938|37.39119|5.0|Şeyh Fethullah Külliyesi (Gaziantep)
+Y1347|37.14874|38.78942|5.0|Gümrük Hanı (Şanlıurfa)
+Y1348|37.90706|40.23607|5.0|Deliller (Hüsrev Paşa) Hanı
+Y1349|38.42139|27.13306|5.0|Kızlarağası Hanı
+Y1350|37.21676|28.36461|5.0|Kurşunlu Camii (Muğla)
+Y1351|37.31344|27.78344|5.0|Milas Ulu (Ahmed Gazi) Camii
+Y1352|40.97779|27.51626|5.0|Rüstem Paşa Camii (Tekirdağ)
+Y1353|41.75000|32.38580|5.0|Fatih Camii (Amasra)
+Y1354|39.41809|29.97446|5.0|Kurşunlu (Kasım Paşa) Camii (Kütahya)
+Y1355|38.62206|34.71482|5.0|Damat İbrahim Paşa Külliyesi (Nevşehir)
+Y1356|37.18281|33.21369|5.0|Aktekke (Mader-i Mevlana) Camii
+Y1357|37.31401|40.74321|5.0|Şehidiye Camii (Mardin)
+Y1358|40.18517|29.06203|5.0|Bursa Bedesteni
+Y1359|40.18505|29.06413|5.0|Fidan Han (Bursa)
+Y1360|38.49776|43.34077|5.0|Kaya Çelebi Camii (Eski Van)
+Y1361|37.71742|30.28633|5.0|Burdur Ulu Camii
+Y1362|35.12630|33.93700|5.0|Tabakhane Mescidi (Gazimağusa)
