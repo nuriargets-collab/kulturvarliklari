@@ -1,0 +1,48 @@
+name: geokod
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  k:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: sorgula
+        run: |
+          mkdir -p out
+          python3 - <<'PY'
+          import json, urllib.request, urllib.parse, time
+          H={"User-Agent":"kulturvarliklari-geokod/1.0 (iletisim@kulturvarliklari.com.tr)"}
+          def get(u):
+              for i in range(3):
+                  try:
+                      return json.load(urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=40))
+                  except Exception as e:
+                      time.sleep(3)
+              return None
+          Q=json.load(open('q.json')); R={}
+          for sid,qs in Q.items():
+              R[sid]={'nom':[], 'wd':[]}
+              for q in qs['nom']:
+                  r=get('https://nominatim.openstreetmap.org/search?format=jsonv2&limit=4&q='+urllib.parse.quote(q)) or []
+                  R[sid]['nom'].append([q,[[x.get('display_name','')[:140],x.get('lat'),x.get('lon'),x.get('type')] for x in r]])
+                  time.sleep(1.2)
+              for q in qs['wd']:
+                  r=get('https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&limit=5&language=tr&search='+urllib.parse.quote(q)) or {}
+                  ids=[x['id'] for x in r.get('search',[])]
+                  for i in ids:
+                      e=get('https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims|labels|descriptions&languages=tr|en&ids='+i) or {}
+                      ent=e.get('entities',{}).get(i,{})
+                      c=ent.get('claims',{}).get('P625')
+                      co=c[0]['mainsnak']['datavalue']['value'] if c and 'datavalue' in c[0]['mainsnak'] else None
+                      lab=(ent.get('labels',{}).get('tr') or ent.get('labels',{}).get('en') or {}).get('value')
+                      R[sid]['wd'].append([q,i,lab,co and co['latitude'],co and co['longitude']])
+          json.dump(R,open('out/geo.json','w'),ensure_ascii=False,indent=0)
+          PY
+      - name: yaz
+        run: |
+          git config user.name bot; git config user.email bot@x
+          git checkout --orphan gorsel-veri-gc49
+          git rm -rq --cached . ; git add out; git commit -qm gc49; git push -f origin gorsel-veri-gc49
