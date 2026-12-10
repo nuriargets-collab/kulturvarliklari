@@ -1,0 +1,156 @@
+{
+"Y1343": {
+"nom": [
+[
+"Büyük Cami, Bolu",
+[
+[
+"Eski Bolu Caddesi, Keşan, Aşağı Zaferiye Mahallesi, Keşan, Edirne, Marmara Bölgesi, 22800, Türkiye",
+"40.8488007",
+"26.6289999",
+"residential"
+]
+]
+],
+[
+"Yıldırım Beyazıt Camii, Bolu",
+[
+[
+"Yıldırım Beyazıt Camii, Ankara Caddesi, Büyükcami Mahallesi, Fındıcak, Mudurnu, Bolu, Karadeniz Bölgesi, Türkiye",
+"40.4642473",
+"31.2119314",
+"place_of_worship"
+]
+]
+],
+[
+"Büyükcami Mahallesi, Bolu",
+[
+[
+"Büyükcami Mahallesi, Bolu Merkez, Bolu, Karadeniz Bölgesi, Türkiye",
+"40.7332263",
+"31.6089427",
+"administrative"
+],
+[
+"Büyükcami Mahallesi, Fındıcak, Mudurnu, Bolu, Karadeniz Bölgesi, Türkiye",
+"40.4631603",
+"31.2114286",
+"administrative"
+]
+]
+]
+],
+"wd": []
+},
+"Y1344": {
+"nom": [
+[
+"Kurşunlu Camii, Rize",
+[]
+],
+[
+"İslampaşa, Rize",
+[
+[
+"İslampaşa Mahallesi, Rize Merkez, Rize, Karadeniz Bölgesi, Türkiye",
+"41.0374451",
+"40.5655145",
+"administrative"
+]
+]
+],
+[
+"Kurşunlu Cami Rize",
+[]
+]
+],
+"wd": []
+},
+"Y1347": {
+"nom": [
+[
+"Gümrük Han, Şanlıurfa",
+[
+[
+"Gümrük Han, Balıklıgöl Caddesi, Bıçakçı Mahallesi, Eyyübiye, Şanlıurfa, Güneydoğu Anadolu Bölgesi, 63210, Türkiye",
+"37.1488621",
+"38.7886095",
+"cafe"
+],
+[
+"Gumruk Han, Balıklıgöl Caddesi, Pınarbaşı Mahallesi, Eyyübiye, Şanlıurfa, Güneydoğu Anadolu Bölgesi, 63210, Türkiye",
+"37.1487061",
+"38.7897200",
+"building"
+]
+]
+],
+[
+"Gümrük Hanı, Eyyübiye",
+[]
+],
+[
+"Kazzaz Pazarı, Şanlıurfa",
+[]
+]
+],
+"wd": [
+[
+"Gümrük Hanı",
+"Q12210177",
+"Gümrük Hanı",
+36.19837847639275,
+37.15610545933208
+],
+[
+"Gümrük Hanı",
+"Q139428230",
+"Gümrük Hanı",
+36.9508097885699,
+31.4749490964955
+],
+[
+"Gümrük Hanı",
+"Q135010317",
+"Gümrük Hanı, Erzurum",
+39.9127159,
+41.2808914
+],
+[
+"Gümrük Hanı",
+"Q135010375",
+"Gümrük Hanı, Gaziantep",
+37.063894,
+37.38449
+],
+[
+"Gümrük Hanı",
+"Q135010310",
+"Gümrük Hanı, Şanlıurfa",
+37.148735,
+38.7894249
+]
+]
+},
+"Y1362": {
+"nom": [
+[
+"Tabakhane Mescidi, Gazimağusa",
+[]
+],
+[
+"Carmelite Church, Famagusta",
+[
+[
+"Karmelit Kilisesi, Server Somuncuoğlu Sokak, Suriçi, Gazimağusa, Gazimağusa Belediyesi, Gazimağusa ilçesi, Kuzey Kıbrıs, 99450, Κύπρος - Kıb",
+"35.1270845",
+"33.9365465",
+"church"
+]
+]
+]
+],
+"wd": []
+}
+}
