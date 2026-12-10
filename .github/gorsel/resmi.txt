@@ -1196,3 +1196,23 @@ Y1279|Selimiye Camii (Konya)|Konya
 Y1280|Pertevniyal Valide Sultan Camii|İstanbul
 Y1281|Hırka-i Şerif Camii|İstanbul
 Y1282|Sarayönü Camii (Lefkoşa)|Lefkoşa
+Y1283|Şeyh Mutahhar Camii (Dört Ayaklı Minare)|Diyarbakır
+Y1284|Fatih Paşa (Kurşunlu) Camii|Diyarbakır
+Y1285|Hüsrev Paşa Camii|Diyarbakır
+Y1286|Melek Ahmet Paşa Camii|Diyarbakır
+Y1287|Şeyh Safa Camii|Diyarbakır
+Y1288|Kurtuluş Camii (Surp Asdvadzadzin Kilisesi)|Gaziantep
+Y1289|Boyacı (Kadı Kemalettin) Camii|Gaziantep
+Y1290|Yörgüç Paşa Camii|Amasya
+Y1291|Mehmet Paşa Camii (Amasya)|Amasya
+Y1292|Halifet Gazi Kümbeti|Amasya
+Y1293|Koyunbaba Köprüsü|Çorum
+Y1294|Şah Melek Paşa Camii|Edirne
+Y1295|Gazi Mihal Bey Camii|Edirne
+Y1296|Beylerbeyi Camii (Edirne)|Edirne
+Y1297|Yeşil İmaret (Yahşi Bey) Camii|İzmir
+Y1298|Nebi Camii (Diyarbakır)|Diyarbakır
+Y1299|İskender Paşa Camii (Diyarbakır)|Diyarbakır
+Y1300|Ali Paşa Camii (Diyarbakır)|Diyarbakır
+Y1301|Nasuh Paşa Camii|Diyarbakır
+Y1302|Ayios Loukas Kilisesi (Lefkoşa)|Lefkoşa

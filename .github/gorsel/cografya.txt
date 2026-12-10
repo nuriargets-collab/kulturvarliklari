@@ -1227,3 +1227,23 @@ Y1279|37.87042|32.50411|5.0|Selimiye Camii (Konya)
 Y1280|41.00981|28.95280|5.0|Pertevniyal Valide Sultan Camii
 Y1281|41.02182|28.94178|5.0|Hırka-i Şerif Camii
 Y1282|35.17760|33.36070|5.0|Sarayönü Camii (Lefkoşa)
+Y1283|37.91078|40.23761|5.0|Şeyh Mutahhar Camii (Dört Ayaklı Minare)
+Y1284|37.91500|40.24050|5.0|Fatih Paşa (Kurşunlu) Camii
+Y1285|37.90700|40.23400|5.0|Hüsrev Paşa Camii
+Y1286|37.91089|40.23021|5.0|Melek Ahmet Paşa Camii
+Y1287|37.91154|40.23234|5.0|Şeyh Safa Camii
+Y1288|37.06031|37.37569|5.0|Kurtuluş Camii (Surp Asdvadzadzin Kilisesi)
+Y1289|37.06194|37.38833|5.0|Boyacı (Kadı Kemalettin) Camii
+Y1290|40.65300|35.83600|5.0|Yörgüç Paşa Camii
+Y1291|40.65100|35.83000|5.0|Mehmet Paşa Camii (Amasya)
+Y1292|40.64935|35.82319|5.0|Halifet Gazi Kümbeti
+Y1293|40.97017|34.80056|5.0|Koyunbaba Köprüsü
+Y1294|41.67648|26.54375|5.0|Şah Melek Paşa Camii
+Y1295|41.67583|26.54039|5.0|Gazi Mihal Bey Camii
+Y1296|41.68000|26.57000|5.0|Beylerbeyi Camii (Edirne)
+Y1297|38.08800|27.73800|5.0|Yeşil İmaret (Yahşi Bey) Camii
+Y1298|37.91514|40.23649|5.0|Nebi Camii (Diyarbakır)
+Y1299|37.91000|40.22900|5.0|İskender Paşa Camii (Diyarbakır)
+Y1300|37.90800|40.23200|5.0|Ali Paşa Camii (Diyarbakır)
+Y1301|37.91344|40.24162|5.0|Nasuh Paşa Camii
+Y1302|35.18000|33.36528|5.0|Ayios Loukas Kilisesi (Lefkoşa)
