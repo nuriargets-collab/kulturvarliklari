@@ -18,7 +18,7 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 120
     permissions:
       contents: read
       actions: read
@@ -120,14 +120,19 @@ jobs:
           L=["set ftp:ssl-allow no","set net:timeout 60","set net:max-retries 5","set net:reconnect-interval-base 10","set cmd:fail-exit no",
              'open -u "$FU","$FP" "$HOST"'.replace("$FU",os.environ["FU"].replace('"','\\"')).replace("$FP",os.environ["FP"].replace('"','\\"')).replace("$HOST",os.environ["HOST"]),
              "cd public_html"]
-          for d in sorted({os.path.dirname(p) for p in deg if os.path.dirname(p)}): L.append("mkdir -p -f "+q(d))
-          for p in deg: L.append("put -O "+q(os.path.dirname(p) or ".")+" "+q(p))
-          for p in sil: L.append("rm -f "+q(p))
-          open("yukle.lftp","w").write("\n".join(L)+"\n")
+          # R19: önce klasörler ve silmeler, sonra dosyalar 4 paralel bağlantıyla (çok dosyalı yayınlar süre sınırına takılmasın)
+          M=L+["mkdir -p -f "+q(d) for d in sorted({os.path.dirname(p) for p in deg if os.path.dirname(p)})]+["rm -f "+q(p) for p in sil]
+          open("yukle0.lftp","w").write("\n".join(M)+"\n")
+          K=4 if len(deg)>40 else 1
+          for i in range(K):
+              P=L+["put -O "+q(os.path.dirname(p) or ".")+" "+q(p) for p in deg[i::K]]
+              open(f"yukle{i+1}.lftp","w").write("\n".join(P)+"\n")
+          open("parca.txt","w").write(str(K))
           PY
-          echo "$(wc -l < degisen.txt) dosya tek tek yükleniyor, $(wc -l < silinen.txt) dosya siliniyor…"
-          lftp -f yukle.lftp > lftp.log 2>&1 || true
-          rm -f yukle.lftp
+          echo "$(wc -l < degisen.txt) dosya $(cat parca.txt) paralel bağlantıyla yükleniyor, $(wc -l < silinen.txt) dosya siliniyor…"
+          lftp -f yukle0.lftp > lftp0.log 2>&1 || true
+          for i in $(seq 1 $(cat parca.txt)); do lftp -f yukle$i.lftp > lftp$i.log 2>&1 & done; wait
+          cat lftp*.log > lftp.log; rm -f yukle*.lftp
           H=$(grep -ciE "access failed|login failed|fatal error|not connected|could not" lftp.log || true)
           echo "Hata satırı: $H"; grep -iE "access failed|login failed|fatal error|not connected|could not" lftp.log | grep -v "rm: " | head -5 || true
           # silme hataları (dosya zaten yoksa) önemsizdir; yükleme hatası varsa eski yönteme geç
