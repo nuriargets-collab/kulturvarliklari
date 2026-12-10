@@ -1276,3 +1276,23 @@ Y1359|Fidan Han (Bursa)|Bursa
 Y1360|Kaya Çelebi Camii (Eski Van)|Van
 Y1361|Burdur Ulu Camii|Burdur
 Y1362|Tabakhane Mescidi (Gazimağusa)|Gazimağusa
+Y1363|Şemsi Paşa (Kuşkonmaz) Camii|İstanbul
+Y1364|Arap Camii (Galata)|İstanbul
+Y1365|Vefa Kilise Camii (Molla Gürani Camii)|İstanbul
+Y1366|Koca Mustafa Paşa (Sünbül Efendi) Camii|İstanbul
+Y1367|Gül Camii (İstanbul)|İstanbul
+Y1368|Mimar Sinan Türbesi|İstanbul
+Y1369|Barbaros Hayreddin Paşa Türbesi|İstanbul
+Y1370|Cağaloğlu Hamamı|İstanbul
+Y1371|Ayasofya Hürrem Sultan Hamamı|İstanbul
+Y1372|Sadreddin Konevi Camii ve Türbesi|Konya
+Y1373|Hasbey Darülhuffazı|Konya
+Y1374|İasos Antik Kenti|Muğla
+Y1375|Tahmis Kahvesi|Gaziantep
+Y1376|Bayazhan (Gaziantep Kent Müzesi)|Gaziantep
+Y1377|İsmail Fakirullah Türbesi ve Işık Hadisesi (Tillo)|Siirt
+Y1378|Torumtay Türbesi|Amasya
+Y1379|Seyyid Burhaneddin Türbesi|Kayseri
+Y1380|Kossuth Evi Müzesi|Kütahya
+Y1381|Firuz Ağa Camii|İstanbul
+Y1382|Panagia Chrysopolitissa Kilisesi (Girne)|Girne

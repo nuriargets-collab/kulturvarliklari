@@ -1307,3 +1307,23 @@ Y1359|40.18505|29.06413|5.0|Fidan Han (Bursa)
 Y1360|38.49776|43.34077|5.0|Kaya Çelebi Camii (Eski Van)
 Y1361|37.71742|30.28633|5.0|Burdur Ulu Camii
 Y1362|35.12630|33.93700|5.0|Tabakhane Mescidi (Gazimağusa)
+Y1363|41.02583|29.01139|5.0|Şemsi Paşa (Kuşkonmaz) Camii
+Y1364|41.02432|28.97104|5.0|Arap Camii (Galata)
+Y1365|41.01639|28.96028|5.0|Vefa Kilise Camii (Molla Gürani Camii)
+Y1366|41.00336|28.92868|5.0|Koca Mustafa Paşa (Sünbül Efendi) Camii
+Y1367|41.02682|28.95618|5.0|Gül Camii (İstanbul)
+Y1368|41.01724|28.96394|5.0|Mimar Sinan Türbesi
+Y1369|41.04194|29.00694|5.0|Barbaros Hayreddin Paşa Türbesi
+Y1370|41.01069|28.97564|5.0|Cağaloğlu Hamamı
+Y1371|41.00732|28.97928|5.0|Ayasofya Hürrem Sultan Hamamı
+Y1372|37.86921|32.48261|5.0|Sadreddin Konevi Camii ve Türbesi
+Y1373|37.86933|32.49510|5.0|Hasbey Darülhuffazı
+Y1374|37.27952|27.58455|5.0|İasos Antik Kenti
+Y1375|37.06122|37.38772|5.0|Tahmis Kahvesi
+Y1376|37.06149|37.37084|5.0|Bayazhan (Gaziantep Kent Müzesi)
+Y1377|37.94914|42.00971|5.0|İsmail Fakirullah Türbesi ve Işık Hadisesi (Tillo)
+Y1378|40.64973|35.82007|5.0|Torumtay Türbesi
+Y1379|38.71629|35.49755|5.0|Seyyid Burhaneddin Türbesi
+Y1380|39.42262|29.98702|5.0|Kossuth Evi Müzesi
+Y1381|41.00771|28.97629|5.0|Firuz Ağa Camii
+Y1382|35.34135|33.31972|5.0|Panagia Chrysopolitissa Kilisesi (Girne)
