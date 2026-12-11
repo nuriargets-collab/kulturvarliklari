@@ -34,7 +34,7 @@ for x in L:
         j=get(C+urllib.parse.urlencode({"action":"query","format":"json","list":"geosearch","gscoord":f'{x["lat"]}|{x["lng"]}',"gsradius":600,"gsnamespace":6,"gslimit":30}))
         titles+=[(m["title"],"geo",2,round(m.get("dist",0))) for m in (j.get("query") or {}).get("geosearch",[])]
     for q in {x["name"], x.get("en") or x["name"]}:
-        j=get(C+urllib.parse.urlencode({"action":"query","format":"json","list":"search","srsearch":q,"srnamespace":6,"srlimit":15}))
+        j=get(C+urllib.parse.urlencode({"action":"query","format":"json","list":"search","srsearch":q,"srnamespace":6,"srlimit":40}))
         titles+=[(m["title"],"ara",3,None) for m in (j.get("query") or {}).get("search",[])]
     seen={}; 
     for t in titles:
@@ -51,7 +51,7 @@ for x in L:
             t=seen.get(pg["title"]) or ("", "ara",3,None)
             cands.append({"title":pg["title"],"src":t[1],"pr":t[2],"dist":t[3],"lic":lic,"artist":art,"page":ii.get("descriptionurl"),"thumb":ii.get("thumburl"),"url":ii.get("url"),"w":ii.get("width"),"h":ii.get("height")})
     cands.sort(key=lambda c:(c["pr"], c["dist"] if c["dist"] is not None else 0))
-    cands=cands[:6]
+    cands=cands[:12]
     for k,c in enumerate(cands):
         b=get(c["thumb"],raw=True)
         if b: open(f"out/t/{sid}_{k}.jpg","wb").write(b)

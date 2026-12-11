@@ -10,10 +10,10 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        sh: [0,1,2,3]
+        sh: [0]
     steps:
       - uses: actions/checkout@v4
-      - run: python3 tara.py ${{ matrix.sh }} 4
+      - run: python3 tara.py ${{ matrix.sh }} 1
       - name: dala yaz
         run: |
           cd out && git init -q && git checkout -q -b gorsel-veri-tara${{ matrix.sh }} && git add -A
