@@ -1301,15 +1301,12 @@ Y1385|Taşkale Tahıl Ambarları|Karaman
 Y1386|Aynalı Mağara|Amasya
 Y1387|Güzelyurt Kilise Camii (Aziz Gregorios Kilisesi)|Aksaray
 Y1388|Temenni Tepesi ve Kılıçarslan Türbesi|Nevşehir
-Y1389|Trilye Fatih Camii (Hagios Stephanos Kilisesi)|Bursa
 Y1390|Vize Kalesi|Kırklareli
 Y1391|Kıyıköy Kalesi ve Aya Nikola Manastırı|Kırklareli
 Y1392|Sığacık Kalesi|İzmir
 Y1393|Öküz Mehmet Paşa Kervansarayı|Aydın
 Y1394|Mut Kalesi|Mersin
 Y1395|Niğde Kalesi ve Saat Kulesi|Niğde
-Y1396|Niğde Alaaddin Camii|Niğde
-Y1397|Seyyid Battal Gazi Külliyesi|Eskişehir
 Y1398|Şücaeddin Veli Külliyesi|Eskişehir
 Y1399|Eğirdir Kalesi|Isparta
 Y1400|Akşehir Taş Medrese (Taş Eserler Müzesi)|Konya

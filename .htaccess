@@ -35,6 +35,9 @@ RewriteRule ^(.*/)?eserler/amazon-kraliceleri-mozaigi-2\.html$ /$1eserler/amazon
 RewriteRule ^(.*/)?yer/kilitbahir-kalesi\.html$ /$1yer/kilitbahir-kale-muzesi.html [L,R=301]
 RewriteRule ^(.*/)?yer/kossuth-evi-muzesi\.html$ /$1yer/kossouth-evi-muzesi.html [L,R=301]
 RewriteRule ^(.*/)?yer/zengibar-kalesi-isaura\.html$ /$1yer/isaura-zengibar-kalesi.html [L,R=301]
+RewriteRule ^(.*/)?yer/trilye-fatih-camii-hagios-stephanos-kilisesi\.html$ /$1yer/tirilye-fatih-camii-hagios-stephanos-kilisesi.html [L,R=301]
+RewriteRule ^(.*/)?yer/nigde-alaaddin-camii\.html$ /$1yer/nigde-alaeddin-camii.html [L,R=301]
+RewriteRule ^(.*/)?yer/seyyid-battal-gazi-kulliyesi\.html$ /$1yer/nakoleia-ve-seyitgazi-kulliyesi.html [L,R=301]
 RewriteRule ^(.*/)?yer/semsi-pasa-kuskonmaz-camii\.html$ /$1yer/semsi-ahmet-pasa-camii.html [L,R=301]
 RewriteRule ^(.*/)?yer/ismail-fakirullah-turbesi-ve-isik-hadisesi-tillo\.html$ /$1yer/ismail-fakirullah-turbesi.html [L,R=301]
 # kopya kayıtlar birleştirildi (2026-12-04)
