@@ -1,0 +1,629 @@
+{
+"Y1383": {
+"nom": [
+[
+"Bukoleon Palace, Istanbul",
+[
+[
+"Bukoleon Sarayı Kalıntıları, Sarayburnu  - Yedikule Bisiklet/Yaya Yolu, Küçük Ayasofya Mahallesi, İstanbul, Fatih, İstanbul, Marmara Bölgesi",
+"41.0024495",
+"28.9758350",
+"archaeological_site"
+]
+]
+],
+[
+"Bukoleon Sarayı",
+[
+[
+"Bukoleon Sarayı Kalıntıları, Sarayburnu  - Yedikule Bisiklet/Yaya Yolu, Küçük Ayasofya Mahallesi, İstanbul, Fatih, İstanbul, Marmara Bölgesi",
+"41.0024495",
+"28.9758350",
+"archaeological_site"
+]
+]
+]
+],
+"wd": [
+[
+"Bukoleon Sarayı",
+"Q1003322",
+"Bukoleon Sarayı",
+41.0025,
+28.97555556
+],
+[
+"Bukoleon Sarayı",
+"Q133493236",
+"Bukoleon Sarayı Fener Kulesi",
+41.0024071,
+28.9768257
+],
+[
+"Bukoleon Sarayı",
+"Q135430004",
+"Bukoleon Sarayı Merdiveni Altındaki Sarnıç",
+41.00236327089625,
+28.975697324285647
+]
+]
+},
+"Y1384": {
+"nom": [
+[
+"Manazan Mağaraları, Taşkale",
+[]
+],
+[
+"Manazan, Karaman",
+[
+[
+"Manazan Mağaraları, Karaman Merkez, Karaman, İç Anadolu Bölgesi, Türkiye",
+"37.1439153",
+"33.5680286",
+"locality"
+]
+]
+]
+],
+"wd": []
+},
+"Y1385": {
+"nom": [
+[
+"Taşkale, Karaman",
+[
+[
+"Taşkale, Karaman Merkez, Karaman, İç Anadolu Bölgesi, Türkiye",
+"37.1417104",
+"33.6121344",
+"village"
+]
+]
+],
+[
+"Taşkale Tahıl Ambarları",
+[
+[
+"Tarihi tahıl ambarları, 70-02, Taşkale, Karaman Merkez, Karaman, İç Anadolu Bölgesi, Türkiye",
+"37.1398063",
+"33.6062184",
+"attraction"
+]
+]
+]
+],
+"wd": [
+[
+"Taşkale Tahıl Ambarları",
+"Q133817645",
+"Taşkale Tahıl Ambarları",
+37.1398048,
+33.6062202
+]
+]
+},
+"Y1386": {
+"nom": [
+[
+"Aynalı Mağara, Amasya",
+[
+[
+"Aynalı Mağara Sokak, Göllü Bağları, Göllü Bağları Mahallesi, Amasya Merkez, Amasya, Karadeniz Bölgesi, 05000, Türkiye",
+"40.6727175",
+"35.8367008",
+"residential"
+]
+]
+],
+[
+"Aynalımağara Amasya",
+[]
+]
+],
+"wd": [
+[
+"Aynalı Mağara",
+"Q116169871",
+"Aynalı Mağara",
+40.6717383,
+35.8425783
+],
+[
+"Aynalı Mağara",
+"Q134728154",
+"Aynalı Mağara Kral Mezarı",
+40.6724777,
+35.8492279
+]
+]
+},
+"Y1387": {
+"nom": [
+[
+"Kilise Camii, Güzelyurt, Aksaray",
+[
+[
+"Güzelyurt Kilise Camii, 68-26, Güzelyurt, Aksaray, İç Anadolu Bölgesi, Türkiye",
+"38.2758260",
+"34.3711044",
+"place_of_worship"
+]
+]
+],
+[
+"Aziz Gregorios Kilisesi Güzelyurt",
+[]
+]
+],
+"wd": []
+},
+"Y1388": {
+"nom": [
+[
+"Temenni Tepesi, Ürgüp",
+[]
+],
+[
+"Kılıçarslan Türbesi Ürgüp",
+[]
+]
+],
+"wd": [
+[
+"Temenni Tepesi",
+"Q136897368",
+null,
+38.6313,
+34.9108
+]
+]
+},
+"Y1389": {
+"nom": [
+[
+"Fatih Camii, Zeytinbağı, Mudanya",
+[
+[
+"Fatih Camii, 16-77, Tirilye, Mudanya, Bursa, Marmara Bölgesi, Türkiye",
+"40.3930419",
+"28.7968510",
+"place_of_worship"
+]
+]
+],
+[
+"Trilye Fatih Camii",
+[
+[
+"Fatih Camii, 16-77, Tirilye, Mudanya, Bursa, Marmara Bölgesi, Türkiye",
+"40.3930419",
+"28.7968510",
+"place_of_worship"
+]
+]
+]
+],
+"wd": []
+},
+"Y1390": {
+"nom": [
+[
+"Ayışığı Manastırı, Ayvalık",
+[
+[
+"Ayışığı Manastırı, Maden Caddesi, Birinci Köy, Namık Kemal Mahallesi, Ayvalık, Balıkesir, Marmara Bölgesi, Türkiye",
+"39.3862545",
+"26.6551979",
+"place_of_worship"
+]
+]
+],
+[
+"Moonlight Monastery Cunda",
+[]
+]
+],
+"wd": [
+[
+"Ayışığı Manastırı",
+"Q131526434",
+"Agios Dimitrios ta Selina",
+39.386373,
+26.655378
+]
+]
+},
+"Y1391": {
+"nom": [
+[
+"Vize Kalesi, Kırklareli",
+[
+[
+"Vize Kalesi Su Kulesi, Meydanlık Sokak, Mehmet Akif Mahallesi, Vize, Kırklareli, Marmara Bölgesi, 39400, Türkiye",
+"41.5793223",
+"27.7656422",
+"ruins"
+],
+[
+"Vize Kalesi Dış Kale Koruma Burcu, Meydanlık Sokak, Mehmet Akif Mahallesi, Vize, Kırklareli, Marmara Bölgesi, 39400, Türkiye",
+"41.5788659",
+"27.7661354",
+"tower"
+],
+[
+"Vize Kalesi Kalıntıları, Hisar Caddesi, Mehmet Akif Mahallesi, Vize, Kırklareli, Marmara Bölgesi, 39400, Türkiye",
+"41.5771587",
+"27.7679332",
+"ruins"
+],
+[
+"Vize Kalesi Hamam Yapısı, Meydanlık Sokak, Kale Mahallesi, Vize, Kırklareli, Marmara Bölgesi, 39400, Türkiye",
+"41.5784862",
+"27.7659826",
+"ruins"
+]
+]
+],
+[
+"Vize Castle",
+[]
+]
+],
+"wd": [
+[
+"Vize Kalesi",
+"Q52791236",
+"Vize Kalesi",
+41.57727,
+27.7679
+],
+[
+"Vize Kalesi",
+"Q135035047",
+"Vize Kalesi Dış Kale Koruma Burcu",
+41.578905329188885,
+27.766327509881723
+],
+[
+"Vize Kalesi",
+"Q139429494",
+"Vize Kalesi Su Kulesi",
+41.5793792476154,
+27.7656459785903
+],
+[
+"Vize Kalesi",
+"Q139428338",
+"Vize Kalesi Hamam Yapısı",
+41.5784482727715,
+27.7659885940386
+]
+]
+},
+"Y1392": {
+"nom": [
+[
+"Kıyıköy Kalesi",
+[
+[
+"Kıyıköy Kalesi Liman Kapısı, Kıyıköy Limanı, Güven Mahallesi, Kıyıköy, Vize, Kırklareli, Marmara Bölgesi, 39480, Türkiye",
+"41.6331717",
+"28.0981745",
+"ruins"
+]
+]
+],
+[
+"Kıyıköy, Vize",
+[
+[
+"Kıyıköy, Vize, Kırklareli, Marmara Bölgesi, 39480, Türkiye",
+"41.6347531",
+"28.0957289",
+"administrative"
+]
+]
+]
+],
+"wd": [
+[
+"Kıyıköy Kalesi",
+"Q131901951",
+"Kıyıköy Kalesi",
+41.6337037,
+28.092674
+],
+[
+"Kıyıköy Kalesi",
+"Q134728553",
+"Kıyıköy Kalesi Liman Kapısı",
+41.6331749,
+28.0983181
+]
+]
+},
+"Y1393": {
+"nom": [
+[
+"Sığacık Kalesi, Seferihisar",
+[
+[
+"Sığacık Kalesi, Liman Caddesi, Sığacık Mahallesi, Seferihisar, İzmir, Ege Bölgesi, 35460, Türkiye",
+"38.1945123",
+"26.7844611",
+"castle"
+]
+]
+],
+[
+"Sığacık Castle",
+[
+[
+"Sığacık Kalesi, Liman Caddesi, Sığacık Mahallesi, Seferihisar, İzmir, Ege Bölgesi, 35460, Türkiye",
+"38.1945123",
+"26.7844611",
+"castle"
+]
+]
+]
+],
+"wd": [
+[
+"Sığacık Kalesi",
+"Q6045692",
+"Sığacık Kalesi",
+38.194444444444,
+26.784444444444
+]
+]
+},
+"Y1394": {
+"nom": [
+[
+"Öküz Mehmet Paşa Kervansarayı, Kuşadası",
+[
+[
+"Öküz Mehmet Paşa Kervansarayı, Mahmut Esat Bozkurt Caddesi, Grand Bazaar, Dağ Mahallesi, Kuşadası, Aydın, Ege Bölgesi, 90400, Türkiye",
+"37.8602433",
+"27.2563603",
+"commercial"
+]
+]
+],
+[
+"Kuşadası Kervansarayı",
+[
+[
+"Öküz Mehmet Paşa Kervansarayı, Barbaros Bulvarı, Dağ Mahallesi, Kuşadası, Aydın, Ege Bölgesi, 90400, Türkiye",
+"37.8602433",
+"27.2563603",
+"attraction"
+]
+]
+]
+],
+"wd": [
+[
+"Öküz Mehmet Paşa Kervansarayı",
+"Q16896105",
+"Öküz Mehmet Paşa Kervansarayı",
+37.8603,
+27.2566
+]
+]
+},
+"Y1395": {
+"nom": [
+[
+"Mut Kalesi, Mersin",
+[
+[
+"Mut Kalesi, Cumhuriyet Caddesi, Karşıyaka, Barabanlı, Mut, Mersin, Akdeniz Bölgesi, 33600, Türkiye",
+"36.6444132",
+"33.4346482",
+"attraction"
+]
+]
+],
+[
+"Mut Castle",
+[
+[
+"Mut Kalesi, Cumhuriyet Caddesi, Karşıyaka, Barabanlı, Mut, Mersin, Akdeniz Bölgesi, 33600, Türkiye",
+"36.6444132",
+"33.4346482",
+"attraction"
+]
+]
+]
+],
+"wd": [
+[
+"Mut Kalesi",
+"Q6943631",
+"Mut Kalesi",
+36.64444444,
+33.43388889
+]
+]
+},
+"Y1396": {
+"nom": [
+[
+"Niğde Kalesi",
+[
+[
+"Nigde Kalesi, Murat Zeren Caddesi, Niğde, Kale Mah., Kale Mahallesi, Niğde Merkez, Niğde, İç Anadolu Bölgesi, 51100, Türkiye",
+"37.9683391",
+"34.6794378",
+"attraction"
+]
+]
+],
+[
+"Alaaddin Tepesi, Niğde",
+[]
+]
+],
+"wd": [
+[
+"Niğde Kalesi",
+"Q93392457",
+"Niğde Kalesi",
+37.96816666666667,
+34.679611111111114
+]
+]
+},
+"Y1397": {
+"nom": [
+[
+"Alaaddin Camii, Niğde",
+[
+[
+"Alaaddin Camii, Kunt Sokak, Niğde, Kale Mah., Kale Mahallesi, Niğde Merkez, Niğde, İç Anadolu Bölgesi, 51100, Türkiye",
+"37.9663822",
+"34.6787622",
+"place_of_worship"
+]
+]
+],
+[
+"Niğde Alaaddin Mosque",
+[]
+]
+],
+"wd": []
+},
+"Y1398": {
+"nom": [
+[
+"Seyyid Battal Gazi Külliyesi, Seyitgazi",
+[]
+],
+[
+"Battal Gazi Türbesi Seyitgazi",
+[]
+]
+],
+"wd": [
+[
+"Seyyid Battal Gazi Külliyesi",
+"Q135822218",
+"Seyyid Battal Gazi Külliyesi Avlusundaki Çeşme",
+39.442206878707,
+30.6943665208329
+],
+[
+"Seyyid Battal Gazi Külliyesi",
+"Q134732091",
+"Seyyid Battal Gazi Külliyesi İmareti",
+39.442421,
+30.6946564
+]
+]
+},
+"Y1399": {
+"nom": [
+[
+"Şücaeddin Veli Külliyesi, Seyitgazi",
+[]
+],
+[
+"Şücaattin Veli Türbesi",
+[]
+]
+],
+"wd": []
+},
+"Y1400": {
+"nom": [
+[
+"Eğirdir Kalesi",
+[
+[
+"Eğirdir Kalesi, Uzun Sokak, Camii Mahallesi, Eğirdir Belediyesi, Eğirdir, Isparta, Akdeniz Bölgesi, 32500, Türkiye",
+"37.8760737",
+"30.8530780",
+"castle"
+]
+]
+],
+[
+"Eğirdir Castle, Isparta",
+[
+[
+"Eğirdir Kalesi, Uzun Sokak, Camii Mahallesi, Eğirdir Belediyesi, Eğirdir, Isparta, Akdeniz Bölgesi, 32500, Türkiye",
+"37.8760737",
+"30.8530780",
+"castle"
+]
+]
+]
+],
+"wd": [
+[
+"Eğirdir Kalesi",
+"Q66686334",
+"Eğirdir Kalesi",
+37.875833333333,
+30.853333333333
+]
+]
+},
+"Y1401": {
+"nom": [
+[
+"Taş Medrese, Akşehir",
+[
+[
+"Taş Medrese Taş Eserler Müzesi, Dr.Aziz Perkün Caddesi, Altunkalem Mahallesi, Akşehir, Konya, İç Anadolu Bölgesi, 42550, Türkiye",
+"38.3597980",
+"31.4094431",
+"building"
+]
+]
+],
+[
+"Akşehir Taş Medrese Müzesi",
+[
+[
+"Taş Medrese Taş Eserler Müzesi, Dr.Aziz Perkün Caddesi, Altunkalem Mahallesi, Akşehir, Konya, İç Anadolu Bölgesi, 42550, Türkiye",
+"38.3597980",
+"31.4094431",
+"building"
+]
+]
+]
+],
+"wd": []
+},
+"Y1402": {
+"nom": [
+[
+"Melandryna Monastery, Kyrenia",
+[
+[
+"Monastery of Panagia Melandryna, D.10, Lookout - Bahamas homes, Bahçeli, Çatalköy-Esentepe Belediyesi, Girne ilçesi, Gazimağusa ilçesi, Kuze",
+"35.3483897",
+"33.6084572",
+"monastery"
+]
+]
+],
+[
+"Panagia Melandryna",
+[
+[
+"Monastery of Panagia Melandryna, D.10, Lookout - Bahamas homes, Bahçeli, Çatalköy-Esentepe Belediyesi, Girne ilçesi, Gazimağusa ilçesi, Kuze",
+"35.3483897",
+"33.6084572",
+"monastery"
+]
+]
+]
+],
+"wd": []
+}
+}
