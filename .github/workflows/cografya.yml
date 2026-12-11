@@ -1,0 +1,31 @@
+name: gorselindir
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  k:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: indir
+        run: |
+          mkdir -p out/full
+          python3 - <<'PY'
+          import urllib.request, urllib.parse, time, json
+          H={"User-Agent":"kulturvarliklari-gorsel/1.0 (iletisim@kulturvarliklari.com.tr)"}
+          L=json.load(open("liste.json"))
+          for s,t in L.items():
+              for i in range(3):
+                  try:
+                      j=json.loads(urllib.request.urlopen(urllib.request.Request("https://commons.wikimedia.org/w/api.php?"+urllib.parse.urlencode({"action":"query","format":"json","prop":"imageinfo","iiprop":"url","iiurlwidth":1920,"titles":t}),headers=H),timeout=60).read())
+                      u=list(j["query"]["pages"].values())[0]["imageinfo"][0]["thumburl"]
+                      open(f"out/full/{s}.jpg","wb").write(urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=90).read()); print(s,"ok"); break
+                  except Exception as e: print(s,e); time.sleep(5)
+              time.sleep(1)
+          PY
+      - name: sonucu dala yaz
+        run: |
+          cd out && git init -q && git checkout -q -b gorsel-veri-dlt && git add -A
+          git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm full
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" gorsel-veri-dlt
