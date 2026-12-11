@@ -1,8 +1,8 @@
-{"Y1415": {"nom": ["Arap Baba Türbesi, Harput", "Arap Baba Mescidi, Elazığ", "Harput, Elazığ"], "wd": ["Arap Baba Türbesi"]},
-"Y1416": {"nom": ["Kurşunlu Camii, Harput", "Kurşunlu Cami, Elazığ", "Harput, Elazığ"], "wd": ["Kurşunlu Camii"]},
-"Y1417": {"nom": ["İzmit Saat Kulesi", "Saat Kulesi, İzmit", "Hürriyet Caddesi, İzmit"], "wd": ["İzmit Saat Kulesi"]},
-"Y1418": {"nom": ["Iğdır Kervansarayı", "Harmandöven, Iğdır", "Kervansaray, Iğdır"], "wd": ["Iğdır Kervansarayı"]},
-"Y1419": {"nom": ["Iğdır Kalesi", "Korhan Kalesi, Iğdır", "Korhan, Iğdır"], "wd": ["Iğdır Kalesi"]},
-"Y1420": {"nom": ["Koçbaşlı Açık Hava Müzesi, Karakoyunlu", "Karakoyunlu, Iğdır"], "wd": []},
-"Y1421": {"nom": ["Ferhat Su Kanalı, Amasya", "Ferhat ile Şirin Aşıklar Müzesi, Amasya", "Ferhatarası, Amasya"], "wd": ["Ferhat Su Kanalı"]},
-"Y1422": {"nom": ["Folk Art Museum, Kyrenia", "Halk Sanatları Müzesi, Girne", "Kyrenia Harbour"], "wd": []}}
+{"Y1423": {"nom": ["Saat Kulesi, Yozgat", "Cumhuriyet Meydanı, Yozgat"], "wd": ["Yozgat Saat Kulesi"]},
+"Y1424": {"nom": ["Çelebi Mehmet Camii, Söğüt", "Çarşı Camii, Söğüt", "Söğüt, Bilecik"], "wd": ["Çelebi Sultan Mehmed Camii Söğüt"]},
+"Y1425": {"nom": ["Tuz Mağarası, Çankırı", "Çankırı Tuz Madeni", "Çivi, Çankırı"], "wd": ["Çankırı Tuz Mağarası"]},
+"Y1426": {"nom": ["Hasandede Camii, Kırıkkale", "Hasandede Türbesi", "Hasandede, Kırıkkale"], "wd": []},
+"Y1427": {"nom": ["Koçubaba Türbesi, Balışeyh", "Koçubaba, Balışeyh, Kırıkkale"], "wd": []},
+"Y1428": {"nom": ["Halef Sultan Zaviyesi, Tokat", "Halef Gazi Zaviyesi, Tokat", "Meydan, Tokat"], "wd": []},
+"Y1429": {"nom": ["Ulu Camii, Eski Van", "Van Ulu Camii", "Eski Van Şehri"], "wd": ["Van Ulu Camii"]},
+"Y1430": {"nom": ["Dr. Fazıl Küçük Müzesi, Lefkoşa", "Dr. Fazıl Küçük Museum, Nicosia", "Girne Caddesi, Lefkoşa"], "wd": []}}
