@@ -1,0 +1,268 @@
+{
+"Y1423": {
+"nom": [
+[
+"Saat Kulesi, Yozgat",
+[
+[
+"Saat Kulesi, Lise Caddesi, Medrese Mahallesi, Yozgat, Yozgat Merkez, Yozgat, İç Anadolu Bölgesi, 66100, Türkiye",
+"39.8221376",
+"34.8081413",
+"tower"
+]
+]
+],
+[
+"Cumhuriyet Meydanı, Yozgat",
+[
+[
+"Cumhuriyet Meydanı, Saraykent, Fatih Sultan Mehmet mahallesi, Saraykent, Yozgat, İç Anadolu Bölgesi, Türkiye",
+"39.6915473",
+"35.5101460",
+"tertiary"
+]
+]
+]
+],
+"wd": [
+[
+"Yozgat Saat Kulesi",
+"Q6004947",
+"Yozgat Saat Kulesi",
+39.82213888888889,
+34.808194444444446
+],
+[
+"Yozgat Saat Kulesi",
+"Q16876194",
+"Yozgat Saat Kulesi",
+39.8221,
+34.8082
+]
+]
+},
+"Y1424": {
+"nom": [
+[
+"Çelebi Mehmet Camii, Söğüt",
+[]
+],
+[
+"Çarşı Camii, Söğüt",
+[]
+],
+[
+"Söğüt, Bilecik",
+[
+[
+"Söğüt, Bilecik, Marmara Bölgesi, Türkiye",
+"40.0155518",
+"30.1814273",
+"administrative"
+]
+]
+]
+],
+"wd": []
+},
+"Y1425": {
+"nom": [
+[
+"Tuz Mağarası, Çankırı",
+[
+[
+"Tuz Mağarası, 18-27, Balıbağı, Çankırı Merkez, Çankırı, İç Anadolu Bölgesi, Türkiye",
+"40.5425800",
+"33.7600591",
+"cave_entrance"
+]
+]
+],
+[
+"Çankırı Tuz Madeni",
+[]
+],
+[
+"Çivi, Çankırı",
+[
+[
+"Çiviköy, Çankırı Merkez, Çankırı, İç Anadolu Bölgesi, Türkiye",
+"40.5923908",
+"33.7615560",
+"village"
+]
+]
+]
+],
+"wd": [
+[
+"Çankırı Tuz Mağarası",
+"Q139437289",
+"Çankırı Tuz Mağarası Tarihi",
+40.5441878,
+33.759613
+]
+]
+},
+"Y1426": {
+"nom": [
+[
+"Hasandede Camii, Kırıkkale",
+[]
+],
+[
+"Hasandede Türbesi",
+[]
+],
+[
+"Hasandede, Kırıkkale",
+[
+[
+"Hasandede, Kırıkkale Merkez, Kırıkkale, İç Anadolu Bölgesi, 71010, Türkiye",
+"39.7629800",
+"33.5108302",
+"village"
+]
+]
+]
+],
+"wd": []
+},
+"Y1427": {
+"nom": [
+[
+"Koçubaba Türbesi, Balışeyh",
+[]
+],
+[
+"Koçubaba, Balışeyh, Kırıkkale",
+[
+[
+"Koçubaba, Balışeyh, Kırıkkale, İç Anadolu Bölgesi, Türkiye",
+"40.0704405",
+"33.8787498",
+"village"
+]
+]
+]
+],
+"wd": []
+},
+"Y1428": {
+"nom": [
+[
+"Halef Sultan Zaviyesi, Tokat",
+[]
+],
+[
+"Halef Gazi Zaviyesi, Tokat",
+[]
+],
+[
+"Meydan, Tokat",
+[
+[
+"Meydan, Turhal, Tokat, Karadeniz Bölgesi, 60300, Türkiye",
+"40.3825574",
+"36.0925345",
+"suburb"
+]
+]
+]
+],
+"wd": []
+},
+"Y1429": {
+"nom": [
+[
+"Ulu Camii, Eski Van",
+[
+[
+"Van Ulu Camii, Eski Kale Yolu, Yalı Mahallesi, Van, İpekyolu, Van, Doğu Anadolu Bölgesi, 65210, Türkiye",
+"38.5008861",
+"43.3388959",
+"place_of_worship"
+],
+[
+"Edremit Ulu Camii, Ipek Yolu, Erenkent Mah., Elmalık, Edremit, Van, Doğu Anadolu Bölgesi, Türkiye",
+"38.4253302",
+"43.2617020",
+"place_of_worship"
+]
+]
+],
+[
+"Van Ulu Camii",
+[
+[
+"Van Ulu Camii, Eski Kale Yolu, Yalı Mahallesi, Van, İpekyolu, Van, Doğu Anadolu Bölgesi, 65210, Türkiye",
+"38.5008861",
+"43.3388959",
+"place_of_worship"
+]
+]
+],
+[
+"Eski Van Şehri",
+[]
+]
+],
+"wd": []
+},
+"Y1430": {
+"nom": [
+[
+"Dr. Fazıl Küçük Müzesi, Lefkoşa",
+[
+[
+"Dr. Fazıl Küçük Müzesi, 29 Ekim Sokak, İbrahimpaşa Mahallesi, Lefkoşa, Lefkoşa Türk Belediyesi, Lefkoşa ilçesi, Kuzey Kıbrıs, 99010, Κύπρος ",
+"35.1801608",
+"33.3616245",
+"museum"
+]
+]
+],
+[
+"Dr. Fazıl Küçük Museum, Nicosia",
+[
+[
+"Dr. Fazıl Küçük Müzesi, 29 Ekim Sokak, İbrahimpaşa Mahallesi, Lefkoşa, Lefkoşa Türk Belediyesi, Lefkoşa ilçesi, Kuzey Kıbrıs, 99010, Κύπρος ",
+"35.1801608",
+"33.3616245",
+"museum"
+]
+]
+],
+[
+"Girne Caddesi, Lefkoşa",
+[
+[
+"Girne Caddesi, İbrahimpaşa Mahallesi, Lefkoşa, Lefkoşa Türk Belediyesi, Lefkoşa ilçesi, Kuzey Kıbrıs, 99010, Κύπρος - Kıbrıs",
+"35.1799758",
+"33.3614591",
+"tertiary"
+],
+[
+"Girne Caddesi, İplik Pazarı Mahallesi, Lefkoşa, Lefkoşa Türk Belediyesi, Lefkoşa ilçesi, Kuzey Kıbrıs, 99010, Κύπρος - Kıbrıs",
+"35.1765062",
+"33.3610395",
+"pedestrian"
+],
+[
+"Girne Caddesi, Yenişehir, Yenişehir Mahallesi, Lefkoşa, Lefkoşa Türk Belediyesi, Lefkoşa ilçesi, Kuzey Kıbrıs, 99010, Κύπρος - Kıbrıs",
+"35.1817582",
+"33.3616787",
+"tertiary"
+],
+[
+"Girne Caddesi, İplik Pazarı Mahallesi, Lefkoşa, Lefkoşa Türk Belediyesi, Lefkoşa ilçesi, Kuzey Kıbrıs, 99010, Κύπρος - Kıbrıs",
+"35.1774260",
+"33.3611188",
+"residential"
+]
+]
+]
+],
+"wd": []
+}
+}
