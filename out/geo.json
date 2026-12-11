@@ -1,0 +1,104 @@
+{
+"Y1398": {
+"nom": [
+[
+"Şücaaddin Veli Türbesi, Seyitgazi",
+[
+[
+"Şücaaddin Veli Türbesi, Eskişehir-Afyonkarahisar Yolu, Kesenler, Seyitgazi, Eskişehir, İç Anadolu Bölgesi, Türkiye",
+"39.4508899",
+"30.6139648",
+"place_of_worship"
+]
+]
+],
+[
+"Aslanbeyli, Seyitgazi",
+[
+[
+"Aslanbeyli, Seyitgazi, Eskişehir, İç Anadolu Bölgesi, Türkiye",
+"39.4495735",
+"30.6131093",
+"village"
+]
+]
+],
+[
+"Sultan Şücaaddin Veli",
+[]
+]
+],
+"wd": [
+[
+"Seyyid Battal Gazi Külliyesi",
+"Q135822218",
+"Seyyid Battal Gazi Külliyesi Avlusundaki Çeşme",
+39.442206878707,
+30.6943665208329
+],
+[
+"Seyyid Battal Gazi Külliyesi",
+"Q134732091",
+"Seyyid Battal Gazi Külliyesi İmareti",
+39.442421,
+30.6946564
+]
+]
+},
+"Y1401": {
+"nom": [
+[
+"Yunus Paşa Camii, Taraklı",
+[
+[
+"Kurşunlu Camii, Alt Rüştüye Sokak, Ulucamii, Taraklı, Sakarya, Marmara Bölgesi, Türkiye",
+"40.3957773",
+"30.4923202",
+"place_of_worship"
+]
+]
+],
+[
+"Kurşunlu Camii Taraklı",
+[
+[
+"Kurşunlu Camii, Alt Rüştüye Sokak, Ulucamii, Taraklı, Sakarya, Marmara Bölgesi, Türkiye",
+"40.3957773",
+"30.4923202",
+"place_of_worship"
+]
+]
+]
+],
+"wd": [
+[
+"Yunus Paşa Camii",
+"Q127788374",
+"Yunus Paşa Camii",
+40.3959618,
+30.4921513
+]
+]
+},
+"Y1388": {
+"nom": [
+[
+"Temenni Tepesi",
+[]
+],
+[
+"Kılıçarslan Türbesi, Ürgüp",
+[]
+]
+],
+"wd": [
+[
+"Temenni Tepesi",
+"Q136897368",
+null,
+38.6313,
+34.9108
+]
+]
+}
+}
