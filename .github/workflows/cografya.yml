@@ -6,9 +6,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          curl -sv --max-time 25 -o /dev/null https://kulturvarliklari.com.tr/ 2>&1 | grep -E "Trying|Connected|HTTP/|timed|refused|error" | head
-          curl -s --max-time 25 -o /dev/null -w "ip:%{http_code}\n" -k https://89.252.183.243/ || true
-          curl -s --max-time 25 -o /dev/null -w "panel:%{http_code}\n" https://mremium8.guzelhosting.com:2083/ || true
-          curl -s --max-time 25 -o /dev/null -w "google:%{http_code}\n" https://www.google.com/ || true
-          curl -s --max-time 25 "https://check-host.net/check-http?host=https://kulturvarliklari.com.tr&max_nodes=3" -H "Accept: application/json"; echo
-          sleep 20; R=$(curl -s --max-time 25 "https://check-host.net/check-http?host=https://kulturvarliklari.com.tr&max_nodes=4" -H "Accept: application/json" | python3 -c "import json,sys;print(json.load(sys.stdin)['request_id'])"); sleep 15; curl -s --max-time 25 "https://check-host.net/check-result/$R"; echo
+          B=https://kulturvarliklari.com.tr
+          for u in /img/Y605.jpg /img/Y1056.jpg /img/Y1245.jpg /img/Y1245.webp /yer/kossouth-evi-muzesi.html /ses/ /yer/semsi-pasa-kuskonmaz-camii.html; do
+            R=$(curl -s --max-time 25 "https://check-host.net/check-http?host=$B$u&max_nodes=2" -H "Accept: application/json" | python3 -c "import json,sys;print(json.load(sys.stdin)['request_id'])"); sleep 12
+            echo "$u => $(curl -s --max-time 25 https://check-host.net/check-result/$R)"
+          done
