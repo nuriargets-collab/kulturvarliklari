@@ -1327,3 +1327,23 @@ Y1379|38.71629|35.49755|5.0|Seyyid Burhaneddin Türbesi
 Y1380|39.42262|29.98702|5.0|Kossuth Evi Müzesi
 Y1381|41.00771|28.97629|5.0|Firuz Ağa Camii
 Y1382|35.34135|33.31972|5.0|Panagia Chrysopolitissa Kilisesi (Girne)
+Y1383|41.00250|28.97556|5.0|Bukoleon Sarayı Kalıntıları
+Y1384|37.14392|33.56803|5.0|Manazan Mağaraları
+Y1385|37.13980|33.60622|5.0|Taşkale Tahıl Ambarları
+Y1386|40.67174|35.84258|5.0|Aynalı Mağara
+Y1387|38.27583|34.37110|5.0|Güzelyurt Kilise Camii (Aziz Gregorios Kilisesi)
+Y1388|38.63130|34.91080|5.0|Temenni Tepesi ve Kılıçarslan Türbesi
+Y1389|40.39304|28.79685|5.0|Trilye Fatih Camii (Hagios Stephanos Kilisesi)
+Y1390|41.57727|27.76790|5.0|Vize Kalesi
+Y1391|41.63370|28.09267|5.0|Kıyıköy Kalesi ve Aya Nikola Manastırı
+Y1392|38.19444|26.78444|5.0|Sığacık Kalesi
+Y1393|37.86030|27.25660|5.0|Öküz Mehmet Paşa Kervansarayı
+Y1394|36.64444|33.43389|5.0|Mut Kalesi
+Y1395|37.96817|34.67961|5.0|Niğde Kalesi ve Saat Kulesi
+Y1396|37.96638|34.67876|5.0|Niğde Alaaddin Camii
+Y1397|39.44232|30.69450|5.0|Seyyid Battal Gazi Külliyesi
+Y1398|39.45089|30.61396|5.0|Şücaeddin Veli Külliyesi
+Y1399|37.87583|30.85333|5.0|Eğirdir Kalesi
+Y1400|38.35980|31.40944|5.0|Akşehir Taş Medrese (Taş Eserler Müzesi)
+Y1401|40.39596|30.49215|5.0|Taraklı Yunus Paşa Camii
+Y1402|35.34839|33.60846|5.0|Panagia Melandryna Manastırı
