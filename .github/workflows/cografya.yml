@@ -6,12 +6,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          B=https://kulturvarliklari.com.tr
-          for u in /yer/semsi-pasa-kuskonmaz-camii.html /yer/ismail-fakirullah-turbesi-ve-isik-hadisesi-tillo.html /yer/kossuth-evi-muzesi.html; do echo "$u -> $(curl -s --max-time 30 -o /dev/null -w '%{http_code} %{redirect_url}' $B$u)"; done
-          echo "jpg(webp kabul): $(curl -s --max-time 30 -o /tmp/a -w '%{http_code} %{content_type} %{size_download}' -H 'Accept: image/webp,*/*' $B/img/Y1245.jpg)"
-          echo "jpg(eski tarayici): $(curl -s --max-time 30 -o /tmp/b -w '%{http_code} %{content_type} %{size_download}' $B/img/Y1245.jpg)"
-          echo "yeni foto Y605: $(curl -s --max-time 30 -o /dev/null -w '%{http_code} %{content_type}' $B/img/Y605.jpg)"
-          echo "yeni foto Y1056: $(curl -s --max-time 30 -o /dev/null -w '%{http_code} %{content_type}' $B/img/Y1056.jpg)"
-          echo "ds justify: $(curl -s --max-time 30 $B/ds.css | grep -c 'iki yana')"
-          echo "kossouth zaman: $(curl -s --max-time 30 $B/yer/kossouth-evi-muzesi.html | grep -c 'Macar Evi')"
-          echo "ana sayfa: $(curl -s --max-time 30 -o /dev/null -w '%{http_code}' $B/)"
+          curl -sv --max-time 25 -o /dev/null https://kulturvarliklari.com.tr/ 2>&1 | grep -E "Trying|Connected|HTTP/|timed|refused|error" | head
+          curl -s --max-time 25 -o /dev/null -w "ip:%{http_code}\n" -k https://89.252.183.243/ || true
+          curl -s --max-time 25 -o /dev/null -w "panel:%{http_code}\n" https://mremium8.guzelhosting.com:2083/ || true
+          curl -s --max-time 25 -o /dev/null -w "google:%{http_code}\n" https://www.google.com/ || true
+          curl -s --max-time 25 "https://check-host.net/check-http?host=https://kulturvarliklari.com.tr&max_nodes=3" -H "Accept: application/json"; echo
+          sleep 20; R=$(curl -s --max-time 25 "https://check-host.net/check-http?host=https://kulturvarliklari.com.tr&max_nodes=4" -H "Accept: application/json" | python3 -c "import json,sys;print(json.load(sys.stdin)['request_id'])"); sleep 15; curl -s --max-time 25 "https://check-host.net/check-result/$R"; echo
