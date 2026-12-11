@@ -161,7 +161,7 @@ Y115|37.43134|33.11713|5.0|Binbir Kilise
 Y116|38.47111|34.9475|5.0|Sobesos Antik Kenti (Şahinefendi)
 Y122|37.84806|34.61111|5.0|Tyana Antik Kenti ve Roma Havuzu (Kemerhisar)
 Y125|36.52556|34.17944|5.0|Kanlıdivane (Kanytelis)
-Y127|36.58083|33.92528|5.0|Olba Antik Kenti
+Y127|36.58438|33.96912|5.0|Olba Antik Kenti
 Y128|36.74194|34.54|5.0|Soli Pompeiopolis Antik Kenti
 Y129|36.48261|34.11973|5.0|Adamkayalar
 Y130|36.14417|33.32278|5.0|Kelenderis Antik Kenti
@@ -367,7 +367,6 @@ Y108|37.93333|32.41667|5.0|Sille ve Aya Elenia Kilisesi
 Y112|38.00393|32.67763|5.0|Zazadin Hanı
 Y113|38.24790|33.54670|5.0|Sultanhanı Kervansarayı
 Y114|38.44472|34.14139|5.0|Ağzıkara Han
-Y117|38.27722|34.37194|5.0|Güzelyurt Manastır Vadisi
 Y118|38.58419|34.89690|5.0|Mustafapaşa (Sinasos) Köyü
 Y120|38.72339|35.48685|5.0|Sahabiye Medresesi
 Y123|39.14516|34.16135|5.0|Cacabey Medresesi
@@ -572,7 +571,6 @@ Y618|38.86667|30.75000|5.0|Dokimeion Antik Kenti ve Mermer Ocakları
 Y619|38.69746|30.56915|5.0|Prymnessos Antik Kenti
 Y620|39.74417|26.56639|5.0|Kebrene Antik Kenti
 Y621|37.22902|39.75583|5.0|Viranşehir Surları (Tella-Konstantina)
-Y622|41.97403|33.76605|5.0|Abonuteikhos Antik Kenti
 Y623|37.32100|37.03600|5.0|Domuztepe Höyüğü
 Y624|37.51444|34.57944|5.0|Porsuk (Zeyve Höyük)
 Y625|35.40000|33.74200|5.0|Aphrodision Antik Kenti
@@ -1083,7 +1081,6 @@ Y1136|37.14000|37.93000|5.0|Horum Höyük
 Y1137|37.82540|40.71720|5.0|Kavuşan Höyük
 Y1138|37.91710|41.30420|5.0|Sumaki Höyük
 Y1139|37.80290|40.74260|5.0|Hakemi Use Höyüğü
-Y1140|36.87890|37.54560|5.0|Tilbeşar Höyüğü (Turbessel)
 Y1141|37.11990|38.84580|5.0|Kazane Höyük
 Y1142|37.52000|38.53000|5.0|Kumartepe
 Y1143|35.12260|33.94210|5.0|Ayios Nikolaos Kilisesi (Gazimağusa)

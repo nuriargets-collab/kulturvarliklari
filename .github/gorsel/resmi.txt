@@ -160,7 +160,6 @@ Y113|Sultanhanı Kervansarayı|Aksaray
 Y114|Ağzıkara Han|Aksaray
 Y115|Binbir Kilise|Karaman
 Y116|Sobesos Antik Kenti (Şahinefendi)|Nevşehir
-Y117|Güzelyurt Manastır Vadisi|Aksaray
 Y118|Mustafapaşa (Sinasos) Köyü|Nevşehir
 Y119|Mimar Sinan ve Kent Müzesi|Kayseri
 Y120|Sahabiye Medresesi|Kayseri
@@ -321,7 +320,6 @@ Y316|Amyzon Antik Kenti|Aydın
 Y317|Maşat Höyük|Tokat
 Y318|Sarissa (Kuşaklı) Hitit Kenti|Sivas
 Y319|Antiphellos Antik Tiyatrosu (Kaş)|Antalya
-Y320|Balıkesir Kuvâ-yı Milliye Müzesi|Balıkesir
 Y321|Etenna Antik Kenti|Antalya
 Y322|Neandreia Antik Kenti|Çanakkale
 Y323|Trebenna Antik Kenti|Antalya
@@ -542,7 +540,6 @@ Y618|Dokimeion Antik Kenti ve Mermer Ocakları|Afyonkarahisar
 Y619|Prymnessos Antik Kenti|Afyonkarahisar
 Y620|Kebrene Antik Kenti|Çanakkale
 Y621|Viranşehir Surları (Tella-Konstantina)|Şanlıurfa
-Y622|Abonuteikhos Antik Kenti|Kastamonu
 Y623|Domuztepe Höyüğü|Kahramanmaraş
 Y624|Porsuk (Zeyve Höyük)|Niğde
 Y625|Aphrodision Antik Kenti|Gazimağusa
@@ -1052,7 +1049,6 @@ Y1136|Horum Höyük|Gaziantep
 Y1137|Kavuşan Höyük|Diyarbakır
 Y1138|Sumaki Höyük|Batman
 Y1139|Hakemi Use Höyüğü|Diyarbakır
-Y1140|Tilbeşar Höyüğü (Turbessel)|Gaziantep
 Y1141|Kazane Höyük|Şanlıurfa
 Y1142|Kumartepe|Şanlıurfa
 Y1143|Ayios Nikolaos Kilisesi (Gazimağusa)|Gazimağusa
