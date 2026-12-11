@@ -1,0 +1,17 @@
+name: canlikontrol
+on:
+  workflow_dispatch:
+jobs:
+  k:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          B=https://kulturvarliklari.com.tr
+          for u in /yer/semsi-pasa-kuskonmaz-camii.html /yer/ismail-fakirullah-turbesi-ve-isik-hadisesi-tillo.html /yer/kossuth-evi-muzesi.html; do echo "$u -> $(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' $B$u)"; done
+          echo "jpg(webp kabul): $(curl -s -o /tmp/a -w '%{http_code} %{content_type} %{size_download}' -H 'Accept: image/webp,*/*' $B/img/Y1245.jpg)"
+          echo "jpg(eski tarayici): $(curl -s -o /tmp/b -w '%{http_code} %{content_type} %{size_download}' $B/img/Y1245.jpg)"
+          echo "yeni foto Y605: $(curl -s -o /dev/null -w '%{http_code} %{content_type}' $B/img/Y605.jpg)"
+          echo "yeni foto Y1056: $(curl -s -o /dev/null -w '%{http_code} %{content_type}' $B/img/Y1056.jpg)"
+          echo "ds justify: $(curl -s $B/ds.css | grep -c 'iki yana')"
+          echo "kossouth zaman: $(curl -s $B/yer/kossouth-evi-muzesi.html | grep -c 'Macar Evi')"
+          echo "ana sayfa: $(curl -s -o /dev/null -w '%{http_code}' $B/)"
