@@ -1,0 +1,241 @@
+{
+"Y1440": {
+"nom": [
+[
+"Ayvalık, Balıkesir",
+[
+[
+"Ayvalık, Balıkesir, Marmara Bölgesi, Türkiye",
+"39.3180962",
+"26.6916708",
+"administrative"
+]
+]
+],
+[
+"Saatli Camii, Ayvalık",
+[
+[
+"Saatli Cami, Saatli Cami Sokağı, Fevzipaşa-Vehbibey, Fevzipaşa-Vehbibey Mahallesi, Ayvalık, Balıkesir, Marmara Bölgesi, 10400, Türkiye",
+"39.3190741",
+"26.6940852",
+"place_of_worship"
+]
+]
+]
+],
+"wd": []
+},
+"Y1441": {
+"nom": [
+[
+"Kula, Manisa",
+[
+[
+"Kula, Manisa, Ege Bölgesi, 45170, Türkiye",
+"38.5468907",
+"28.6474338",
+"administrative"
+],
+[
+"Kula, Manisa, Ege Bölgesi, 45170, Türkiye",
+"38.5762170",
+"28.5485551",
+"volcano"
+]
+]
+]
+],
+"wd": []
+},
+"Y1442": {
+"nom": [
+[
+"Alaçatı Değirmenleri",
+[
+[
+"Alaçatı Yel Değirmenleri Parkı, Alaçatı Mahallesi, Çeşme, İzmir, Ege Bölgesi, Türkiye",
+"38.2862634",
+"26.3739948",
+"park"
+],
+[
+"Alaçatı Yel Değirmenleri, Uğur Mumcu Caddesi, Alaçatı Mahallesi, Çeşme, İzmir, Ege Bölgesi, 35937, Türkiye",
+"38.2861689",
+"26.3740317",
+"attraction"
+]
+]
+],
+[
+"Alaçatı, Çeşme",
+[
+[
+"Alaçatı Mahallesi, Çeşme, İzmir, Ege Bölgesi, 35937, Türkiye",
+"38.2847573",
+"26.3745176",
+"administrative"
+]
+]
+]
+],
+"wd": []
+},
+"Y1443": {
+"nom": [
+[
+"Zafer Kulesi, Göynük",
+[
+[
+"Zafer Kulesi, D160, Hacı Abdi Mahallesi, Tepebaşı, Göynük, Bolu, Karadeniz Bölgesi, Türkiye",
+"40.4002557",
+"30.7861281",
+"attraction"
+],
+[
+"Zafer Kulesi, D160, Hacı Abdi Mahallesi, Tepebaşı, Göynük, Bolu, Karadeniz Bölgesi, Türkiye",
+"40.4004427",
+"30.7863374",
+"viewpoint"
+]
+]
+],
+[
+"Göynük, Bolu",
+[
+[
+"Göynük, Bolu, Karadeniz Bölgesi, Türkiye",
+"40.3983169",
+"30.7866167",
+"administrative"
+]
+]
+]
+],
+"wd": []
+},
+"Y1444": {
+"nom": [
+[
+"Taraklı, Sakarya",
+[
+[
+"Taraklı, Sakarya, Marmara Bölgesi, Türkiye",
+"40.3965784",
+"30.4921608",
+"administrative"
+]
+]
+],
+[
+"Yunus Paşa Camii, Taraklı",
+[
+[
+"Kurşunlu Camii, Alt Rüştüye Sokak, Ulucamii, Taraklı, Sakarya, Marmara Bölgesi, Türkiye",
+"40.3957773",
+"30.4923202",
+"place_of_worship"
+]
+]
+]
+],
+"wd": []
+},
+"Y1445": {
+"nom": [
+[
+"Hamamönü, Ankara",
+[
+[
+"Hamamönü, Hacettepe Mahallesi, Altındağ, Ankara, İç Anadolu Bölgesi, 06230, Türkiye",
+"39.9334686",
+"32.8660778",
+"quarter"
+]
+]
+],
+[
+"Taceddin Sultan Camii, Ankara",
+[
+[
+"Taceddin Sultan Camii, M.Akif Ersoy Sokak, Hamamönü, Hacettepe Mahallesi, Altındağ, Ankara, İç Anadolu Bölgesi, 06230, Türkiye",
+"39.9326248",
+"32.8651391",
+"place_of_worship"
+]
+]
+]
+],
+"wd": []
+},
+"Y1446": {
+"nom": [
+[
+"Doğanbey, Söke",
+[
+[
+"Doğanbey Mahallesi, Söke, Aydın, Ege Bölgesi, Türkiye",
+"37.6182551",
+"27.1793857",
+"administrative"
+]
+]
+],
+[
+"Eski Doğanbey",
+[
+[
+"Eski Doğanbey, Doğanbey Mahallesi, Söke, Aydın, Ege Bölgesi, Türkiye",
+"37.6317589",
+"27.1784107",
+"neighbourhood"
+]
+]
+]
+],
+"wd": []
+},
+"Y1447": {
+"nom": [
+[
+"Bey Mahallesi, Şahinbey, Gaziantep",
+[
+[
+"Bey Mahallesi, Gaziantep, Şahinbey, Gaziantep, Güneydoğu Anadolu Bölgesi, Türkiye",
+"37.0624346",
+"37.3769166",
+"administrative"
+]
+]
+]
+],
+"wd": []
+},
+"Y1448": {
+"nom": [
+[
+"Arabahmet, Lefkoşa",
+[
+[
+"Arabahmet Mahallesi, Lefkoşa, Lefkoşa Türk Belediyesi, Lefkoşa ilçesi, Kuzey Kıbrıs, Κύπρος - Kıbrıs",
+"35.1768482",
+"33.3573676",
+"administrative"
+]
+]
+],
+[
+"Arabahmet Camii, Lefkoşa",
+[
+[
+"Arabahmet Camii, Şerabioğlu Sokak, Arabahmet Mahallesi, Lefkoşa, Lefkoşa Türk Belediyesi, Lefkoşa ilçesi, Kuzey Kıbrıs, 99010, Κύπρος - Kıbr",
+"35.1770583",
+"33.3579846",
+"place_of_worship"
+]
+]
+]
+],
+"wd": []
+}
+}
