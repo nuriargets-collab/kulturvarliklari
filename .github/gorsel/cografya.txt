@@ -1360,3 +1360,11 @@ Y1419|39.80505|44.20122|5.0|Iğdır (Korhan) Kalesi
 Y1420|39.97115|44.17366|5.0|Karakoyunlu Koçbaşlı Açık Hava Müzesi
 Y1421|40.63299|35.81431|5.0|Ferhat Su Kanalı
 Y1422|35.34190|33.31990|5.0|Girne Halk Sanatları Müzesi
+Y1423|39.82214|34.80819|5.0|Yozgat Saat Kulesi
+Y1424|40.01555|30.18143|5.0|Söğüt Çelebi Sultan Mehmed Camii
+Y1425|40.54419|33.75961|5.0|Çankırı Tuz Mağarası
+Y1426|39.76298|33.51083|5.0|Hasandede Camii ve Türbesi
+Y1427|40.07044|33.87875|5.0|Koçubaba Türbesi
+Y1428|40.31300|36.55400|5.0|Halef Sultan Zaviyesi
+Y1429|38.50089|43.33890|5.0|Van Ulu Camii (Eski Van)
+Y1430|35.18016|33.36162|5.0|Dr. Fazıl Küçük Müzesi

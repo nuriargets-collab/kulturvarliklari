@@ -1328,3 +1328,11 @@ Y1419|Iğdır (Korhan) Kalesi|Iğdır
 Y1420|Karakoyunlu Koçbaşlı Açık Hava Müzesi|Iğdır
 Y1421|Ferhat Su Kanalı|Amasya
 Y1422|Girne Halk Sanatları Müzesi|Girne
+Y1423|Yozgat Saat Kulesi|Yozgat
+Y1424|Söğüt Çelebi Sultan Mehmed Camii|Bilecik
+Y1425|Çankırı Tuz Mağarası|Çankırı
+Y1426|Hasandede Camii ve Türbesi|Kırıkkale
+Y1427|Koçubaba Türbesi|Kırıkkale
+Y1428|Halef Sultan Zaviyesi|Tokat
+Y1429|Van Ulu Camii (Eski Van)|Van
+Y1430|Dr. Fazıl Küçük Müzesi|Lefkoşa
