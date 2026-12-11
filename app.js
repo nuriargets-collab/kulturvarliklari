@@ -534,11 +534,17 @@
   if (xq) {
     var cards = $$('.xgrid .pcard'), sr = $('#xregion'), st = $('#xtype'), cnt = $('#xcount');
     var fold = function (s) { return (s || '').toLocaleLowerCase('tr').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ı/g, 'i'); };
-    var run = function () {
+    var xm = $('#xmore'), grid = $('.xgrid');
+    var page = function () { var k = grid ? getComputedStyle(grid).gridTemplateColumns.split(' ').length : 4; return Math.max(1, k) * 5; };
+    var lim = 0;
+    var run = function (more) {
+      if (more !== true) lim = page();
       var q = fold(xq.value).trim(), r = sr.value, t = st.value, n = 0;
-      cards.forEach(function (c) { var ok = (!q || fold(c.getAttribute('data-s')).indexOf(q) >= 0) && (!r || c.getAttribute('data-r') === r) && (!t || (t.slice(0, 2) === 'g:' ? c.getAttribute('data-g') === t.slice(2) : t.slice(0, 2) === 's:' ? c.getAttribute('data-u') === t.slice(2) : c.getAttribute('data-t') === t)); c.hidden = !ok; if (ok) n++; });
+      cards.forEach(function (c) { var ok = (!q || fold(c.getAttribute('data-s')).indexOf(q) >= 0) && (!r || c.getAttribute('data-r') === r) && (!t || (t.slice(0, 2) === 'g:' ? c.getAttribute('data-g') === t.slice(2) : t.slice(0, 2) === 's:' ? c.getAttribute('data-u') === t.slice(2) : c.getAttribute('data-t') === t)); if (ok) n++; c.hidden = !ok || n > lim; });
       cnt.textContent = n;
+      if (xm) xm.hidden = n <= lim;
     };
+    if (xm) xm.addEventListener('click', function () { lim += page(); run(true); });
     [xq, sr, st].forEach(function (e) { e.addEventListener('input', run); e.addEventListener('change', run); });
     $$('[data-xreg]').forEach(function (b) { b.addEventListener('click', function () { var v = b.getAttribute('data-xreg'); sr.value = sr.value === v ? '' : v; $$('[data-xreg]').forEach(function (x) { x.classList.toggle('on', x.getAttribute('data-xreg') === sr.value); }); run(); cnt.scrollIntoView({ behavior: 'smooth', block: 'start' }); }); });
     run();
