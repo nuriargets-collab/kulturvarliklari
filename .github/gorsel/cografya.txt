@@ -1352,3 +1352,11 @@ Y1411|40.73574|34.47390|5.0|İskilip Kalesi ve Kaya Mezarları
 Y1412|38.81364|35.71668|5.0|Ağırnas Yeraltı Şehri
 Y1413|40.45154|39.45512|5.0|Eski Gümüşhane (Süleymaniye Mahallesi)
 Y1414|35.17950|33.36620|5.0|Kıbrıs Türk Tarih, Kültür ve Millî Mücadele Müzesi
+Y1415|38.70373|39.25248|5.0|Arap Baba Mescidi ve Türbesi
+Y1416|38.70430|39.25190|5.0|Harput Kurşunlu Camii
+Y1417|40.76281|29.91961|5.0|İzmit Saat Kulesi
+Y1418|39.83684|43.83916|5.0|Iğdır Kervansarayı (Ejder / Harmandöven Hanı)
+Y1419|39.80505|44.20122|5.0|Iğdır (Korhan) Kalesi
+Y1420|39.97115|44.17366|5.0|Karakoyunlu Koçbaşlı Açık Hava Müzesi
+Y1421|40.63299|35.81431|5.0|Ferhat Su Kanalı
+Y1422|35.34190|33.31990|5.0|Girne Halk Sanatları Müzesi
