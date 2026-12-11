@@ -28,6 +28,8 @@ RewriteRule ^blog/kazilardan-haberler-23-30-kasim-2026\.html$ /haberler/2026-11-
 RewriteRule ^(.*/)?eserler/amazon-kraliceleri-mozaigi-2\.html$ /$1eserler/amazon-kraliceleri-mozaigi.html [L,R=301]
 RewriteRule ^(.*/)?yer/kilitbahir-kalesi\.html$ /$1yer/kilitbahir-kale-muzesi.html [L,R=301]
 RewriteRule ^(.*/)?yer/kossuth-evi-muzesi\.html$ /$1yer/kossouth-evi-muzesi.html [L,R=301]
+RewriteRule ^(.*/)?yer/semsi-pasa-kuskonmaz-camii\.html$ /$1yer/semsi-ahmet-pasa-camii.html [L,R=301]
+RewriteRule ^(.*/)?yer/ismail-fakirullah-turbesi-ve-isik-hadisesi-tillo\.html$ /$1yer/ismail-fakirullah-turbesi.html [L,R=301]
 # kopya kayıtlar birleştirildi (2026-12-04)
 RewriteRule ^(.*/)?yer/alara-han\.html$ /$1yer/alarahan.html [L,R=301]
 RewriteRule ^(.*/)?yer/arap-ahmet-pasa-camii\.html$ /$1yer/arabahmet-camii.html [L,R=301]

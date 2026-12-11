@@ -41,7 +41,9 @@ header nav a{font-weight:600}
 .pcard b,.etx b,.tvx h3,.suk b,.rcard h2,.stop b,.card h3{font-family:var(--f-b)!important;font-size:16.5px!important;font-weight:700!important;line-height:1.3!important;letter-spacing:0}
 .pcard small,.etx i,.etx small,.suk small,.tvx p,.stop small,.stop p,.rcard p{font-size:var(--t-s)!important;line-height:1.5!important}
 .etx i,.stop small{color:var(--terra)!important;font-style:normal;font-weight:600}
-.pcard p,.etx small,.tvx p,.stop p,.rcard p,.ecard p,.suk small,.card p,.card .desc,.cards p,#grid p,.grid p{text-align:start!important;hyphens:manual!important}
+/* Bütün açıklamalar iki yana yaslı (kartlar dahil) */
+p:not([style*=center]):not(.center):not(.tc),li,dd,.note,.pcard p,.etx small,.tvx p,.stop p,.rcard p,.ecard p,.card p,.card .desc,.cards p,#grid p,.grid p,.story,figcaption{text-align:justify!important;text-justify:inter-word;-webkit-hyphens:auto;hyphens:auto}
+nav p,footer .fnote,.tstrip,.dilone span,.hero .eyebrow,.crumb,.btn,button{text-align:inherit}
 /* Yan sütun */
 aside.pside>.box>h2,aside.pside .dzbox>summary,aside.pside .nlbox b:first-of-type,aside.pside .tourbox b:first-of-type{font-size:25px!important}
 /* Alt bilgi */

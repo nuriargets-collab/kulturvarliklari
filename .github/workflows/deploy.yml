@@ -72,9 +72,9 @@ jobs:
             git diff --no-renames --name-only --diff-filter=D "$BASE" "$GITHUB_SHA" | grep -Ev "$ex" > silinen.txt || true
             N=$(wc -l < degisen.txt); D=$(wc -l < silinen.txt)
             echo "Son başarılı yayından bu yana değişen: $N dosya, silinen: $D dosya."
-            nabiz=$(curl -s --max-time 60 --user "$FU:$FP" "ftp://$HOST/kv_paket/nabiz.txt" || true)
+            nabiz=""; for d in 1 2 3 4; do nabiz=$(curl -s --max-time 60 --user "$FU:$FP" "ftp://$HOST/kv_paket/nabiz.txt" || true); [[ "$nabiz" =~ ^[0-9]+$ ]] && break; sleep 20; done
             simdi=$(date +%s)
-            if [[ "$nabiz" =~ ^[0-9]+$ ]] && [ $((simdi - nabiz)) -lt 1200 ]; then cron=evet; else cron=hayir; fi
+            if [[ "$nabiz" =~ ^[0-9]+$ ]] && [ $((simdi - nabiz)) -lt 2400 ]; then cron=evet; else cron=hayir; fi
             echo "Sunucu paket açıcısı çalışıyor mu: $cron"
             if [ "$N" -ge 300 ] && [ "$cron" = evet ]; then mod=paket; else mod=tek; fi
           else
