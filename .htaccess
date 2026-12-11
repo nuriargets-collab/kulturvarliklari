@@ -24,6 +24,12 @@ RewriteCond %{HTTPS} off
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 RewriteCond %{HTTP_HOST} ^www\.(.*)$ [NC]
 RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
+# Uzantısız adres: /ogretmenler -> /ogretmenler.html
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_URI} !^/api/
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^(.+?)/?$ /$1.html [L,R=301]
 RewriteRule ^blog/kazilardan-haberler-23-30-kasim-2026\.html$ /haberler/2026-11-30.html [L,R=301]
 RewriteRule ^(.*/)?eserler/amazon-kraliceleri-mozaigi-2\.html$ /$1eserler/amazon-kraliceleri-mozaigi.html [L,R=301]
 RewriteRule ^(.*/)?yer/kilitbahir-kalesi\.html$ /$1yer/kilitbahir-kale-muzesi.html [L,R=301]

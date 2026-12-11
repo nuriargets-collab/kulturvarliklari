@@ -58,7 +58,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET' && isset($_GET['yonet'])) {
     if (!$rows) echo '<p>Bekleyen not yok.</p>';
     foreach ($rows as $r) {
         $yer = $texts[$r['sid']]['name'] ?? $r['sid'];
-        echo '<div class="n"><div class="m">' . $h($r['zaman']) . ' · <b>' . $h($yer) . '</b> (' . $h($r['sid']) . ') · ' . ($r['tur'] === 'soru' ? 'Soru' : 'Not') . ' · ' . $h($r['ad']) . '</div>';
+        echo '<div class="n"><div class="m">' . $h($r['zaman']) . ' · <b>' . $h($yer) . '</b> (' . $h($r['sid']) . ') · ' . ($r['tur'] === 'soru' ? 'Soru' : ($r['tur'] === 'duzeltme' ? '<b style="color:#b00">Bilgi düzeltmesi (yayımlamayın; düzeltip silin)</b>' : 'Not')) . ' · ' . $h($r['ad']) . '</div>';
         echo '<p>' . nl2br($h($r['metin'])) . '</p>';
         echo '<form method="post"><input type="hidden" name="parola" value="' . $h($_GET['yonet']) . '"><input type="hidden" name="id" value="' . $h($r['id']) . '">';
         echo '<textarea name="cevap" rows="2" placeholder="İsteğe bağlı: Kültür Varlıkları ekibinin cevabı (soru ise)"></textarea><br>';
@@ -102,7 +102,7 @@ $metin = $clean($in['metin'] ?? '', 1000);
 $ad = $clean($in['ad'] ?? '', 40);
 if (mb_strlen($metin) < 15) jout(400, ['error' => 'kisa']);
 if (preg_match_all('~https?://|www\.~i', $metin) > 1) jout(400, ['error' => 'link']);
-$tur = ($in['tur'] ?? '') === 'soru' ? 'soru' : 'not';
+$tur = in_array(($in['tur'] ?? ''), ['soru', 'duzeltme'], true) ? (string)$in['tur'] : 'not';
 $dil = preg_match('/^[a-z]{2}$/', (string)($in['dil'] ?? '')) ? (string)$in['dil'] : 'tr';
 
 $tmp = sys_get_temp_dir() . '/kv_rehber';
@@ -118,5 +118,5 @@ $rec = ['id' => bin2hex(random_bytes(6)), 'zaman' => date('c'), 'sid' => $sid, '
 if (@file_put_contents($pending, json_encode($rec, JSON_UNESCAPED_UNICODE) . "\n", FILE_APPEND | LOCK_EX) === false) jout(500, ['error' => 'yazma']);
 $yer = $texts[$sid]['name'] ?? $sid;
 $kod = 'K-' . strtoupper(substr($rec['id'], 0, 6));
-kv_bildir($CONFIG, "[Katkı $kod] " . ($tur === 'soru' ? 'Soru' : 'Anı/not') . ' – ' . $yer, "Kod: $kod\nYer: $yer ($sid)\nYazan: {$rec['ad']}\nDil: $dil\n\n$metin\n\nOnaylamadan sitede görünmez. Onay sayfası: https://kulturvarliklari.com.tr/api/notlar.php?yonet=");
+kv_bildir($CONFIG, "[Katkı $kod] " . ($tur === 'soru' ? 'Soru' : ($tur === 'duzeltme' ? 'BİLGİ DÜZELTMESİ' : 'Anı/not')) . ' – ' . $yer, "Kod: $kod\nYer: $yer ($sid)\nYazan: {$rec['ad']}\nDil: $dil\n\n$metin\n\nOnaylamadan sitede görünmez. Onay sayfası: https://kulturvarliklari.com.tr/api/notlar.php?yonet=");
 jout(200, ['ok' => true]);

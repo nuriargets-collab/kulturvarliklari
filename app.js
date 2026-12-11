@@ -305,6 +305,35 @@
           (n.cevap ? '<div class="vans"><b>' + esc(nl.getAttribute('data-ans')) + ':</b> ' + esc(n.cevap) + '</div>' : '') + '</div>';
       }).join('');
     }).catch(function () { nl.innerHTML = '<p class="note">' + esc(nl.getAttribute('data-none')) + '</p>'; });
+  $$('[data-fix]').forEach(function (a) { a.addEventListener('click', function () {
+    var f = $('#notform'); if (!f) return; var d = f.closest('details'); if (d) d.open = true;
+    var r = f.querySelector('input[name=tur][value=duzeltme]'); if (r) r.checked = true;
+    setTimeout(function () { var t = f.querySelector('textarea'); if (t) t.focus(); }, 300);
+  }); });
+  /* ---------- Sınıfta sunum modu (akıllı tahta) ---------- */
+  $$('[data-sun]').forEach(function (btn) { btn.addEventListener('click', function () {
+    var h1 = $('h1'), hero = $('.hero-place img') || $('.hero img'), st = $$('p.story');
+    var imgs = [hero ? (hero.currentSrc || hero.src) : ''].concat($$('.gal img, .gallery img, .phgrid img').map(function (i) { return i.currentSrc || i.src; })).filter(Boolean);
+    var txt = st.map(function (p) { return p.textContent; }).join(' ').replace(/\s+/g, ' ').trim();
+    var sen = txt.match(/[^.!?。]+[.!?。]+["”’)]*\s*|[^.!?。]+$/g) || [txt], ch = [], cur = '';
+    sen.forEach(function (x) { if ((cur + x).length > 260 && cur) { ch.push(cur.trim()); cur = ''; } cur += x; }); if (cur.trim()) ch.push(cur.trim());
+    var slides = [{ t: h1 ? h1.textContent : document.title, big: 1 }].concat(ch.map(function (c) { return { t: c }; }));
+    if (!$('#sunCss')) { var css = document.createElement('style'); css.id = 'sunCss';
+      css.textContent = '#sun{position:fixed;inset:0;z-index:99999;background:#0f0c0a;color:#fff;display:flex;flex-direction:column}#sun .si{flex:1 1 55%;min-height:0;background:#222 center/cover no-repeat;transition:background-image .3s}#sun .st{flex:0 0 auto;padding:3vh 5vw 2vh;font:500 clamp(22px,2.7vw,46px)/1.45 var(--f-b,system-ui);max-height:42vh;overflow:auto}#sun .st.big{font:700 clamp(36px,5vw,84px)/1.15 var(--f-h,Georgia,serif);text-align:center}#sun .sc{display:flex;gap:12px;align-items:center;justify-content:center;padding:1.5vh 0 3vh}#sun button{font:600 clamp(16px,1.6vw,24px) system-ui;border:0;border-radius:999px;padding:.6em 1.2em;background:#2c241e;color:#fff;cursor:pointer}#sun button.p{background:#9a4324}#sun .sn{opacity:.7;font:600 clamp(14px,1.4vw,20px) system-ui;min-width:5em;text-align:center}';
+      document.head.appendChild(css); }
+    var o = document.createElement('div'); o.id = 'sun'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-modal', 'true');
+    o.innerHTML = '<div class="si"></div><div class="st" aria-live="polite"></div><div class="sc"><button type="button" data-a="p" aria-label="Önceki">‹</button><span class="sn"></span><button type="button" data-a="n" class="p" aria-label="Sonraki">›</button><button type="button" data-a="l">▶ / ■</button><button type="button" data-a="x" aria-label="Kapat">✕</button></div>';
+    document.body.appendChild(o);
+    var i = 0, si = $('.si', o), stx = $('.st', o), sn = $('.sn', o);
+    function show() { var sl = slides[i]; si.style.backgroundImage = imgs.length ? 'url("' + imgs[i % imgs.length] + '")' : 'none'; stx.textContent = sl.t; stx.className = 'st' + (sl.big ? ' big' : ''); stx.dir = document.documentElement.dir || 'auto'; sn.textContent = (i + 1) + ' / ' + slides.length; }
+    function close() { document.removeEventListener('keydown', key); o.remove(); try { if (document.fullscreenElement) document.exitFullscreen(); } catch (e) {} }
+    function key(ev) { if (ev.key === 'ArrowRight' || ev.key === 'PageDown' || ev.key === ' ') { ev.preventDefault(); if (i < slides.length - 1) { i++; show(); } } else if (ev.key === 'ArrowLeft' || ev.key === 'PageUp') { if (i > 0) { i--; show(); } } else if (ev.key === 'Escape') close(); }
+    o.addEventListener('click', function (ev) { var a = ev.target.getAttribute && ev.target.getAttribute('data-a'); if (!a) return;
+      if (a === 'n' && i < slides.length - 1) { i++; show(); } else if (a === 'p' && i > 0) { i--; show(); } else if (a === 'x') close(); else if (a === 'l') { var lb = $('#listen'); if (lb) lb.click(); } });
+    document.addEventListener('keydown', key); show();
+    try { if (o.requestFullscreen) o.requestFullscreen().catch(function () {}); } catch (e) {}
+    if (KV.track) KV.track('sinifta_sun');
+  }); });
   var nf = $('#notform');
   if (nf) nf.addEventListener('submit', function (ev) {
     ev.preventDefault();
@@ -469,6 +498,28 @@
         '<div class="regs">' + Object.keys(regAll).sort().map(function (r) { var v = reg[r] || 0; return '<div class="reg"><span>' + esc(r) + '</span><div class="bar sm"><i style="width:' + Math.round(100 * v / regAll[r]) + '%"></i></div><em>' + v + '/' + regAll[r] + '</em></div>'; }).join('') + '</div>';
     }
     render();
+    /* --- Listeyi paylaş / paylaşılan listeyi aç --- */
+    var shb = $('#lsShare');
+    if (shb) shb.onclick = function () {
+      var fav = KV.list('kv_fav').filter(function (s) { return by[s]; });
+      if (!fav.length) { toast(esc(I.empty_fav)); return; }
+      var url = location.origin + location.pathname + '#l=' + fav.join(','), txt = shb.getAttribute('data-t').replace('{n}', fav.length);
+      if (navigator.share) navigator.share({ text: txt, url: url }).catch(function () {});
+      else { try { navigator.clipboard.writeText(txt + ' ' + url); } catch (e) {} toast(esc((PP && PP.copied) || '✓')); }
+      if (KV.track) KV.track('liste_paylas');
+    };
+    var shm = location.hash.match(/^#l=([A-Za-z0-9,]+)/), sx = $('#shared');
+    if (shm && sx) {
+      var ids = shm[1].split(',').filter(function (s, i, a) { return by[s] && a.indexOf(s) === i; }).slice(0, 80);
+      if (ids.length) {
+        sx.hidden = false;
+        sx.innerHTML = '<h2>' + esc(sx.getAttribute('data-h').replace('{n}', ids.length)) + '</h2><div class="cards">' + ids.map(function (s) { return card(by[s]); }).join('') + '</div><p style="margin-top:14px"><button type="button" class="act primary" id="shAdd">' + esc(sx.getAttribute('data-add')) + '</button></p>';
+        $('#shAdd').onclick = function () {
+          var l = KV.list('kv_fav'); ids.forEach(function (s) { if (l.indexOf(s) < 0) l.push(s); }); LS.set('kv_fav', l); render();
+          this.textContent = sx.getAttribute('data-ok'); this.disabled = true;
+        };
+      }
+    }
     /* --- Listemden rota --- */
     var RT = I.rt, mk = $('#rtMake'), rmap = null, rlayer = null;
     if (RT && mk) mk.onclick = function () {
