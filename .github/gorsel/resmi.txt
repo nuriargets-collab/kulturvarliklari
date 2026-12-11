@@ -1345,3 +1345,12 @@ Y1436|Germiyan Sokağı (Kütahya)|Kütahya
 Y1437|Odunpazarı Tarihi Kent Merkezi|Eskişehir
 Y1438|Amasya Yalıboyu Evleri|Amasya
 Y1439|Bandabuliya (Belediye Pazarı)|Lefkoşa
+Y1440|Ayvalık Tarihi Kent Merkezi|Balıkesir
+Y1441|Kula Tarihi Evleri|Manisa
+Y1442|Alaçatı Taş Evleri ve Yel Değirmenleri|İzmir
+Y1443|Göynük Tarihi Kenti|Bolu
+Y1444|Taraklı Tarihi Evleri|Sakarya
+Y1445|Hamamönü|Ankara
+Y1446|Eski Doğanbey Köyü (Domatia)|Aydın
+Y1447|Bey Mahallesi (Gaziantep)|Gaziantep
+Y1448|Arabahmet Mahallesi|Lefkoşa

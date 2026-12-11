@@ -1377,3 +1377,12 @@ Y1436|39.42220|29.98100|5.0|Germiyan Sokağı (Kütahya)
 Y1437|39.76400|30.52550|5.0|Odunpazarı Tarihi Kent Merkezi
 Y1438|40.65229|35.82979|5.0|Amasya Yalıboyu Evleri
 Y1439|35.17541|33.36457|5.0|Bandabuliya (Belediye Pazarı)
+Y1440|39.31907|26.69409|5.0|Ayvalık Tarihi Kent Merkezi
+Y1441|38.54689|28.64743|5.0|Kula Tarihi Evleri
+Y1442|38.28626|26.37399|5.0|Alaçatı Taş Evleri ve Yel Değirmenleri
+Y1443|40.40026|30.78613|5.0|Göynük Tarihi Kenti
+Y1444|40.39578|30.49232|5.0|Taraklı Tarihi Evleri
+Y1445|39.93347|32.86608|5.0|Hamamönü
+Y1446|37.63176|27.17841|5.0|Eski Doğanbey Köyü (Domatia)
+Y1447|37.06243|37.37692|5.0|Bey Mahallesi (Gaziantep)
+Y1448|35.17685|33.35737|5.0|Arabahmet Mahallesi
