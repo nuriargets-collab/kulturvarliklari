@@ -380,7 +380,6 @@ Y376|Sebastopolis Antik Kenti|Tokat
 Y378|Fasıllar Anıtı|Konya
 Y379|Hilmi Nakipoğlu Fotoğraf Makineleri Müzesi|İstanbul
 Y380|Alarahan|Antalya
-Y381|Zengibar Kalesi (Isaura)|Konya
 Y382|Fenerbahçe Müzesi|İstanbul
 Y383|Yıldız Porselen Fabrikası|İstanbul
 Y385|Alagöz Karargâh Müzesi|Ankara

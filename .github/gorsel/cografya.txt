@@ -257,7 +257,6 @@ Y366|36.74528|30.57000|5.0|Beldibi Mağarası
 Y375|41.81750|27.81417|5.0|Demirköy Dökümhanesi
 Y376|39.99739|36.08337|5.0|Sebastopolis Antik Kenti
 Y378|37.65833|31.89583|5.0|Fasıllar Anıtı
-Y381|37.18429|32.34404|5.0|Zengibar Kalesi (Isaura)
 Y393|36.31898|29.67380|5.0|Kandyba Antik Kenti
 Y394|36.37667|30.27328|5.0|Korydalla Antik Kenti
 Y395|36.64750|30.36639|5.0|Kitanaura Antik Kenti
