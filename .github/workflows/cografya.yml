@@ -6,8 +6,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          B=https://kulturvarliklari.com.tr
-          for u in /img/Y605.jpg /img/Y1056.jpg /img/Y1245.jpg /img/Y1245.webp /yer/kossouth-evi-muzesi.html /ses/ /yer/semsi-pasa-kuskonmaz-camii.html; do
-            R=$(curl -s --max-time 25 "https://check-host.net/check-http?host=$B$u&max_nodes=2" -H "Accept: application/json" | python3 -c "import json,sys;print(json.load(sys.stdin)['request_id'])"); sleep 12
-            echo "$u => $(curl -s --max-time 25 https://check-host.net/check-result/$R)"
-          done
+          python3 - <<'PY'
+          import json,urllib.request,time
+          B="https://kulturvarliklari.com.tr"
+          U=["/img/Y605.jpg","/img/Y1056.jpg","/img/TDM01.jpg","/ogretmenler","/yer/kossouth-evi-muzesi.html","/en/"]
+          ids={}
+          for u in U:
+              try:
+                  r=json.load(urllib.request.urlopen(urllib.request.Request(f"https://check-host.net/check-http?host={B}{u}&max_nodes=2",headers={"Accept":"application/json"}),timeout=30)); ids[u]=r["request_id"]
+              except Exception as e: print(u,"hata",e)
+              time.sleep(2)
+          time.sleep(20)
+          for u,i in ids.items():
+              try: print("SONUC",u,urllib.request.urlopen(urllib.request.Request(f"https://check-host.net/check-result/{i}",headers={"Accept":"application/json"}),timeout=30).read().decode()[:300])
+              except Exception as e: print(u,"hata",e)
+          PY
