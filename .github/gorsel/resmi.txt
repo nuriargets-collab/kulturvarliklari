@@ -1312,3 +1312,15 @@ Y1399|Eğirdir Kalesi|Isparta
 Y1400|Akşehir Taş Medrese (Taş Eserler Müzesi)|Konya
 Y1401|Taraklı Yunus Paşa Camii|Sakarya
 Y1402|Panagia Melandryna Manastırı|Girne
+Y1403|Şebinkarahisar Kalesi|Giresun
+Y1404|Kahramanmaraş Kalesi|Kahramanmaraş
+Y1405|Artvin (Livane) Kalesi|Artvin
+Y1406|Melik Gazi Kümbeti|Kırşehir
+Y1407|Yunus Emre Camii ve Türbesi (Karaman)|Karaman
+Y1408|Dede Korkut Türbesi (Masat)|Bayburt
+Y1409|Vezirhan Köprülü Mehmed Paşa Külliyesi|Bilecik
+Y1410|Göynük Gazi Süleyman Paşa Camii|Bolu
+Y1411|İskilip Kalesi ve Kaya Mezarları|Çorum
+Y1412|Ağırnas Yeraltı Şehri|Kayseri
+Y1413|Eski Gümüşhane (Süleymaniye Mahallesi)|Gümüşhane
+Y1414|Kıbrıs Türk Tarih, Kültür ve Millî Mücadele Müzesi|Lefkoşa

@@ -1343,3 +1343,15 @@ Y1399|37.87583|30.85333|5.0|Eğirdir Kalesi
 Y1400|38.35980|31.40944|5.0|Akşehir Taş Medrese (Taş Eserler Müzesi)
 Y1401|40.39596|30.49215|5.0|Taraklı Yunus Paşa Camii
 Y1402|35.34839|33.60846|5.0|Panagia Melandryna Manastırı
+Y1403|40.28476|38.42911|5.0|Şebinkarahisar Kalesi
+Y1404|37.58718|36.92539|5.0|Kahramanmaraş Kalesi
+Y1405|41.18836|41.82441|5.0|Artvin (Livane) Kalesi
+Y1406|39.14357|34.16265|5.0|Melik Gazi Kümbeti
+Y1407|37.18249|33.22035|5.0|Yunus Emre Camii ve Türbesi (Karaman)
+Y1408|40.19752|40.56976|5.0|Dede Korkut Türbesi (Masat)
+Y1409|40.24286|30.02336|5.0|Vezirhan Köprülü Mehmed Paşa Külliyesi
+Y1410|40.39928|30.78725|5.0|Göynük Gazi Süleyman Paşa Camii
+Y1411|40.73574|34.47390|5.0|İskilip Kalesi ve Kaya Mezarları
+Y1412|38.81364|35.71668|5.0|Ağırnas Yeraltı Şehri
+Y1413|40.45154|39.45512|5.0|Eski Gümüşhane (Süleymaniye Mahallesi)
+Y1414|35.17950|33.36620|5.0|Kıbrıs Türk Tarih, Kültür ve Millî Mücadele Müzesi
