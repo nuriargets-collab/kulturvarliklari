@@ -51,7 +51,7 @@ for x in L:
             t=seen.get(pg["title"]) or ("", "ara",3,None)
             cands.append({"title":pg["title"],"src":t[1],"pr":t[2],"dist":t[3],"lic":lic,"artist":art,"page":ii.get("descriptionurl"),"thumb":ii.get("thumburl"),"url":ii.get("url"),"w":ii.get("width"),"h":ii.get("height")})
     cands.sort(key=lambda c:(c["pr"], c["dist"] if c["dist"] is not None else 0))
-    cands=cands[:12]
+    cands=cands[:8]
     for k,c in enumerate(cands):
         b=get(c["thumb"],raw=True)
         if b: open(f"out/t/{sid}_{k}.jpg","wb").write(b)
