@@ -1,0 +1,390 @@
+{
+"Y1415": {
+"nom": [
+[
+"Arap Baba Türbesi, Harput",
+[
+[
+"Arap Baba Mescidi ve Türbesi, Ahmet Kabaklı Sk., Harput, Elâzığ Merkez, Elâzığ, Doğu Anadolu Bölgesi, 23280, Türkiye",
+"38.7037304",
+"39.2524775",
+"place_of_worship"
+]
+]
+],
+[
+"Arap Baba Mescidi, Elazığ",
+[
+[
+"Arap Baba Mescidi ve Türbesi, Ahmet Kabaklı Sk., Harput, Elâzığ Merkez, Elâzığ, Doğu Anadolu Bölgesi, 23280, Türkiye",
+"38.7037304",
+"39.2524775",
+"place_of_worship"
+]
+]
+],
+[
+"Harput, Elazığ",
+[
+[
+"Harput, Elâzığ Merkez, Elâzığ, Doğu Anadolu Bölgesi, 23280, Türkiye",
+"38.7046229",
+"39.2521174",
+"suburb"
+],
+[
+"Harput, Ahmet Kabaklı Bulvarı, Harput, Elâzığ Merkez, Elâzığ, Doğu Anadolu Bölgesi, 23280, Türkiye",
+"38.7046034",
+"39.2519293",
+"bus_stop"
+]
+]
+]
+],
+"wd": [
+[
+"Arap Baba Türbesi",
+"Q131390905",
+"Kara Baba Türbesi",
+38.4058,
+38.3576
+],
+[
+"Arap Baba Türbesi",
+"Q133860131",
+"Arap Baba Türbesi, Kızılgeçit",
+36.6590424,
+34.0046768
+]
+]
+},
+"Y1416": {
+"nom": [
+[
+"Kurşunlu Camii, Harput",
+[
+[
+"Meydan Camii, Ahmet Kabaklı Bulvarı, Harput, Elâzığ Merkez, Elâzığ, Doğu Anadolu Bölgesi, 23280, Türkiye",
+"38.7040122",
+"39.2515564",
+"place_of_worship"
+]
+]
+],
+[
+"Kurşunlu Cami, Elazığ",
+[
+[
+"Meydan Camii, Ahmet Kabaklı Bulvarı, Harput, Elâzığ Merkez, Elâzığ, Doğu Anadolu Bölgesi, 23280, Türkiye",
+"38.7040122",
+"39.2515564",
+"place_of_worship"
+]
+]
+],
+[
+"Harput, Elazığ",
+[
+[
+"Harput, Elâzığ Merkez, Elâzığ, Doğu Anadolu Bölgesi, 23280, Türkiye",
+"38.7046229",
+"39.2521174",
+"suburb"
+],
+[
+"Harput, Ahmet Kabaklı Bulvarı, Harput, Elâzığ Merkez, Elâzığ, Doğu Anadolu Bölgesi, 23280, Türkiye",
+"38.7046034",
+"39.2519293",
+"bus_stop"
+]
+]
+]
+],
+"wd": [
+[
+"Kurşunlu Camii",
+"Q16931688",
+"Kurşunlu Camii",
+42.642222222222,
+24.807777777778
+],
+[
+"Kurşunlu Camii",
+"Q30622212",
+"Kurşunlu Camii",
+39.76277778,
+30.52527778
+],
+[
+"Kurşunlu Camii",
+"Q6049621",
+"Muğla Kurşunlu Camii",
+37.216666666667,
+28.364722222222
+],
+[
+"Kurşunlu Camii",
+"Q13085101",
+"Yusuf Paşa Camii, Maglaj",
+44.5441,
+18.0996
+],
+[
+"Kurşunlu Camii",
+"Q6006036",
+"Firuzbey Camii",
+37.31788888888889,
+27.780083333333334
+]
+]
+},
+"Y1417": {
+"nom": [
+[
+"İzmit Saat Kulesi",
+[
+[
+"İzmit Saat Kulesi, Kemalpaşa Mahallesi, Kocaeli, İzmit, Kocaeli, Marmara Bölgesi, 41200, Türkiye",
+"40.7628058",
+"29.9195992",
+"quarter"
+],
+[
+"İzmit Saat Kulesi, Saray Yokuşu Sokak, İzmit Saat Kulesi, Kemalpaşa Mahallesi, Kocaeli, İzmit, Kocaeli, Marmara Bölgesi, 41200, Türkiye",
+"40.7628396",
+"29.9196064",
+"monument"
+]
+]
+],
+[
+"Saat Kulesi, İzmit",
+[
+[
+"Saat Kulesi, Saray Yokuşu Sokak, İzmit Saat Kulesi, Kemalpaşa Mahallesi, Kocaeli, İzmit, Kocaeli, Marmara Bölgesi, 41200, Türkiye",
+"40.7628431",
+"29.9196066",
+"tower"
+]
+]
+],
+[
+"Hürriyet Caddesi, İzmit",
+[]
+]
+],
+"wd": [
+[
+"İzmit Saat Kulesi",
+"Q8080275",
+"İzmit Saat Kulesi",
+40.76280555555556,
+29.91961111111111
+]
+]
+},
+"Y1418": {
+"nom": [
+[
+"Iğdır Kervansarayı",
+[
+[
+"Ejder Kervansarayı, Taşlıca yolu, Taşlıca, Iğdır Merkez, Iğdır, Doğu Anadolu Bölgesi, Türkiye",
+"39.8368409",
+"43.8391612",
+"attraction"
+]
+]
+],
+[
+"Harmandöven, Iğdır",
+[
+[
+"Harmandöven, Iğdır Merkez, Iğdır, Doğu Anadolu Bölgesi, Türkiye",
+"39.8038611",
+"43.8398323",
+"village"
+]
+]
+],
+[
+"Kervansaray, Iğdır",
+[
+[
+"Kervansaray, Iğdır Merkez, Iğdır, Doğu Anadolu Bölgesi, Türkiye",
+"39.8349065",
+"43.8491829",
+"neighbourhood"
+]
+]
+]
+],
+"wd": [
+[
+"Iğdır Kervansarayı",
+"Q21526286",
+"Iğdır Kervansarayı",
+39.8368,
+43.8392
+]
+]
+},
+"Y1419": {
+"nom": [
+[
+"Iğdır Kalesi",
+[
+[
+"Korhan Kalesi Igdir, Iğdır Merkez, Iğdır, Doğu Anadolu Bölgesi, Türkiye",
+"39.8050505",
+"44.2012230",
+"attraction"
+],
+[
+"Adrasan Kalesi, Likya Yolu 10.02, Kumluca, Antalya, Akdeniz Bölgesi, 07370, Türkiye",
+"36.3174263",
+"30.4666903",
+"ruins"
+],
+[
+"Genevoise Castle, Likya Yolu 10.02, Olimpos, Kumluca, Antalya, Akdeniz Bölgesi, 07982, Türkiye",
+"36.3946093",
+"30.4781577",
+"castle"
+]
+]
+],
+[
+"Korhan Kalesi, Iğdır",
+[
+[
+"Korhan Kalesi Igdir, Iğdır Merkez, Iğdır, Doğu Anadolu Bölgesi, Türkiye",
+"39.8050505",
+"44.2012230",
+"castle"
+]
+]
+],
+[
+"Korhan, Iğdır",
+[
+[
+"Korhan Kalesi Igdir, Iğdır Merkez, Iğdır, Doğu Anadolu Bölgesi, Türkiye",
+"39.8050505",
+"44.2012230",
+"castle"
+]
+]
+]
+],
+"wd": [
+[
+"Iğdır Kalesi",
+"Q131902113",
+"Korhan Kalesi",
+39.7954254,
+44.2501526
+],
+[
+"Iğdır Kalesi",
+"Q139422067",
+"İğdir Kalesi",
+40.080167,
+36.360207
+]
+]
+},
+"Y1420": {
+"nom": [
+[
+"Koçbaşlı Açık Hava Müzesi, Karakoyunlu",
+[]
+],
+[
+"Karakoyunlu, Iğdır",
+[
+[
+"Karakoyunlu, Iğdır, Doğu Anadolu Bölgesi, Türkiye",
+"39.9711462",
+"44.1736563",
+"administrative"
+]
+]
+]
+],
+"wd": []
+},
+"Y1421": {
+"nom": [
+[
+"Ferhat Su Kanalı, Amasya",
+[
+[
+"Ferhat Su Kanalı, Helvacı, Helvacı Mahallesi, Amasya Merkez, Amasya, Karadeniz Bölgesi, 05100, Türkiye",
+"40.6329896",
+"35.8143098",
+"ditch"
+]
+]
+],
+[
+"Ferhat ile Şirin Aşıklar Müzesi, Amasya",
+[
+[
+"Ferhat ile Şirin Aşıklar Müzesi, Ferhat Arası Caddesi, Helvacı, Helvacı Mahallesi, Amasya Merkez, Amasya, Karadeniz Bölgesi, 05100, Türkiye",
+"40.6331601",
+"35.8135655",
+"museum"
+]
+]
+],
+[
+"Ferhatarası, Amasya",
+[]
+]
+],
+"wd": []
+},
+"Y1422": {
+"nom": [
+[
+"Folk Art Museum, Kyrenia",
+[]
+],
+[
+"Halk Sanatları Müzesi, Girne",
+[]
+],
+[
+"Kyrenia Harbour",
+[
+[
+"Harbour, Deniz Sokak, Aşağı Girne Mahallesi, Girne, Girne Belediyesi, Girne ilçesi, Kuzey Kıbrıs, 99300, Κύπρος - Kıbrıs",
+"35.3411487",
+"33.3210403",
+"car_rental"
+],
+[
+"Harbour Midpoint, 20 Temmuz Kordonboyu Caddesi, Aşağı Girne Mahallesi, Girne, Girne Belediyesi, Girne ilçesi, Kuzey Kıbrıs, 99300, Κύπρος - ",
+"35.3420935",
+"33.3193579",
+"restaurant"
+],
+[
+"The Harbour Club, 20 Temmuz Kordonboyu Caddesi, Aşağı Girne Mahallesi, Girne, Girne Belediyesi, Girne ilçesi, Kuzey Kıbrıs, 99300, Κύπρος - ",
+"35.3415973",
+"33.3207808",
+"restaurant"
+],
+[
+"Harbour Café, 20 Temmuz Kordonboyu Caddesi, Aşağı Girne Mahallesi, Girne, Girne Belediyesi, Girne ilçesi, Kuzey Kıbrıs, 99300, Κύπρος - Kıbr",
+"35.3421649",
+"33.3193419",
+"cafe"
+]
+]
+]
+],
+"wd": []
+}
+}
