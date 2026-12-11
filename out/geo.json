@@ -1,0 +1,307 @@
+{
+"Y1431": {
+"nom": [
+[
+"Saat Kulesi, Tokat",
+[
+[
+"Behzat Saat Kulesi, Behzat Bulvarı, Alipaşa, Alipaşa Mahallesi, Tokat Merkez, Tokat, Karadeniz Bölgesi, 60100, Türkiye",
+"40.3107713",
+"36.5535559",
+"clock"
+]
+]
+],
+[
+"Behzat, Tokat",
+[
+[
+"Behzat Deresi, Mahmutpaşa, Tokat Merkez, Tokat, Karadeniz Bölgesi, 60100, Türkiye",
+"40.2966447",
+"36.5531044",
+"stream"
+],
+[
+"Behzat Deresi, Mehmetpaşa, Mehmetpaşa Mahallesi, Tokat Merkez, Tokat, Karadeniz Bölgesi, 60100, Türkiye",
+"40.3135328",
+"36.5543101",
+"stream"
+],
+[
+"Behzat Deresi, Gülbaharhatun, Gülbaharhatun Mahallesi, Tokat Merkez, Tokat, Karadeniz Bölgesi, 60100, Türkiye",
+"40.3194172",
+"36.5550536",
+"stream"
+],
+[
+"Behzat Deresi, Soğukpınar, Tokat Merkez, Tokat, Karadeniz Bölgesi, 60100, Türkiye",
+"40.3108483",
+"36.5537565",
+"stream"
+]
+]
+]
+],
+"wd": [
+[
+"Tokat Saat Kulesi",
+"Q21527137",
+"Tokat Saat Kulesi",
+40.31109258142232,
+36.55348626679937
+]
+]
+},
+"Y1432": {
+"nom": [
+[
+"Saat Kulesi, Kastamonu",
+[
+[
+"Saat Kulesi, Cumhuriyet Meydanı, Cebrail, Cebrail Mahallesi, Kastamonu Merkez, Kastamonu, Karadeniz Bölgesi, 37100, Türkiye",
+"41.3746098",
+"33.7787673",
+"museum"
+],
+[
+"Saat Kulesi, Cumhuriyet Meydanı, Cebrail, Cebrail Mahallesi, Kastamonu Merkez, Kastamonu, Karadeniz Bölgesi, 37100, Türkiye",
+"41.3741114",
+"33.7790775",
+"station"
+]
+]
+],
+[
+"Sarayüstü, Kastamonu",
+[]
+]
+],
+"wd": [
+[
+"Kastamonu Saat Kulesi",
+"Q21526366",
+"Kastamonu Saat Kulesi",
+41.37472134746668,
+33.77873457151833
+]
+]
+},
+"Y1433": {
+"nom": [
+[
+"Saat Kulesi, Çorum",
+[
+[
+"Saat Kulesi, Gazi Caddesi, Yeniyol Mahallesi, Çorum Merkez, Çorum, Karadeniz Bölgesi, 19000, Türkiye",
+"40.5499195",
+"34.9537137",
+"tower"
+],
+[
+"Saat Kulesi, Çorum Caddesi, Alaca, Çorum, Karadeniz Bölgesi, 19600, Türkiye",
+"40.1693335",
+"34.8418177",
+"tower"
+],
+[
+"Saat Kulesi, Çorum Caddesi, Alaca, Çorum, Karadeniz Bölgesi, 19600, Türkiye",
+"40.1693305",
+"34.8418177",
+"clock"
+]
+]
+],
+[
+"Çorum Saat Kulesi",
+[
+[
+"Saat Kulesi, Gazi Caddesi, Yeniyol Mahallesi, Çorum Merkez, Çorum, Karadeniz Bölgesi, 19000, Türkiye",
+"40.5499195",
+"34.9537137",
+"tower"
+],
+[
+"Saat Kulesi, Çorum Caddesi, Alaca, Çorum, Karadeniz Bölgesi, 19600, Türkiye",
+"40.1693335",
+"34.8418177",
+"tower"
+],
+[
+"Saat Kulesi, Çorum Caddesi, Alaca, Çorum, Karadeniz Bölgesi, 19600, Türkiye",
+"40.1693305",
+"34.8418177",
+"clock"
+]
+]
+]
+],
+"wd": [
+[
+"Çorum Saat Kulesi",
+"Q21528314",
+"Çorum Saat Kulesi",
+40.54988888888889,
+34.953722222222225
+]
+]
+},
+"Y1434": {
+"nom": [
+[
+"Zeytinlik, Giresun",
+[
+[
+"Trabzon-Giresun Yolu, Merkez, Zeytinlik, Çarşıbaşı, Trabzon, Karadeniz Bölgesi, Türkiye",
+"41.0786212",
+"39.3687526",
+"trunk"
+],
+[
+"Trabzon-Giresun yolu, Burunbaşı, Kaleköy, Çarşıbaşı, Trabzon, Karadeniz Bölgesi, Türkiye",
+"41.0701236",
+"39.3487417",
+"trunk"
+]
+]
+],
+[
+"Çınarlar, Giresun",
+[
+[
+"Çınarlar Mahallesi, Giresun Merkez, Giresun, Karadeniz Bölgesi, Türkiye",
+"40.9177165",
+"38.3913610",
+"administrative"
+]
+]
+]
+],
+"wd": []
+},
+"Y1435": {
+"nom": [
+[
+"Mudurnu, Bolu",
+[
+[
+"Mudurnu, Bolu, Karadeniz Bölgesi, Türkiye",
+"40.4656959",
+"31.2112312",
+"administrative"
+]
+]
+],
+[
+"Orta Çarşı, Mudurnu",
+[]
+]
+],
+"wd": []
+},
+"Y1436": {
+"nom": [
+[
+"Germiyan Sokak, Kütahya",
+[
+[
+"Özel Germiyan Bilge Koleji, Cİhan Şah Sokak, Kütahya Merkez, Kütahya, Ege Bölgesi, 43020, Türkiye",
+"39.3892264",
+"30.0497507",
+"school"
+]
+]
+],
+[
+"Pirler, Kütahya",
+[
+[
+"Pirler Mahallesi, Kütahya Merkez, Kütahya, Ege Bölgesi, Türkiye",
+"39.4216813",
+"29.9786079",
+"administrative"
+]
+]
+]
+],
+"wd": []
+},
+"Y1437": {
+"nom": [
+[
+"Odunpazarı, Eskişehir",
+[
+[
+"Eskişehir, Odunpazarı, Eskişehir, İç Anadolu Bölgesi, 26120, Türkiye",
+"39.7743941",
+"30.5191160",
+"city"
+],
+[
+"Odunpazarı, Eskişehir, İç Anadolu Bölgesi, Türkiye",
+"39.7655536",
+"30.5237649",
+"administrative"
+]
+]
+],
+[
+"Kurşunlu Camii, Eskişehir",
+[]
+]
+],
+"wd": []
+},
+"Y1438": {
+"nom": [
+[
+"Hazeranlar Konağı, Amasya",
+[
+[
+"Hazeranlar Konağı, Hazeranlar Sokak, Hatuniye, Hatuniye Mahallesi, Amasya Merkez, Amasya, Karadeniz Bölgesi, 05100, Türkiye",
+"40.6522910",
+"35.8297873",
+"museum"
+]
+]
+],
+[
+"Hatuniye, Amasya",
+[
+[
+"Hatuniye, Hatuniye Mahallesi, Amasya Merkez, Amasya, Karadeniz Bölgesi, 05100, Türkiye",
+"40.6524227",
+"35.8303014",
+"suburb"
+],
+[
+"Hatuniye Mahallesi, Amasya Merkez, Amasya, Karadeniz Bölgesi, Türkiye",
+"40.6556551",
+"35.8276896",
+"administrative"
+]
+]
+]
+],
+"wd": []
+},
+"Y1439": {
+"nom": [
+[
+"Bandabulya, Lefkoşa",
+[
+[
+"Belediye Pazarı, Mithat Paşa Sokak, Selimiye Mahallesi, Lefkoşa, Lefkoşa Türk Belediyesi, Lefkoşa ilçesi, Kuzey Kıbrıs, 99010, Κύπρος - Kıbr",
+"35.1754135",
+"33.3645688",
+"marketplace"
+]
+]
+],
+[
+"Belediye Pazarı, Lefkoşa",
+[]
+]
+],
+"wd": []
+}
+}
