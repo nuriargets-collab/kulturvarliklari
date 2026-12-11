@@ -1368,3 +1368,12 @@ Y1427|40.07044|33.87875|5.0|Koçubaba Türbesi
 Y1428|40.31300|36.55400|5.0|Halef Sultan Zaviyesi
 Y1429|38.50089|43.33890|5.0|Van Ulu Camii (Eski Van)
 Y1430|35.18016|33.36162|5.0|Dr. Fazıl Küçük Müzesi
+Y1431|40.31077|36.55356|5.0|Tokat Saat Kulesi
+Y1432|41.37461|33.77877|5.0|Kastamonu Saat Kulesi
+Y1433|40.54992|34.95371|5.0|Çorum Saat Kulesi
+Y1434|40.92050|38.39350|5.0|Zeytinlik Mahallesi (Giresun)
+Y1435|40.46570|31.21123|5.0|Mudurnu Tarihi Çarşısı ve Konakları
+Y1436|39.42220|29.98100|5.0|Germiyan Sokağı (Kütahya)
+Y1437|39.76400|30.52550|5.0|Odunpazarı Tarihi Kent Merkezi
+Y1438|40.65229|35.82979|5.0|Amasya Yalıboyu Evleri
+Y1439|35.17541|33.36457|5.0|Bandabuliya (Belediye Pazarı)

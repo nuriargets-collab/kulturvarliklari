@@ -1336,3 +1336,12 @@ Y1427|Koçubaba Türbesi|Kırıkkale
 Y1428|Halef Sultan Zaviyesi|Tokat
 Y1429|Van Ulu Camii (Eski Van)|Van
 Y1430|Dr. Fazıl Küçük Müzesi|Lefkoşa
+Y1431|Tokat Saat Kulesi|Tokat
+Y1432|Kastamonu Saat Kulesi|Kastamonu
+Y1433|Çorum Saat Kulesi|Çorum
+Y1434|Zeytinlik Mahallesi (Giresun)|Giresun
+Y1435|Mudurnu Tarihi Çarşısı ve Konakları|Bolu
+Y1436|Germiyan Sokağı (Kütahya)|Kütahya
+Y1437|Odunpazarı Tarihi Kent Merkezi|Eskişehir
+Y1438|Amasya Yalıboyu Evleri|Amasya
+Y1439|Bandabuliya (Belediye Pazarı)|Lefkoşa
