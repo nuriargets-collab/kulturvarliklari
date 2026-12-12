@@ -1446,3 +1446,12 @@ Y1547|Buzluk Mağarası (Durağan)|Sinop
 Y1548|Evkaya Kaya Mezarları|Kastamonu
 Y1549|Ilgarini Mağarası|Kastamonu
 Y1550|Sina Manastırı (Panagia Kriniotissa)|Girne
+Y1551|Evliya Kasım Paşa Camii|Edirne
+Y1552|Cedid Ali Paşa Camii (Babaeski)|Kırklareli
+Y1553|Edirne Kaleiçi|Edirne
+Y1554|Enez Ayasofya (Fatih) Camii|Edirne
+Y1555|Yıldırım Camii (Edirne)|Edirne
+Y1556|Defterdar Mustafa Paşa Camii|Edirne
+Y1557|Uçmakdere|Tekirdağ
+Y1558|Semiz Ali Paşa Camii (Marmaraereğlisi)|Tekirdağ
+Y1559|Koruçam Eski Ayios Georgios Kilisesi|Girne

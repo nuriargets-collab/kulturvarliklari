@@ -1478,3 +1478,12 @@ Y1547|41.46302|35.03780|5.0|Buzluk Mağarası (Durağan)
 Y1548|41.37000|33.77600|5.0|Evkaya Kaya Mezarları
 Y1549|41.75206|33.00307|5.0|Ilgarini Mağarası
 Y1550|35.34080|33.12542|5.0|Sina Manastırı (Panagia Kriniotissa)
+Y1551|41.66438|26.56034|5.0|Evliya Kasım Paşa Camii
+Y1552|41.42803|27.09725|5.0|Cedid Ali Paşa Camii (Babaeski)
+Y1553|41.67272|26.54922|5.0|Edirne Kaleiçi
+Y1554|40.72422|26.08044|5.0|Enez Ayasofya (Fatih) Camii
+Y1555|41.68000|26.54300|5.0|Yıldırım Camii (Edirne)
+Y1556|41.67265|26.56156|5.0|Defterdar Mustafa Paşa Camii
+Y1557|40.79810|27.36507|5.0|Uçmakdere
+Y1558|40.97000|27.95500|5.0|Semiz Ali Paşa Camii (Marmaraereğlisi)
+Y1559|35.34293|33.00969|5.0|Koruçam Eski Ayios Georgios Kilisesi
