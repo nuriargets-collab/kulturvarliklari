@@ -1416,11 +1416,17 @@ Y1509|Erdemli Vadisi|Kayseri
 Y1510|Kayseri Saat Kulesi|Kayseri
 Y1511|Nasturi Kilisesi (Ayios Georgios Exorinos)|Gazimağusa
 Y1512|Fethiye Camii (Pammakaristos Kilisesi)|İstanbul
-Y1513|Şemsi Paşa Camii (Kuşkonmaz)|İstanbul
 Y1514|Atik Mustafa Paşa Camii (Hazreti Cabir Camii)|İstanbul
 Y1515|Kamondo Merdivenleri|İstanbul
-Y1516|Sent Antuan Kilisesi|İstanbul
 Y1517|III. Ahmed Çeşmesi (Bab-ı Hümayun)|İstanbul
 Y1518|Alman Çeşmesi|İstanbul
 Y1519|Soğukçeşme Sokağı|İstanbul
-Y1520|Karmelit Kilisesi (Gazimağusa)|Gazimağusa
+Y1521|Saruhan Bey Türbesi|Manisa
+Y1522|Niobe Kayası (Ağlayan Kaya)|Manisa
+Y1523|Kutu Han (Tire)|İzmir
+Y1524|Tire Bedesteni|İzmir
+Y1525|Yalınayak Hamamı (Tire)|İzmir
+Y1526|Lütfü Paşa Camii (Tire)|İzmir
+Y1527|İmam Birgivi Kabri ve Medresesi|İzmir
+Y1528|Aydınoğlu Süleyman Şah Türbesi|İzmir
+Y1529|Biddulph Kapısı (Gazimağusa)|Gazimağusa

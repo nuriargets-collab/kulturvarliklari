@@ -1448,11 +1448,17 @@ Y1509|38.41457|35.06848|5.0|Erdemli Vadisi
 Y1510|38.72227|35.48795|5.0|Kayseri Saat Kulesi
 Y1511|35.12531|33.93867|5.0|Nasturi Kilisesi (Ayios Georgios Exorinos)
 Y1512|41.02917|28.94639|5.0|Fethiye Camii (Pammakaristos Kilisesi)
-Y1513|41.02594|29.01137|5.0|Şemsi Paşa Camii (Kuşkonmaz)
 Y1514|41.03860|28.94400|5.0|Atik Mustafa Paşa Camii (Hazreti Cabir Camii)
 Y1515|41.02397|28.97378|5.0|Kamondo Merdivenleri
-Y1516|41.03228|28.97720|5.0|Sent Antuan Kilisesi
 Y1517|41.00825|28.98121|5.0|III. Ahmed Çeşmesi (Bab-ı Hümayun)
 Y1518|41.00711|28.97669|5.0|Alman Çeşmesi
 Y1519|41.00930|28.98020|5.0|Soğukçeşme Sokağı
-Y1520|35.12716|33.93654|5.0|Karmelit Kilisesi (Gazimağusa)
+Y1521|38.60973|27.42776|5.0|Saruhan Bey Türbesi
+Y1522|38.60538|27.42391|5.0|Niobe Kayası (Ağlayan Kaya)
+Y1523|38.08600|27.73500|5.0|Kutu Han (Tire)
+Y1524|38.08528|27.73571|5.0|Tire Bedesteni
+Y1525|38.08400|27.73400|5.0|Yalınayak Hamamı (Tire)
+Y1526|38.08833|27.73333|5.0|Lütfü Paşa Camii (Tire)
+Y1527|38.26145|28.07013|5.0|İmam Birgivi Kabri ve Medresesi
+Y1528|38.08700|27.73700|5.0|Aydınoğlu Süleyman Şah Türbesi
+Y1529|35.12400|33.93950|5.0|Biddulph Kapısı (Gazimağusa)
