@@ -1462,3 +1462,6 @@ Y1526|38.08833|27.73333|5.0|Lütfü Paşa Camii (Tire)
 Y1527|38.26145|28.07013|5.0|İmam Birgivi Kabri ve Medresesi
 Y1528|38.08700|27.73700|5.0|Aydınoğlu Süleyman Şah Türbesi
 Y1529|35.12400|33.93950|5.0|Biddulph Kapısı (Gazimağusa)
+Y1530|41.02679|29.01598|5.0|Mihrimah Sultan Camii (Üsküdar İskele Camii)
+Y1531|41.01812|28.95644|5.0|Zeyrek Çinili Hamam
+Y1532|35.64722|34.44125|5.0|Afendrika Örenyeri (Urania)
