@@ -1447,3 +1447,12 @@ Y1508|38.80278|35.68389|5.0|Koramaz Vadisi
 Y1509|38.41457|35.06848|5.0|Erdemli Vadisi
 Y1510|38.72227|35.48795|5.0|Kayseri Saat Kulesi
 Y1511|35.12531|33.93867|5.0|Nasturi Kilisesi (Ayios Georgios Exorinos)
+Y1512|41.02917|28.94639|5.0|Fethiye Camii (Pammakaristos Kilisesi)
+Y1513|41.02594|29.01137|5.0|Şemsi Paşa Camii (Kuşkonmaz)
+Y1514|41.03860|28.94400|5.0|Atik Mustafa Paşa Camii (Hazreti Cabir Camii)
+Y1515|41.02397|28.97378|5.0|Kamondo Merdivenleri
+Y1516|41.03228|28.97720|5.0|Sent Antuan Kilisesi
+Y1517|41.00825|28.98121|5.0|III. Ahmed Çeşmesi (Bab-ı Hümayun)
+Y1518|41.00711|28.97669|5.0|Alman Çeşmesi
+Y1519|41.00930|28.98020|5.0|Soğukçeşme Sokağı
+Y1520|35.12716|33.93654|5.0|Karmelit Kilisesi (Gazimağusa)
