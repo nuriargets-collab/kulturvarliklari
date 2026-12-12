@@ -1460,3 +1460,12 @@ Y1528|38.08700|27.73700|5.0|Aydınoğlu Süleyman Şah Türbesi
 Y1529|35.12400|33.93950|5.0|Biddulph Kapısı (Gazimağusa)
 Y1530|41.02679|29.01598|5.0|Mihrimah Sultan Camii (Üsküdar İskele Camii)
 Y1531|41.01812|28.95644|5.0|Zeyrek Çinili Hamam
+Y1533|40.61371|41.54211|5.0|Öşvank Manastırı (Oşki)
+Y1534|39.90592|41.27975|5.0|Narmanlı Camii
+Y1535|39.87823|41.31255|5.0|Abdurrahman Gazi Türbesi
+Y1536|40.55597|39.29797|5.0|Torul Kalesi ve Cam Seyir Terası
+Y1537|40.36909|39.54656|5.0|Kov Kalesi
+Y1538|40.95925|40.96298|5.0|Zil Kale
+Y1539|40.81356|40.94378|5.0|Kale-i Bala
+Y1540|39.29525|38.48372|5.0|Kemaliye Taş Yolu
+Y1541|35.28378|33.38897|5.0|Panagia Absinthiotissa Manastırı
