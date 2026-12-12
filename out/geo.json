@@ -1,0 +1,181 @@
+{
+"Y1521": {
+"nom": [
+[
+"Saruhan Bey Türbesi, Manisa",
+[
+[
+"Saruhan Bey Türbesi, 1905. Sokak, Saruhan, Manisa, Şehzadeler, Manisa, Ege Bölgesi, 45010, Türkiye",
+"38.6097334",
+"27.4277599",
+"yes"
+]
+]
+]
+],
+"wd": []
+},
+"Y1522": {
+"nom": [
+[
+"Niobe, Manisa",
+[
+[
+"Niobe Ağlayan Kaya, Bayındırlık Mahallesi, Şehzadeler, Manisa, Ege Bölgesi, 45010, Türkiye",
+"38.6053511",
+"27.4240580",
+"peak"
+]
+]
+],
+[
+"Ağlayan Kaya, Manisa",
+[
+[
+"Niobe Ağlayan Kaya, Bayındırlık Mahallesi, Şehzadeler, Manisa, Ege Bölgesi, 45010, Türkiye",
+"38.6053511",
+"27.4240580",
+"peak"
+]
+]
+]
+],
+"wd": [
+[
+"Weeping Rock",
+"Q18407972",
+"Weeping Rock",
+44.93416667,
+33.84583333
+],
+[
+"Weeping Rock",
+"Q117037173",
+"Niobe Kayası",
+38.60537766120608,
+27.423907615284648
+],
+[
+"Weeping Rock",
+"Q14912288",
+"Weeping Rock",
+37.2723041,
+-112.9363289
+],
+[
+"Weeping Rock",
+"Q97316451",
+"Weeping Rock",
+-30.490000000000002,
+152.4094444
+],
+[
+"Weeping Rock",
+"Q49739988",
+"Weeping Rock Springs",
+40.948333333333,
+-102.95416666667
+]
+]
+},
+"Y1523": {
+"nom": [
+[
+"Kutu Han, Tire",
+[]
+]
+],
+"wd": []
+},
+"Y1524": {
+"nom": [
+[
+"Tire Bedesteni",
+[
+[
+"Tire Bedesteni, İbni Melek Caddesi, Cumhuriyet, Yeni Mahallesi, Tire, İzmir, Ege Bölgesi, 35900, Türkiye",
+"38.0852761",
+"27.7357056",
+"commercial"
+]
+]
+],
+[
+"Bedesten, Tire",
+[]
+]
+],
+"wd": []
+},
+"Y1525": {
+"nom": [
+[
+"Yalınayak Hamamı, Tire",
+[]
+]
+],
+"wd": []
+},
+"Y1526": {
+"nom": [
+[
+"Lütfü Paşa Camii, Tire",
+[]
+]
+],
+"wd": [
+[
+"Lütfü Paşa Mosque",
+"Q125380576",
+"Lütfü Paşa Camii",
+38.08833333333333,
+27.733333333333334
+]
+]
+},
+"Y1527": {
+"nom": [
+[
+"İmam Birgivi, Birgi",
+[
+[
+"İmam-ı Birgivi Türbesi, Şehit Güral Maden Caddesi, Birgi Mahallesi, Ödemiş, İzmir, Ege Bölgesi, 35750, Türkiye",
+"38.2614546",
+"28.0701286",
+"yes"
+]
+]
+],
+[
+"Birgi, Ödemiş",
+[
+[
+"Birgi Mahallesi, Ödemiş, İzmir, Ege Bölgesi, Türkiye",
+"38.2541385",
+"28.0654953",
+"administrative"
+]
+]
+]
+],
+"wd": []
+},
+"Y1528": {
+"nom": [
+[
+"Süleyman Şah Türbesi, Tire",
+[]
+]
+],
+"wd": []
+},
+"Y1529": {
+"nom": [
+[
+"Biddulph, Gazimağusa",
+[]
+]
+],
+"wd": []
+}
+}
