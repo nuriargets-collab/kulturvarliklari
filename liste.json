@@ -1,5 +1,1 @@
-[{"sid":"Y1467","name":"Gaziantep Hamam Müzesi","city":"Gaziantep","en":"Gaziantep Hamam Museum","lat":null,"lng":null,"flag":9,"qid":"","cat":""},
-{"sid":"Y1468","name":"Cinci Hamamı","city":"Safranbolu","en":"Safranbolu Cinci hamam","lat":null,"lng":null,"flag":9,"qid":"","cat":""},
-{"sid":"Y1469","name":"Sokullu Hamamı Edirne","city":"Edirne","en":"Edirne Sokollu hamam","lat":null,"lng":null,"flag":9,"qid":"","cat":""},
-{"sid":"Y1472","name":"Ali Paşa Hamamı Tokat","city":"Tokat","en":"Tokat hamam","lat":null,"lng":null,"flag":9,"qid":"","cat":""},
-{"sid":"Y1475","name":"Saçaklı Ev","city":"Lefkoşa","en":"Eaved House Nicosia","lat":null,"lng":null,"flag":9,"qid":"","cat":""}]
+[{"sid": "Y1495", "name": "Ayvalı Kilise", "city": "Nevşehir", "en": "Ayvali church Gulludere", "lat": null, "lng": null, "flag": 9, "qid": "", "cat": ""}, {"sid": "Y1497", "name": "Kolonlu", "city": "Nevşehir", "en": "church with columns Gulludere", "lat": null, "lng": null, "flag": 9, "qid": "", "cat": ""}]
