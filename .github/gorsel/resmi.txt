@@ -1363,3 +1363,12 @@ Y1454|Künç Köprü|Amasya
 Y1455|Taşköprü (Gökırmak Köprüsü)|Kastamonu
 Y1456|Kesik Köprü (Sivas)|Sivas
 Y1457|Cafer Paşa Hamamı (Gazimağusa)|Gazimağusa
+Y1458|İzmir Saat Kulesi|İzmir
+Y1459|Kemeraltı Çarşısı|İzmir
+Y1460|Adana Büyük Saat Kulesi|Adana
+Y1461|Bakırcılar Çarşısı (Gaziantep)|Gaziantep
+Y1462|Kayseri Kapalı Çarşı ve Bedesteni|Kayseri
+Y1463|Şanlıurfa Bedesteni (Kazzaz Pazarı) ve Sipahi Pazarı|Şanlıurfa
+Y1464|Suluhan (Hasan Paşa Hanı)|Ankara
+Y1465|Emir Han (Bursa)|Bursa
+Y1466|Arasta Sokağı (Lefkoşa)|Lefkoşa

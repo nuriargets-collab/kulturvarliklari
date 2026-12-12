@@ -1395,3 +1395,12 @@ Y1454|40.65793|35.83541|5.0|Künç Köprü
 Y1455|41.50980|34.21330|5.0|Taşköprü (Gökırmak Köprüsü)
 Y1456|39.72207|36.96269|5.0|Kesik Köprü (Sivas)
 Y1457|35.12510|33.93870|5.0|Cafer Paşa Hamamı (Gazimağusa)
+Y1458|38.41886|27.12867|5.0|İzmir Saat Kulesi
+Y1459|38.41874|27.13075|5.0|Kemeraltı Çarşısı
+Y1460|36.98387|35.33018|5.0|Adana Büyük Saat Kulesi
+Y1461|37.06225|37.38642|5.0|Bakırcılar Çarşısı (Gaziantep)
+Y1462|38.72058|35.48722|5.0|Kayseri Kapalı Çarşı ve Bedesteni
+Y1463|37.15960|38.79030|5.0|Şanlıurfa Bedesteni (Kazzaz Pazarı) ve Sipahi Pazarı
+Y1464|39.93953|32.85851|5.0|Suluhan (Hasan Paşa Hanı)
+Y1465|40.18451|29.06212|5.0|Emir Han (Bursa)
+Y1466|35.17590|33.36260|5.0|Arasta Sokağı (Lefkoşa)
