@@ -1404,3 +1404,12 @@ Y1463|37.15960|38.79030|5.0|Şanlıurfa Bedesteni (Kazzaz Pazarı) ve Sipahi Paz
 Y1464|39.93953|32.85851|5.0|Suluhan (Hasan Paşa Hanı)
 Y1465|40.18451|29.06212|5.0|Emir Han (Bursa)
 Y1466|35.17590|33.36260|5.0|Arasta Sokağı (Lefkoşa)
+Y1467|37.06491|37.38269|5.0|Gaziantep Hamam Müzesi (Lala Mustafa Paşa Hamamı)
+Y1468|41.24535|32.69309|5.0|Cinci Hamamı
+Y1469|41.67745|26.55605|5.0|Sokullu Mehmed Paşa Hamamı (Edirne)
+Y1470|40.20231|29.02333|5.0|Eski Kaplıca (Bursa)
+Y1471|40.19891|29.03861|5.0|Yeni Kaplıca (Rüstem Paşa Hamamı)
+Y1472|40.31489|36.55185|5.0|Ali Paşa Hamamı (Tokat)
+Y1473|41.02620|28.98058|5.0|Kılıç Ali Paşa Hamamı
+Y1474|41.00854|28.97162|5.0|Çemberlitaş Hamamı
+Y1475|35.17625|33.36542|5.0|Saçaklı Ev (Lefkoşa)

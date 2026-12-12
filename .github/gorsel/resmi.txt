@@ -1372,3 +1372,12 @@ Y1463|Şanlıurfa Bedesteni (Kazzaz Pazarı) ve Sipahi Pazarı|Şanlıurfa
 Y1464|Suluhan (Hasan Paşa Hanı)|Ankara
 Y1465|Emir Han (Bursa)|Bursa
 Y1466|Arasta Sokağı (Lefkoşa)|Lefkoşa
+Y1467|Gaziantep Hamam Müzesi (Lala Mustafa Paşa Hamamı)|Gaziantep
+Y1468|Cinci Hamamı|Karabük
+Y1469|Sokullu Mehmed Paşa Hamamı (Edirne)|Edirne
+Y1470|Eski Kaplıca (Bursa)|Bursa
+Y1471|Yeni Kaplıca (Rüstem Paşa Hamamı)|Bursa
+Y1472|Ali Paşa Hamamı (Tokat)|Tokat
+Y1473|Kılıç Ali Paşa Hamamı|İstanbul
+Y1474|Çemberlitaş Hamamı|İstanbul
+Y1475|Saçaklı Ev (Lefkoşa)|Lefkoşa
