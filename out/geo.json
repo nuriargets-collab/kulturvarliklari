@@ -1,0 +1,256 @@
+{
+"Y1512": {
+"nom": [
+[
+"Fethiye Camii, Fatih",
+[
+[
+"Fethiye Camii, Fethiye Kapısı Sokağı, Fener, Balat Mahallesi, İstanbul, Fatih, İstanbul, Marmara Bölgesi, 34087, Türkiye",
+"41.0290763",
+"28.9464071",
+"place_of_worship"
+]
+]
+]
+],
+"wd": [
+[
+"Pammakaristos Church",
+"Q1420984",
+"Fethiye Camii",
+41.029166666667,
+28.946388888889
+]
+]
+},
+"Y1513": {
+"nom": [
+[
+"Şemsi Paşa Camii, Üsküdar",
+[
+[
+"Şemsi Paşa Camii, Üsküdar Meydan, Mimar Sinan Mahallesi, Üsküdar, İstanbul, Marmara Bölgesi, 34672, Türkiye",
+"41.0259442",
+"29.0113524",
+"place_of_worship"
+]
+]
+]
+],
+"wd": [
+[
+"Şemsi Pasha Mosque",
+"Q1572431",
+"Şemsi Paşa Camii",
+41.025944444444,
+29.011369444444
+],
+[
+"Şemsi Pasha Mosque",
+"Q131368569",
+"Şemsi Paşa Camii Çeşmesi 2",
+41.025814,
+29.010699
+]
+]
+},
+"Y1514": {
+"nom": [
+[
+"Atik Mustafa Paşa Camii, Fatih",
+[]
+]
+],
+"wd": [
+[
+"Atik Mustafa Pasha Mosque",
+"Q2706762",
+"Atik Mustafa Paşa Camii",
+41.0386,
+28.944
+]
+]
+},
+"Y1515": {
+"nom": [
+[
+"Kamondo Merdivenleri, Beyoğlu",
+[
+[
+"Kamondo Merdivenleri, Azapkapı, Bereketzade Mahallesi, Arap Cami Mahallesi, Beyoğlu, İstanbul, Marmara Bölgesi, 34421, Türkiye",
+"41.0239670",
+"28.9737781",
+"steps"
+],
+[
+"Kamondo Merdivenleri, Azapkapı, Bereketzade Mahallesi, Arap Cami Mahallesi, Beyoğlu, İstanbul, Marmara Bölgesi, 34421, Türkiye",
+"41.0239011",
+"28.9737420",
+"stone"
+],
+[
+"Kamondo Merdivenleri, Azapkapı, Bereketzade Mahallesi, Arap Cami Mahallesi, Beyoğlu, İstanbul, Marmara Bölgesi, 34421, Türkiye",
+"41.0239741",
+"28.9737825",
+"memorial"
+]
+]
+]
+],
+"wd": [
+[
+"Camondo Stairs",
+"Q6027749",
+"Kamondo Merdivenleri",
+41.02397,
+28.97378
+]
+]
+},
+"Y1516": {
+"nom": [
+[
+"Sent Antuan Kilisesi, Beyoğlu",
+[
+[
+"Sent Antuan Katolik Kilisesi, 171, İstiklal caddesi, İstiklal, Asmalı Mescit, Asmalı Mescit Mahallesi, Beyoğlu, İstanbul, Marmara Bölgesi, 3",
+"41.0322763",
+"28.9771979",
+"place_of_worship"
+]
+]
+]
+],
+"wd": []
+},
+"Y1517": {
+"nom": [
+[
+"III. Ahmet Çeşmesi, Fatih",
+[
+[
+"III. Ahmet Çeşmesi, İshakpaşa Caddesi, Cankurtaran Mahallesi, İstanbul, Fatih, İstanbul, Marmara Bölgesi, 34122, Türkiye",
+"41.0082487",
+"28.9812612",
+"fountain"
+],
+[
+"III. Ahmet Çeşmesi, İshakpaşa Caddesi, Cankurtaran Mahallesi, İstanbul, Fatih, İstanbul, Marmara Bölgesi, 34122, Türkiye",
+"41.0081348",
+"28.9813015",
+"board"
+]
+]
+]
+],
+"wd": [
+[
+"Fountain of Ahmed III",
+"Q3076126",
+"III. Ahmed Çeşmesi",
+41.00825278,
+28.98121111
+],
+[
+"Fountain of Ahmed III",
+"Q16947921",
+"III. Ahmed Çeşmesi",
+41.026787,
+29.015355
+]
+]
+},
+"Y1518": {
+"nom": [
+[
+"Alman Çeşmesi, Fatih",
+[
+[
+"Alman Çeşmesi, Sultanahmet Meydanı, Binbirdirek Mahallesi, İstanbul, Fatih, İstanbul, Marmara Bölgesi, 34122, Türkiye",
+"41.0071133",
+"28.9766757",
+"fountain"
+]
+]
+]
+],
+"wd": [
+[
+"German Fountain",
+"Q322920",
+"Alman Çeşmesi",
+41.00711111111111,
+28.976694444444444
+],
+[
+"German Fountain",
+"Q131799652",
+"Alman Çeşmesi",
+null,
+null
+]
+]
+},
+"Y1519": {
+"nom": [
+[
+"Soğukçeşme Sokağı, Fatih",
+[
+[
+"Soğukçeşme Sokağı, Cankurtaran Mahallesi, İstanbul, Fatih, İstanbul, Marmara Bölgesi, 34122, Türkiye",
+"41.0091697",
+"28.9805148",
+"pedestrian"
+]
+]
+]
+],
+"wd": [
+[
+"Soğukçeşme Sokağı",
+"Q3300856",
+"Soğukçeşme Sokağı",
+41.0093,
+28.9802
+],
+[
+"Soğukçeşme Sokağı",
+"Q133860374",
+"Soğukçeşme Sokağı Sarnıcı",
+41.009984,
+28.979477
+],
+[
+"Soğukçeşme Sokağı",
+"Q133859694",
+"Soğukçeşme Sokağındaki Küçük Sarnıç",
+41.0098686,
+28.9793205
+]
+]
+},
+"Y1520": {
+"nom": [
+[
+"Karmelit Kilisesi, Gazimağusa",
+[
+[
+"Karmelit Kilisesi, Server Somuncuoğlu Sokak, Suriçi, Gazimağusa, Gazimağusa Belediyesi, Gazimağusa ilçesi, Kuzey Kıbrıs, 99450, Κύπρος - Kıb",
+"35.1270845",
+"33.9365465",
+"church"
+]
+]
+]
+],
+"wd": [
+[
+"Carmelite Church, Famagusta",
+"Q21037019",
+"Carmelite Church, Famagusta",
+35.127158,
+33.936539
+]
+]
+}
+}
