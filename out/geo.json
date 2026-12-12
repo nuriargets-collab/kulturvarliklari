@@ -1,0 +1,252 @@
+{
+"Y1458": {
+"nom": [
+[
+"Saat Kulesi, Konak, İzmir",
+[
+[
+"İzmir Saat Kulesi, Cumhuriyet Bulvarı, Kemeraltı, Konak Mahallesi, İzmir, Konak, İzmir, Ege Bölgesi, 35250, Türkiye",
+"38.4188623",
+"27.1286959",
+"monument"
+]
+]
+]
+],
+"wd": [
+[
+"İzmir Saat Kulesi",
+"Q3696052",
+"İzmir Saat Kulesi",
+38.41886111111111,
+27.128666666666668
+]
+]
+},
+"Y1459": {
+"nom": [
+[
+"Kemeraltı Çarşısı, İzmir",
+[
+[
+"İzmir Kapalı Çarşı, 35, Anafartalar Caddesi, Kemeraltı, Konak Mahallesi, İzmir, Konak, İzmir, Ege Bölgesi, 35250, Türkiye",
+"38.4187368",
+"27.1307472",
+"yes"
+]
+]
+],
+[
+"Hisar Camii, İzmir",
+[
+[
+"Hisar Camii, 905. Sokak, Kemeraltı, Konak Mahallesi, İzmir, Konak, İzmir, Ege Bölgesi, 35250, Türkiye",
+"38.4214918",
+"27.1335870",
+"place_of_worship"
+]
+]
+]
+],
+"wd": []
+},
+"Y1460": {
+"nom": [
+[
+"Büyüksaat, Adana",
+[]
+],
+[
+"Büyük Saat Kulesi, Adana",
+[
+[
+"Büyük Saat Kulesi, Ali Münif Caddesi, Karasoku, Sarıyakup Mahallesi, Seyhan, Adana, Akdeniz Bölgesi, 01010, Türkiye",
+"36.9838654",
+"35.3301773",
+"monument"
+]
+]
+]
+],
+"wd": []
+},
+"Y1461": {
+"nom": [
+[
+"Bakırcılar Çarşısı, Gaziantep",
+[
+[
+"Bakircilar Çarsisi, Eski Saray Caddesi, Alaybey Mahallesi, Gaziantep, Şahinbey, Gaziantep, Güneydoğu Anadolu Bölgesi, 27220, Türkiye",
+"37.0622505",
+"37.3864207",
+"attraction"
+]
+]
+]
+],
+"wd": []
+},
+"Y1462": {
+"nom": [
+[
+"Kapalı Çarşı, Kayseri",
+[
+[
+"Kapalı Çarşı, Kazancılar Çarşısı, Cumhuriyet Mahallesi, Seyitgazi, Kayseri, Melikgazi, Kayseri, İç Anadolu Bölgesi, 38110, Türkiye",
+"38.7205776",
+"35.4872210",
+"mall"
+]
+]
+],
+[
+"Vezir Hanı, Kayseri",
+[
+[
+"Vezir Hanı, Şekerciler Caddesi, Cumhuriyet Mahallesi, Seyitgazi, Kayseri, Melikgazi, Kayseri, İç Anadolu Bölgesi, 38110, Türkiye",
+"38.7200637",
+"35.4863120",
+"building"
+]
+]
+]
+],
+"wd": []
+},
+"Y1463": {
+"nom": [
+[
+"Bedesten, Şanlıurfa",
+[
+[
+"Park Bedesten Kapalı, Adana-Şanlıurfa Otoyolu, İnanlı, Örcünlü Mahallesi, Karaköprü, Şanlıurfa, Güneydoğu Anadolu Bölgesi, Türkiye",
+"37.1976245",
+"38.5648433",
+"services"
+]
+]
+],
+[
+"Kazzaz Pazarı, Şanlıurfa",
+[]
+],
+[
+"Gümrük Hanı, Şanlıurfa",
+[]
+]
+],
+"wd": []
+},
+"Y1464": {
+"nom": [
+[
+"Suluhan, Altındağ, Ankara",
+[
+[
+"Suluhan, Suluhan Sokağı, Opera, Hacı Bayram Mahallesi, Altındağ, Ankara, İç Anadolu Bölgesi, 06050, Türkiye",
+"39.9395287",
+"32.8585134",
+"yes"
+]
+]
+]
+],
+"wd": [
+[
+"Suluhan",
+"Q16933438",
+"Suluhan",
+39.93972222,
+32.85833333
+],
+[
+"Suluhan",
+"Q132752687",
+"Sulu Han, Karacabey",
+40.2498245,
+28.1808662
+],
+[
+"Suluhan",
+"Q132752928",
+"Suluhan Kervansarayı, Beypazarı",
+40.1685982,
+31.9190006
+],
+[
+"Suluhan",
+"Q139424302",
+"Suluhan Çeşmesi",
+37.8683349622418,
+32.4997622922923
+],
+[
+"Suluhan",
+"Q135582259",
+"Suluhan Mescidi",
+39.9396553,
+32.8583794
+]
+]
+},
+"Y1465": {
+"nom": [
+[
+"Emir Han, Bursa",
+[
+[
+"Emir Han, Kutlucanlar Sokak, Hanlar Bölgesi, Nalbantoğlu, Nalbantoğlu Mahallesi, Osmangazi, Bursa, Marmara Bölgesi, 16010, Türkiye",
+"40.1845137",
+"29.0621231",
+"building"
+]
+]
+],
+[
+"Emirhan, Osmangazi",
+[
+[
+"Emirhan sofrası, Osmangazi Caddesi, Topçular Mahallesi, Eyüpsultan, İstanbul, Marmara Bölgesi, 34055, Türkiye",
+"41.0448457",
+"28.8597400",
+"restaurant"
+]
+]
+]
+],
+"wd": []
+},
+"Y1466": {
+"nom": [
+[
+"Arasta, Lefkoşa",
+[
+[
+"Arasta Sokak, Selimiye Mahallesi, Lefkoşa, Lefkoşa Türk Belediyesi, Lefkoşa ilçesi, Kuzey Kıbrıs, 99010, Κύπρος - Kıbrıs",
+"35.1758981",
+"33.3626016",
+"pedestrian"
+],
+[
+"Arasta Ercan Amcacik, Arasta Sokak, Selimiye Mahallesi, Lefkoşa, Lefkoşa Türk Belediyesi, Lefkoşa ilçesi, Kuzey Kıbrıs, 99010, Κύπρος - Kıbr",
+"35.1761500",
+"33.3634604",
+"fabric"
+]
+]
+],
+[
+"Arasta Sokak, Lefkoşa",
+[
+[
+"Arasta Sokak, Selimiye Mahallesi, Lefkoşa, Lefkoşa Türk Belediyesi, Lefkoşa ilçesi, Kuzey Kıbrıs, 99010, Κύπρος - Kıbrıs",
+"35.1758981",
+"33.3626016",
+"pedestrian"
+]
+]
+]
+],
+"wd": []
+}
+}
