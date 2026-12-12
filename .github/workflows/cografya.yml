@@ -44,5 +44,5 @@ jobs:
       - name: yaz
         run: |
           git config user.name bot; git config user.email bot@x
-          git checkout --orphan gorsel-veri-gc68
-          git rm -rq --cached . ; git add out; git commit -qm gc68; git push -f origin gorsel-veri-gc68
+          git checkout --orphan gorsel-veri-gc69
+          git rm -rq --cached . ; git add out; git commit -qm gc69; git push -f origin gorsel-veri-gc69
