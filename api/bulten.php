@@ -28,6 +28,18 @@ $DB = $DIR . '/aboneler.json';
 $SITE = 'https://kulturvarliklari.com.tr';
 $FROM = (string)($CONFIG['BULTEN_GONDEREN'] ?? 'bulten@kulturvarliklari.com.tr');
 
+/* E-posta gönderimi: önce zarf göndereni (-f) ile, olmazsa onsuz dener; hatayı kv_cache/bulten/posta-hata.log'a yazar */
+function kv_mail(string $to, string $sub, string $body, string $hd): bool {
+    global $FROM, $DIR;
+    if (@mail($to, $sub, $body, $hd, '-f' . $FROM)) return true;
+    $e1 = error_get_last()['message'] ?? '';
+    if (@mail($to, $sub, $body, $hd)) return true;
+    $e2 = error_get_last()['message'] ?? '';
+    $dis = ini_get('disable_functions') ?: '';
+    $GLOBALS['kv_mail_neden'] = (!function_exists('mail') || stripos($dis, 'mail') !== false) ? 'kapali' : (ini_get('sendmail_path') ? 'gonderilemedi' : 'sendmail_yok');
+    @file_put_contents($DIR . '/posta-hata.log', date('c') . ' | -f: ' . $e1 . ' | yalın: ' . $e2 . ' | mail.func: ' . (function_exists('mail') ? 'var' : 'yok') . ' | disable: ' . ini_get('disable_functions') . ' | sendmail: ' . ini_get('sendmail_path') . "\n", FILE_APPEND | LOCK_EX);
+    return false;
+}
 function load_db(): array { global $DB; $d = json_decode((string)@file_get_contents($DB), true); return is_array($d) ? $d : []; }
 function save_db(array $d): void { global $DB; @file_put_contents($DB, json_encode($d, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT), LOCK_EX); }
 function page(string $title, string $msg): void {
@@ -43,6 +55,13 @@ $T = [
  'en' => ['Confirm your newsletter subscription', "To subscribe to the Kültür Varlıkları newsletter, click the link below:\n\n%s\n\nIf you did not request this, ignore this e-mail; no subscription will be created.", 'Subscription confirmed', 'Thank you! Our weekly "News from the digs" will now reach your inbox.', 'Unsubscribed', 'Your e-mail address has been removed from our list.', 'Invalid link', 'This link is invalid or has expired.'],
 ];
 function tx(string $l, int $i): string { global $T; return ($T[$l] ?? $T['en'])[$i]; }
+
+/* ---------- posta hata kaydı (site sahibi) ---------- */
+if (isset($_GET['postahata'])) {
+    $pw = (string)($CONFIG['SAYAC_RAPOR_ANAHTARI'] ?? '');
+    if (!kv_yetki($pw, $_GET['postahata'])) { http_response_code(403); page('Yetkisiz', 'Parola gerekli.'); }
+    header('Content-Type: text/plain; charset=utf-8'); echo (string)@file_get_contents($DIR . '/posta-hata.log'); exit;
+}
 
 /* ---------- abone listesi (site sahibi) ---------- */
 if (isset($_GET['liste'])) {
@@ -94,7 +113,7 @@ if (isset($_GET['gonder'])) {
               . "--$b\r\nContent-Type: text/html; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\n\r\n" . chunk_split(base64_encode($html)) . "--$b--";
         $hd = "From: =?UTF-8?B?" . base64_encode('Kültür Varlıkları') . "?= <$FROM>\r\nMIME-Version: 1.0\r\nContent-Type: multipart/alternative; boundary=\"$b\"\r\n"
             . "List-Unsubscribe: <$cik>\r\nList-Unsubscribe-Post: List-Unsubscribe=One-Click";
-        $ok = @mail($r['e'], '=?UTF-8?B?' . base64_encode($baslik) . '?=', $body, $hd, '-f' . $FROM);
+        $ok = kv_mail($r['e'], '=?UTF-8?B?' . base64_encode($baslik) . '?=', $body, $hd);
         $sent[$r['e']] = $ok ? date('c') : 'hata'; $ok ? $n++ : $hata++;
     }
     @file_put_contents($logf, json_encode($sent, JSON_PRETTY_PRINT), LOCK_EX);
@@ -146,5 +165,5 @@ save_db($db);
 $link = $SITE . '/api/bulten.php?onay=' . $on;
 $sub = '=?UTF-8?B?' . base64_encode(tx($lang, 0)) . '?=';
 $headers = "From: =?UTF-8?B?" . base64_encode('Kültür Varlıkları') . "?= <$FROM>\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: 8bit\r\nList-Unsubscribe: <$SITE/api/bulten.php?cik=$ck>";
-$ok = @mail($email, $sub, sprintf(tx($lang, 1), $link), $headers, '-f' . $FROM);
-echo $ok ? '{"ok":1}' : '{"error":"posta"}';
+$ok = kv_mail($email, $sub, sprintf(tx($lang, 1), $link), $headers);
+echo $ok ? '{"ok":1}' : json_encode(['error' => 'posta', 'neden' => $GLOBALS['kv_mail_neden'] ?? '']);
