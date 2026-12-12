@@ -1381,3 +1381,12 @@ Y1472|Ali Paşa Hamamı (Tokat)|Tokat
 Y1473|Kılıç Ali Paşa Hamamı|İstanbul
 Y1474|Çemberlitaş Hamamı|İstanbul
 Y1475|Saçaklı Ev (Lefkoşa)|Lefkoşa
+Y1476|Seyyid Battal Gazi Külliyesi|Eskişehir
+Y1477|Somuncu Baba Külliyesi|Malatya
+Y1478|Gelibolu Mevlevihanesi|Çanakkale
+Y1479|Manisa Mevlevihanesi|Manisa
+Y1480|Şeyh Şaban-ı Veli Külliyesi|Kastamonu
+Y1481|Hudavend Hatun Türbesi|Niğde
+Y1482|Güdük Minare (Şeyh Hasan Bey Türbesi)|Sivas
+Y1483|Abdal Musa Türbesi|Antalya
+Y1484|Girne Güzel Sanatlar Müzesi|Girne

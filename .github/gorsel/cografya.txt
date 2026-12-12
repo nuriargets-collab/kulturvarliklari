@@ -1413,3 +1413,12 @@ Y1472|40.31489|36.55185|5.0|Ali Paşa Hamamı (Tokat)
 Y1473|41.02620|28.98058|5.0|Kılıç Ali Paşa Hamamı
 Y1474|41.00854|28.97162|5.0|Çemberlitaş Hamamı
 Y1475|35.17625|33.36542|5.0|Saçaklı Ev (Lefkoşa)
+Y1476|39.44213|30.69469|5.0|Seyyid Battal Gazi Külliyesi
+Y1477|38.57666|37.49181|5.0|Somuncu Baba Külliyesi
+Y1478|40.41519|26.67581|5.0|Gelibolu Mevlevihanesi
+Y1479|38.60842|27.43992|5.0|Manisa Mevlevihanesi
+Y1480|41.66147|34.59349|5.0|Şeyh Şaban-ı Veli Külliyesi
+Y1481|37.97236|34.67580|5.0|Hudavend Hatun Türbesi
+Y1482|39.75145|37.02239|5.0|Güdük Minare (Şeyh Hasan Bey Türbesi)
+Y1483|36.61211|29.87049|5.0|Abdal Musa Türbesi
+Y1484|35.33700|33.31900|5.0|Girne Güzel Sanatlar Müzesi
