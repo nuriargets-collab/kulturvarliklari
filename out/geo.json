@@ -1,0 +1,176 @@
+{
+"Y1467": {
+"nom": [
+[
+"Hamam Müzesi, Gaziantep",
+[
+[
+"Hamam Müzesi, Bozaga Sokak, Karagöz Mahallesi, Gaziantep, Şahinbey, Gaziantep, Güneydoğu Anadolu Bölgesi, 27400, Türkiye",
+"37.0649123",
+"37.3826897",
+"museum"
+]
+]
+],
+[
+"Naib Hamamı, Gaziantep",
+[]
+]
+],
+"wd": []
+},
+"Y1468": {
+"nom": [
+[
+"Cinci Hamamı, Safranbolu",
+[
+[
+"Cinci Hamami, 78-04, Atatürk, Safranbolu, Karabük, Karadeniz Bölgesi, 78600, Türkiye",
+"41.2453502",
+"32.6930937",
+"sauna"
+]
+]
+]
+],
+"wd": []
+},
+"Y1469": {
+"nom": [
+[
+"Sokullu Hamamı, Edirne",
+[]
+]
+],
+"wd": []
+},
+"Y1470": {
+"nom": [
+[
+"Eski Kaplıca, Çekirge, Bursa",
+[]
+]
+],
+"wd": [
+[
+"Eski Kaplıca",
+"Q130645234",
+"Eski Kaplıca",
+40.202305555555554,
+29.023333333333333
+]
+]
+},
+"Y1471": {
+"nom": [
+[
+"Yeni Kaplıca, Bursa",
+[
+[
+"Yeni Kaplıca Erkekler Hamamı, Dr. Rüştü Burlu Caddesi, Kükürtlü Mahallesi, Osmangazi, Bursa, Marmara Bölgesi, 16104, Türkiye",
+"40.1989095",
+"29.0386051",
+"hot_spring"
+]
+]
+]
+],
+"wd": [
+[
+"Yeni Kaplıca",
+"Q131738460",
+"Yeni Kaplıca Hamamı",
+40.1989434,
+29.0385227
+]
+]
+},
+"Y1472": {
+"nom": [
+[
+"Ali Paşa Hamamı, Tokat",
+[
+[
+"Ali Paşa Hamamı, Gaziosmanpaşa Bulvarı, Gülbaharhatun, Alipaşa Mahallesi, Tokat Merkez, Tokat, Karadeniz Bölgesi, 60100, Türkiye",
+"40.3148925",
+"36.5518544",
+"turkish_bath"
+]
+]
+]
+],
+"wd": []
+},
+"Y1473": {
+"nom": [
+[
+"Kılıç Ali Paşa Hamamı, Beyoğlu",
+[
+[
+"Kılıç Ali Paşa Hamamı, 1, Hamam Sokağı, Karaköy, Kemankeş Karamustafa Paşa, Kemankeş Karamustafa Paşa Mahallesi, Beyoğlu, İstanbul, Marmara ",
+"41.0262038",
+"28.9805785",
+"public_bath"
+]
+]
+]
+],
+"wd": [
+[
+"Kılıç Ali Paşa Hamamı",
+"Q131738544",
+"Kaptan Kılıç Ali Paşa Hamamı",
+41.0262481,
+28.9805013
+]
+]
+},
+"Y1474": {
+"nom": [
+[
+"Çemberlitaş Hamamı, Fatih",
+[
+[
+"Çemberlitaş Hamamı, 8, Vezirhanı Caddesi, Mahmutpaşa, Molla Fenari Mahallesi, İstanbul, Fatih, İstanbul, Marmara Bölgesi, 34440, Türkiye",
+"41.0085416",
+"28.9716244",
+"public_bath"
+]
+]
+]
+],
+"wd": [
+[
+"Çemberlitaş Hamamı",
+"Q8077658",
+"Çemberlitaş Hamamı",
+41.0085972,
+28.9716495
+],
+[
+"Çemberlitaş Hamamı",
+"Q136184009",
+null,
+null,
+null
+]
+]
+},
+"Y1475": {
+"nom": [
+[
+"Saçaklı Ev, Lefkoşa",
+[]
+]
+],
+"wd": [
+[
+"Eaved House",
+"Q23641822",
+"Saçaklı Ev",
+35.17625,
+33.36541666666667
+]
+]
+}
+}
