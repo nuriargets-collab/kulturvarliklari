@@ -1431,3 +1431,12 @@ Y1490|40.19185|29.04586|5.0|Uluumay Osmanlı Halk Kıyafetleri ve Takıları Mü
 Y1491|40.20203|29.02714|5.0|Karagöz Müzesi (Bursa)
 Y1492|39.42050|29.98300|5.0|Evliya Çelebi Evi (Kütahya)
 Y1493|35.58000|34.37000|5.0|Panagia Eleousa Manastırı (Dipkarpaz)
+Y1494|38.51600|34.94100|5.0|Keşlik Manastırı
+Y1495|38.64450|34.85500|5.0|Ayvalı Kilise (Güllüdere)
+Y1496|38.61422|34.89269|5.0|Pancarlık Kilisesi
+Y1497|38.63900|34.86400|5.0|Kolonlu Kilise (Güllüdere)
+Y1498|38.64560|34.86360|5.0|Haçlı Kilise (Güllüdere)
+Y1499|38.65530|34.85550|5.0|Üç Haçlı Kilise (Güllüdere)
+Y1500|38.63278|34.81611|5.0|Güvercinlik Vadisi
+Y1501|37.97222|34.67580|5.0|Gündoğdu Türbesi
+Y1502|35.38486|33.89912|5.0|Kantara Manastırı (Panagia Kantariotissa)

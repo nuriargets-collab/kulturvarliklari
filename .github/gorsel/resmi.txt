@@ -1399,3 +1399,12 @@ Y1490|Uluumay Osmanlı Halk Kıyafetleri ve Takıları Müzesi|Bursa
 Y1491|Karagöz Müzesi (Bursa)|Bursa
 Y1492|Evliya Çelebi Evi (Kütahya)|Kütahya
 Y1493|Panagia Eleousa Manastırı (Dipkarpaz)|İskele
+Y1494|Keşlik Manastırı|Nevşehir
+Y1495|Ayvalı Kilise (Güllüdere)|Nevşehir
+Y1496|Pancarlık Kilisesi|Nevşehir
+Y1497|Kolonlu Kilise (Güllüdere)|Nevşehir
+Y1498|Haçlı Kilise (Güllüdere)|Nevşehir
+Y1499|Üç Haçlı Kilise (Güllüdere)|Nevşehir
+Y1500|Güvercinlik Vadisi|Nevşehir
+Y1501|Gündoğdu Türbesi|Niğde
+Y1502|Kantara Manastırı (Panagia Kantariotissa)|İskele
