@@ -1354,3 +1354,12 @@ Y1445|Hamamönü|Ankara
 Y1446|Eski Doğanbey Köyü (Domatia)|Aydın
 Y1447|Bey Mahallesi (Gaziantep)|Gaziantep
 Y1448|Arabahmet Mahallesi|Lefkoşa
+Y1449|Mağlova Su Kemeri|İstanbul
+Y1450|Silifke Taşköprü|Mersin
+Y1451|Hıdırlık (Yeşilırmak) Köprüsü|Tokat
+Y1452|Saraçhane (Şahabettin Paşa) Köprüsü|Edirne
+Y1453|Zağnos Köprüsü ve Vadisi|Trabzon
+Y1454|Künç Köprü|Amasya
+Y1455|Taşköprü (Gökırmak Köprüsü)|Kastamonu
+Y1456|Kesik Köprü (Sivas)|Sivas
+Y1457|Cafer Paşa Hamamı (Gazimağusa)|Gazimağusa

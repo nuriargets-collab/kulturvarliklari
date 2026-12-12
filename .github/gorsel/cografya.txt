@@ -1386,3 +1386,12 @@ Y1445|39.93347|32.86608|5.0|Hamamönü
 Y1446|37.63176|27.17841|5.0|Eski Doğanbey Köyü (Domatia)
 Y1447|37.06243|37.37692|5.0|Bey Mahallesi (Gaziantep)
 Y1448|35.17685|33.35737|5.0|Arabahmet Mahallesi
+Y1449|41.13619|28.89345|5.0|Mağlova Su Kemeri
+Y1450|36.37870|33.93180|5.0|Silifke Taşköprü
+Y1451|40.33043|36.55589|5.0|Hıdırlık (Yeşilırmak) Köprüsü
+Y1452|41.68556|26.55450|5.0|Saraçhane (Şahabettin Paşa) Köprüsü
+Y1453|41.00441|39.71814|5.0|Zağnos Köprüsü ve Vadisi
+Y1454|40.65793|35.83541|5.0|Künç Köprü
+Y1455|41.50980|34.21330|5.0|Taşköprü (Gökırmak Köprüsü)
+Y1456|39.72207|36.96269|5.0|Kesik Köprü (Sivas)
+Y1457|35.12510|33.93870|5.0|Cafer Paşa Hamamı (Gazimağusa)
