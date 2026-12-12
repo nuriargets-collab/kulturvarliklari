@@ -581,7 +581,6 @@ Y629|41.02660|37.49400|5.0|Polemonion Antik Kenti
 Y630|36.55472|30.20222|5.0|Idebessos Antik Kenti
 Y631|37.44167|35.80972|5.0|Kozan Kalesi (Sis)
 Y632|38.83354|42.71895|5.0|Kef Kalesi
-Y633|37.95500|38.69700|5.0|Arsameia (Eski Kale)
 Y634|36.15700|33.69100|5.0|Aphrodisias (Kilikya) Antik Kenti
 Y635|37.90000|30.61790|5.0|Seleukeia Sidera Antik Kenti
 Y636|37.18778|32.24806|5.0|Isaura (Zengibar Kalesi)
@@ -1314,7 +1313,6 @@ Y1370|41.01069|28.97564|5.0|Cağaloğlu Hamamı
 Y1371|41.00732|28.97928|5.0|Ayasofya Hürrem Sultan Hamamı
 Y1372|37.86921|32.48261|5.0|Sadreddin Konevi Camii ve Türbesi
 Y1373|37.86933|32.49510|5.0|Hasbey Darülhuffazı
-Y1374|37.27952|27.58455|5.0|İasos Antik Kenti
 Y1375|37.06122|37.38772|5.0|Tahmis Kahvesi
 Y1376|37.06149|37.37084|5.0|Bayazhan (Gaziantep Kent Müzesi)
 Y1377|37.94914|42.00971|5.0|İsmail Fakirullah Türbesi ve Işık Hadisesi (Tillo)
@@ -1446,8 +1444,6 @@ Y1507|38.68923|35.55781|5.0|Talas Tarihi Kent Alanı (Ali Saip Paşa Sokağı)
 Y1508|38.80278|35.68389|5.0|Koramaz Vadisi
 Y1509|38.41457|35.06848|5.0|Erdemli Vadisi
 Y1510|38.72227|35.48795|5.0|Kayseri Saat Kulesi
-Y1511|35.12531|33.93867|5.0|Nasturi Kilisesi (Ayios Georgios Exorinos)
-Y1512|41.02917|28.94639|5.0|Fethiye Camii (Pammakaristos Kilisesi)
 Y1514|41.03860|28.94400|5.0|Atik Mustafa Paşa Camii (Hazreti Cabir Camii)
 Y1515|41.02397|28.97378|5.0|Kamondo Merdivenleri
 Y1517|41.00825|28.98121|5.0|III. Ahmed Çeşmesi (Bab-ı Hümayun)
@@ -1464,4 +1460,3 @@ Y1528|38.08700|27.73700|5.0|Aydınoğlu Süleyman Şah Türbesi
 Y1529|35.12400|33.93950|5.0|Biddulph Kapısı (Gazimağusa)
 Y1530|41.02679|29.01598|5.0|Mihrimah Sultan Camii (Üsküdar İskele Camii)
 Y1531|41.01812|28.95644|5.0|Zeyrek Çinili Hamam
-Y1532|35.64722|34.44125|5.0|Afendrika Örenyeri (Urania)

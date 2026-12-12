@@ -839,7 +839,7 @@
     if (/rain/.test(c)) return 'rain';
     return W[c] ? c : (c === 'clearsky' ? 'clear' : c === 'partlycloudy' ? 'partly' : 'cloudy');
   }
-  function sym(c) { var k = kind(c), w = W[k]; if (k === 'clear' && /_night$/.test(c)) return ['🌙', w[1]]; return w; }
+  function sym(c) { var k = kind(c), w = W[k]; if (/_night$/.test(c)) { if (k === 'clear' || k === 'fair') return ['🌙', w[1]]; if (k === 'partly') return ['☁️', w[1]]; } return w; }
   var TZ = 'Europe/Istanbul';
   function dkey(t) { try { return new Intl.DateTimeFormat('en-CA', {timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit'}).format(new Date(t)); } catch (e) { return t.slice(0, 10); } }
   function hour(t) { try { return +new Intl.DateTimeFormat('en-GB', {timeZone: TZ, hour: '2-digit', hour12: false}).format(new Date(t)); } catch (e) { return +t.slice(11, 13); } }

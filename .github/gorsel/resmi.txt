@@ -232,7 +232,7 @@ Y199|Kabatepe Tanıtım Merkezi|Çanakkale
 Y200|Gelibolu Savaş Müzesi|Çanakkale
 Y201|Adatepe Zeytinyağı Müzesi|Çanakkale
 Y202|Enez Kalesi (Ainos)|Edirne
-Y203|Sultan Ii. Bayezid Külliyesi Sağlık Müzesi|Edirne
+Y203|Sultan II. Bayezid Külliyesi Sağlık Müzesi|Edirne
 Y204|Lozan Anıtı ve Karaağaç Garı|Edirne
 Y205|Vize Ayasofya (Gazi Süleyman Paşa) Camii|Kırklareli
 Y207|Namık Kemal Evi Müzesi|Tekirdağ
@@ -550,7 +550,6 @@ Y629|Polemonion Antik Kenti|Ordu
 Y630|Idebessos Antik Kenti|Antalya
 Y631|Kozan Kalesi (Sis)|Adana
 Y632|Kef Kalesi|Bitlis
-Y633|Arsameia (Eski Kale)|Adıyaman
 Y634|Aphrodisias (Kilikya) Antik Kenti|Mersin
 Y635|Seleukeia Sidera Antik Kenti|Isparta
 Y636|Isaura (Zengibar Kalesi)|Konya
@@ -1282,7 +1281,6 @@ Y1370|Cağaloğlu Hamamı|İstanbul
 Y1371|Ayasofya Hürrem Sultan Hamamı|İstanbul
 Y1372|Sadreddin Konevi Camii ve Türbesi|Konya
 Y1373|Hasbey Darülhuffazı|Konya
-Y1374|İasos Antik Kenti|Muğla
 Y1375|Tahmis Kahvesi|Gaziantep
 Y1376|Bayazhan (Gaziantep Kent Müzesi)|Gaziantep
 Y1377|İsmail Fakirullah Türbesi ve Işık Hadisesi (Tillo)|Siirt
@@ -1414,8 +1412,6 @@ Y1507|Talas Tarihi Kent Alanı (Ali Saip Paşa Sokağı)|Kayseri
 Y1508|Koramaz Vadisi|Kayseri
 Y1509|Erdemli Vadisi|Kayseri
 Y1510|Kayseri Saat Kulesi|Kayseri
-Y1511|Nasturi Kilisesi (Ayios Georgios Exorinos)|Gazimağusa
-Y1512|Fethiye Camii (Pammakaristos Kilisesi)|İstanbul
 Y1514|Atik Mustafa Paşa Camii (Hazreti Cabir Camii)|İstanbul
 Y1515|Kamondo Merdivenleri|İstanbul
 Y1517|III. Ahmed Çeşmesi (Bab-ı Hümayun)|İstanbul
@@ -1432,4 +1428,3 @@ Y1528|Aydınoğlu Süleyman Şah Türbesi|İzmir
 Y1529|Biddulph Kapısı (Gazimağusa)|Gazimağusa
 Y1530|Mihrimah Sultan Camii (Üsküdar İskele Camii)|İstanbul
 Y1531|Zeyrek Çinili Hamam|İstanbul
-Y1532|Afendrika Örenyeri (Urania)|İskele
