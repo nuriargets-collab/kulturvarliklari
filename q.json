@@ -1,9 +1,4 @@
-{"Y1467": {"nom": ["Hamam Müzesi, Gaziantep", "Naib Hamamı, Gaziantep"], "wd": []},
-"Y1468": {"nom": ["Cinci Hamamı, Safranbolu"], "wd": []},
-"Y1469": {"nom": ["Sokullu Hamamı, Edirne"], "wd": ["Sokullu Mehmed Pasha Hamam"]},
-"Y1470": {"nom": ["Eski Kaplıca, Çekirge, Bursa"], "wd": ["Eski Kaplıca"]},
-"Y1471": {"nom": ["Yeni Kaplıca, Bursa"], "wd": ["Yeni Kaplıca"]},
-"Y1472": {"nom": ["Ali Paşa Hamamı, Tokat"], "wd": []},
-"Y1473": {"nom": ["Kılıç Ali Paşa Hamamı, Beyoğlu"], "wd": ["Kılıç Ali Paşa Hamamı"]},
-"Y1474": {"nom": ["Çemberlitaş Hamamı, Fatih"], "wd": ["Çemberlitaş Hamamı"]},
-"Y1475": {"nom": ["Saçaklı Ev, Lefkoşa"], "wd": ["Eaved House"]}}
+{"Y1479":{"nom":["Manisa Mevlevihanesi","Mevlevihane Sokak, Manisa"],"wd":["Manisa Mevlevihanesi"]},
+"Y1481":{"nom":["Hüdavent Hatun Türbesi","Hudavend Hatun, Niğde"],"wd":["Hüdavent Hatun Türbesi"]},
+"Y1483":{"nom":["Tekke, Elmalı, Antalya","Abdal Musa Türbesi"],"wd":["Abdal Musa"]},
+"Y1484":{"nom":["Güzel Sanatlar Müzesi, Girne","Kyrenia Fine Arts Museum"],"wd":["Fine Arts Museum Kyrenia"]}}
