@@ -11,6 +11,7 @@
  */
 declare(strict_types=1);
 require_once __DIR__ . '/_ip.php';
+require_once __DIR__ . '/_posta.php';
 require_once __DIR__ . '/_yetki.php';
 header('X-Content-Type-Options: nosniff');
 header('Cache-Control: no-store');
@@ -28,16 +29,12 @@ $DB = $DIR . '/aboneler.json';
 $SITE = 'https://kulturvarliklari.com.tr';
 $FROM = (string)($CONFIG['BULTEN_GONDEREN'] ?? 'bulten@kulturvarliklari.com.tr');
 
-/* E-posta gönderimi: önce zarf göndereni (-f) ile, olmazsa onsuz dener; hatayı kv_cache/bulten/posta-hata.log'a yazar */
+/* E-posta gönderimi: _posta.php (SMTP ayarı varsa SMTP, yoksa mail()); hata nedeni posta-hata.log'a yazılır */
 function kv_mail(string $to, string $sub, string $body, string $hd): bool {
     global $FROM, $DIR;
-    if (@mail($to, $sub, $body, $hd, '-f' . $FROM)) return true;
-    $e1 = error_get_last()['message'] ?? '';
-    if (@mail($to, $sub, $body, $hd)) return true;
-    $e2 = error_get_last()['message'] ?? '';
-    $dis = ini_get('disable_functions') ?: '';
-    $GLOBALS['kv_mail_neden'] = (!function_exists('mail') || stripos($dis, 'mail') !== false) ? 'kapali' : (ini_get('sendmail_path') ? 'gonderilemedi' : 'sendmail_yok');
-    @file_put_contents($DIR . '/posta-hata.log', date('c') . ' | -f: ' . $e1 . ' | yalın: ' . $e2 . ' | mail.func: ' . (function_exists('mail') ? 'var' : 'yok') . ' | disable: ' . ini_get('disable_functions') . ' | sendmail: ' . ini_get('sendmail_path') . "\n", FILE_APPEND | LOCK_EX);
+    if (kv_posta($to, $sub, $body, $hd, $FROM)) return true;
+    $GLOBALS['kv_mail_neden'] = (string)($GLOBALS['kv_posta_hata'] ?? '');
+    @file_put_contents($DIR . '/posta-hata.log', date('c') . ' | ' . $GLOBALS['kv_mail_neden'] . "\n", FILE_APPEND | LOCK_EX);
     return false;
 }
 function load_db(): array { global $DB; $d = json_decode((string)@file_get_contents($DB), true); return is_array($d) ? $d : []; }

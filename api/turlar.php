@@ -10,6 +10,7 @@
  */
 declare(strict_types=1);
 require_once __DIR__ . '/_ip.php';
+require_once __DIR__ . '/_posta.php';
 require_once __DIR__ . '/_yetki.php';
 header('X-Content-Type-Options: nosniff');
 header('Cache-Control: no-store');
@@ -40,7 +41,7 @@ function send_mail(string $to, string $subj, string $body, string $replyTo = '')
     global $FROM;
     $hd = "From: =?UTF-8?B?" . base64_encode('Kültür Varlıkları') . "?= <$FROM>\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: 8bit";
     if ($replyTo !== '') $hd .= "\r\nReply-To: $replyTo";
-    return @mail($to, '=?UTF-8?B?' . base64_encode($subj) . '?=', $body, $hd, '-f' . $FROM);
+    return kv_posta($to, '=?UTF-8?B?' . base64_encode($subj) . '?=', $body, $hd, $FROM);
 }
 function rate(string $kind, int $max): void {
     global $DIR;

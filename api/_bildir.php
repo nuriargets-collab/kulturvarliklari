@@ -7,6 +7,7 @@
  * E-postada parola yer almaz; bağlantıya parolayı siz eklersiniz.
  */
 declare(strict_types=1);
+require_once __DIR__ . '/_posta.php';
 function kv_bildir(array $CONFIG, string $konu, string $govde, string $replyTo = ''): void {
     // Tüm bildirimler her zaman iletisim@ adresine gider; ayarda başka bir adres varsa ona da kopya gider.
     $to = 'iletisim@kulturvarliklari.com.tr';
@@ -22,5 +23,5 @@ function kv_bildir(array $CONFIG, string $konu, string $govde, string $replyTo =
     $hd = "From: =?UTF-8?B?" . base64_encode('Kültür Varlıkları') . "?= <$from>\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: 8bit";
     if ($replyTo !== '' && filter_var($replyTo, FILTER_VALIDATE_EMAIL)) $hd .= "\r\nReply-To: $replyTo";
     $govde .= "\n\n—\nBu e-posta kulturvarliklari.com.tr formlarından otomatik gönderildi. Listeyi açmak için bağlantının sonuna parolanızı ekleyin.";
-    @mail($to, '=?UTF-8?B?' . base64_encode('[Kültür Varlıkları] ' . $konu) . '?=', $govde, $hd, '-f' . $from);
+    kv_posta($to, '=?UTF-8?B?' . base64_encode('[Kültür Varlıkları] ' . $konu) . '?=', $govde, $hd, $from);
 }

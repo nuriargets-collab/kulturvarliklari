@@ -20,5 +20,13 @@ return [
     'ELEVENLABS_VOICE_ID' => '',             // ElevenLabs'te seçtiğiniz sesin kimliği
     'TTS_PER_DAY'      => 300,               // günde en fazla kaç yeni ses dosyası üretilsin (bütçe koruması)
     'ERISIM_RAPOR_ANAHTARI' => '',         // erişim bildirimlerini görmek için parola: /api/erisim.php?rapor=PAROLA (boşsa reklam parolası kullanılır)
-    'TTS_TOPLU_PAROLA' => '',                // toplu üretim için uzun bir parola: /api/seslendir.php?toplu=PAROLA
+    'TTS_TOPLU_PAROLA' => '',
+
+    // ---- E-posta (bülten onayı, form bildirimleri, tur ilanları) ----
+    // Hosting PHP mail() işlevini kapattığı için e-postalar bir e-posta hesabı üzerinden gönderilir.
+    // cPanel > E-posta Hesapları'nda bulten@ hesabını açın; şifresini yalnızca buraya (sunucudaki kv_config.php'ye) yazın.
+    'SMTP_HOST' => 'mail.kulturvarliklari.com.tr',
+    'SMTP_PORT' => 465,                                // 465 (SSL) ya da 587 (STARTTLS)
+    'SMTP_USER' => 'bulten@kulturvarliklari.com.tr',
+    'SMTP_PASS' => '',                // toplu üretim için uzun bir parola: /api/seslendir.php?toplu=PAROLA
 ];
