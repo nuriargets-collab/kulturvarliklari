@@ -1,0 +1,240 @@
+{
+"Y1542": {
+"nom": [
+[
+"Boyabat Kalesi",
+[
+[
+"Boyabat Kalesi, Kastamonu-Amasya yolu, Sefa, Çamlıca, Karacaören, Boyabat, Sinop, Karadeniz Bölgesi, 57200, Türkiye",
+"41.4661291",
+"34.7615988",
+"castle"
+]
+]
+]
+],
+"wd": [
+[
+"Boyabat Castle",
+"Q20473199",
+"Boyabat Kalesi",
+41.4659,
+34.7614
+]
+]
+},
+"Y1543": {
+"nom": [
+[
+"Salar Kaya Mezarı",
+[]
+],
+[
+"Salar, Boyabat",
+[
+[
+"Salar, Boyabat, Sinop, Karadeniz Bölgesi, Türkiye",
+"41.5354350",
+"34.6838760",
+"village"
+]
+]
+]
+],
+"wd": []
+},
+"Y1544": {
+"nom": [
+[
+"Şehitler Çeşmesi, Sinop",
+[]
+]
+],
+"wd": []
+},
+"Y1545": {
+"nom": [
+[
+"Seyit Bilal Türbesi, Sinop",
+[
+[
+"Seyit Bilal Türbesi, Ada Mahallesi, Sinop Merkez, Sinop, Karadeniz Bölgesi, Türkiye",
+"42.0253677",
+"35.1619379",
+"religious"
+]
+]
+],
+[
+"Seyyid Bilal Camii, Sinop",
+[]
+]
+],
+"wd": [
+[
+"Seyyid Bilal",
+"Q140572833",
+"Seyyid İbrahim Bilal",
+null,
+null
+],
+[
+"Seyyid Bilal",
+"Q127635021",
+"Cezayirli Ali Paşa Camii",
+42.0254517,
+35.1620445
+],
+[
+"Seyyid Bilal",
+"Q131391398",
+"Seyyid Bilal Türbesi",
+42.0254364,
+35.1621399
+],
+[
+"Seyyid Bilal",
+"Q85650351",
+"Seyyid Bilal Acikgoz",
+null,
+null
+]
+]
+},
+"Y1546": {
+"nom": [
+[
+"İnceburun Feneri",
+[]
+]
+],
+"wd": [
+[
+"İnceburun Lighthouse",
+"Q28154829",
+"İnceburun Feneri",
+42.096944444444,
+34.945
+]
+]
+},
+"Y1547": {
+"nom": [
+[
+"Buzluk Mağarası, Durağan",
+[]
+],
+[
+"Buzluk Tabiat Parkı",
+[]
+]
+],
+"wd": [
+[
+"Buzluk Mağarası",
+"Q6093016",
+"Buzluk Mağarası",
+null,
+null
+],
+[
+"Buzluk Mağarası",
+"Q139437291",
+"Buzluk Mağarası",
+38.7358239,
+39.2828416
+],
+[
+"Buzluk Mağarası",
+"Q42297920",
+"Buzluk Mağarası",
+null,
+null
+]
+]
+},
+"Y1548": {
+"nom": [
+[
+"Evkaya Kaya Mezarları, Kastamonu",
+[]
+],
+[
+"Ev Kaya, Kastamonu",
+[
+[
+"Kaya, Çatalyazı, İhsangazi, Kastamonu, Karadeniz Bölgesi, Türkiye",
+"41.1587779",
+"33.6311508",
+"neighbourhood"
+]
+]
+]
+],
+"wd": [
+[
+"Evkaya",
+"Q57827778",
+"Evkaya",
+42.7346,
+25.1665
+],
+[
+"Evkaya",
+"Q49174118",
+"Evkaya Yaylası",
+40.870833333333,
+34.048333333333
+],
+[
+"Evkaya",
+"Q133236430",
+"Evkaya Kalesi Yerleşimi",
+40.1164093,
+26.4978619
+]
+]
+},
+"Y1549": {
+"nom": [
+[
+"Ilgarini Mağarası",
+[
+[
+"Ilgarini Magarasi, Gömeren Köprüsü, Gündoğdu, Cide, Kastamonu, Karadeniz Bölgesi, Türkiye",
+"41.7520593",
+"33.0030668",
+"attraction"
+]
+]
+]
+],
+"wd": []
+},
+"Y1550": {
+"nom": [
+[
+"Sina Manastırı, Karşıyaka",
+[]
+],
+[
+"Moni Sina",
+[
+[
+"摩尼镇, 叙永县, 泸州市, 四川省, 646400, 中国",
+"27.8512900",
+"105.5971140",
+"town"
+],
+[
+"莫尼, 美姑县 ꂿꈬꑤ, 凉山彝族自治州 ꆃꎭꆈꌠꊨꏦꏱꅉꍏ, 四川省, 616400, 中国",
+"28.0537460",
+"103.0960035",
+"village"
+]
+]
+]
+],
+"wd": []
+}
+}
