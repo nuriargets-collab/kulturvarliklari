@@ -1,0 +1,304 @@
+{
+"Y1551": {
+"nom": [
+[
+"Kasımpaşa Camii, Edirne",
+[
+[
+"Evliya Kasımpaşa Camii, Mezbaha Değirmen Sokak, Talatpaşa Mahallesi, Edirne Merkez, Edirne, Marmara Bölgesi, 22100, Türkiye",
+"41.6642791",
+"26.5603505",
+"place_of_worship"
+]
+]
+],
+[
+"Evliya Kasım Paşa Camii",
+[]
+]
+],
+"wd": [
+[
+"Evliya Kasim Pasha Mosque",
+"Q24915590",
+"Evliya Kasımpaşa Camii",
+41.66438,
+26.56034
+]
+]
+},
+"Y1552": {
+"nom": [
+[
+"Cedid Ali Paşa Camii, Babaeski",
+[
+[
+"Cedid Ali Paşa Camii, İnönü Meydanı, Gazikemal Mahallesi, Babaeski, Kırklareli, Marmara Bölgesi, 39200, Türkiye",
+"41.4281309",
+"27.0971776",
+"place_of_worship"
+]
+]
+]
+],
+"wd": [
+[
+"Semiz Ali Pasha Mosque",
+"Q127788070",
+"Semiz Ali Paşa Camii",
+41.4280281,
+27.0972462
+],
+[
+"Semiz Ali Pasha Mosque",
+"Q113505857",
+"Semiz Ali Paşa Camii",
+43.765168050109004,
+18.7633153358689
+]
+]
+},
+"Y1553": {
+"nom": [
+[
+"Kaleiçi, Edirne",
+[
+[
+"Kaleiçi Sitesi, 33. Sokak, Fatih Mahallesi, Edirne Merkez, Edirne, Marmara Bölgesi, 22100, Türkiye",
+"41.6615849",
+"26.5921800",
+"yes"
+],
+[
+"Kaleiçi Çocuk Parkı, Arif Paşa Caddesi, Dilaverbey Mahallesi, Edirne Merkez, Edirne, Marmara Bölgesi, 22100, Türkiye",
+"41.6728792",
+"26.5492993",
+"bus_stop"
+],
+[
+"Kaleiçi Dört Yol, Arif Paşa Caddesi, Mithat Paşa Mahallesi, Edirne Merkez, Edirne, Marmara Bölgesi, 22100, Türkiye",
+"41.6746690",
+"26.5495783",
+"bus_stop"
+],
+[
+"Kaleiçi Sitesi, İbrahim Ay Caddesi, Fatih Mahallesi, Edirne Merkez, Edirne, Marmara Bölgesi, 22100, Türkiye",
+"41.6608621",
+"26.5922096",
+"bus_stop"
+]
+]
+],
+[
+"Dilaverbey, Edirne",
+[
+[
+"Dilaverbey Mahallesi, Edirne Merkez, Edirne, Marmara Bölgesi, 22100, Türkiye",
+"41.6727181",
+"26.5492159",
+"administrative"
+]
+]
+]
+],
+"wd": []
+},
+"Y1554": {
+"nom": [
+[
+"Fatih Camii, Enez",
+[]
+],
+[
+"Enez Kalesi",
+[
+[
+"Enez Castle, Kaynarcalar Sokak, Gaziömerbey Mahallesi, Enez, Edirne, Marmara Bölgesi, 22700, Türkiye",
+"40.7242173",
+"26.0804413",
+"attraction"
+]
+]
+]
+],
+"wd": []
+},
+"Y1555": {
+"nom": [
+[
+"Yıldırım Camii, Edirne",
+[]
+]
+],
+"wd": []
+},
+"Y1556": {
+"nom": [
+[
+"Defterdar Mustafa Paşa Camii, Edirne",
+[
+[
+"Defterdar Mustafa Paşa Camii, Atatürk Bulvarı, Sabuni Mahallesi, Edirne Merkez, Edirne, Marmara Bölgesi, 22100, Türkiye",
+"41.6726824",
+"26.5616123",
+"place_of_worship"
+]
+]
+]
+],
+"wd": [
+[
+"Defterdar Mustafa Pasha Mosque",
+"Q127642818",
+"Defterdar Mustafa Paşa Camii",
+41.6726456,
+26.5615635
+]
+]
+},
+"Y1557": {
+"nom": [
+[
+"Uçmakdere, Şarköy",
+[
+[
+"Uçmakdere Mahallesi, Şarköy, Tekirdağ, Marmara Bölgesi, Türkiye",
+"40.7981046",
+"27.3650733",
+"administrative"
+],
+[
+"Uçmakdere, Uçmakdere Mahallesi, Şarköy, Tekirdağ, Marmara Bölgesi, Türkiye",
+"40.7979206",
+"27.3653113",
+"residential"
+],
+[
+"Uçmakdere, Uçmakdere Mahallesi, Şarköy, Tekirdağ, Marmara Bölgesi, Türkiye",
+"40.8040036",
+"27.3813200",
+"locality"
+]
+]
+]
+],
+"wd": [
+[
+"Uçmakdere",
+"Q1653170",
+"Uçmakdere",
+40.7981046,
+27.3650733
+],
+[
+"Uçmakdere",
+"Q131403405",
+"Uçmakdere Köprüsü",
+41.5907249,
+27.7378407
+],
+[
+"Uçmakdere",
+"Q139430943",
+"Uçmakdere Antik Yerleşim Alanı",
+41.5984077,
+27.7445126
+],
+[
+"Uçmakdere",
+"Q139430977",
+"Uçmakdere Nekropol Alanı",
+41.5997849,
+27.7436695
+]
+]
+},
+"Y1558": {
+"nom": [
+[
+"Semiz Ali Paşa Camii, Marmaraereğlisi",
+[]
+],
+[
+"Cedit Ali Paşa Camii, Marmaraereğlisi",
+[]
+]
+],
+"wd": []
+},
+"Y1559": {
+"nom": [
+[
+"Kormakitis",
+[
+[
+"Koruçam Deresi, Koruçam, Lapta-Alsancak-Çamlıbel Belediyesi, Girne ilçesi, Kuzey Kıbrıs, Κύπρος - Kıbrıs",
+"35.3474552",
+"32.9519826",
+"stream"
+],
+[
+"Koruçam Burnu, Sadrazamköy, Lapta-Alsancak-Çamlıbel Belediyesi, Girne ilçesi, Kuzey Kıbrıs, 99440, Κύπρος - Kıbrıs",
+"35.4039571",
+"32.9203264",
+"cape"
+],
+[
+"Koruçam Adası, Sadrazamköy, Lapta-Alsancak-Çamlıbel Belediyesi, Girne ilçesi, Kuzey Kıbrıs, Κύπρος - Kıbrıs",
+"35.4050641",
+"32.9202556",
+"islet"
+]
+]
+],
+[
+"Koruçam",
+[
+[
+"Koruçam, Lapta-Alsancak-Çamlıbel Belediyesi, Girne ilçesi, Kuzey Kıbrıs, Κύπρος - Kıbrıs",
+"35.3428446",
+"33.0097099",
+"administrative"
+]
+]
+]
+],
+"wd": [
+[
+"Kormakitis",
+"Q578431",
+"Koruçam",
+35.34292833,
+33.00969143
+],
+[
+"Kormakitis",
+"Q56266893",
+"Kormakitis",
+35.34292833,
+33.00969143
+],
+[
+"Kormakitis",
+"Q117833020",
+"Koruçam Deresi",
+35.336,
+32.956
+],
+[
+"Kormakitis",
+"Q21510670",
+"Kormakitis FC",
+null,
+null
+],
+[
+"Kormakitis",
+"Q23004949",
+"Koruçam Adası",
+35.405,
+32.920277777778
+]
+]
+}
+}
