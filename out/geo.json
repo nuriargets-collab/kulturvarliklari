@@ -1,0 +1,344 @@
+{
+"Y1533": {
+"nom": [
+[
+"Öşvank Kilisesi, Uzundere",
+[
+[
+"Öşk Manastırı, Çamlıyamaç Mahallesi, Uzundere, Erzurum, Doğu Anadolu Bölgesi, Türkiye",
+"40.6140072",
+"41.5427230",
+"place_of_worship"
+]
+]
+],
+[
+"Çamlıyamaç, Uzundere",
+[
+[
+"Çamlıyamaç Mahallesi, Uzundere, Erzurum, Doğu Anadolu Bölgesi, Türkiye",
+"40.6126565",
+"41.5423010",
+"administrative"
+]
+]
+]
+],
+"wd": [
+[
+"Oshki",
+"Q308010",
+"Oşki",
+40.613711111111,
+41.542111111111
+],
+[
+"Oshki",
+"Q12867918",
+"Oshki Bible",
+null,
+null
+],
+[
+"Oshki",
+"Q37746830",
+"Oshkina",
+54.67141,
+126.68262
+],
+[
+"Oshki",
+"Q142256652",
+"Oshki-Pimache-O-Win: The Wenjack Education Institute",
+null,
+null
+]
+]
+},
+"Y1534": {
+"nom": [
+[
+"Narmanlı Camii, Erzurum",
+[]
+]
+],
+"wd": [
+[
+"Narmanlı Mosque",
+"Q6048218",
+"Narmanlı Camii",
+39.90591666666667,
+41.27975
+],
+[
+"Narmanlı Mosque",
+"Q130724371",
+"Narmanlı Camii Çeşmesi",
+39.9060326,
+41.279583
+]
+]
+},
+"Y1535": {
+"nom": [
+[
+"Abdurrahman Gazi Türbesi, Erzurum",
+[
+[
+"Abdurrahman Gazi Türbesi, Adrurrahman Gazi Türbesi, Abdurrahman Gazi Mahallesi, Palandöken, Erzurum, Doğu Anadolu Bölgesi, 25000, Türkiye",
+"39.8782289",
+"41.3125535",
+"tomb"
+]
+]
+]
+],
+"wd": []
+},
+"Y1536": {
+"nom": [
+[
+"Torul Kalesi",
+[
+[
+"Torul Kalesi Cam Teras Tesisleri, Torul Tüneli, Kaledibi, Harmancık, Torul, Gümüşhane, Karadeniz Bölgesi, 29800, Türkiye",
+"40.5558743",
+"39.2979416",
+"attraction"
+],
+[
+"Kalecik Kalesi, Torul - Şiran yolu, İnkılap, Torul, Gümüşhane, Karadeniz Bölgesi, Türkiye",
+"40.4065244",
+"39.2800045",
+"castle"
+],
+[
+"Kopuz Kalesi, Karşı, Kopuz, Torul, Gümüşhane, Karadeniz Bölgesi, Türkiye",
+"40.4737624",
+"39.0780818",
+"castle"
+]
+]
+],
+[
+"Torul Cam Seyir Terası",
+[]
+]
+],
+"wd": [
+[
+"Torul Castle",
+"Q97206355",
+"Torul Kalesi",
+40.555971,
+39.297971
+]
+]
+},
+"Y1537": {
+"nom": [
+[
+"Kov Kalesi, Gümüşhane",
+[
+[
+"Kov Kalesi, Gümüşhane - Kelkit Yolu, Kırıklı, Gümüşhane Merkez, Gümüşhane, Karadeniz Bölgesi, Türkiye",
+"40.3691991",
+"39.5468195",
+"castle"
+]
+]
+],
+[
+"Esenyurt, Gümüşhane",
+[
+[
+"Esenyurt, Gümüşhane Merkez, Gümüşhane, Karadeniz Bölgesi, Türkiye",
+"40.3676640",
+"39.5533640",
+"village"
+]
+]
+]
+],
+"wd": [
+[
+"Kov Castle",
+"Q97205392",
+"Kov Kalesi",
+40.3690872,
+39.5465622
+]
+]
+},
+"Y1538": {
+"nom": [
+[
+"Zilkale, Çamlıhemşin",
+[
+[
+"Zil Kalesi, Amukta Köprüsü, Şenköy, Çamlıhemşin, Rize, Karadeniz Bölgesi, 53780, Türkiye",
+"40.9593912",
+"40.9632024",
+"attraction"
+],
+[
+"Zilkale, Çamlıhemşin, Rize, Karadeniz Bölgesi, Türkiye",
+"40.9260508",
+"40.9543684",
+"administrative"
+]
+]
+]
+],
+"wd": [
+[
+"Zilkale",
+"Q8071903",
+"Zilkale",
+40.95925,
+40.96298
+],
+[
+"Zilkale",
+"Q6499971",
+"Zilkale",
+40.92583333333333,
+40.954166666666666
+],
+[
+"Zilkale",
+"Q131402696",
+"Koluna Köprüsü",
+40.924533,
+40.961283
+],
+[
+"Zilkale",
+"Q134590820",
+"Zilkale Köyü Camii",
+40.92613822514808,
+40.95553631184037
+]
+]
+},
+"Y1539": {
+"nom": [
+[
+"Kale-i Bala, Çamlıhemşin",
+[
+[
+"Kale i Bala, Şebekdüzü Köprüsü, Kale, Çamlıhemşin, Rize, Karadeniz Bölgesi, 53780, Türkiye",
+"40.8135648",
+"40.9437912",
+"ruins"
+]
+]
+],
+[
+"Yazlık, Çamlıhemşin",
+[
+[
+"Yazlık, Çamlıhemşin, Rize, Karadeniz Bölgesi, Türkiye",
+"40.8147960",
+"40.9488640",
+"administrative"
+]
+]
+]
+],
+"wd": [
+[
+"Kale-i Bala",
+"Q6054945",
+"Kale-i Bala",
+40.8135643,
+40.9437828
+],
+[
+"Kale-i Bala",
+"Q133236568",
+"Yukarı Kale, Koyulhisar",
+40.2778854,
+37.865448
+],
+[
+"Kale-i Bala",
+"Q127786865",
+"Kale-i Bala Camii",
+39.4189453,
+29.9712715
+]
+]
+},
+"Y1540": {
+"nom": [
+[
+"Taş Yolu, Kemaliye",
+[
+[
+"Kemaliyeliler Taş Yolu, Esertepe, Kemaliye, Erzincan, Doğu Anadolu Bölgesi, Türkiye",
+"39.2952488",
+"38.4837160",
+"secondary"
+],
+[
+"Kemaliyeliler Taş Yolu, Kemaliye, Erzincan, Doğu Anadolu Bölgesi, Türkiye",
+"39.3065314",
+"38.4620477",
+"secondary"
+],
+[
+"Kemaliyeliler Taş Yolu, Gümüşçeşme, Kemaliye, Erzincan, Doğu Anadolu Bölgesi, Türkiye",
+"39.3178263",
+"38.4351390",
+"secondary"
+]
+]
+],
+[
+"Karanlık Kanyon, Kemaliye",
+[
+[
+"Kemaliye (Eğin) Karanlık Kanyon, Kemaliye - İliç yolu, Esertepe, Kemaliye, Erzincan, Doğu Anadolu Bölgesi, Türkiye",
+"39.2847725",
+"38.4881041",
+"attraction"
+]
+]
+]
+],
+"wd": [
+[
+"Karanlık Canyon",
+"Q61077683",
+"Karanlık Kanyon",
+39.27,
+38.49761111111111
+]
+]
+},
+"Y1541": {
+"nom": [
+[
+"Panagia Apsinthiotissa",
+[
+[
+"Παναγία Αψινθιώτισσα, Taşkent Piknik Alanı Yolu, Aşağıtaşkent, Dikmen Belediyesi, Girne ilçesi, Kuzey Kıbrıs, 99390, Κύπρος - Kıbrıs",
+"35.2837723",
+"33.3889709",
+"yes"
+]
+]
+]
+],
+"wd": [
+[
+"Panagia Apsinthiotissa",
+"Q7129818",
+"Panagia Apsinthiotissa",
+35.283333,
+33.3875
+]
+]
+}
+}
