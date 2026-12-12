@@ -51,3 +51,11 @@ jobs:
           export CLOUDFLARE_API_TOKEN="$T"
           npx -y wrangler@4 pages project create "$PROJE" --production-branch main 2>/dev/null || true
           npx -y wrangler@4 pages deploy ../yedek --project-name "$PROJE" --branch main --commit-dirty=true
+      - name: Yedeği kontrol et
+        run: |
+          sleep 20
+          for u in / /yer/hudavend-hatun-turbesi.html /en/ /harita.html; do
+            echo "$(curl -s -o /dev/null -w '%{http_code} %{size_download}B' https://$PROJE.pages.dev$u) $u"
+          done
+          echo "Yönlendirme: $(curl -s -o /dev/null -w '%{http_code} -> %{redirect_url}' https://$PROJE.pages.dev/de/yer/hudavend-hatun-turbesi.html)"
+          curl -s https://$PROJE.pages.dev/yer/hudavend-hatun-turbesi.html | grep -o '<title>[^<]*' | head -1
