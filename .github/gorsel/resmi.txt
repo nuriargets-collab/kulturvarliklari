@@ -1390,3 +1390,12 @@ Y1481|Hudavend Hatun Türbesi|Niğde
 Y1482|Güdük Minare (Şeyh Hasan Bey Türbesi)|Sivas
 Y1483|Abdal Musa Türbesi|Antalya
 Y1484|Girne Güzel Sanatlar Müzesi|Girne
+Y1485|Kaymakamlar Müze Evi|Karabük
+Y1486|Kossuth Evi Müzesi|Kütahya
+Y1487|Hüsnü Züber Evi|Bursa
+Y1488|Yakutiye Medresesi|Erzurum
+Y1489|Tophane Saat Kulesi (Bursa)|Bursa
+Y1490|Uluumay Osmanlı Halk Kıyafetleri ve Takıları Müzesi|Bursa
+Y1491|Karagöz Müzesi (Bursa)|Bursa
+Y1492|Evliya Çelebi Evi (Kütahya)|Kütahya
+Y1493|Panagia Eleousa Manastırı (Dipkarpaz)|İskele

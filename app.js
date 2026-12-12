@@ -801,3 +801,87 @@
   function scan() { ['q', 'xq'].forEach(function (id) { attach(document.getElementById(id)); }); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', scan); else scan();
 })();
+
+/* ---------- Anlık hava durumu (veri: MET Norway, CC BY 4.0) ---------- */
+(function () {
+  var els = document.querySelectorAll('.hava[data-lat]');
+  if (!els.length || !window.fetch) return;
+  var lang = (document.documentElement.lang || 'tr').slice(0, 2);
+  var T = {
+    tr: ['Anlık hava durumu', 'Rüzgâr', 'km/sa', 'Veri', 'Şimdi', 'Yağış'],
+    en: ['Weather now', 'Wind', 'km/h', 'Data', 'Now', 'Rain'],
+    de: ['Wetter aktuell', 'Wind', 'km/h', 'Daten', 'Jetzt', 'Regen'],
+    es: ['El tiempo ahora', 'Viento', 'km/h', 'Datos', 'Ahora', 'Lluvia'],
+    ar: ['الطقس الآن', 'الرياح', 'كم/س', 'البيانات', 'الآن', 'أمطار'],
+    zh: ['实时天气', '风速', '公里/时', '数据', '现在', '降水'],
+    hi: ['अभी का मौसम', 'हवा', 'किमी/घं', 'डेटा', 'अभी', 'वर्षा'],
+    ja: ['現在の天気', '風', 'km/h', 'データ', '現在', '降水']
+  }[lang];
+  if (!T) T = ['Weather now', 'Wind', 'km/h', 'Data', 'Now', 'Rain'];
+  var W = {
+    clear: ['☀️', {tr:'Açık', en:'Clear', de:'Klar', es:'Despejado', ar:'صافٍ', zh:'晴', hi:'साफ़', ja:'晴れ'}],
+    fair: ['🌤️', {tr:'Az bulutlu', en:'Fair', de:'Heiter', es:'Poco nuboso', ar:'غائم جزئيًا', zh:'晴间少云', hi:'हल्के बादल', ja:'晴れ時々曇り'}],
+    partly: ['⛅', {tr:'Parçalı bulutlu', en:'Partly cloudy', de:'Teilweise bewölkt', es:'Parcialmente nuboso', ar:'غائم جزئيًا', zh:'多云', hi:'आंशिक बादल', ja:'所により曇り'}],
+    cloudy: ['☁️', {tr:'Bulutlu', en:'Cloudy', de:'Bewölkt', es:'Nublado', ar:'غائم', zh:'阴', hi:'बादल', ja:'曇り'}],
+    fog: ['🌫️', {tr:'Sisli', en:'Fog', de:'Nebel', es:'Niebla', ar:'ضباب', zh:'雾', hi:'कोहरा', ja:'霧'}],
+    showers: ['🌦️', {tr:'Sağanak', en:'Showers', de:'Schauer', es:'Chubascos', ar:'زخات', zh:'阵雨', hi:'बौछारें', ja:'にわか雨'}],
+    rain: ['🌧️', {tr:'Yağmurlu', en:'Rain', de:'Regen', es:'Lluvia', ar:'مطر', zh:'雨', hi:'बारिश', ja:'雨'}],
+    sleet: ['🌨️', {tr:'Karla karışık yağmur', en:'Sleet', de:'Schneeregen', es:'Aguanieve', ar:'مطر ثلجي', zh:'雨夹雪', hi:'ओलावृष्टि', ja:'みぞれ'}],
+    snow: ['❄️', {tr:'Karlı', en:'Snow', de:'Schnee', es:'Nieve', ar:'ثلج', zh:'雪', hi:'बर्फ़', ja:'雪'}],
+    thunder: ['⛈️', {tr:'Gök gürültülü', en:'Thunder', de:'Gewitter', es:'Tormenta', ar:'عاصفة رعدية', zh:'雷雨', hi:'आंधी-तूफ़ान', ja:'雷雨'}]
+  };
+  function kind(c) {
+    c = String(c || '').replace(/_(day|night|polartwilight)$/, '');
+    if (/thunder/.test(c)) return 'thunder';
+    if (/snow/.test(c)) return 'snow';
+    if (/sleet/.test(c)) return 'sleet';
+    if (/showers/.test(c)) return 'showers';
+    if (/rain/.test(c)) return 'rain';
+    return W[c] ? c : (c === 'clearsky' ? 'clear' : c === 'partlycloudy' ? 'partly' : 'cloudy');
+  }
+  function sym(c) { var k = kind(c), w = W[k]; if (k === 'clear' && /_night$/.test(c)) return ['🌙', w[1]]; return w; }
+  var TZ = 'Europe/Istanbul';
+  function dkey(t) { try { return new Intl.DateTimeFormat('en-CA', {timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit'}).format(new Date(t)); } catch (e) { return t.slice(0, 10); } }
+  function hour(t) { try { return +new Intl.DateTimeFormat('en-GB', {timeZone: TZ, hour: '2-digit', hour12: false}).format(new Date(t)); } catch (e) { return +t.slice(11, 13); } }
+  function wday(t) { try { return new Intl.DateTimeFormat(lang, {timeZone: TZ, weekday: 'short'}).format(new Date(t)); } catch (e) { return t.slice(5, 10); } }
+  function get(lat, lon) {
+    var k = 'kv_hava_' + lat + ',' + lon, c = null;
+    try { c = JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) {}
+    if (c && c.x > Date.now()) return Promise.resolve(c.d);
+    return fetch('https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=' + lat + '&lon=' + lon).then(function (r) {
+      if (!r.ok) throw r.status;
+      var ex = Date.parse(r.headers.get('Expires') || '') || 0;
+      return r.json().then(function (j) {
+        var ts = (j.properties && j.properties.timeseries) || [];
+        var d = ts.slice(0, 80).map(function (s) { var dd = s.data || {}, n = dd.next_1_hours || dd.next_6_hours || {}, i = (dd.instant || {}).details || {};
+          return [s.time, i.air_temperature, i.wind_speed, (n.summary || {}).symbol_code, ((dd.next_6_hours || {}).summary || {}).symbol_code, ((dd.next_6_hours || {}).details || {}).precipitation_amount]; });
+        try { localStorage.setItem(k, JSON.stringify({x: Math.max(ex, Date.now() + 30 * 60000), d: d})); } catch (e) {}
+        return d;
+      });
+    }).catch(function () { return c ? c.d : null; });
+  }
+  function draw(el, d) {
+    if (!d || !d.length) return;
+    var now = Date.now(), cur = d[0];
+    for (var i = 0; i < d.length; i++) { if (Date.parse(d[i][0]) <= now) cur = d[i]; else break; }
+    var s = sym(cur[3] || cur[4]);
+    var days = {}, order = [];
+    d.forEach(function (r) { var k = dkey(r[0]); if (!days[k]) { days[k] = {t: r[0], mn: 99, mx: -99, s: null, sh: 99}; order.push(k); }
+      var o = days[k]; if (r[1] != null) { o.mn = Math.min(o.mn, r[1]); o.mx = Math.max(o.mx, r[1]); }
+      var h = Math.abs(hour(r[0]) - 12); if ((r[4] || r[3]) && h < o.sh) { o.sh = h; o.s = r[4] || r[3]; } });
+    var fc = order.slice(1, 4).filter(function (k) { return days[k].mx > -99; }).map(function (k) { var o = days[k], q = sym(o.s);
+      return '<span class="hv-d" title="' + q[1][lang] + '"><b>' + wday(o.t) + '</b><i>' + q[0] + '</i>' + Math.round(o.mx) + '° / ' + Math.round(o.mn) + '°</span>'; }).join('');
+    el.innerHTML = '<div class="hv-h">' + T[0] + '</div><div class="hv-now"><span class="hv-i" aria-hidden="true">' + s[0] + '</span><span class="hv-t">' + Math.round(cur[1]) + '°C</span><span class="hv-x">' + (s[1][lang] || s[1].en) + '<br>' + T[1] + ' ' + Math.round((cur[2] || 0) * 3.6) + ' ' + T[2] + '</span></div>' +
+      (fc ? '<div class="hv-fc">' + fc + '</div>' : '') + '<div class="hv-src">' + T[3] + ': <a href="https://www.met.no/en" target="_blank" rel="noopener">MET Norway</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></div>';
+    el.hidden = false;
+  }
+  function go(el) {
+    var lat = (+el.getAttribute('data-lat')).toFixed(2), lon = (+el.getAttribute('data-lng')).toFixed(2);
+    if (isNaN(lat) || isNaN(lon)) return;
+    get(lat, lon).then(function (d) { draw(el, d); });
+  }
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { io.unobserve(e.target); go(e.target); } }); }, {rootMargin: '400px'});
+    Array.prototype.forEach.call(els, function (el) { el.hidden = false; el.classList.add('hv-wait'); io.observe(el); });
+  } else Array.prototype.forEach.call(els, go);
+})();

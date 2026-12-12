@@ -1422,3 +1422,12 @@ Y1481|37.97236|34.67580|5.0|Hudavend Hatun Türbesi
 Y1482|39.75145|37.02239|5.0|Güdük Minare (Şeyh Hasan Bey Türbesi)
 Y1483|36.61211|29.87049|5.0|Abdal Musa Türbesi
 Y1484|35.33700|33.31900|5.0|Girne Güzel Sanatlar Müzesi
+Y1485|41.24413|32.69419|5.0|Kaymakamlar Müze Evi
+Y1486|39.41657|29.97370|5.0|Kossuth Evi Müzesi
+Y1487|40.19001|29.04513|5.0|Hüsnü Züber Evi
+Y1488|39.90640|41.27205|5.0|Yakutiye Medresesi
+Y1489|40.18690|29.05660|5.0|Tophane Saat Kulesi (Bursa)
+Y1490|40.19185|29.04586|5.0|Uluumay Osmanlı Halk Kıyafetleri ve Takıları Müzesi
+Y1491|40.20203|29.02714|5.0|Karagöz Müzesi (Bursa)
+Y1492|39.42050|29.98300|5.0|Evliya Çelebi Evi (Kütahya)
+Y1493|35.58000|34.37000|5.0|Panagia Eleousa Manastırı (Dipkarpaz)
