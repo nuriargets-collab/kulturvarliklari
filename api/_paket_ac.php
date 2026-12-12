@@ -7,7 +7,7 @@
  *   paket-<ID>.zip + paket-<ID>.json (açıklama; zip'ten SONRA yüklenir, "hazır" işaretidir)
  *   nabiz.txt   → her çalışmada güncellenir; GitHub bunu okuyup bu yolun çalıştığını anlar
  *   son.json    → son açılan paketin sonucu
- * Bir çalışmada en fazla ~200 saniye çalışır; büyük paketler birkaç çalışmada, kaldığı yerden açılır.
+ * Bir çalışmada en fazla ~600 saniye çalışır; büyük paketler birkaç çalışmada, kaldığı yerden açılır.
  */
 declare(strict_types=1);
 // PHP 7 uyumluluğu (sunucunun komut satırı PHP'si eski olabilir)
@@ -26,7 +26,7 @@ if (!is_dir($DIR)) @mkdir($DIR, 0700, true);
 $lock = fopen("$DIR/.kilit", 'c');
 if (!$lock || !flock($lock, LOCK_EX | LOCK_NB)) exit(0);   // önceki çalışma sürüyor
 $bas = time();
-$BUTCE = 200;
+$BUTCE = 600;   // cron 15 dakikada bir: her çalışmada en fazla 10 dakika aç
 
 // Korunacak yollar: paket bunlara asla yazamaz ve silemez
 $yasak = fn(string $p) => $p === '' || str_contains($p, '..') || str_starts_with($p, '/') || str_starts_with($p, '.git')

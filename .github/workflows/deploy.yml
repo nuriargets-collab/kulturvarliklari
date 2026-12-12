@@ -222,7 +222,7 @@ jobs:
       - name: Canlı sitede yeni sürümü doğrula
         run: |
           beklenen=$(grep -o "const V = '[^']*'" sw.js)
-          SAY=12; [ "${{ steps.yol.outputs.mod }}" = paket ] && SAY=90   # paket: sunucunun açması 15 dakikaya kadar sürebilir
+          SAY=12; [ "${{ steps.yol.outputs.mod }}" = paket ] && SAY=420   # paket: büyük paketler birkaç cron turunda açılır (70 dk); bu sürede yeni paket gönderilmez, açma yarıda kesilmez
           for i in $(seq 1 $SAY); do
             canli=$(curl -s --max-time 30 -A "kv-izleme" "https://kulturvarliklari.com.tr/sw.js?t=$(date +%s)" | grep -o "const V = '[^']*'" || true)
             [ "$canli" = "$beklenen" ] && { echo "Canlı site güncel: $canli"; exit 0; }

@@ -1469,3 +1469,12 @@ Y1538|40.95925|40.96298|5.0|Zil Kale
 Y1539|40.81356|40.94378|5.0|Kale-i Bala
 Y1540|39.29525|38.48372|5.0|Kemaliye Taş Yolu
 Y1541|35.28378|33.38897|5.0|Panagia Absinthiotissa Manastırı
+Y1542|41.46593|34.76140|5.0|Boyabat Kalesi
+Y1543|41.53544|34.68388|5.0|Salar Kaya Mezarı
+Y1544|42.02320|35.15150|5.0|Sinop Şehitler Çeşmesi
+Y1545|42.02544|35.16214|5.0|Seyyid Bilal Türbesi
+Y1546|42.09694|34.94500|5.0|İnceburun Feneri
+Y1547|41.46302|35.03780|5.0|Buzluk Mağarası (Durağan)
+Y1548|41.37000|33.77600|5.0|Evkaya Kaya Mezarları
+Y1549|41.75206|33.00307|5.0|Ilgarini Mağarası
+Y1550|35.34080|33.12542|5.0|Sina Manastırı (Panagia Kriniotissa)

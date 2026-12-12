@@ -1437,3 +1437,12 @@ Y1538|Zil Kale|Rize
 Y1539|Kale-i Bala|Rize
 Y1540|Kemaliye Taş Yolu|Erzincan
 Y1541|Panagia Absinthiotissa Manastırı|Girne
+Y1542|Boyabat Kalesi|Sinop
+Y1543|Salar Kaya Mezarı|Sinop
+Y1544|Sinop Şehitler Çeşmesi|Sinop
+Y1545|Seyyid Bilal Türbesi|Sinop
+Y1546|İnceburun Feneri|Sinop
+Y1547|Buzluk Mağarası (Durağan)|Sinop
+Y1548|Evkaya Kaya Mezarları|Kastamonu
+Y1549|Ilgarini Mağarası|Kastamonu
+Y1550|Sina Manastırı (Panagia Kriniotissa)|Girne
