@@ -1,0 +1,236 @@
+{
+"Y1449": {
+"nom": [
+[
+"Mağlova Kemeri",
+[
+[
+"Mağlova Kemeri, Kemer 3 Sokak, Mithatpaşa Mahallesi, Eyüpsultan, İstanbul, Marmara Bölgesi, 34075, Türkiye",
+"41.1361854",
+"28.8934523",
+"aqueduct"
+]
+]
+],
+[
+"Moğlova Kemeri, Sultangazi",
+[]
+]
+],
+"wd": []
+},
+"Y1450": {
+"nom": [
+[
+"Taşköprü, Silifke",
+[
+[
+"Taşköprü Tantuni, Fevzi Çakmak Caddesi, Saray Mah., Silifke, Mersin, Akdeniz Bölgesi, 33950, Türkiye",
+"36.3783893",
+"33.9253591",
+"restaurant"
+]
+]
+],
+[
+"Silifke Taş Köprü",
+[]
+]
+],
+"wd": []
+},
+"Y1451": {
+"nom": [
+[
+"Hıdırlık Köprüsü, Tokat",
+[
+[
+"Tarihi Hıdırlık Köprüsü, D850-03, Yeni, Yeni Mahalle, Tokat Merkez, Tokat, Karadeniz Bölgesi, 60100, Türkiye",
+"40.3304338",
+"36.5558884",
+"bridge"
+]
+]
+],
+[
+"Yeşilırmak Köprüsü, Tokat",
+[]
+]
+],
+"wd": []
+},
+"Y1452": {
+"nom": [
+[
+"Saraçhane Köprüsü, Edirne",
+[
+[
+"Saraçhane Köprüsü Yolu Sokak, Çavuşbey Mahallesi, Edirne Merkez, Edirne, Marmara Bölgesi, 22100, Türkiye",
+"41.6856146",
+"26.5543878",
+"tertiary"
+]
+]
+]
+],
+"wd": [
+[
+"Saraçhane Köprüsü",
+"Q7423473",
+"Saraçhane Köprüsü",
+41.685561,
+26.5545
+]
+]
+},
+"Y1453": {
+"nom": [
+[
+"Zağnos Köprüsü, Trabzon",
+[
+[
+"Zağnos Köprüsü, Gülbaharhatun Mahallesi, Trabzon, Ortahisar, Trabzon, Karadeniz Bölgesi, 61030, Türkiye",
+"41.0044094",
+"39.7181443",
+"tertiary"
+]
+]
+],
+[
+"Zağnos Vadisi, Trabzon",
+[
+[
+"Zağnos Vadisi Parkı, Bahçecik Mahallesi, Trabzon, Ortahisar, Trabzon, Karadeniz Bölgesi, Türkiye",
+"40.9996430",
+"39.7167881",
+"park"
+],
+[
+"Zağnos Vadisi TOKİ Konutları, Bahçecik Mahallesi, Trabzon, Ortahisar, Trabzon, Karadeniz Bölgesi, Türkiye",
+"40.9988104",
+"39.7177159",
+"residential"
+],
+[
+"Zağnos Vadisi Parkı, Gülbaharhatun Mahallesi, Trabzon, Ortahisar, Trabzon, Karadeniz Bölgesi, Türkiye",
+"41.0054023",
+"39.7183736",
+"park"
+],
+[
+"Bahçecik-Zağnos Vadisi Yol Ayrımı, Şh.Refik Cesur Caddesi, Ortahisar Mahallesi, Trabzon, Ortahisar, Trabzon, Karadeniz Bölgesi, 61030, Türki",
+"41.0004667",
+"39.7193439",
+"bus_stop"
+]
+]
+]
+],
+"wd": []
+},
+"Y1454": {
+"nom": [
+[
+"Künç Köprü, Amasya",
+[]
+],
+[
+"Kunç Köprüsü, Amasya",
+[
+[
+"Kunç Köprüsü, Beyazıtpaşa, Beyazıtpaşa Mahallesi, Amasya Merkez, Amasya, Karadeniz Bölgesi, 05200, Türkiye",
+"40.6579337",
+"35.8354078",
+"secondary"
+]
+]
+]
+],
+"wd": []
+},
+"Y1455": {
+"nom": [
+[
+"Taşköprü Köprüsü, Kastamonu",
+[]
+],
+[
+"Taş Köprü, Taşköprü",
+[
+[
+"Taş Köprü, Taşköprü Sokak, Menzilahır Mahallesi, Edirne Merkez, Edirne, Marmara Bölgesi, 22100, Türkiye",
+"41.6821421",
+"26.5655459",
+"bridge"
+]
+]
+]
+],
+"wd": []
+},
+"Y1456": {
+"nom": [
+[
+"Kesik Köprü, Sivas",
+[
+[
+"Kesik Köprü, Gültepe Mahallesi, Sivas Belediyesi, Sivas Merkez, Sivas, İç Anadolu Bölgesi, 58010, Türkiye",
+"39.7220653",
+"36.9626901",
+"footway"
+]
+]
+]
+],
+"wd": [
+[
+"Kesik Köprü",
+"Q6022313",
+"Kesik Köprü",
+39.7221,
+36.9626
+],
+[
+"Kesik Köprü",
+"Q132735470",
+"Kesik Köprü, Ergenli",
+38.226799,
+27.6886005
+],
+[
+"Kesik Köprü",
+"Q132752962",
+"Kesikköprü Hanı",
+38.962742,
+34.196802
+],
+[
+"Kesik Köprü",
+"Q3674345",
+"Kesikköprü",
+39.395153,
+33.4013418
+]
+]
+},
+"Y1457": {
+"nom": [
+[
+"Cafer Paşa Hamamı, Gazimağusa",
+[]
+],
+[
+"Namık Kemal Meydanı, Gazimağusa",
+[
+[
+"Namik Kemal Meydanı, Suriçi, Suriçi Mahallesi, Gazimağusa, Gazimağusa Belediyesi, Gazimağusa ilçesi, Kuzey Kıbrıs, 99450, Κύπρος - Kıbrıs",
+"35.1247645",
+"33.9417482",
+"pedestrian"
+]
+]
+]
+],
+"wd": []
+}
+}
