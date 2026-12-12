@@ -40,8 +40,14 @@ jobs:
           [ "$n" -lt 20000 ] || { echo "::error::Dosya sayısı 20.000 sınırını aşıyor ($n)."; exit 1; }
       - name: Cloudflare Pages'e yükle
         env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          HAM: ${{ secrets.CLOUDFLARE_API_TOKEN }}
         run: |
-          [ -z "$CLOUDFLARE_API_TOKEN" ] && { echo "::warning::CLOUDFLARE_API_TOKEN ayarı yok, yedek atlandı."; exit 0; }
+          [ -z "$HAM" ] && { echo "::warning::CLOUDFLARE_API_TOKEN ayarı yok, yedek atlandı."; exit 0; }
+          T=$(printf '%s' "$HAM" | tr -d '[:space:]"'"'"'')
+          echo "::add-mask::$T"
+          case "$T" in cfat_*|cfut_*) bas="cf önekli";; *) bas="öneksiz";; esac
+          echo "Anahtar kontrolü: ${#T} karakter, $bas, ham değerden $(( ${#HAM} - ${#T} )) boşluk/tırnak temizlendi."
+          printf '%s' "$T" | grep -Eq '^[A-Za-z0-9_-]+$' || { echo "::error::Anahtarda harf/rakam dışı karakter var; yanlış metin yapıştırılmış olabilir."; exit 1; }
+          export CLOUDFLARE_API_TOKEN="$T"
           npx -y wrangler@4 pages project create "$PROJE" --production-branch main 2>/dev/null || true
           npx -y wrangler@4 pages deploy ../yedek --project-name "$PROJE" --branch main --commit-dirty=true
