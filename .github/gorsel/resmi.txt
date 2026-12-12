@@ -1386,12 +1386,10 @@ Y1477|Somuncu Baba Külliyesi|Malatya
 Y1478|Gelibolu Mevlevihanesi|Çanakkale
 Y1479|Manisa Mevlevihanesi|Manisa
 Y1480|Şeyh Şaban-ı Veli Külliyesi|Kastamonu
-Y1481|Hudavend Hatun Türbesi|Niğde
 Y1482|Güdük Minare (Şeyh Hasan Bey Türbesi)|Sivas
 Y1483|Abdal Musa Türbesi|Antalya
 Y1484|Girne Güzel Sanatlar Müzesi|Girne
 Y1485|Kaymakamlar Müze Evi|Karabük
-Y1486|Kossuth Evi Müzesi|Kütahya
 Y1487|Hüsnü Züber Evi|Bursa
 Y1488|Yakutiye Medresesi|Erzurum
 Y1489|Tophane Saat Kulesi (Bursa)|Bursa
@@ -1408,3 +1406,12 @@ Y1499|Üç Haçlı Kilise (Güllüdere)|Nevşehir
 Y1500|Güvercinlik Vadisi|Nevşehir
 Y1501|Gündoğdu Türbesi|Niğde
 Y1502|Kantara Manastırı (Panagia Kantariotissa)|İskele
+Y1503|Ali Cafer Kümbeti|Kayseri
+Y1504|Sırçalı Kümbet|Kayseri
+Y1505|Emir Ali Pişrev Türbesi|Kayseri
+Y1506|Kara Mustafa Paşa Külliyesi (İncesu)|Kayseri
+Y1507|Talas Tarihi Kent Alanı (Ali Saip Paşa Sokağı)|Kayseri
+Y1508|Koramaz Vadisi|Kayseri
+Y1509|Erdemli Vadisi|Kayseri
+Y1510|Kayseri Saat Kulesi|Kayseri
+Y1511|Nasturi Kilisesi (Ayios Georgios Exorinos)|Gazimağusa

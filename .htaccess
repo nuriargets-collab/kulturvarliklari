@@ -34,6 +34,7 @@ RewriteRule ^blog/kazilardan-haberler-23-30-kasim-2026\.html$ /haberler/2026-11-
 RewriteRule ^(.*/)?eserler/amazon-kraliceleri-mozaigi-2\.html$ /$1eserler/amazon-kraliceleri-mozaigi.html [L,R=301]
 RewriteRule ^(.*/)?yer/kilitbahir-kalesi\.html$ /$1yer/kilitbahir-kale-muzesi.html [L,R=301]
 RewriteRule ^(.*/)?yer/kossuth-evi-muzesi\.html$ /$1yer/kossouth-evi-muzesi.html [L,R=301]
+RewriteRule ^(.*/)?yer/hudavend-hatun-turbesi-nigde\.html$ /$1yer/hudavend-hatun-turbesi.html [L,R=301]
 RewriteRule ^(.*/)?yer/zengibar-kalesi-isaura\.html$ /$1yer/isaura-zengibar-kalesi.html [L,R=301]
 RewriteRule ^(.*/)?yer/guzelyurt-manastir-vadisi\.html$ /$1yer/aksaray-manastir-vadisi-orenyeri.html [L,R=301]
 RewriteRule ^(.*/)?yer/balikesir-kuva-yi-milliye-muzesi\.html$ /$1yer/kuva-yi-milliye-muzesi.html [L,R=301]

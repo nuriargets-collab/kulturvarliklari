@@ -1418,12 +1418,10 @@ Y1477|38.57666|37.49181|5.0|Somuncu Baba Külliyesi
 Y1478|40.41519|26.67581|5.0|Gelibolu Mevlevihanesi
 Y1479|38.60842|27.43992|5.0|Manisa Mevlevihanesi
 Y1480|41.66147|34.59349|5.0|Şeyh Şaban-ı Veli Külliyesi
-Y1481|37.97236|34.67580|5.0|Hudavend Hatun Türbesi
 Y1482|39.75145|37.02239|5.0|Güdük Minare (Şeyh Hasan Bey Türbesi)
 Y1483|36.61211|29.87049|5.0|Abdal Musa Türbesi
 Y1484|35.33700|33.31900|5.0|Girne Güzel Sanatlar Müzesi
 Y1485|41.24413|32.69419|5.0|Kaymakamlar Müze Evi
-Y1486|39.41657|29.97370|5.0|Kossuth Evi Müzesi
 Y1487|40.19001|29.04513|5.0|Hüsnü Züber Evi
 Y1488|39.90640|41.27205|5.0|Yakutiye Medresesi
 Y1489|40.18690|29.05660|5.0|Tophane Saat Kulesi (Bursa)
@@ -1440,3 +1438,12 @@ Y1499|38.65530|34.85550|5.0|Üç Haçlı Kilise (Güllüdere)
 Y1500|38.63278|34.81611|5.0|Güvercinlik Vadisi
 Y1501|37.97222|34.67580|5.0|Gündoğdu Türbesi
 Y1502|35.38486|33.89912|5.0|Kantara Manastırı (Panagia Kantariotissa)
+Y1503|38.72190|35.50030|5.0|Ali Cafer Kümbeti
+Y1504|38.71440|35.49941|5.0|Sırçalı Kümbet
+Y1505|38.71262|35.49619|5.0|Emir Ali Pişrev Türbesi
+Y1506|38.62379|35.18175|5.0|Kara Mustafa Paşa Külliyesi (İncesu)
+Y1507|38.68923|35.55781|5.0|Talas Tarihi Kent Alanı (Ali Saip Paşa Sokağı)
+Y1508|38.80278|35.68389|5.0|Koramaz Vadisi
+Y1509|38.41457|35.06848|5.0|Erdemli Vadisi
+Y1510|38.72227|35.48795|5.0|Kayseri Saat Kulesi
+Y1511|35.12531|33.93867|5.0|Nasturi Kilisesi (Ayios Georgios Exorinos)
