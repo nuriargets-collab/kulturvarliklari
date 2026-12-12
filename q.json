@@ -1,9 +1,9 @@
-{"Y1458": {"nom": ["Saat Kulesi, Konak, İzmir"], "wd": ["İzmir Saat Kulesi"]},
-"Y1459": {"nom": ["Kemeraltı Çarşısı, İzmir", "Hisar Camii, İzmir"], "wd": []},
-"Y1460": {"nom": ["Büyüksaat, Adana", "Büyük Saat Kulesi, Adana"], "wd": []},
-"Y1461": {"nom": ["Bakırcılar Çarşısı, Gaziantep"], "wd": []},
-"Y1462": {"nom": ["Kapalı Çarşı, Kayseri", "Vezir Hanı, Kayseri"], "wd": []},
-"Y1463": {"nom": ["Bedesten, Şanlıurfa", "Kazzaz Pazarı, Şanlıurfa", "Gümrük Hanı, Şanlıurfa"], "wd": []},
-"Y1464": {"nom": ["Suluhan, Altındağ, Ankara"], "wd": ["Suluhan"]},
-"Y1465": {"nom": ["Emir Han, Bursa", "Emirhan, Osmangazi"], "wd": []},
-"Y1466": {"nom": ["Arasta, Lefkoşa", "Arasta Sokak, Lefkoşa"], "wd": []}}
+{"Y1467": {"nom": ["Hamam Müzesi, Gaziantep", "Naib Hamamı, Gaziantep"], "wd": []},
+"Y1468": {"nom": ["Cinci Hamamı, Safranbolu"], "wd": []},
+"Y1469": {"nom": ["Sokullu Hamamı, Edirne"], "wd": ["Sokullu Mehmed Pasha Hamam"]},
+"Y1470": {"nom": ["Eski Kaplıca, Çekirge, Bursa"], "wd": ["Eski Kaplıca"]},
+"Y1471": {"nom": ["Yeni Kaplıca, Bursa"], "wd": ["Yeni Kaplıca"]},
+"Y1472": {"nom": ["Ali Paşa Hamamı, Tokat"], "wd": []},
+"Y1473": {"nom": ["Kılıç Ali Paşa Hamamı, Beyoğlu"], "wd": ["Kılıç Ali Paşa Hamamı"]},
+"Y1474": {"nom": ["Çemberlitaş Hamamı, Fatih"], "wd": ["Çemberlitaş Hamamı"]},
+"Y1475": {"nom": ["Saçaklı Ev, Lefkoşa"], "wd": ["Eaved House"]}}
