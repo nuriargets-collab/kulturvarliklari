@@ -1,0 +1,210 @@
+{
+"Y1494": {
+"nom": [
+[
+"Keşlik Manastırı, Ürgüp",
+[]
+],
+[
+"Cemil, Ürgüp",
+[
+[
+"Cemil, Cemil Köyü, Ürgüp, Nevşehir, İç Anadolu Bölgesi, Türkiye",
+"38.5229802",
+"34.9330158",
+"village"
+]
+]
+]
+],
+"wd": []
+},
+"Y1495": {
+"nom": [
+[
+"Sobesos, Ürgüp",
+[
+[
+"Şahinefendi, Şahinefendi Köyü, Ürgüp, Nevşehir, İç Anadolu Bölgesi, Türkiye",
+"38.4696108",
+"34.9483047",
+"village"
+]
+]
+],
+[
+"Şahinefendi, Ürgüp",
+[
+[
+"Şahinefendi, Şahinefendi Köyü, Ürgüp, Nevşehir, İç Anadolu Bölgesi, Türkiye",
+"38.4696108",
+"34.9483047",
+"village"
+]
+]
+]
+],
+"wd": [
+[
+"Sobesos",
+"Q109521485",
+"Sobessos Örenyeri",
+38.4641,
+34.9661
+]
+]
+},
+"Y1496": {
+"nom": [
+[
+"Pancarlık Kilisesi, Ürgüp",
+[
+[
+"Pancarlık Kilisesi, İstiklal Caddesi, Duayeri Mah., Ürgüp İlçe Merkezi, Ürgüp, Nevşehir, İç Anadolu Bölgesi, 50400, Türkiye",
+"38.6142737",
+"34.8926092",
+"place_of_worship"
+]
+]
+]
+],
+"wd": [
+[
+"Pancarlık Kilise",
+"Q56245415",
+"Pancarlık Kilisesi",
+38.6142213,
+34.8926923
+],
+[
+"Pancarlık Kilise",
+"Q139429532",
+"Pancarlık Kilisesi",
+38.6143170030718,
+34.892825631881
+]
+]
+},
+"Y1497": {
+"nom": [
+[
+"Kolonlu Kilise, Göreme",
+[]
+]
+],
+"wd": []
+},
+"Y1498": {
+"nom": [
+[
+"Haçlı Kilise, Göreme",
+[]
+]
+],
+"wd": []
+},
+"Y1499": {
+"nom": [
+[
+"Üç Haçlı Kilise, Göreme",
+[]
+]
+],
+"wd": []
+},
+"Y1500": {
+"nom": [
+[
+"Güvercinlik Vadisi, Uçhisar",
+[
+[
+"Güvercinlik Vadisi, Uçhisar Beldesi, Nevşehir Merkez, Nevşehir, İç Anadolu Bölgesi, Türkiye",
+"38.6303780",
+"34.8130694",
+"valley"
+],
+[
+"Güvercinlik Vadisi, Uçhisar Beldesi, Nevşehir Merkez, Nevşehir, İç Anadolu Bölgesi, 50210, Türkiye",
+"38.6281752",
+"34.8094538",
+"path"
+]
+]
+]
+],
+"wd": [
+[
+"Pigeon Valley",
+"Q104596490",
+"Güvercin Vadisi",
+38.632777777777775,
+34.81611111111111
+],
+[
+"Pigeon Valley",
+"Q7193335",
+"Pigeon Valley",
+-29.8644,
+30.9886
+],
+[
+"Pigeon Valley",
+"Q22358800",
+"Pigeon Valley",
+50.88744,
+-124.7743
+],
+[
+"Pigeon Valley",
+"Q22947676",
+"Pigeon Valley",
+null,
+null
+],
+[
+"Pigeon Valley",
+"Q117585485",
+"Pigeon Valley Cemetery",
+42.2336,
+-78.8894
+]
+]
+},
+"Y1501": {
+"nom": [
+[
+"Gündoğdu Türbesi, Niğde",
+[]
+]
+],
+"wd": []
+},
+"Y1502": {
+"nom": [
+[
+"Kantara Manastırı",
+[]
+],
+[
+"Kantara, İskele",
+[
+[
+"Kantara, Kaplıca, İskele Belediyesi, İskele ilçesi, Kuzey Kıbrıs, 99880, Κύπρος - Kıbrıs",
+"35.3872720",
+"33.8984756",
+"village"
+]
+]
+]
+],
+"wd": [
+[
+"Kantara Monastery",
+"Q18208878",
+"Kantara monastery",
+35.384864,
+33.899123
+]
+]
+}
+}
