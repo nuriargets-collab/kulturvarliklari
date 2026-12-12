@@ -1,0 +1,47 @@
+# Yedek kopya: her gönderimde sitenin Türkçe + İngilizce kısmını Cloudflare Pages'e yükler.
+# Ana sunucu (Güzel Hosting) çökerse site buradan açılabilir: https://kulturvarliklari-yedek.pages.dev
+# Ücretsiz plan 20.000 dosya sınırı nedeniyle diğer 6 dil ve öğretmen PDF'leri yedeğe alınmaz
+# (bu adresler yedekte Türkçe sayfaya yönlenir).
+# Gerekli gizli ayar: CLOUDFLARE_API_TOKEN (yalnızca "Cloudflare Pages: Edit" yetkili)
+name: Yedek kopya (Cloudflare)
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - '.github/gorsel/**'
+  workflow_dispatch:
+concurrency:
+  group: cf-yedek
+  cancel-in-progress: true
+env:
+  CLOUDFLARE_ACCOUNT_ID: 9e3cd6fd1c8e4d663453997cfcb98621
+  PROJE: kulturvarliklari-yedek
+jobs:
+  yedek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Yedek klasörünü hazırla
+        run: |
+          mkdir -p ../yedek
+          rsync -a --exclude='.git' --exclude='.github' --exclude='api' --exclude='ogretmen' \
+            --exclude='de' --exclude='es' --exclude='ar' --exclude='zh' --exclude='hi' --exclude='ja' \
+            --exclude='.htaccess' --exclude='*.php' ./ ../yedek/
+          {
+            for l in de es ar zh hi ja; do echo "/$l/* /:splat 302"; done
+            echo "/ogretmen/* /ogretmenler.html 302"
+          } > ../yedek/_redirects
+          n=$(find ../yedek -type f | wc -l); echo "Dosya sayısı: $n"
+          [ "$n" -lt 20000 ] || { echo "::error::Dosya sayısı 20.000 sınırını aşıyor ($n)."; exit 1; }
+      - name: Cloudflare Pages'e yükle
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          [ -z "$CLOUDFLARE_API_TOKEN" ] && { echo "::warning::CLOUDFLARE_API_TOKEN ayarı yok, yedek atlandı."; exit 0; }
+          npx -y wrangler@4 pages project create "$PROJE" --production-branch main 2>/dev/null || true
+          npx -y wrangler@4 pages deploy ../yedek --project-name "$PROJE" --branch main --commit-dirty=true
