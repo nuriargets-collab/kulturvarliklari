@@ -1,0 +1,113 @@
+{
+"Y1479": {
+"nom": [
+[
+"Manisa Mevlevihanesi",
+[]
+],
+[
+"Mevlevihane Sokak, Manisa",
+[]
+]
+],
+"wd": [
+[
+"Manisa Mevlevihanesi",
+"Q6055680",
+"Manisa Mevlevihanesi",
+38.60841666666666,
+27.439916666666665
+]
+]
+},
+"Y1481": {
+"nom": [
+[
+"Hüdavent Hatun Türbesi",
+[]
+],
+[
+"Hudavend Hatun, Niğde",
+[
+[
+"Hudavend Hatun Mausoleum, Niğde - Çiftlik yolu, Niğde, Şehitler Mah., İnönü Mahallesi, Niğde Merkez, Niğde, İç Anadolu Bölgesi, 51100, Türki",
+"37.9723667",
+"34.6758700",
+"monument"
+]
+]
+]
+],
+"wd": [
+[
+"Hüdavent Hatun Türbesi",
+"Q16845329",
+"Hüdâvent Hatun Türbesi",
+37.972361,
+34.675795
+],
+[
+"Hüdavent Hatun Türbesi",
+"Q132195019",
+"Hüdâvent Hatun Türbesi",
+39.9052277,
+41.2784462
+]
+]
+},
+"Y1483": {
+"nom": [
+[
+"Tekke, Elmalı, Antalya",
+[
+[
+"Tekke, Elmalı, Antalya, Akdeniz Bölgesi, Türkiye",
+"36.6165582",
+"29.8703628",
+"village"
+]
+]
+],
+[
+"Abdal Musa Türbesi",
+[]
+]
+],
+"wd": [
+[
+"Abdal Musa",
+"Q307555",
+"Abdal Musa",
+null,
+null
+],
+[
+"Abdal Musa",
+"Q118958012",
+"Abdal Musa Türbesi",
+null,
+null
+],
+[
+"Abdal Musa",
+"Q131390496",
+"Abdal Musa Tekkesi",
+36.612105,
+29.870489
+]
+]
+},
+"Y1484": {
+"nom": [
+[
+"Güzel Sanatlar Müzesi, Girne",
+[]
+],
+[
+"Kyrenia Fine Arts Museum",
+[]
+]
+],
+"wd": []
+}
+}
