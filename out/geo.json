@@ -1,0 +1,246 @@
+{
+"Y1503": {
+"nom": [
+[
+"Ali Cafer Kümbeti, Kayseri",
+[
+[
+"Ali Cafer Kümbeti, Kızılırmak Caddesi, Kılıçaslan Mahallesi, Kayseri, Melikgazi, Kayseri, İç Anadolu Bölgesi, 38140, Türkiye",
+"38.7219735",
+"35.5003721",
+"monument"
+]
+]
+]
+],
+"wd": [
+[
+"Ali Cafer Kümbeti",
+"Q136148950",
+"Ali Cafer Kümbeti",
+null,
+null
+],
+[
+"Ali Cafer Kümbeti",
+"Q139437274",
+"Ali Cafer Kümbeti",
+38.7218977,
+35.5003045
+]
+]
+},
+"Y1504": {
+"nom": [
+[
+"Sırçalı Kümbet, Kayseri",
+[
+[
+"Sırçalı Kümbet, 12, Mustafa Kemal Paşa Bulvarı, Seyitgazi, Hunat Mahallesi, Kayseri, Melikgazi, Kayseri, İç Anadolu Bölgesi, 38030, Türkiye",
+"38.7144403",
+"35.4994264",
+"monument"
+]
+]
+]
+],
+"wd": [
+[
+"Sırçalı Kümbet",
+"Q135582395",
+"Sırçalı Kümbet",
+38.7143974,
+35.4994087
+]
+]
+},
+"Y1505": {
+"nom": [
+[
+"Emir Ali Türbesi, Kayseri",
+[
+[
+"Emir Ali Türbesi, Erciyes Bulvarı, Seyitgazi, Hunat Mahallesi, Kayseri, Melikgazi, Kayseri, İç Anadolu Bölgesi, 38140, Türkiye",
+"38.7126155",
+"35.4961945",
+"public"
+]
+]
+],
+[
+"Pişrev Türbesi, Kayseri",
+[]
+]
+],
+"wd": []
+},
+"Y1506": {
+"nom": [
+[
+"Kara Mustafa Paşa Kervansarayı, İncesu",
+[
+[
+"Kara Mustafa Paşa Kervansarayı, Atatürk Bulvarı, Karamustafapaşa Mahallesi, İncesu, Kayseri, İç Anadolu Bölgesi, 38560, Türkiye",
+"38.6237898",
+"35.1817545",
+"yes"
+]
+]
+],
+[
+"İncesu, Kayseri",
+[
+[
+"İncesu, D805, Bahçelievler Mahallesi, İncesu, Kayseri, İç Anadolu Bölgesi, 38560, Türkiye",
+"38.6288106",
+"35.1964899",
+"station"
+],
+[
+"İncesu, Kayseri, İç Anadolu Bölgesi, 38560, Türkiye",
+"38.6233834",
+"35.1838195",
+"administrative"
+],
+[
+"İncesu, Develi, Kayseri, İç Anadolu Bölgesi, Türkiye",
+"38.4292600",
+"35.5841180",
+"village"
+]
+]
+]
+],
+"wd": []
+},
+"Y1507": {
+"nom": [
+[
+"Ali Saip Paşa Caddesi, Talas",
+[
+[
+"Ali Saip Paşa Caddesi, Kiçiköy Mahallesi, Talas, Kayseri, İç Anadolu Bölgesi, 38280, Türkiye",
+"38.6892292",
+"35.5578133",
+"residential"
+]
+]
+],
+[
+"Kiçiköy, Talas",
+[
+[
+"Kiçiköy Mahallesi, Talas, Kayseri, İç Anadolu Bölgesi, 38280, Türkiye",
+"38.6929148",
+"35.5583051",
+"administrative"
+]
+]
+]
+],
+"wd": []
+},
+"Y1508": {
+"nom": [
+[
+"Koramaz Vadisi, Kayseri",
+[
+[
+"Koramaz Vadisi, Turan, Turan Mahallesi, Melikgazi, Kayseri, İç Anadolu Bölgesi, 38225, Türkiye",
+"38.8027055",
+"35.6824177",
+"locality"
+]
+]
+],
+[
+"Ağırnas, Melikgazi",
+[
+[
+"Ağırnas, Melikgazi, Kayseri, İç Anadolu Bölgesi, 38225, Türkiye",
+"38.8169630",
+"35.7173620",
+"village"
+]
+]
+]
+],
+"wd": [
+[
+"Koramaz Valley",
+"Q6005258",
+"Koramaz Vadisi",
+38.80277777777778,
+35.68388888888889
+]
+]
+},
+"Y1509": {
+"nom": [
+[
+"Erdemli Vadisi, Yeşilhisar",
+[
+[
+"Erdemli Vadisi, Erdemli Mahallesi, Yeşilhisar, Kayseri, İç Anadolu Bölgesi, 38800, Türkiye",
+"38.4145672",
+"35.0684754",
+"locality"
+]
+]
+],
+[
+"Erdemli, Yeşilhisar",
+[
+[
+"Erdemli Mahallesi, Yeşilhisar, Kayseri, İç Anadolu Bölgesi, 38800, Türkiye",
+"38.4183277",
+"35.0716577",
+"administrative"
+]
+]
+]
+],
+"wd": []
+},
+"Y1510": {
+"nom": [
+[
+"Saat Kulesi, Kayseri",
+[
+[
+"Saat Kulesi, Sivas Bulvarı, Cumhuriyet Mahallesi, Sahabiye Mahallesi, Kocasinan, Kayseri, İç Anadolu Bölgesi, 38015, Türkiye",
+"38.7222805",
+"35.4879749",
+"yes"
+]
+]
+]
+],
+"wd": [
+[
+"Kayseri Clock Tower",
+"Q20472190",
+"Kayseri Saat Kulesi",
+38.72227,
+35.48795
+]
+]
+},
+"Y1511": {
+"nom": [
+[
+"Nasturi Kilisesi, Gazimağusa",
+[]
+]
+],
+"wd": [
+[
+"Nestorian Church (Famagusta)",
+"Q24718394",
+"Nasturi Kilisesi",
+35.125306,
+33.938667
+]
+]
+}
+}
