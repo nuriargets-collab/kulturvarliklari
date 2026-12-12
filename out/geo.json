@@ -1,0 +1,87 @@
+{
+"Y1530": {
+"nom": [
+[
+"Mihrimah Sultan Camii, Üsküdar",
+[
+[
+"Mihrimah Sultan Camii, Yenidünya Sokağı, Mimar Sinan Mahallesi, Üsküdar, İstanbul, Marmara Bölgesi, 34674, Türkiye",
+"41.0268224",
+"29.0159670",
+"place_of_worship"
+]
+]
+]
+],
+"wd": [
+[
+"Mihrimah Sultan Mosque, Üsküdar",
+"Q2537376",
+"Mihrimah Sultan Camii",
+41.026792,
+29.01598
+]
+]
+},
+"Y1531": {
+"nom": [
+[
+"Çinili Hamam, Zeyrek",
+[
+[
+"Zeyrek Çinili Hamam, 44, İtfaiye Caddesi, Zeyrek Mahallesi, İstanbul, Fatih, İstanbul, Marmara Bölgesi, 34083, Türkiye",
+"41.0180158",
+"28.9565276",
+"public_bath"
+],
+[
+"Çinili Hamam Museum & Cistern, Çinili Hamamı Çıkmazı, Zeyrek Mahallesi, İstanbul, Fatih, İstanbul, Marmara Bölgesi, 34083, Türkiye",
+"41.0181579",
+"28.9566449",
+"museum"
+]
+]
+]
+],
+"wd": [
+[
+"Zeyrek Çinili Hamam",
+"Q128412143",
+"Zeyrek Çinili Hamam",
+41.01812,
+28.95644
+],
+[
+"Zeyrek Çinili Hamam",
+"Q132949560",
+"Zeyrek Çinili Hamam Müzesi",
+41.01826463575044,
+28.95644292610967
+]
+]
+},
+"Y1532": {
+"nom": [
+[
+"Afendrika, Dipkarpaz",
+[
+[
+"Afendrika, GUKUMA YÜRÜĞÜŞ PARKURU, Sancarpaşa Mahallesi, Dipkarpaz, Erenköy-Karpaz Belediyesi, İskele ilçesi, Kuzey Kıbrıs, 99890, Κύπρος - ",
+"35.5449974",
+"34.3325007",
+"place_of_worship"
+]
+]
+]
+],
+"wd": [
+[
+"Afendrika",
+"Q98650933",
+"Aphendrika",
+35.647594444444444,
+34.440869444444445
+]
+]
+}
+}
