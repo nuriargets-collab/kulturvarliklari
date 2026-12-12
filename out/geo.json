@@ -1,0 +1,190 @@
+{
+"Y1485": {
+"nom": [
+[
+"Kaymakamlar Evi, Safranbolu",
+[
+[
+"Kaymakamlar Evi, 78-04, Atatürk, Safranbolu, Karabük, Karadeniz Bölgesi, 78600, Türkiye",
+"41.2441290",
+"32.6941913",
+"attraction"
+]
+]
+]
+],
+"wd": []
+},
+"Y1486": {
+"nom": [
+[
+"Kossuth Evi, Kütahya",
+[
+[
+"Kossuth Evi, Gediz Cd., Kütahya Merkez, Kütahya, Ege Bölgesi, 43000, Türkiye",
+"39.4165672",
+"29.9736988",
+"museum"
+],
+[
+"Kossuth Evi, Gediz Cd., Kütahya Merkez, Kütahya, Ege Bölgesi, 43000, Türkiye",
+"39.4167890",
+"29.9735817",
+"attraction"
+]
+]
+],
+[
+"Macar Sokak, Kütahya",
+[]
+]
+],
+"wd": []
+},
+"Y1487": {
+"nom": [
+[
+"Hüsnü Züber Evi, Bursa",
+[
+[
+"Hüsnü Züber Evi, Uzunyol Sokak, Hamzabey, Hamzabey Mahallesi, Osmangazi, Bursa, Marmara Bölgesi, 16104, Türkiye",
+"40.1900065",
+"29.0451302",
+"museum"
+]
+]
+]
+],
+"wd": []
+},
+"Y1488": {
+"nom": [
+[
+"Yakutiye Medresesi, Erzurum",
+[
+[
+"Yakutiye Medresesi, Cumhuriyet Caddesi, Erzurum, Lalapaşa Mahallesi, Erzurum, Yakutiye, Erzurum, Doğu Anadolu Bölgesi, 25050, Türkiye",
+"39.9063918",
+"41.2720669",
+"museum"
+]
+]
+]
+],
+"wd": [
+[
+"Yakutiye Madrasa",
+"Q15818405",
+"Yakutiye Medresesi",
+39.906395,
+41.272049
+]
+]
+},
+"Y1489": {
+"nom": [
+[
+"Tophane Saat Kulesi, Bursa",
+[]
+]
+],
+"wd": []
+},
+"Y1490": {
+"nom": [
+[
+"Uluumay Müzesi, Bursa",
+[
+[
+"Uluumay Osmanlı Halk Kıyafetleri ve Takıları Müzesi, Beşikciler Caddesi, Muradiye, Muradiye Mahallesi, Osmangazi, Bursa, Marmara Bölgesi, 16",
+"40.1918527",
+"29.0458572",
+"museum"
+]
+]
+]
+],
+"wd": []
+},
+"Y1491": {
+"nom": [
+[
+"Karagöz Müzesi, Bursa",
+[
+[
+"Karagöz Müzesi, Çekirge Caddesi, Mutiler Sitesi, Çekirge, Çekirge Mahallesi, Osmangazi, Bursa, Marmara Bölgesi, 16080, Türkiye",
+"40.2017759",
+"29.0274042",
+"museum"
+],
+[
+"Karagöz Müzesi, Çekirge Caddesi, Mutiler Sitesi, Çekirge, Kükürtlü Mahallesi, Osmangazi, Bursa, Marmara Bölgesi, 16080, Türkiye",
+"40.2017826",
+"29.0273986",
+"museum"
+]
+]
+]
+],
+"wd": [
+[
+"Bursa Karagöz Museum",
+"Q65064318",
+"Karagöz Müzesi",
+40.202029,
+29.02714
+]
+]
+},
+"Y1492": {
+"nom": [
+[
+"Evliya Çelebi, Kütahya",
+[
+[
+"Evliya Çelebi Şehir Mezarlığı, Kütahya Merkez, Kütahya, Ege Bölgesi, Türkiye",
+"39.4250092",
+"29.9501695",
+"cemetery"
+],
+[
+"Evliya Çelebi Caddesi, Muradınlar Mahallesi, Gökçeler, Simav, Kütahya, Ege Bölgesi, 43500, Türkiye",
+"39.1061279",
+"29.0204806",
+"tertiary"
+],
+[
+"Evliya Çelebi 2. Sokağı, Muradınlar Mahallesi, Gökçeler, Simav, Kütahya, Ege Bölgesi, 43500, Türkiye",
+"39.1056658",
+"29.0209433",
+"residential"
+],
+[
+"Evliya Çelebi 7. Sokağı, Muradınlar Mahallesi, Gökçeler, Simav, Kütahya, Ege Bölgesi, 43500, Türkiye",
+"39.1065824",
+"29.0210808",
+"residential"
+]
+]
+]
+],
+"wd": []
+},
+"Y1493": {
+"nom": [
+[
+"Panagia Eleousa, Rizokarpaso",
+[]
+]
+],
+"wd": [
+[
+"Panagia Eleousa Monastery",
+"Q17574746",
+"Panagia Eleousa monastery",
+37.715231,
+22.254608
+]
+]
+}
+}
