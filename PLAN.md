@@ -29,3 +29,12 @@ Eski sitegen/gen.py ortam sıfırlanınca kayboldu (GitHub'da hiç yoktu). Bu da
   Yakındaki yerler (6 kart: slug, img, ad, il, ~km), KV_TEXT (8 dil metin JSON).
 - Yöntem: aynı tür + aynı dildeki güncel bir sayfayı kalıp al, bu bölgeleri yeni verilerle değiştir (yer_ekle.py).
 - Açık iş: zaman SVG çizimlerinin üreticisi kayıp → yeniden yaz ya da ilk sürümde SVG'siz zaman kutusu.
+
+## Durum (13.12 gece)
+- yer_ekle.py: kalıp sayfadan 8 dilde yer sayfası üretimi HAZIR. Test: Orhan Camii (Çalık kalıbıyla) ve Çalık Camii (Orhan kalıbıyla)
+  8 dilde canlıyla birebir (çizim ve yarışma şıkları hariç). Rastgele 8 yerde kalan farklar eski sayfa düzeni / yere özgü ekler.
+- Yere özgü bölümler örnek sayfalardan: Ne zaman gidilir (bölge+tür), MüzeKart (giriş sınıfı), ders konuları (tür+dönem çoğunluğu),
+  JSON-LD @type (alt tür çoğunluğu), sameAs (qid), ücretsiz giriş (ibadet), özgün ad (alternateName / p.orig).
+- Giriş sınıfları: liste_disi, bakanlik, duzensiz, ibadet, kurum, kktc, ozel, yok (doğal alan).
+- Sıradaki: site geneli güncelleyiciler (data.json, texts, metinler, catalog, sitemap, il sayfaları, komşu sayfalar, index KV listeleri,
+  zaman-cizelgesi, oyun, ogretmenler/kagitlar/mufredat/gezi-planla, derleme-*), zaman çizimi (cizim.py), og kartı, zaman PDF.
