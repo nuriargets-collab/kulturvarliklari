@@ -17,3 +17,15 @@ Eski sitegen/gen.py ortam sıfırlanınca kayboldu (GitHub'da hiç yoktu). Bu da
    komşu sayfaların "yakındakiler" listelerini günceller.
 2. Önce mevcut bir yeri (ör. Y1567) yeniden üretip canlıdaki sayfayla karşılaştır (fark testi).
 3. metin_guncelle.py (uzatma görevi için), ws (öğretmen kâğıdı) üretimi sonra.
+
+## Bulgular (13.12 akşam)
+- TR metinlerde yumuşak tire: lib/heceler.py (min 8 harf, sol/sağ ≥3, son ünsüzden önce böl) canlıyla birebir. Diğer dillerde tire yok.
+- Ses dosyası adı: SID-sha1(texts.json[sid][dil])[:8].mp3 (api/seslendir.php ile aynı). Zaman hikâyesi: ZSID-....mp3.
+- Aynı türden iki yer sayfasının farkı 132 bölge: head (title/desc/og/keywords/JSON-LD), dil bağlantıları (slug),
+  hero (eyebrow tür·alt tür·il, h1), crumb (bölge, il slug), facts (konum, bölge, tür, dönem), eylemler (koordinat, sid),
+  dinle mp3, story, zaman kutusu (3 SVG çizim: coğrafya verisinden; tablo, başlık, hikâye 4 cümle, mp3), öğretmen pdf bağlantıları,
+  atıf (cite), SSS (konum, süre, MüzeKart, dönem, yakındakiler), quiz (5 soru, çeldiriciler başka yerlerden), formlar (sid),
+  GetYourGuide sorgusu, Google Maps otel/restoran sorguları, hava/minimap koordinat, foto/düzeltme formları (sid), tur kutusu,
+  Yakındaki yerler (6 kart: slug, img, ad, il, ~km), KV_TEXT (8 dil metin JSON).
+- Yöntem: aynı tür + aynı dildeki güncel bir sayfayı kalıp al, bu bölgeleri yeni verilerle değiştir (yer_ekle.py).
+- Açık iş: zaman SVG çizimlerinin üreticisi kayıp → yeniden yaz ya da ilk sürümde SVG'siz zaman kutusu.
