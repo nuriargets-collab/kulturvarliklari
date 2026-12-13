@@ -13,10 +13,21 @@ concurrency:
 jobs:
   yedek:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 200
     permissions:
       contents: read
+      actions: read
     steps:
+      - name: Süren site yayını varsa bitmesini bekle (aynı anda FTP bağlantıları dolmasın)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 1 40); do
+            n=$(gh api "repos/${{ github.repository }}/actions/workflows/deploy.yml/runs?status=in_progress" -q '.total_count' 2>/dev/null || echo 0)
+            [ "$n" = "0" ] && { echo "Süren yayın yok."; exit 0; }
+            echo "Yayın sürüyor, 3 dk bekleniyor ($i/40)…"; sleep 180
+          done
+          echo "Yayın 2 saattir sürüyor; yine de yedek alınacak."
       - name: Sunucudan indir, şifrele
         env:
           FU: ${{ secrets.FTP_USERNAME || secrets.USERNAME || vars.FTP_USERNAME }}
