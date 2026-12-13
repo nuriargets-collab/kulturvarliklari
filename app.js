@@ -940,6 +940,13 @@
   // acil.html sayfasındaki araç
   var ak = document.getElementById('acilkonum');
   if (ak) konumAraci(ak, null);
+  // "Daha fazla" menüsüne Acil durum bağlantısı
+  var MN = { tr: 'Acil durum', en: 'Emergencies', de: 'Notfall', es: 'Emergencias', ar: 'الطوارئ', zh: '紧急情况', ja: '緊急時', hi: 'आपात स्थिति' };
+  var mi = document.querySelector('.more-in');
+  if (mi && !mi.querySelector('a[href$="acil.html"]')) {
+    var ma = document.createElement('a'); ma.href = R + (L === 'tr' ? '' : L + '/') + 'acil.html'; ma.textContent = '🚑 ' + (MN[L] || MN.en);
+    mi.insertBefore(ma, mi.firstChild);
+  }
   // yer sayfaları: kenar sütunda kutu
   var sid = H.getAttribute('data-sid'), side = document.querySelector('.pside');
   if (!sid || !side) return;
