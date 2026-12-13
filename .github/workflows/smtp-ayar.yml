@@ -1,0 +1,33 @@
+# Bülten e-postaları için SMTP şifresini sunucuya yazar (kv_smtp.php, public_html dışında).
+# Şifre yalnızca GitHub gizli ayarında durur: SMTP_PASS. İsteğe bağlı: SMTP_USER (varsayılan bulten@kulturvarliklari.com.tr).
+name: SMTP ayarını sunucuya yaz
+on:
+  workflow_dispatch:
+jobs:
+  yaz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Dosyayı oluştur ve yükle
+        env:
+          FU: ${{ secrets.FTP_USERNAME || secrets.USERNAME || vars.FTP_USERNAME }}
+          FP: ${{ secrets.FTP_PASSWORD || secrets.PASSWORD || vars.FTP_PASSWORD }}
+          SP: ${{ secrets.SMTP_PASS }}
+          SU: ${{ secrets.SMTP_USER || vars.SMTP_USER }}
+        run: |
+          [ -z "$SP" ] && { echo "::error::SMTP_PASS gizli ayarı yok."; exit 1; }
+          FU=$(printf '%s' "$FU" | sed -E 's/^[[:space:]]+//; s/[[:space:]]+$//'); FP=$(printf '%s' "$FP" | sed -E 's/^[[:space:]]+//; s/[[:space:]]+$//')
+          echo "::add-mask::$FU"; echo "::add-mask::$FP"
+          python3 - <<'PY'
+          import os
+          def q(v): return "'" + v.replace("\\", "\\\\").replace("'", "\\'") + "'"
+          sp = os.environ["SP"].strip(); su = (os.environ.get("SU") or "bulten@kulturvarliklari.com.tr").strip()
+          open("kv_smtp.php", "w").write("<?php\nreturn [\n  'SMTP_HOST' => 'mail.kulturvarliklari.com.tr',\n  'SMTP_PORT' => 465,\n  'SMTP_USER' => " + q(su) + ",\n  'SMTP_PASS' => " + q(sp) + ",\n];\n")
+          print("Şifre", len(sp), "karakter; kullanıcı", su)
+          PY
+          HOST=$(getent ahostsv4 ftp.kulturvarliklari.com.tr | awk 'NR==1{print $1}')
+          [ -z "$HOST" ] && HOST=$(getent ahostsv4 kulturvarliklari.com.tr | awk 'NR==1{print $1}')
+          echo "::add-mask::$HOST"
+          curl -4 -sS --retry 5 --retry-delay 15 --max-time 120 --user "$FU:$FP" -T kv_smtp.php "ftp://$HOST/kv_smtp.php"
+          rm -f kv_smtp.php
+          echo "Yüklendi."

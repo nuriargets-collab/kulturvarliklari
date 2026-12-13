@@ -19,6 +19,10 @@ function kv_posta_config(): array {
     foreach ([dirname(__DIR__, 2) . '/kv_config.php', __DIR__ . '/config.php'] as $f) {
         if (is_file($f)) { $c = include $f; if (is_array($c)) { $C = $c; break; } }
     }
+    // GitHub'daki SMTP_PASS gizli ayarından "SMTP ayarını sunucuya yaz" iş akışıyla oluşturulan dosya
+    $s = dirname(__DIR__, 2) . '/kv_smtp.php';
+    if (is_file($s)) { $c = include $s; if (is_array($c)) $C = array_merge($C, array_filter($c, fn($v) => $v !== '' && $v !== null)); }
+    $C += ['SMTP_HOST' => 'mail.kulturvarliklari.com.tr', 'SMTP_PORT' => 465, 'SMTP_USER' => 'bulten@kulturvarliklari.com.tr'];
     return $C;
 }
 
