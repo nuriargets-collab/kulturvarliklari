@@ -29,6 +29,22 @@ $DB = $DIR . '/aboneler.json';
 $SITE = 'https://kulturvarliklari.com.tr';
 $FROM = (string)($CONFIG['BULTEN_GONDEREN'] ?? 'bulten@kulturvarliklari.com.tr');
 
+/* Otomatik gönderim: sunucu zamanlanmış görevi (_paket_ac.php) her çalışmada "php bulten.php oto" yerine bu dosyayı
+   KV_BULTEN_OTO sabitiyle içeri alır. En yeni "Kazılardan haberler" sayısı henüz gönderilmediyse 09:00–21:00 arasında
+   etkin abonelere 30'ar 30'ar gönderir. 2026-12-05'ten eski sayılar otomatik gönderilmez. */
+if (PHP_SAPI === 'cli' && defined('KV_BULTEN_OTO')) {
+    $h = (int)date('G');
+    if ($h < 9 || $h >= 21) return;
+    $son = '';
+    foreach (glob(dirname(__DIR__) . '/haberler/20*.html') ?: [] as $f) { $b = basename($f, '.html'); if (preg_match('/^\d{4}-\d{2}-\d{2}$/', $b) && $b > $son) $son = $b; }
+    if ($son === '' || $son < '2026-12-05') return;
+    if (is_file($DIR . '/bitti-' . $son)) return;
+    $_GET['sayi'] = $son;
+    $_GET['gonder'] = (string)($CONFIG['SAYAC_RAPOR_ANAHTARI'] ?? '');
+    if ($_GET['gonder'] === '') return;
+    $GLOBALS['kv_bulten_oto'] = $son;
+}
+
 /* E-posta gönderimi: _posta.php (SMTP ayarı varsa SMTP, yoksa mail()); hata nedeni posta-hata.log'a yazılır */
 function kv_mail(string $to, string $sub, string $body, string $hd): bool {
     global $FROM, $DIR;
@@ -116,6 +132,7 @@ if (isset($_GET['gonder'])) {
     @file_put_contents($logf, json_encode($sent, JSON_PRETTY_PRINT), LOCK_EX);
     $kalan = max(0, count($hedef) - $LIM);
     $toplam = count(array_filter($sent, fn($v) => $v !== 'hata'));
+    if ($kalan === 0 && !empty($GLOBALS['kv_bulten_oto'])) @touch($DIR . '/bitti-' . $sayi);
     if (!empty($_GET['oto']) && $kalan > 0) header('Refresh: 5');
     page('Bülten: ' . $baslik, "Bu turda gönderilen: $n · hata: $hata · bu sayı için toplam gönderilen: $toplam · kalan: $kalan"
         . ($kalan > 0 ? (empty($_GET['oto']) ? '<br>Devam etmek için sayfayı yenileyin.' : '<br>Sayfa 5 sn sonra kendini yenileyecek…') : '<br>Bitti.'));

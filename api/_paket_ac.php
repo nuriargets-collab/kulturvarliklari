@@ -26,6 +26,13 @@ if (!is_dir($DIR)) @mkdir($DIR, 0700, true);
 $lock = fopen("$DIR/.kilit", 'c');
 if (!$lock || !flock($lock, LOCK_EX | LOCK_NB)) exit(0);   // önceki çalışma sürüyor
 $bas = time();
+// Kazılardan haberler bültenini (yeni sayı varsa) bu çalışmanın sonunda abonelere gönder
+register_shutdown_function(function () use ($WEB) {
+    $f = $WEB . '/api/bulten.php';
+    if (!is_file($f)) return;
+    global $DB, $FROM, $DIR, $T, $CONFIG, $SITE, $cacheRoot;   // bulten.php işlevleri bunları global olarak okur
+    try { if (!defined('KV_BULTEN_OTO')) define('KV_BULTEN_OTO', 1); ob_start(function () { return ''; }); include $f; @ob_end_clean(); } catch (\Throwable $e) { @ob_end_clean(); }
+});
 $BUTCE = 600;   // cron 15 dakikada bir: her çalışmada en fazla 10 dakika aç
 
 // Korunacak yollar: paket bunlara asla yazamaz ve silemez
