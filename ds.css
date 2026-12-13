@@ -96,3 +96,19 @@ section.hs,.home-sec,main .sec{padding-top:clamp(22px,3.5vw,40px)!important;padd
 .more,header .more{background:none!important;border:0!important;padding:0!important}
 
 @media(min-width:761px) and (max-width:1100px){.mainnav a[href$="arkeoloji.html"]{display:none}}
+/* Acil durum */
+.acil-ust{background:#fff1ee;border:2px solid #b3261e;border-radius:var(--r);padding:16px 18px;margin:0 0 16px}
+.acil-big{font-size:1.2em;font-weight:700;margin:0 0 8px;line-height:1.5}
+.acil-tel{display:inline-block;background:#b3261e;color:#fff!important;text-decoration:none!important;padding:6px 18px;border-radius:999px;font-size:1.15em;font-weight:800;white-space:nowrap}
+.acil-tel:hover{background:#8c1d17}
+.acil-kart{border-left:4px solid #b3261e;background:var(--white);border-radius:0 var(--r-s) var(--r-s) 0;padding:10px 14px;margin:10px 0;box-shadow:var(--sh)}
+.acil-kart h3{margin:0 0 4px;font-size:1.05em}.acil-kart p{margin:0}
+.acil-cumle{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.acil-cumle>div{border:1px solid var(--line);border-radius:var(--r-s);padding:12px 14px;background:var(--white)}
+.acil-cumle b{display:block;font-size:1.3em;line-height:1.3}.acil-cumle span{display:block;color:var(--stone);font-size:.9em;margin-top:4px}
+.acil-konum{margin:0 0 16px}.acil-konum .act{margin:4px 6px 4px 0}
+.acil-konum output{display:block;margin-top:8px;font-weight:700;word-break:break-all}
+.acilbox{border:2px solid #b3261e!important}.acilbox h2{color:#b3261e}
+.acilbox .acil-nums{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.acilbox .acil-nums a{text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-weight:700}
+a[href^="mailto:"]{overflow-wrap:anywhere;hyphens:none;-webkit-hyphens:none}

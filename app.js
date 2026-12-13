@@ -885,3 +885,80 @@
     Array.prototype.forEach.call(els, function (el) { el.hidden = false; el.classList.add('hv-wait'); io.observe(el); });
   } else Array.prototype.forEach.call(els, go);
 })();
+
+/* ---------- Acil durum: yer sayfası kutusu ve konum paylaşımı ---------- */
+(function () {
+  'use strict';
+  var H = document.documentElement, L = H.getAttribute('data-lang') || 'tr', R = H.getAttribute('data-root') || './';
+  var T = {
+    tr: { h: 'Acil durumda', p: 'Rahatsızlanma, düşme ya da yaralanmada hemen 112\'yi arayın. Görevliye yerin adını ve konumunuzu söyleyin.', amb: 'Ambulans', pol: 'Polis', itf: 'İtfaiye', all: 'Tüm acil durumlar', loc: '📍 Konumumu göster', place: 'Bu yerin konumu', copy: 'Kopyala', share: 'Paylaş', map: 'Haritada aç', copied: 'Kopyalandı ✓', wait: 'Konum alınıyor…', err: 'Konum alınamadı. Görevliye yerin adını, ilçesini ve ilini söyleyin.', me: 'Konumum', more: 'İlk yardım rehberi ve gösterilecek cümleler →' },
+    en: { h: 'In an emergency', p: 'If someone falls ill, falls or is injured, call 112 at once. Tell the operator the name of this place and your location.', amb: 'Ambulance', pol: 'Police', itf: 'Fire', all: 'All emergencies', loc: '📍 Show my location', place: 'Location of this place', copy: 'Copy', share: 'Share', map: 'Open in map', copied: 'Copied ✓', wait: 'Getting location…', err: 'Could not get your location. Tell the operator the name of the place, the district and the province.', me: 'My location', more: 'First-aid guide and phrases to show →' },
+    de: { h: 'Im Notfall', p: 'Bei Erkrankung, Sturz oder Verletzung sofort 112 anrufen. Nennen Sie der Leitstelle den Namen dieses Ortes und Ihren Standort.', amb: 'Rettungsdienst', pol: 'Polizei', itf: 'Feuerwehr', all: 'Alle Notfälle', loc: '📍 Meinen Standort zeigen', place: 'Standort dieses Ortes', copy: 'Kopieren', share: 'Teilen', map: 'In Karte öffnen', copied: 'Kopiert ✓', wait: 'Standort wird ermittelt…', err: 'Standort nicht verfügbar. Nennen Sie den Namen des Ortes, Bezirk und Provinz.', me: 'Mein Standort', more: 'Erste-Hilfe-Ratgeber und Sätze zum Zeigen →' },
+    es: { h: 'En caso de emergencia', p: 'Si alguien se siente mal, se cae o se lesiona, llame enseguida al 112. Diga al operador el nombre de este lugar y su ubicación.', amb: 'Ambulancia', pol: 'Policía', itf: 'Bomberos', all: 'Todas las emergencias', loc: '📍 Mostrar mi ubicación', place: 'Ubicación de este lugar', copy: 'Copiar', share: 'Compartir', map: 'Abrir en el mapa', copied: 'Copiado ✓', wait: 'Obteniendo ubicación…', err: 'No se pudo obtener la ubicación. Diga el nombre del lugar, el distrito y la provincia.', me: 'Mi ubicación', more: 'Guía de primeros auxilios y frases para mostrar →' },
+    ar: { h: 'في حالة الطوارئ', p: 'إذا مرض شخص أو سقط أو أصيب فاتصل فورًا بالرقم 112. أخبر الموظف باسم هذا المكان وموقعك.', amb: 'الإسعاف', pol: 'الشرطة', itf: 'الإطفاء', all: 'جميع حالات الطوارئ', loc: '📍 أظهر موقعي', place: 'موقع هذا المكان', copy: 'نسخ', share: 'مشاركة', map: 'افتح في الخريطة', copied: 'تم النسخ ✓', wait: 'جارٍ تحديد الموقع…', err: 'تعذّر تحديد موقعك. أخبر الموظف باسم المكان والقضاء والولاية.', me: 'موقعي', more: 'دليل الإسعافات الأولية وعبارات للعرض ←' },
+    zh: { h: '紧急情况', p: '如有人突发不适、摔倒或受伤，请立即拨打112，并告诉接线员此地名称和您的位置。', amb: '救护车', pol: '警察', itf: '消防', all: '所有紧急情况', loc: '📍 显示我的位置', place: '此地位置', copy: '复制', share: '分享', map: '在地图中打开', copied: '已复制 ✓', wait: '正在获取位置…', err: '无法获取位置。请告诉接线员地点名称、区和省。', me: '我的位置', more: '急救指南和可出示的句子 →' },
+    ja: { h: '緊急時には', p: '体調不良・転倒・けがのときはすぐに112へ。オペレーターにこの場所の名前と現在地を伝えてください。', amb: '救急', pol: '警察', itf: '消防', all: 'すべての緊急時', loc: '📍 現在地を表示', place: 'この場所の位置', copy: 'コピー', share: '共有', map: '地図で開く', copied: 'コピーしました ✓', wait: '位置を取得中…', err: '位置を取得できません。場所の名前、郡、県を伝えてください。', me: '現在地', more: '応急手当ガイドと見せる文 →' },
+    hi: { h: 'आपात स्थिति में', p: 'कोई बीमार पड़े, गिरे या घायल हो तो तुरंत 112 पर कॉल करें। ऑपरेटर को इस स्थान का नाम और अपना स्थान बताएँ।', amb: 'एम्बुलेंस', pol: 'पुलिस', itf: 'दमकल', all: 'सभी आपात स्थितियाँ', loc: '📍 मेरा स्थान दिखाएँ', place: 'इस स्थान की स्थिति', copy: 'कॉपी करें', share: 'साझा करें', map: 'मानचित्र में खोलें', copied: 'कॉपी हो गया ✓', wait: 'स्थान प्राप्त हो रहा है…', err: 'स्थान प्राप्त नहीं हो सका। स्थान का नाम, ज़िला और प्रांत बताएँ।', me: 'मेरा स्थान', more: 'प्राथमिक चिकित्सा गाइड और दिखाने के वाक्य →' }
+  };
+  var t = T[L] || T.en;
+  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  function kopya(txt, b) {
+    var ok = function () { var o = b.textContent; b.textContent = t.copied; setTimeout(function () { b.textContent = o; }, 1800); };
+    try { navigator.clipboard.writeText(txt).then(ok, function () { window.prompt('', txt); }); } catch (e) { window.prompt('', txt); }
+  }
+  function satir(etiket, lat, lng, extra) {
+    var ll = lat.toFixed(5) + ', ' + lng.toFixed(5), txt = etiket + ': ' + ll + (extra || '') + ' — https://maps.google.com/?q=' + lat.toFixed(5) + ',' + lng.toFixed(5);
+    var d = document.createElement('div');
+    d.innerHTML = '<output>' + esc(etiket) + ': ' + esc(ll + (extra || '')) + '</output>' +
+      '<button type="button" class="act" data-a="c">' + esc(t.copy) + '</button>' +
+      (navigator.share ? '<button type="button" class="act" data-a="s">' + esc(t.share) + '</button>' : '') +
+      '<a class="act" target="_blank" rel="noopener" href="https://maps.google.com/?q=' + lat.toFixed(5) + ',' + lng.toFixed(5) + '">' + esc(t.map) + '</a>';
+    d.addEventListener('click', function (e) {
+      var a = e.target.getAttribute && e.target.getAttribute('data-a');
+      if (a === 'c') kopya(txt, e.target);
+      if (a === 's') try { navigator.share({ text: txt }); } catch (x) {}
+    });
+    return d;
+  }
+  function konumAraci(el, yer) {
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'act'; b.textContent = t.loc;
+    var out = document.createElement('div'); out.setAttribute('aria-live', 'polite');
+    el.appendChild(b); el.appendChild(out);
+    if (yer) out.appendChild(satir(t.place + (yer.n ? ' (' + yer.n + ')' : ''), yer.lat, yer.lng));
+    b.addEventListener('click', function () {
+      if (!navigator.geolocation) { out.insertAdjacentHTML('afterbegin', '<p class="note">' + esc(t.err) + '</p>'); return; }
+      b.disabled = true; b.textContent = t.wait;
+      navigator.geolocation.getCurrentPosition(function (p) {
+        b.disabled = false; b.textContent = t.loc;
+        var eski = out.querySelector('[data-me]'); if (eski) eski.remove();
+        var s = satir(t.me, p.coords.latitude, p.coords.longitude, ' (±' + Math.round(p.coords.accuracy) + ' m)'); s.setAttribute('data-me', '1');
+        out.insertBefore(s, out.firstChild);
+      }, function () { b.disabled = false; b.textContent = t.loc; out.insertAdjacentHTML('afterbegin', '<p class="note">' + esc(t.err) + '</p>'); },
+      { enableHighAccuracy: true, timeout: 15000, maximumAge: 60000 });
+    });
+  }
+  // acil.html sayfasındaki araç
+  var ak = document.getElementById('acilkonum');
+  if (ak) konumAraci(ak, null);
+  // yer sayfaları: kenar sütunda kutu
+  var sid = H.getAttribute('data-sid'), side = document.querySelector('.pside');
+  if (!sid || !side) return;
+  var yer = null;
+  try {
+    Array.prototype.some.call(document.querySelectorAll('script[type="application/ld+json"]'), function (s) {
+      var m = s.textContent.match(/"latitude":\s*([\d.-]+),\s*"longitude":\s*([\d.-]+)/);
+      if (m) { yer = { lat: +m[1], lng: +m[2], n: (document.querySelector('h1') || {}).textContent || '' }; return true; }
+    });
+  } catch (e) {}
+  var kktc = yer && yer.lat > 34.4 && yer.lat < 35.75 && yer.lng > 32.2 && yer.lng < 34.7;
+  var nums = kktc
+    ? '<a href="tel:112">📞 112 ' + esc(t.amb) + '</a><a href="tel:155">155 ' + esc(t.pol) + '</a><a href="tel:199">199 ' + esc(t.itf) + '</a>'
+    : '<a class="acil-tel" href="tel:112">📞 112</a><span>' + esc(t.all) + '</span>';
+  var box = document.createElement('section');
+  box.className = 'box acilbox'; box.id = 'acil';
+  box.innerHTML = '<h2>🚑 ' + esc(t.h) + '</h2><p>' + esc(t.p) + '</p><div class="acil-nums">' + nums + '</div><div class="acil-konum"></div>' +
+    '<p><a href="' + R + (L === 'tr' ? '' : L + '/') + 'acil.html">' + esc(t.more) + '</a></p>';
+  var vb = side.querySelector('.vbox');
+  if (vb && vb.nextSibling) side.insertBefore(box, vb.nextSibling); else side.appendChild(box);
+  konumAraci(box.querySelector('.acil-konum'), yer);
+})();
