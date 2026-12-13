@@ -1,0 +1,38 @@
+name: Haftalık bağlantı ve görsel denetimi
+# Her pazartesi sitedeki kırık iç bağlantıları, eksik görsel/PDF dosyalarını ve
+# erişilemeyen dış bağlantıları tarar. Sorun varsa "denetim" etiketli bir kayıt (issue)
+# açar ya da günceller; GitHub bunu depo sahibine e-postayla bildirir. Sorun kalmazsa kaydı kapatır.
+on:
+  schedule:
+    - cron: "41 4 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency: denetim
+jobs:
+  denetim:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tara
+        run: python3 .github/scripts/denetim.py . --dis
+      - name: Kayıt aç / güncelle / kapat
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          E=$(python3 -c "import json;d=json.load(open('ozet.json'));print(d['eksik']+d['dis'])")
+          ACIK=$(gh issue list -R "$REPO" --state open --label denetim --json number --jq '.[0].number' 2>/dev/null || true)
+          if [ "$E" != "0" ]; then
+            gh label create denetim -R "$REPO" --color fbca04 --description "Haftalık bağlantı denetimi" 2>/dev/null || true
+            if [ -z "$ACIK" ]; then
+              gh issue create -R "$REPO" --label denetim --title "Haftalık denetim: kırık bağlantı / eksik dosya" --body-file rapor.md
+            else
+              gh issue comment "$ACIK" -R "$REPO" --body-file rapor.md
+            fi
+          elif [ -n "$ACIK" ]; then
+            gh issue close "$ACIK" -R "$REPO" --comment "$(date -u '+%Y-%m-%d'): denetimde sorun kalmadı."
+          fi
+          cat rapor.md >> "$GITHUB_STEP_SUMMARY"
