@@ -1468,7 +1468,6 @@ Y1537|40.36909|39.54656|5.0|Kov Kalesi
 Y1538|40.95925|40.96298|5.0|Zil Kale
 Y1539|40.81356|40.94378|5.0|Kale-i Bala
 Y1540|39.29525|38.48372|5.0|Kemaliye Taş Yolu
-Y1541|35.28378|33.38897|5.0|Panagia Absinthiotissa Manastırı
 Y1542|41.46593|34.76140|5.0|Boyabat Kalesi
 Y1543|41.53544|34.68388|5.0|Salar Kaya Mezarı
 Y1544|42.02320|35.15150|5.0|Sinop Şehitler Çeşmesi
@@ -1487,10 +1486,10 @@ Y1556|41.67265|26.56156|5.0|Defterdar Mustafa Paşa Camii
 Y1557|40.79810|27.36507|5.0|Uçmakdere
 Y1558|40.97000|27.95500|5.0|Semiz Ali Paşa Camii (Marmaraereğlisi)
 Y1559|35.34293|33.00969|5.0|Koruçam Eski Ayios Georgios Kilisesi
-Y1560|35.17706|33.35798|5.0|Arap Ahmet Paşa Camii
 Y1561|40.77903|30.40043|5.0|Orhan Camii (Adapazarı)
 Y1562|40.77959|30.40150|5.0|Orta Camii (Adapazarı)
 Y1563|36.71558|37.11440|5.0|Kilis Mevlevihanesi (Ak Tekke)
 Y1564|36.71758|37.11854|5.0|Çalık Camii (Kilis)
 Y1565|40.72330|29.50470|5.0|Hersekzade Ahmed Paşa Camii ve Türbesi
 Y1566|40.90511|31.14777|5.0|Konuralp Camii ve Türbesi
+Y1567|35.32104|33.06057|5.0|Mavi Köşk
