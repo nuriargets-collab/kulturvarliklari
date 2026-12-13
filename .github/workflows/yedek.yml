@@ -13,7 +13,7 @@ concurrency:
 jobs:
   yedek:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     permissions:
       contents: read
     steps:
@@ -30,12 +30,18 @@ jobs:
           echo "::add-mask::$HOST"
           sudo apt-get -qq install -y lftp >/dev/null 2>&1 || { sudo apt-get -qq update >/dev/null 2>&1; sudo apt-get -qq install -y lftp >/dev/null; }
           mkdir -p y/kv_cache y/ses
-          printf '%s\n' "set dns:order inet" "set ftp:ssl-allow no" "set net:timeout 60" "set net:max-retries 5" "set cmd:fail-exit yes" \
+          printf '%s\n' "set dns:order inet" "set ftp:ssl-allow no" "set net:timeout 60" "set net:max-retries 8" "set net:reconnect-interval-base 20" "set cmd:fail-exit yes" \
             "open -u \"$FU\",\"$FP\" $HOST" \
-            "mirror --parallel=4 kv_cache y/kv_cache" \
-            "mirror --parallel=4 public_html/ses y/ses" \
+            "mirror --parallel=2 kv_cache y/kv_cache" \
+            "mirror --parallel=2 public_html/ses y/ses" \
             "get kv_config.php -o y/kv_config.php" > j.lftp
-          lftp -f j.lftp > lftp.log 2>&1 || { grep -v "open -u" lftp.log | tail -5; rm -f j.lftp; exit 1; }
+          ok=0
+          for d in 1 2 3 4; do   # yayın sürerken sunucu bağlantı sınırı dolabilir: bekleyip yeniden dene
+            rm -rf y; mkdir -p y/kv_cache y/ses
+            if lftp -f j.lftp > lftp.log 2>&1; then ok=1; break; fi
+            echo "Deneme $d olmadı: $(grep -v 'open -u' lftp.log | tail -1)"; [ $d -lt 4 ] && sleep 600
+          done
+          [ $ok = 1 ] || { rm -f j.lftp; exit 1; }
           rm -f j.lftp
           N=$(find y -type f | wc -l); S=$(du -sh y | cut -f1)
           echo "İndirilen: $N dosya, $S"
