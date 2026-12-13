@@ -869,7 +869,7 @@
     d.forEach(function (r) { var k = dkey(r[0]); if (!days[k]) { days[k] = {t: r[0], mn: 99, mx: -99, s: null, sh: 99}; order.push(k); }
       var o = days[k]; if (r[1] != null) { o.mn = Math.min(o.mn, r[1]); o.mx = Math.max(o.mx, r[1]); }
       var h = Math.abs(hour(r[0]) - 12); if ((r[4] || r[3]) && h < o.sh) { o.sh = h; o.s = r[4] || r[3]; } });
-    var fc = order.slice(1, 4).filter(function (k) { return days[k].mx > -99; }).map(function (k) { var o = days[k], q = sym(o.s);
+    var fc = order.slice(1, 6).filter(function (k) { return days[k].mx > -99; }).map(function (k) { var o = days[k], q = sym(o.s);
       return '<span class="hv-d" title="' + q[1][lang] + '"><b>' + wday(o.t) + '</b><i>' + q[0] + '</i>' + Math.round(o.mx) + '° / ' + Math.round(o.mn) + '°</span>'; }).join('');
     el.innerHTML = '<div class="hv-h">' + T[0] + '</div><div class="hv-now"><span class="hv-i" aria-hidden="true">' + s[0] + '</span><span class="hv-t">' + Math.round(cur[1]) + '°C</span><span class="hv-x">' + (s[1][lang] || s[1].en) + '<br>' + T[1] + ' ' + Math.round((cur[2] || 0) * 3.6) + ' ' + T[2] + '</span></div>' +
       (fc ? '<div class="hv-fc">' + fc + '</div>' : '') + '<div class="hv-src">' + T[3] + ': <a href="https://www.met.no/en" target="_blank" rel="noopener">MET Norway</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></div>';

@@ -1,0 +1,52 @@
+# Her gece sunucudaki site verilerini (kv_cache: bülten aboneleri, notlar, bildirimler, sayaçlar;
+# public_html/ses: üretilmiş sesler; kv_config.php) indirir, YEDEK_SIFRE ile şifreler ve
+# GitHub'da 30 gün saklanan bir "yedek" dosyası olarak bırakır. Şifre olmadan açılamaz.
+# Açmak için: openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in yedek.tar.gz.enc -out yedek.tar.gz
+name: Gecelik yedek
+on:
+  schedule:
+    - cron: '17 0 * * *'   # 03:17 (Türkiye)
+  workflow_dispatch:
+concurrency:
+  group: gecelik-yedek
+  cancel-in-progress: false
+jobs:
+  yedek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: read
+    steps:
+      - name: Sunucudan indir, şifrele
+        env:
+          FU: ${{ secrets.FTP_USERNAME || secrets.USERNAME || vars.FTP_USERNAME }}
+          FP: ${{ secrets.FTP_PASSWORD || secrets.PASSWORD || vars.FTP_PASSWORD }}
+          YS: ${{ secrets.YEDEK_SIFRE }}
+        run: |
+          [ -z "$YS" ] && { echo "::error::YEDEK_SIFRE gizli ayarı yok. GitHub > Settings > Secrets > Actions > New repository secret: YEDEK_SIFRE"; exit 1; }
+          FU=$(printf '%s' "$FU" | sed -E 's/^[[:space:]]+//; s/[[:space:]]+$//'); FP=$(printf '%s' "$FP" | sed -E 's/^[[:space:]]+//; s/[[:space:]]+$//')
+          echo "::add-mask::$FU"; echo "::add-mask::$FP"
+          HOST=$(getent ahostsv4 ftp.kulturvarliklari.com.tr | awk 'NR==1{print $1}'); [ -z "$HOST" ] && HOST=$(getent ahostsv4 kulturvarliklari.com.tr | awk 'NR==1{print $1}')
+          echo "::add-mask::$HOST"
+          sudo apt-get -qq install -y lftp >/dev/null 2>&1 || { sudo apt-get -qq update >/dev/null 2>&1; sudo apt-get -qq install -y lftp >/dev/null; }
+          mkdir -p y/kv_cache y/ses
+          printf '%s\n' "set dns:order inet" "set ftp:ssl-allow no" "set net:timeout 60" "set net:max-retries 5" "set cmd:fail-exit yes" \
+            "open -u \"$FU\",\"$FP\" $HOST" \
+            "mirror --parallel=4 kv_cache y/kv_cache" \
+            "mirror --parallel=4 public_html/ses y/ses" \
+            "get kv_config.php -o y/kv_config.php" > j.lftp
+          lftp -f j.lftp > lftp.log 2>&1 || { grep -v "open -u" lftp.log | tail -5; rm -f j.lftp; exit 1; }
+          rm -f j.lftp
+          N=$(find y -type f | wc -l); S=$(du -sh y | cut -f1)
+          echo "İndirilen: $N dosya, $S"
+          [ "$N" -lt 5 ] && { echo "::error::Çok az dosya indi, yedek şüpheli."; exit 1; }
+          [ -s y/kv_config.php ] || { echo "::error::kv_config.php inmedi."; exit 1; }
+          tar czf yedek.tar.gz y
+          openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -in yedek.tar.gz -out yedek-$(date -u +%Y%m%d).tar.gz.enc -pass env:YS
+          rm -rf y yedek.tar.gz
+          ls -la *.enc
+      - uses: actions/upload-artifact@v4
+        with:
+          name: yedek-${{ github.run_number }}
+          path: '*.enc'
+          retention-days: 30

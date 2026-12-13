@@ -1,0 +1,25 @@
+# Her 30 dakikada siteyi yoklar. Site açılmazsa iş "başarısız" olur ve GitHub depo sahibine e-posta gönderir.
+name: Site izleme
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+jobs:
+  yokla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Ana sayfa ve bir yer sayfası açılıyor mu
+        run: |
+          kontrol() {
+            for d in 1 2 3; do
+              c=$(curl -4 -s -o /tmp/s.html -w "%{http_code}" --max-time 30 -A "kv-izleme" "$1?t=$(date +%s)" || true)
+              if [ "$c" = "200" ] && grep -q "$2" /tmp/s.html; then echo "Tamam: $1"; return 0; fi
+              echo "Deneme $d: $1 → HTTP $c"; sleep 60
+            done
+            return 1
+          }
+          hata=0
+          kontrol https://kulturvarliklari.com.tr/ "Kültür Varlıkları" || hata=1
+          kontrol https://kulturvarliklari.com.tr/yer/troya.html "Troya" || hata=1
+          if [ $hata = 1 ]; then echo "::error::Site açılmıyor. Yedek kopya: https://kulturvarliklari-yedek.pages.dev"; exit 1; fi
