@@ -94,3 +94,5 @@ section.hs,.home-sec,main .sec{padding-top:clamp(22px,3.5vw,40px)!important;padd
 .features,.how{margin-top:40px!important}.ihd{margin:24px 0 12px!important}.tbwrap{margin:28px 0 0!important}body>main,main.wide{padding-top:28px!important;padding-bottom:48px!important}.sug,.tvg{margin-bottom:18px!important}
 .dilone{top:72px!important;bottom:auto!important;width:min(560px,calc(100% - 24px))!important}.dilone span{flex:1}
 .more,header .more{background:none!important;border:0!important;padding:0!important}
+
+@media(min-width:761px) and (max-width:1100px){.mainnav a[href$="arkeoloji.html"]{display:none}}
