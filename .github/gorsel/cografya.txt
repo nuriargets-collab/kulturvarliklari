@@ -1487,3 +1487,10 @@ Y1556|41.67265|26.56156|5.0|Defterdar Mustafa Paşa Camii
 Y1557|40.79810|27.36507|5.0|Uçmakdere
 Y1558|40.97000|27.95500|5.0|Semiz Ali Paşa Camii (Marmaraereğlisi)
 Y1559|35.34293|33.00969|5.0|Koruçam Eski Ayios Georgios Kilisesi
+Y1560|35.17706|33.35798|5.0|Arap Ahmet Paşa Camii
+Y1561|40.77903|30.40043|5.0|Orhan Camii (Adapazarı)
+Y1562|40.77959|30.40150|5.0|Orta Camii (Adapazarı)
+Y1563|36.71558|37.11440|5.0|Kilis Mevlevihanesi (Ak Tekke)
+Y1564|36.71758|37.11854|5.0|Çalık Camii (Kilis)
+Y1565|40.72330|29.50470|5.0|Hersekzade Ahmed Paşa Camii ve Türbesi
+Y1566|40.90511|31.14777|5.0|Konuralp Camii ve Türbesi

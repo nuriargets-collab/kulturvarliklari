@@ -1455,3 +1455,10 @@ Y1556|Defterdar Mustafa Paşa Camii|Edirne
 Y1557|Uçmakdere|Tekirdağ
 Y1558|Semiz Ali Paşa Camii (Marmaraereğlisi)|Tekirdağ
 Y1559|Koruçam Eski Ayios Georgios Kilisesi|Girne
+Y1560|Arap Ahmet Paşa Camii|Lefkoşa
+Y1561|Orhan Camii (Adapazarı)|Sakarya
+Y1562|Orta Camii (Adapazarı)|Sakarya
+Y1563|Kilis Mevlevihanesi (Ak Tekke)|Kilis
+Y1564|Çalık Camii (Kilis)|Kilis
+Y1565|Hersekzade Ahmed Paşa Camii ve Türbesi|Yalova
+Y1566|Konuralp Camii ve Türbesi|Düzce
