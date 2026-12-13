@@ -1,0 +1,360 @@
+Adana Müzesi|Adana|AAR01|MRK
+Kuruköprü Anıt Müzesi ve Geleneksel Adana Evi|Adana|ADK01|MRK
+Anavarza Örenyeri|Adana|ADV01|MRK
+Adana Atatürk Evi Müzesi|Adana|ATA01|MRK
+Adıyaman Müzesi|Adıyaman|ADM01|MRK
+Nemrut Örenyeri|Adıyaman|ADN01|MRK
+ARSEMEIA Örenyeri|Adıyaman|ARS01|MRK
+Sofraz Anıt Mezarı|Adıyaman|ASO01|MRK
+Kahta Yenikale Örenyeri|Adıyaman|AYE01|MRK
+PERRE Örenyeri|Adıyaman|PRN02|MRK
+Afyonkarahisar Müzesi|Afyonkarahisar|AFM02|MRK
+İshak Paşa Sarayı|Ağrı|ISH02|MRK
+Ihlara Vadisi Örenyeri|Aksaray|IH101|IH1
+AZİZ MERCURIUS YERALTI ŞEHRİ|Aksaray|AAM01|MRK
+Aşıklı Höyük|Aksaray|AHK01|MRK
+Aksaray Manastır Vadisi Örenyeri|Aksaray|AKM02|MRK
+Saratlı Kırkgöz Yeraltı Şehri|Aksaray|AKS01|MRK
+Aksaray Müzesi|Aksaray|AMU01|MRK
+Amasya Müzesi|Amasya|AMS02|MRK
+Hazeranlar Konağı|Amasya|HAZ01|MRK
+Cumhuriyet Müzesi|Ankara|CUM01|MRK
+Kurtuluş Savaşı Müzesi|Ankara|CUM02|MRK
+Anadolu Medeniyetleri Müzesi|Ankara|AMM01|AMM
+Etnografya Müzesi|Ankara|AET02|MRK
+Resim Heykel Müzesi|Ankara|ARE02|MRK
+GORDİON MÜZESİ|Ankara|GOR02|MRK
+Kahramankazan 15 Temmuz Şehitleri ve Demokrasi Müzesi|Ankara|OTS01|MRK
+Roma Hamamı Örenyeri|Ankara|ROM02|MRK
+15 Temmuz Demokrasi Müzesi|Ankara|TDM01|MRK
+Alanya Atatürk Evi Müzesi|Antalya|ATM01|MRK
+Alanya Kalesi|Antalya|ALN01|ALN
+Aziz (St.) Nikolaos Anıt Müzesi|Antalya|STN01|STN
+Antalya Müzesi|Antalya|ANT01|ANT
+Myra Örenyeri|Antalya|MYR01|MYR
+Olympos Örenyeri|Antalya|OLY01|OLY
+Patara Örenyeri|Antalya|PTR01|PTR
+Perge Örenyeri|Antalya|PRG01|PRG
+Phaselis Örenyeri|Antalya|PHS01|PHS
+Side Müzesi|Antalya|SDM01|SDO
+Side Örenyeri|Antalya|SDO01|SDO
+Aspendos Örenyeri|Antalya|ASP01|ASP
+Antalya Atatürk Evi Müzesi|Antalya|AAE01|MRK
+Elmalı Müzesi|Antalya|AEL01|MRK
+ANTALYA ETNOGRAFYA MÜZESİ|Antalya|AEN01|MRK
+Alanya Müzesi|Antalya|ALM02|MRK
+MEVLEVİHANE MÜZESİ|Antalya|AME01|MRK
+Arykanda Örenyeri|Antalya|ARY01|MRK
+Antalya Syedra Antik Kenti|Antalya|ASY03|MRK
+Likya Uygarlıkları Müzesi ve Andrıake Örenyeri|Antalya|DAL02|MRK
+Karain Mağarası|Antalya|KRM01|MRK
+Limyra Örenyeri|Antalya|LMY02|MRK
+Antalya Nekropol Müzesi|Antalya|NKR02|MRK
+Xanthos Örenyeri|Antalya|XAN02|MRK
+Simena Örenyeri|Antalya|SIO02|SIO
+Termessos Örenyeri|Antalya|TRM02|TRM
+Afrodisias Müzesi ve Örenyeri|Aydın|AFR01|AFR
+Didim Apollon Tapınağı|Aydın|DDM01|DDM
+Milet Örenyeri|Aydın|MLT01|MLT
+Milet Müzesi|Aydın|MLT02|MLT
+Karacasu Etnografya Müzesi|Aydın|AKE01|MRK
+Alabanda Örenyeri|Aydın|ALA01|MRK
+Alinda Örenyeri|Aydın|ALI01|MRK
+MAGNESIA ÖRENYERİ|Aydın|AMA02|MRK
+Aydın Arkeoloji Müzesi|Aydın|AYD02|MRK
+Yörük Ali Efe Evi Müzesi|Aydın|AYO01|MRK
+KADIKALESİ ÖRENYERİ|Aydın|KDK01|MRK
+Nysa Sultanhisar Örenyeri|Aydın|NYS02|MRK
+Priene Örenyeri|Aydın|PRI02|MRK
+Kuva-Yi Milliye Müzesi|Balıkesir|BKU01|MRK
+Bandırma Müzesi|Balıkesir|BND01|MRK
+Taksiyarhis Anıt Müzesi|Balıkesir|TAM02|MRK
+Amasra Müzesi|Bartın|AMR02|MRK
+Mehmet Cabir Alper Arkeoloji Müzesi|Batman|BAT01|MRK
+Hasankeyf Müzesi ve Örenyeri|Batman|HKM02|MRK
+BAYBURT BAKSI MÜZESİ|Bayburt|BAM01|MRK
+Bilecik Müzesi|Bilecik|BLC01|MRK
+Söğüt Ertuğrul Gazi Müzesi|Bilecik|BLS01|MRK
+Ahlat Müzesi|Bitlis|AHM01|MRK
+Ahlat Selçuklu Mezarlığı|Bitlis|BAS01|MRK
+Bitlis Etnografya Müzesi|Bitlis|BET01|MRK
+AKŞEMSETTİN TÜRBESİ|Bolu|BAK01|MRK
+Bolu Müzesi|Bolu|BOL02|MRK
+KIBYRA ÖRENYERİ|Burdur|BKO02|MRK
+Burdur Müzesi|Burdur|BUR02|MRK
+Doğa Tarihi Müzesi|Burdur|DTM02|MRK
+Sagalassos Örenyeri|Burdur|SAG01|MRK
+Bursa Atatürk Evi Müzesi|Bursa|BAE01|MRK
+Bursa Arkeoloji Müzesi|Bursa|BAR01|MRK
+Bursa İznik Göl Bazilikası|Bursa|BIG03|MRK
+İznik Müzesi|Bursa|BIM02|MRK
+İznik Müzesi|Bursa|BIZ01|MRK
+Osmanlı Evi Müzesi|Bursa|BOS01|MRK
+Bursa Türk İslam Eserleri Müzesi|Bursa|BTI02|MRK
+Yenişehir Şemaki Evi Müzesi|Bursa|BYS01|MRK
+Nilüfer Hatun İmareti Türk İslam Eserleri Müzesi|Bursa|INH02|MRK
+Mudanya Mütareke Evi Müzesi|Bursa|MUD02|MRK
+Assos Örenyeri|Çanakkale|ASS01|ASS
+Troya Müzesi|Çanakkale|TRO01|TRO
+Troya Örenyeri|Çanakkale|TRV01|TRV
+ALEXANDRIA TROAS ÖRENYERİ|Çanakkale|CAL01|MRK
+Çanakkale Destanı Tanıtım Merkezi|Çanakkale|CDT01|MRK
+Çanakkale Hilal-i Ahmer Canlandırma Alanı|Çanakkale|CHC01|MRK
+Hamidiye Tabyası ve Çanakkale Savaşları Tarihi Müzesi|Çanakkale|CHT01|MRK
+Kilitbahir Kale Müzesi|Çanakkale|CKK01|MRK
+Namazgâh Tabyası Müzesi|Çanakkale|CNT01|MRK
+APOLLON SMINTHEION ÖRENYERİ|Çanakkale|CSM02|MRK
+Çankırı Müzesi|Çankırı|CNM01|MRK
+Alacahöyük Müzesi ve Örenyeri|Çorum|ALC02|MRK
+Boğazköy-Hattuşa Örenyeri|Çorum|BGO02|MRK
+Boğazköy Müzesi|Çorum|BOG02|MRK
+Çorum Müzesi|Çorum|COR02|MRK
+Hierapolis (Pamukkale) Örenyeri|Denizli|PMK01|PMK
+Hierapolis (Pamukkale) Arkeoloji Müzesi|Denizli|DHA01|MRK
+Denizli Atatürk ve Etnografya Müzesi|Denizli|DAT01|MRK
+Denizli Kent Müzesi|Denizli|DEK02|MRK
+LAODIKEIA ÖRENYERİ|Denizli|DLO01|MRK
+DENİZLİ TRIPOLIS ÖRENYERİ|Denizli|DTO01|MRK
+Atatürk Evi Müzesi|Diyarbakır|DAE01|MRK
+Silvan Atatürk Evi Müzesi|Diyarbakır|DAM01|MRK
+Diyarbakır Arkeoloji Müzesi|Diyarbakır|DBA01|MRK
+Cahit Sıtkı Tarancı Evi Etnografya Müzesi|Diyarbakır|DCS02|MRK
+Ziya Gökalp Müzesi|Diyarbakır|DZG02|MRK
+Konuralp Müzesi|Düzce|DKM01|MRK
+Edirne Müzesi|Edirne|EEM02|MRK
+Türk İslam Eserleri Müzesi|Edirne|EIE02|MRK
+Edirne Makedonya Kulesi|Edirne|EMK02|MRK
+Edirne Hıdırlık Tabya Balkan Tarihi Müzesi|Edirne|HTB02|MRK
+Necmi İğe Evi Etnografya Müzesi|Edirne|NEM02|MRK
+Elazığ Müzesi|Elâzığ|ELM02|MRK
+HARPUT KALESİ|Elâzığ|HPK01|MRK
+Erzincan Müzesi|Erzincan|ERM02|MRK
+Erzurum Müzesi|Erzurum|EAR02|MRK
+Erzurum Atatürk Evi Müzesi|Erzurum|EAT01|MRK
+Erzurum Resim Heykel Müzesi|Erzurum|ERE01|MRK
+Erzurum Kalesi|Erzurum|ERZ02|MRK
+Türk İslam Eserleri ve Etnografya Müzesi|Erzurum|YAK02|MRK
+Midas Yazılıkaya Örenyeri|Eskişehir|EMO01|MRK
+Pessinus Örenyeri|Eskişehir|EPO01|MRK
+Eti Arkeoloji Müzesi|Eskişehir|ETI02|MRK
+Zeugma Mozaik Müzesi|Gaziantep|GZN01|GZN
+Gaziantep Kalesi|Gaziantep|GKL01|MRK
+Rumkale Örenyeri|Gaziantep|GRO01|MRK
+Yesemek Örenyeri|Gaziantep|GYO01|MRK
+Gaziantep Arkeoloji Müzesi|Gaziantep|GZA02|MRK
+ZEUGMA ÖRENYERİ|Gaziantep|GZO02|MRK
+Meryem Ana Manastırı|Giresun|GMA01|MRK
+Giresun Müzesi|Giresun|GRS01|MRK
+Gümüşhane Müzesi|Gümüşhane|GMM01|MRK
+Hatay Arkeoloji Müzesi|Hatay|HTY01|HTY
+Çevlik Örenyeri|Hatay|CEV02|MRK
+St. SIMON MANASTIRI|Hatay|HSM01|MRK
+HATAY NECMİ ASFUROĞLU ARKEOLOJİ MÜZESİ|Hatay|NAM01|MRK
+St. Pierre Anıt Müzesi|Hatay|STP01|MRK
+Isparta Müzesi|Isparta|IPM01|MRK
+ANTIOCHEIA ÖRENYERİ|Isparta|ISP02|MRK
+Uluborlu Müzesi|Isparta|ISU01|MRK
+Yalvaç Müzesi|Isparta|ISY01|MRK
+İSTANBUL ARKEOLOJİ MÜZELERİ|İstanbul|IAR01|IAR
+İstanbul Galata Kulesi|İstanbul|GLT04|MRK
+Ayasofya Tarih ve Deneyim Müzesi|İstanbul|YSM01|MRK
+Büyük Saray Mozaikleri Müzesi|İstanbul|MOZ01|MOZ
+Atlas 1948 İstanbul Sinema Müzesi|İstanbul|ATL01|MRK
+Fethiye Müzesi|İstanbul|FET01|MRK
+Galata Mevlevihanesi Müzesi|İstanbul|GLT01|MRK
+HAFIZA 15 TEMMUZ MÜZESİ|İstanbul|HFZ01|MRK
+RUMELİ HİSARI|İstanbul|HIS01|MRK
+İslam Bilim ve Teknoloji Tarihi Müzesi|İstanbul|IBT01|MRK
+ADAM MICKIEWICZ MÜZESİ|İstanbul|IDM01|MRK
+İstanbul Havalimanı Müzesi|İstanbul|IHM01|MRK
+Kız Kulesi|İstanbul|KZK02|MRK
+Mehmet Akif Ersoy Hatıra Evi|İstanbul|MAE01|MRK
+Türk ve İslam Eserleri Müzesi|İstanbul|TIE01|TIE
+Efes Örenyeri|İzmir|EFS01|EFS
+Bergama Akropolü|İzmir|AKR01|AKR
+Bergama Asklepion Örenyeri|İzmir|ASK01|ASK
+Efes Müzesi|İzmir|EFM01|EFM
+Efes Örenyeri-Yamaçevler|İzmir|EFS02|EFS
+Efes Deneyim Müzesi|İzmir|EFS03|EFS
+Agora Örenyeri|İzmir|AGR01|MRK
+Bergama Kızılavlu|İzmir|BAZ01|MRK
+Bergama Müzesi|İzmir|BRG02|MRK
+Ayasuluk Kalesi|İzmir|IAO01|MRK
+İzmir Atatürk Müzesi|İzmir|IAT01|MRK
+Birgi Çakırağa Konağı|İzmir|IBC02|MRK
+Çeşme Müzesi|İzmir|ICM01|MRK
+Klazomenai Örenyeri|İzmir|IKZ01|MRK
+Metropolis Örenyeri|İzmir|IME01|MRK
+İzmir Resim Heykel Müzesi|İzmir|IRE01|MRK
+İzmir Kültür Sanat Fabrikası|İzmir|ITK01|MRK
+Tire Müzesi|İzmir|ITM01|MRK
+İzmir Arkeoloji Müzesi|İzmir|IZA02|MRK
+Klaros Örenyeri|İzmir|KLA01|MRK
+Ödemiş Müzesi|İzmir|ODM02|MRK
+Teos Örenyeri|İzmir|TEO02|MRK
+Ayasuluk - St.Jean Örenyeri|İzmir|STJ01|STJ
+ELBİSTAN ŞEHİR MÜZESİ|Kahramanmaraş|EKM02|MRK
+GERMANICIA MOZAİKLİ ALAN|Kahramanmaraş|KGM01|MRK
+Kahramanmaraş Müzesi|Kahramanmaraş|KMM02|MRK
+HADRIANOPOLIS ÖRENYERİ|Karabük|HPO01|MRK
+Karabük Safranbolu Müzesi|Karabük|KSF01|MRK
+Ermenek Ahmet Keleşoğlu Arkeoloji ve Etnografya Müzesi|Karaman|EMM01|MRK
+Karaman Müzesi|Karaman|KRA01|MRK
+Ani Örenyeri|Kars|ANI01|MRK
+Kars Müzesi|Kars|KAS01|MRK
+KARS Kafkas Cephesi Harp Tarihi Müzesi|Kars|KCH02|MRK
+Livapaşa Konağı Etnografya Müzesi|Kastamonu|KSL01|MRK
+Kastamonu Müzesi|Kastamonu|KST01|MRK
+Kayseri Arkeoloji Müzesi|Kayseri|KAR02|MRK
+Kayseri Atatürk Evi Müzesi|Kayseri|KAT01|MRK
+Güpgüpoğlu Konağı Etnografya Müzesi|Kayseri|KGK02|MRK
+Kültepe Örenyeri|Kayseri|KKO01|MRK
+Yeşilhisar Soğanlı Örenyeri|Kayseri|KYS01|MRK
+Keskin Sulu Mağara Yeraltı Şehri|Kırıkkale|KKS01|MRK
+Kırklareli Müzesi|Kırklareli|KRK01|MRK
+Kaman Kalehöyük Arkeoloji Müzesi|Kırşehir|KKK02|MRK
+Mucur Yeraltı Şehri|Kırşehir|KMU01|MRK
+Kırşehir Müzesi|Kırşehir|KRU02|MRK
+Alaeddin Yavaşça Müze Evi|Kilis|AYM01|MRK
+Kilis Müzesi|Kilis|KLS02|MRK
+Atatürk, Redif ve Etnografya Müzesi|Kocaeli|KCA01|MRK
+Kocaeli Arkeoloji Müzesi|Kocaeli|KOC02|MRK
+Av Köşkü Saray Müzesi|Kocaeli|KSM02|MRK
+Osman Hamdi Bey Müzesi|Kocaeli|OHM01|MRK
+Mevlana Müzesi|Konya|MEV01|MEV
+Batı Cephesi Karargahı Müzesi|Konya|KAB01|MRK
+Konya Arkeoloji Müzesi|Konya|KAM01|MRK
+AKŞEHİR NASREDDİN HOCA ARKEOLOJİ VE ETNOGRAFYA MÜZESİ|Konya|KAN01|MRK
+Çatalhöyük Örenyeri|Konya|KCO01|MRK
+Konya Etnografya Müzesi|Konya|KEM01|MRK
+Ereğli Müzesi|Konya|KOE01|MRK
+Karatay (Çini Eserler) Müzesi|Konya|KRT02|MRK
+Konya Atatürk Evi Müzesi|Konya|KTE01|MRK
+AIZANOI ÖRENYERİ|Kütahya|AIZ02|MRK
+Çini Müzesi|Kütahya|KCM01|MRK
+Kossouth Evi Müzesi|Kütahya|KKH01|MRK
+Kütahya Müzesi|Kütahya|KUA02|MRK
+Malatya Atatürk Anı Evi ve Etnoğrafya Müzesi|Malatya|MAT01|MRK
+Arslantepe Örenyeri|Malatya|MLA02|MRK
+Beşkonaklar Etnografya Müzesi ve Geleneksel Malatya Evi|Malatya|MLB01|MRK
+Malatya Müzesi|Malatya|MLY02|MRK
+Manisa Akhisar Müzesi ve Akhisar Tepe Mezarlığı|Manisa|AKH02|MRK
+Alaşehir Örenyeri|Manisa|ALS01|MRK
+Manisa Müzesi|Manisa|MAN02|MRK
+Aigai Örenyeri|Manisa|MNA01|MRK
+Sardes Örenyeri|Manisa|SAR02|MRK
+DARA ÖRENYERİ|Mardin|DRA01|MRK
+Mardin Müzesi|Mardin|MRD03|MRK
+Silifke Astım Mağarası|Mersin|AST01|MRK
+Silifke Cennet Cehennem Obrukları|Mersin|CCO01|CCO
+Anemurium Örenyeri|Mersin|ANM02|MRK
+Anamur Müzesi|Mersin|ANR01|MRK
+Gözne Kalesi|Mersin|GOZ02|MRK
+Mersin Kız Kalesi|Mersin|KIZ02|MRK
+Mersin Müzesi|Mersin|MER02|MRK
+Kanlı Divane Örenyeri|Mersin|MKD02|MRK
+Mamure Kalesi|Mersin|MMA02|MRK
+Tarsus St. Paul Kuyusu|Mersin|MPK02|MRK
+Tarsus St. Paul Anıt Müzesi|Mersin|MPM02|MRK
+Mersin Atatürk Evi Müzesi|Mersin|MRA01|MRK
+Alahan Manastırı|Mersin|MSA01|MRK
+Silifke Atatürk Evi ve Etnografya Müzesi|Mersin|MSL01|MRK
+Silifke Ayatekla Örenyeri|Mersin|MSY01|MRK
+Mersin Tarsus Müzesi|Mersin|MTM02|MRK
+Silifke Müzesi|Mersin|SIL02|MRK
+Silifke Narlıkuyu Mozaik Müzesi|Mersin|SNM02|MRK
+Uzuncaburç Örenyeri|Mersin|SUO02|MRK
+Bodrum Sualtı Arkeoloji Müzesi|Muğla|BSA04|BSA
+Bodrum Serçe Limanı Cam Batığı Sergi Salonu|Muğla|BSA05|BSA
+Kaunos Örenyeri|Muğla|KAU02|KAU
+Muğla Knidos Örenyeri|Muğla|KND01|KND
+Fethiye Kayaköy Örenyeri|Muğla|KYK02|KYK
+Muğla Bodrum Mausoleium Anıt Müzesi|Muğla|MAU02|MAU
+Milas Beçin Kalesi ve Örenyeri|Muğla|BCN02|MRK
+Bodrum Sualtı Arkeoloji Müzesi|Muğla|BSA01|MRK
+Fethiye Letoon Örenyeri|Muğla|LET02|MRK
+Bodrum Antik Tiyatrosu|Muğla|MBA01|MRK
+Amintas Kaya Mezarı|Muğla|MFA02|MRK
+Fethiye Gemile Adası|Muğla|MFG02|MRK
+Fethiye Müzesi|Muğla|MFM01|MRK
+Fethiye Pınara Örenyeri|Muğla|MFP01|MRK
+Lagina Örenyeri|Muğla|MLG01|MRK
+Milas Euromos Örenyeri|Muğla|MME02|MRK
+Milas İassos Balık Pazarı Müzesi|Muğla|MMI01|MRK
+Labraunda Örenyeri|Muğla|MML01|MRK
+IASSOS ÖRENYERİ|Muğla|MMO01|MRK
+Marmaris Müzesi|Muğla|MRM01|MRK
+STRATONIKEIA ÖRENYERİ|Muğla|MST02|MRK
+Milas Taş Eserler Müzesi|Muğla|MTE01|MRK
+Milas Uzunyuva Anıt Mezarı ve Müze Kompleksi|Muğla|MUA02|MRK
+Muğla Müzesi|Muğla|MUM01|MRK
+Fethiye Tlos Örenyeri|Muğla|TLO02|MRK
+Zeki Müren Sanat Müzesi|Muğla|ZEK02|MRK
+Sedir Adası Örenyeri|Muğla|SDR01|SDR
+Malazgirt Müzesi|Muş|MAL01|MRK
+Muş Müzesi|Muş|MMU01|MRK
+Derinkuyu Yeraltı Şehri|Nevşehir|DKY01|DKY
+Göreme Örenyeri|Nevşehir|GRM01|GRM
+Karanlık Kilise (Göreme)|Nevşehir|GRM02|GRM
+Kaymaklı Yeraltı Şehri|Nevşehir|KYY01|KYY
+Çavuşin Örenyeri (Çavuşin Kilisesi)|Nevşehir|CAV01|MRK
+El Nazar Kilisesi|Nevşehir|ENK02|MRK
+Hacıbektaş Müzesi|Nevşehir|HCB01|MRK
+Mazı Yeraltı Şehri|Nevşehir|MAZ02|MRK
+Gülşehir-St.Jean Kilisesi|Nevşehir|NGK02|MRK
+Nevşehir Hacıbektaş Atatürk Evi Müzesi|Nevşehir|NHA01|MRK
+Nevşehir Hacıbektaş Arkeoloji ve Etnografya Müzesi|Nevşehir|NHC01|MRK
+Nevşehir Müzesi|Nevşehir|NVM01|MRK
+Tatlarin Yeraltı Şehri|Nevşehir|NVT01|MRK
+Ürgüp Müzesi|Nevşehir|NVU01|MRK
+SOBESSOS ÖRENYERİ|Nevşehir|SBS01|MRK
+Özkonak Yeraltı Şehri|Nevşehir|OZK01|OZK
+Zelve - Paşabağlar Örenyeri|Nevşehir|ZPO01|ZPO
+Gümüşler Manastırı ve Yeraltı Şehri|Niğde|GMS02|MRK
+Niğde Andaval Örenyeri|Niğde|NAO02|MRK
+Niğde Müzesi|Niğde|NIG01|MRK
+Ordu Müzesi|Ordu|ORM01|MRK
+Karatepe Aslantaş Müzesi ve Örenyeri|Osmaniye|OKA02|MRK
+Kastabala Örenyeri|Osmaniye|OSK01|MRK
+Osmaniye Müzesi|Osmaniye|OSM01|MRK
+Rize Atatürk Evi Müzesi|Rize|RAM01|MRK
+Rize Müzesi|Rize|RZM01|MRK
+Sakarya Müzesi|Sakarya|SKM01|MRK
+Samsun Müzesi|Samsun|SAE02|MRK
+Bafra Müzesi|Samsun|SBM01|MRK
+Gazi Müzesi|Samsun|SGM01|MRK
+Tarihi Cezaevi|Sinop|SCE01|MRK
+Sinop Arslantorunlar Etnografya Müzesi|Sinop|SET01|MRK
+Sinop Müzesi|Sinop|SIN02|MRK
+Sivas Atatürk ve Kongre Müzesi|Sivas|SAK03|MRK
+Aşık Veysel Müzesi|Sivas|SAV01|MRK
+Sivas Arkeoloji Müzesi|Sivas|SIV02|MRK
+Harran Örenyeri|Şanlıurfa|HAR01|MRK
+Karahantepe Örenyeri|Şanlıurfa|KRH01|MRK
+Şanlıurfa Kalesi|Şanlıurfa|SUK01|MRK
+Göbeklitepe Örenyeri|Şanlıurfa|SGT01|SGT
+Haleplibahçe Mozaik Müzesi|Şanlıurfa|SUM01|SUM
+Şanlıurfa Arkeoloji Müzesi|Şanlıurfa|SUM02|SUM
+Tekirdağ Müzesi|Tekirdağ|TKM01|MRK
+Tekirdağ Muratlı Atatürk Evi Müzesi|Tekirdağ|TMA01|MRK
+Tokat Atatürk Evi ve Etnografya Müzesi|Tokat|TAT01|MRK
+Tokat Müzesi|Tokat|TKT01|MRK
+Latifoğlu Konağı|Tokat|TLK01|MRK
+Trabzon Müzesi (Kostaki Konağı)|Trabzon|KOS02|MRK
+Sümela Manastırı|Trabzon|SML01|MRK
+Küçük Ayvasıl St. Anna Kilisesi|Trabzon|TRK01|MRK
+Tunceli Müzesi|Tunceli|TUM02|MRK
+Uşak Müzesi|Uşak|UAR02|MRK
+Atatürk ve Etnografya Müzesi|Uşak|USA01|MRK
+Blaundos Örenyeri|Uşak|USB01|MRK
+Akdamar Anıt Müzesi|Van|VAN01|MRK
+Çavuştepe Kalesi|Van|VCK01|MRK
+Hoşap Kalesi|Van|VHC01|MRK
+Van Kalesi|Van|VKA02|MRK
+Van Müzesi|Van|VNM01|MRK
+SARIKAYA ROMA HAMAMI|Yozgat|RMH01|MRK
+Yozgat Müzesi|Yozgat|YZG01|MRK
+FİLYOS(TIOS) ÖRENYERİ|Zonguldak|FLO01|MRK
+Cehennemağzı Mağaraları|Zonguldak|ZCM02|MRK
+Maden Müzesi|Zonguldak|ZMM02|MRK
+Karadeniz Ereğli Müzesi|Zonguldak|ZNE01|MRK

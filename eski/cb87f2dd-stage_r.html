@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#16120f}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Manrope,sans-serif;background:#16120f}
+.ph{position:absolute;inset:0;overflow:hidden;opacity:0}
+.ph img{position:absolute;height:1920px;width:auto;left:50%;top:0;transform-origin:50% 50%}
+.grad{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,8,6,.72) 0%,rgba(10,8,6,0) 30%,rgba(10,8,6,0) 62%,rgba(10,8,6,.82) 100%)}
+#brand{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fffdf9;text-align:center;
+ background:radial-gradient(900px 1200px at 50% 45%,#3a2b1d 0%,#16120f 70%)}
+#brand svg{width:150px;height:150px;margin-bottom:34px}
+#brand h1{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:120px;line-height:.98}
+#head{position:absolute;left:80px;right:80px;top:150px;color:#fffdf9;text-shadow:0 2px 30px rgba(0,0,0,.6)}
+#head .k{font-size:30px;letter-spacing:6px;color:#f0cf7a;font-weight:700}
+#head h2{font-family:'Cormorant Garamond',serif;font-size:170px;font-weight:600;line-height:1}
+#head p{font-size:42px;font-weight:500;margin-top:10px;line-height:1.3}
+.nm{position:absolute;left:80px;right:80px;bottom:210px;color:#fffdf9;opacity:0}
+.nm .t{display:inline-block;background:rgba(22,18,15,.86);border-left:6px solid #c9a24a;padding:22px 30px;border-radius:14px;
+ font-family:'Cormorant Garamond',serif;font-size:64px;font-weight:600;line-height:1.08}
+.nm .c{font-size:22px;color:#e8dcc6;margin-top:16px;opacity:.85}
+#end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fffdf9;text-align:center;opacity:0;
+ background:radial-gradient(900px 1200px at 50% 45%,#3a2b1d 0%,#16120f 72%)}
+#end svg{width:130px;height:130px;margin-bottom:30px}
+#end h3{font-family:'Cormorant Garamond',serif;font-size:110px;font-weight:600;line-height:1.02}
+#end .ln{height:3px;background:#c9a24a;width:360px;margin:36px auto}
+#end p{font-size:44px;color:#e8dcc6;line-height:1.35}
+#end .url{font-size:54px;color:#c9a24a;font-weight:700;letter-spacing:1px;margin-top:40px}
+#black{position:absolute;inset:0;background:#000;opacity:0}
+</style></head><body>
+<div id="stage">
+ <div id="phs"></div>
+ <div class="grad" id="grad"></div>
+ <div id="head"><div class="k" id="hk"></div><h2 id="hc"></h2><p id="hs"></p></div>
+ <div id="nms"></div>
+ <div id="brand"><svg viewBox="0 0 100 100" fill="none" stroke="#c9a24a" stroke-width="4" stroke-linejoin="round">
+  <path id="lp" pathLength="1" d="M10 34 L50 12 L90 34 Z M18 42 V78 M34 42 V78 M50 42 V78 M66 42 V78 M82 42 V78 M8 86 H92 M12 42 H88"/></svg>
+  <h1>Kültür<br>Varlıkları</h1></div>
+ <div id="end"><svg viewBox="0 0 100 100" fill="none" stroke="#c9a24a" stroke-width="4" stroke-linejoin="round">
+  <path d="M10 34 L50 12 L90 34 Z M18 42 V78 M34 42 V78 M50 42 V78 M66 42 V78 M82 42 V78 M8 86 H92 M12 42 H88"/></svg>
+  <h3>Gez, öğren,<br>mirasını koru</h3><div class="ln"></div>
+  <p>Ören yerleri, müzeler<br>ve öğretmen kaynakları</p><div class="url">kulturvarliklari.com.tr</div></div>
+ <div id="black"></div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const seg=(t,a,b)=>io(cl((t-a)/(b-a)));
+const lin=(t,a,b)=>cl((t-a)/(b-a));
+let R=null,imgs=[],nms=[];
+window.setup=function(r){R=r;$('hk').textContent=r.city.toLocaleUpperCase('tr');$('hc').textContent=r.city;$('hs').textContent=r.sub;
+ r.ph.forEach((p,i)=>{const d=document.createElement('div');d.className='ph';d.innerHTML=`<img src="${p.src}">`;$('phs').appendChild(d);imgs.push(d);
+  const n=document.createElement('div');n.className='nm';n.innerHTML=`<div class="t">${p.disp}</div><div class="c">Fotoğraf: ${p.cr}</div>`;$('nms').appendChild(n);nms.push(n)});
+ return Promise.all([...document.images].map(im=>im.complete?1:new Promise(r=>im.onload=r)));};
+// timeline 13 s: brand 0-1.8, photos 1.5-10.5 (3 x 3s), end 10.3-13
+window.render=function(t){
+ const b=1-lin(t,1.5,2.0);$('brand').style.opacity=b;$('brand').style.display=b>0?'flex':'none';
+ $('lp').style.strokeDasharray=1;$('lp').style.strokeDashoffset=1-seg(t,.1,1.0);
+ const ti=seg(t,.4,1.1);document.querySelector('#brand h1').style.cssText=`opacity:${ti};transform:translateY(${(1-ti)*24}px)`;
+ const n=imgs.length,D=9/n;
+ imgs.forEach((d,i)=>{const a=1.5+i*D,e=a+D;const o=lin(t,a,a+.5)*(i==n-1?1:1-lin(t,e,e+.5));d.style.opacity=o;
+  const im=d.firstChild;const k=lin(t,a,e+.5);const w=im.naturalWidth*1920/im.naturalHeight;const span=Math.max(0,w-1080);
+  const dir=i%2?1:-1;const x=-w/2+dir*(span*.35)*(k-.5)*2*-1;im.style.transform=`translateX(${x}px) scale(${1.04+.06*k})`;im.style.left='50%';
+  const nm=nms[i];const no=seg(t,a+.5,a+1.1)*(i==n-1?1-seg(t,10.0,10.4):1-seg(t,e-.1,e+.3));nm.style.opacity=no;nm.style.transform=`translateY(${(1-seg(t,a+.5,a+1.1))*30}px)`});
+ const ho=seg(t,2.0,2.8)*(1-seg(t,10.0,10.4));$('head').style.opacity=ho;$('head').style.transform=`translateX(${(1-seg(t,2.0,2.8))*-40}px)`;
+ $('grad').style.opacity=lin(t,1.5,2.0)*(1-lin(t,10.2,10.6));
+ const eo=lin(t,10.2,10.7);$('end').style.opacity=eo;$('end').style.transform=`scale(${.97+.03*seg(t,10.2,11)})`;
+ $('black').style.opacity=lin(t,12.5,13.0);
+};
+window.ready=true;
+</script></body></html>

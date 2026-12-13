@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#16120f}
+#stage{position:relative;width:1920px;height:1080px;overflow:hidden;font-family:Manrope,sans-serif;
+ background:radial-gradient(1200px 700px at 50% 45%,#3a2b1d 0%,#16120f 70%)}
+.layer{position:absolute;inset:0}
+/* intro */
+#s1{display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fffdf9}
+#s1 .logo{width:150px;height:150px;margin-bottom:34px}
+#s1 h1{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:132px;letter-spacing:1px;line-height:1}
+#s1 .ln{height:2px;background:#c9a24a;margin:30px 0 26px;width:0}
+#s1 p{font-size:32px;color:#e8dcc6;font-weight:500}
+#s1 .url{margin-top:18px;font-size:24px;color:#c9a24a;letter-spacing:3px;font-weight:600}
+/* browser */
+#win{position:absolute;left:160px;top:68px;width:1600px;height:944px;border-radius:14px;overflow:hidden;
+ background:#fffdf9;box-shadow:0 40px 120px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.06)}
+#bar{height:44px;background:#e9e2d6;display:flex;align-items:center;padding:0 18px;gap:9px;border-bottom:1px solid #d6cbb8}
+#bar i{width:13px;height:13px;border-radius:50%;display:block}
+#url{margin-left:28px;flex:0 0 640px;height:28px;border-radius:14px;background:#fffdf9;color:#2a231d;font-size:15px;
+ display:flex;align-items:center;padding:0 16px;gap:8px}
+#url b{color:#6b5d4c;font-weight:500}
+#view{position:relative;height:900px;overflow:hidden}
+#view img{position:absolute;left:0;top:0;width:1600px}
+#cur{position:absolute;width:38px;height:38px;left:0;top:0}
+#rip{position:absolute;width:90px;height:90px;border-radius:50%;border:4px solid #c9a24a;opacity:0}
+/* chips */
+.chip{position:absolute;left:110px;bottom:96px;background:rgba(22,18,15,.92);color:#fffdf9;border-radius:18px;
+ padding:30px 40px 32px;box-shadow:0 20px 60px rgba(0,0,0,.45);border-left:5px solid #c9a24a;max-width:820px}
+.chip .k{font-size:19px;letter-spacing:4px;color:#c9a24a;font-weight:700;text-transform:uppercase}
+.chip .t{font-family:'Cormorant Garamond',serif;font-size:62px;font-weight:600;line-height:1.05;margin-top:8px}
+.chip .d{font-size:25px;color:#e8dcc6;margin-top:10px;line-height:1.4}
+.chip ul{list-style:none;margin-top:16px}
+.chip li{font-size:26px;color:#f4ede1;margin-top:10px;display:flex;gap:14px;align-items:center}
+.chip li:before{content:"";width:10px;height:10px;border-radius:50%;background:#c9a24a;flex:0 0 10px}
+/* 3d */
+#gl{position:absolute;left:0;top:0;width:1920px;height:1080px}
+#s3cap{position:absolute;left:110px;top:90px;color:#fffdf9;text-shadow:0 2px 24px rgba(0,0,0,.55)}
+#s3cap .k{font-size:22px;letter-spacing:5px;color:#f0cf7a;font-weight:700}
+#s3cap h2{font-family:'Cormorant Garamond',serif;font-size:150px;font-weight:600;line-height:1}
+#s3cap p{font-size:32px;font-weight:500;margin-top:4px}
+#tag{position:absolute;right:60px;bottom:50px;color:#fffdf9;font-size:20px;letter-spacing:3px;background:rgba(22,18,15,.55);
+ padding:10px 18px;border-radius:10px}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 55%,rgba(0,0,0,.45) 100%)}
+/* sheets */
+.sheet{position:absolute;width:600px;height:850px;background:#fff;box-shadow:0 30px 90px rgba(0,0,0,.6);border-radius:6px;overflow:hidden}
+.sheet img{width:100%;height:100%}
+/* outro */
+#s6{overflow:hidden;background:#16120f}
+#s6bg{position:absolute;inset:-40px;background:url(EFS01.jpg) center/cover;filter:blur(5px) brightness(.32) saturate(.85)}
+#s6a{position:absolute;left:150px;top:150px;color:#fffdf9}
+#s6a .k{font-size:22px;letter-spacing:5px;color:#c9a24a;font-weight:700}
+#s6a h2{font-family:'Cormorant Garamond',serif;font-size:150px;font-weight:600;line-height:1;margin-top:6px}
+#s6a .ln{height:2px;background:#c9a24a;width:0;margin:26px 0 36px}
+.it{display:flex;align-items:center;gap:26px;font-size:38px;font-weight:500;margin-bottom:30px;color:#f4ede1}
+.it span{width:58px;height:58px;flex:0 0 58px;border-radius:50%;border:2px solid #c9a24a;color:#c9a24a;display:flex;
+ align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:34px;font-weight:700}
+#s6b{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fffdf9}
+#s6b .logo{width:130px;height:130px;margin-bottom:28px}
+#s6b h3{font-family:'Cormorant Garamond',serif;font-size:96px;font-weight:600}
+#s6b p{font-size:34px;color:#e8dcc6;margin-top:14px}
+#s6b .url{font-size:40px;color:#c9a24a;font-weight:700;letter-spacing:2px;margin-top:34px}
+#black{position:absolute;inset:0;background:#000;opacity:0}
+</style></head><body>
+<div id="stage">
+ <canvas id="gl" width="1920" height="1080"></canvas>
+ <div id="vig" class="layer"></div>
+ <div id="s3cap"><div class="k">ÖREN YERİ · SELÇUK, İZMİR</div><h2>Efes</h2><p>Kuretler Caddesi'nden Celsus Kütüphanesi'ne</p></div>
+ <div id="tag">3B CANLANDIRMA</div>
+
+ <div id="s1" class="layer">
+  <svg class="logo" viewBox="0 0 100 100" fill="none" stroke="#c9a24a" stroke-width="4" stroke-linejoin="round">
+   <path id="lp" d="M10 34 L50 12 L90 34 Z M18 42 V78 M34 42 V78 M50 42 V78 M66 42 V78 M82 42 V78 M8 86 H92 M12 42 H88" pathLength="1"/>
+  </svg>
+  <h1>Kültür Varlıkları</h1>
+  <div class="ln"></div>
+  <p>Türkiye ve KKTC'nin 1.692 kültür varlığı · 8 dilde</p>
+  <div class="url">KULTURVARLIKLARI.COM.TR</div>
+ </div>
+
+ <div id="win">
+  <div id="bar"><i style="background:#e0675a"></i><i style="background:#e6b54a"></i><i style="background:#6cbf5d"></i>
+   <div id="url">🔒 <span>kulturvarliklari.com.tr</span><b id="path"></b></div></div>
+  <div id="view">
+   <img id="ih" src="home.jpg"><img id="ie" src="efes.jpg"><img id="io" src="ogr.jpg">
+  </div>
+ </div>
+ <svg id="cur" viewBox="0 0 24 24"><path d="M4 2 L4 20 L9 15.5 L12.5 22.5 L15.5 21 L12 14 L19 14 Z" fill="#fff" stroke="#16120f" stroke-width="1.4" stroke-linejoin="round"/></svg>
+ <div id="rip"></div>
+
+ <div class="sheet" id="sh2"><img src="pg-1.jpg"></div>
+ <div class="sheet" id="sh1"><img src="pz-1.jpg"></div>
+
+ <div class="chip" id="c4"><div class="k">Her yer için</div><div class="t">Tarih, harita, sesli rehber</div>
+  <div class="d">Zaman çizelgesi, coğrafya haritaları ve 8 dilde metin</div></div>
+ <div class="chip" id="c5"><div class="k">Öğretmenler için</div><div class="t">3.993 ücretsiz etkinlik kâğıdı</div>
+  <ul><li>İlkokuldan liseye dört düzey</li><li>Cevap anahtarı ve karekodlu sesli rehber</li><li>Reklamsız, yazdır ve kullan</li></ul></div>
+
+ <div id="s6" class="layer"><div id="s6bg"></div>
+  <div id="s6a"><div class="k">ZİYARETTE UNUTMA</div><h2>Mirasını koru</h2><div class="ln"></div>
+   <div class="it"><span>1</span>Taşlara, duvarlara ve mozaiklere dokunma, yazı yazma</div>
+   <div class="it"><span>2</span>Tek bir taş, sikke ya da çanak parçası bile alma</div>
+   <div class="it"><span>3</span>Çöpünü geri götür, işaretli yollardan ayrılma</div>
+   <div class="it"><span>4</span>Kaçak kazı ya da tahribat görürsen yetkililere bildir</div>
+  </div>
+  <div id="s6b">
+   <svg class="logo" viewBox="0 0 100 100" fill="none" stroke="#c9a24a" stroke-width="4" stroke-linejoin="round">
+    <path d="M10 34 L50 12 L90 34 Z M18 42 V78 M34 42 V78 M50 42 V78 M66 42 V78 M82 42 V78 M8 86 H92 M12 42 H88"/></svg>
+   <h3>Geçmiş, geleceğe emanettir.</h3>
+   <p>1.692 kültür varlığı · ören yerleri · müzeler · öğretmen kaynakları</p>
+   <div class="url">kulturvarliklari.com.tr</div>
+  </div>
+ </div>
+ <div id="black"></div>
+</div>
+<script type="module">
+import * as THREE from './node_modules/three/build/three.module.js';
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const seg=(t,a,b)=>io(cl((t-a)/(b-a)));
+const lin=(t,a,b)=>cl((t-a)/(b-a));
+const mix=(a,b,k)=>a+(b-a)*k;
+
+// ---------- 3D ----------
+const R=new THREE.WebGLRenderer({canvas:$('gl'),antialias:true,preserveDrawingBuffer:true});
+R.setSize(1920,1080,false);R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;
+R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.05;R.outputColorSpace=THREE.SRGBColorSpace;
+const S=new THREE.Scene();S.fog=new THREE.Fog(0xe6cfaa,90,520);
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+function ctex(w,h,draw,rep){const c=document.createElement('canvas');c.width=w;c.height=h;draw(c.getContext('2d'),w,h);
+ const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.wrapS=t.wrapT=THREE.RepeatWrapping;if(rep)t.repeat.set(...rep);t.anisotropy=8;return t}
+// sky
+const sky=new THREE.Mesh(new THREE.SphereGeometry(900,32,16),new THREE.MeshBasicMaterial({side:THREE.BackSide,fog:false,
+ map:ctex(16,512,(g,w,h)=>{const gr=g.createLinearGradient(0,0,0,h);gr.addColorStop(0,'#5f8fc4');gr.addColorStop(.38,'#a9c3dd');gr.addColorStop(.5,'#f2d9b0');gr.addColorStop(1,'#d9b98a');g.fillStyle=gr;g.fillRect(0,0,w,h)})}));
+S.add(sky);
+// stone texture
+const stoneT=ctex(512,512,(g,w,h)=>{g.fillStyle='#e6dccb';g.fillRect(0,0,w,h);for(let i=0;i<5000;i++){const v=200+Math.floor(rnd()*45);g.fillStyle=`rgba(${v},${v-8},${v-22},${.25*rnd()})`;g.fillRect(rnd()*w,rnd()*h,1+rnd()*5,1+rnd()*5)}
+ for(let i=0;i<30;i++){g.strokeStyle=`rgba(120,100,80,${.12*rnd()})`;g.beginPath();let x=rnd()*w,y=rnd()*h;g.moveTo(x,y);for(let k=0;k<6;k++){x+=(rnd()-.5)*60;y+=rnd()*40;g.lineTo(x,y)}g.stroke()}});
+const M=(c,r=.85)=>new THREE.MeshStandardMaterial({color:c,roughness:r,map:stoneT});
+const marble=M(0xfff6e8),marble2=M(0xeadcc4),dark=new THREE.MeshStandardMaterial({color:0x2a2018,roughness:1});
+const paveT=ctex(1024,1024,(g,w,h)=>{g.fillStyle='#cdbb9e';g.fillRect(0,0,w,h);let y=0;while(y<h){const rh=60+rnd()*70;let x=-rnd()*100;while(x<w){const rw=80+rnd()*140;const v=190+rnd()*40;g.fillStyle=`rgb(${v},${v-14},${v-34})`;g.fillRect(x+3,y+3,rw-6,rh-6);
+ for(let i=0;i<40;i++){g.fillStyle=`rgba(90,70,50,${.08*rnd()})`;g.fillRect(x+rnd()*rw,y+rnd()*rh,2+rnd()*6,2+rnd()*6)}x+=rw}y+=rh}},[2,16]);
+const groundT=ctex(512,512,(g,w,h)=>{g.fillStyle='#b9a275';g.fillRect(0,0,w,h);for(let i=0;i<9000;i++){const v=rnd();g.fillStyle=v<.5?`rgba(120,110,60,${.3*rnd()})`:`rgba(220,200,160,${.3*rnd()})`;g.fillRect(rnd()*w,rnd()*h,2+rnd()*4,2+rnd()*4)}},[40,40]);
+const add=(geo,mat,x,y,z,cast=true)=>{const m=new THREE.Mesh(geo,mat);m.position.set(x,y,z);m.castShadow=cast;m.receiveShadow=true;S.add(m);return m};
+const box=(w,h,d,mat,x,y,z)=>add(new THREE.BoxGeometry(w,h,d),mat,x,y,z);
+// ground + street
+add(new THREE.PlaneGeometry(1400,1400),new THREE.MeshStandardMaterial({color:0xffffff,map:groundT,roughness:1}),0,0,0,false).rotation.x=-Math.PI/2;
+const street=add(new THREE.PlaneGeometry(11,180),new THREE.MeshStandardMaterial({color:0xffffff,map:paveT,roughness:.9}),0,0.03,96,false);street.rotation.x=-Math.PI/2;
+add(new THREE.PlaneGeometry(30,14),new THREE.MeshStandardMaterial({color:0xffffff,map:paveT,roughness:.9}),0,0.035,12,false).rotation.x=-Math.PI/2;
+// column
+const flute=new THREE.CylinderGeometry(.44,.52,1,28,1);
+function column(x,z,h,full,mat=marble,s=1){
+ box(1.5*s,.5*s,1.5*s,marble2,x,.25*s,z);add(new THREE.CylinderGeometry(.62*s,.66*s,.3*s,28),mat,x,.62*s,z);
+ const c=add(flute,mat,x,.77*s+h/2,z);c.scale.set(s,h,s);
+ if(full){add(new THREE.CylinderGeometry(.7*s,.46*s,.5*s,28),mat,x,.77*s+h+.25*s,z);box(1.55*s,.32*s,1.55*s,mat,x,.77*s+h+.66*s,z)}
+ return .77*s+h+.82*s}
+// colonnade along street
+for(let z=24;z<=168;z+=8.5){for(const sx of[-1,1]){const r=rnd();const full=r>.45;const h=full?6.2:1.2+rnd()*3.5;
+ const top=column(sx*6.6+(rnd()-.5)*.15,z,h,full);
+ if(full&&rnd()>.5)box(1.6,1.0,8.4,marble2,sx*6.6,top+.5,z+4.25);
+ // back ruins
+ const wh=.4+rnd()*2.4;box(1.2,wh,6+rnd()*2,M(0xd8c7a8),sx*(10.5+rnd()*2),wh/2,z+rnd()*3);
+ if(rnd()>.55){const b=box(1.2+rnd(),.7,1+rnd(),marble2,sx*(4.2+rnd()*1.3),.35,z+3+rnd()*3);b.rotation.y=rnd()*1.5}
+ if(rnd()>.6){const d=add(new THREE.CylinderGeometry(.5,.5,2.5+rnd()*2,24),marble,sx*(8.2+rnd()*1.5),.5,z+rnd()*4);d.rotation.z=Math.PI/2;d.rotation.y=rnd()*3}}}
+// ---- Celsus-like facade at z=0 ----
+const FZ=0;
+for(let i=0;i<9;i++)box(23-i*.15,.25,1.1,marble2,0,.125+i*.25,FZ+10.6-i*.85); // steps
+box(23,.4,3.6,marble2,0,2.05,FZ+3.4);
+const W=box(22,17.5,1.6,M(0xe9dcc4),0,2.25+8.75,FZ-1);
+// doors and windows
+for(const [x,w] of [[-6.4,2.8],[0,3.4],[6.4,2.8]]){box(w,6.3,.3,dark,x,2.25+3.15,FZ-.05);box(w+.7,.5,.5,marble,x,2.25+6.55,FZ+.05);
+ box(w*.8,3.2,.3,dark,x,12.6,FZ-.05);box(w*.8+.6,.4,.5,marble,x,14.4,FZ+.05)}
+// lower order: 4 pairs
+const LX=[-9.2,-3.2,3.2,9.2];let lowTop=0;
+for(const cx of LX){box(3.2,1.7,2.3,marble2,cx,2.25+.85,FZ+2.4);
+ for(const dx of[-.85,.85]){const t=column(cx+dx,FZ+2.4,6.0,true,marble,1);lowTop=t}
+ box(3.4,1.1,2.7,marble,cx,4.0+lowTop-.1,FZ+2.3);}
+// statue niches between pairs
+for(const nx of[-6.3,0.001,6.3])if(Math.abs(nx)>1){}
+for(const nx of[-6.2,6.2]){}
+// continuous lower entablature
+box(22.4,.8,1.4,marble,0,4.0+lowTop+.75,FZ+.4);
+const upBase=4.0+lowTop+1.15;
+// upper order: pairs over gaps
+const UX=[-10.3,-6.2,0,6.2,10.3];
+for(const cx of UX){const pair=Math.abs(cx)<11;box(2.9,.6,2.0,marble2,cx,upBase+.3,FZ+2.0);
+ for(const dx of[-.7,.7]){const g=new THREE.Group();}
+ for(const dx of[-.72,.72]){const s=.82;const base=upBase+.6;
+  const c=add(flute,marble,cx+dx,base+.3+2.45,FZ+2.0);c.scale.set(s,4.9,s);
+  add(new THREE.CylinderGeometry(.58,.38,.42,28),marble,cx+dx,base+5.4,FZ+2.0);box(1.3,.28,1.3,marble,cx+dx,base+5.75,FZ+2.0)}
+ box(3.0,.8,2.3,marble,cx,upBase+.6+6.3,FZ+1.95);
+ if(cx!==0&&Math.abs(cx)<7){const sh=new THREE.Shape();sh.moveTo(-1.7,0);sh.lineTo(1.7,0);sh.lineTo(0,1.25);sh.lineTo(-1.7,0);
+  const pg=add(new THREE.ExtrudeGeometry(sh,{depth:2.1,bevelEnabled:false}),marble,cx,upBase+7.1,FZ+.9);}
+ if(cx===0){const sh=new THREE.Shape();sh.moveTo(-1.6,0);sh.absarc(0,0,1.6,0,Math.PI,false);
+  add(new THREE.ExtrudeGeometry(sh,{depth:2.1,bevelEnabled:false,curveSegments:24}),marble,0,upBase+7.1,FZ+.9)}}
+box(22.6,.7,1.2,marble,0,upBase+7.0,FZ-.2);
+// statues in lower niches (simple draped figures)
+for(const nx of[-6.3,0,6.3]){}
+// hills, trees
+const hillM=new THREE.MeshStandardMaterial({color:0x8f8a5a,roughness:1});
+for(let i=0;i<14;i++){const h=add(new THREE.SphereGeometry(1,24,12),hillM,(rnd()-.5)*700,-10,-140-rnd()*260,false);h.scale.set(60+rnd()*90,40+rnd()*60,50+rnd()*40)}
+for(let i=0;i<9;i++){const h=add(new THREE.SphereGeometry(1,24,12),hillM,(i%2?1:-1)*(80+rnd()*150),-6,rnd()*220,false);h.scale.set(40+rnd()*50,20+rnd()*25,50+rnd()*50)}
+const treeM=new THREE.MeshStandardMaterial({color:0x3f5a2c,roughness:1}),treeM2=new THREE.MeshStandardMaterial({color:0x56702f,roughness:1});
+for(let i=0;i<70;i++){const sx=rnd()>.5?1:-1;const x=sx*(17+rnd()*45),z=-30+rnd()*210;
+ if(rnd()>.5){const t=add(new THREE.ConeGeometry(1.1+rnd()*.5,7+rnd()*5,10),treeM,x,4.5,z);t.scale.y=1}
+ else{const t=add(new THREE.SphereGeometry(2+rnd()*1.5,12,8),treeM2,x,2.2,z);t.scale.y=.8}}
+// lights
+S.add(new THREE.HemisphereLight(0xcfe0ff,0x8a6a48,1.05));
+const sun=new THREE.DirectionalLight(0xffd9a0,3.0);sun.position.set(-70,60,110);sun.target.position.set(0,0,60);
+sun.castShadow=true;sun.shadow.mapSize.set(4096,4096);Object.assign(sun.shadow.camera,{left:-60,right:60,top:120,bottom:-120,near:1,far:400});
+sun.shadow.bias=-.0004;sun.shadow.normalBias=.04;S.add(sun);S.add(sun.target);
+const cam=new THREE.PerspectiveCamera(48,16/9,.5,1500);
+const P=new THREE.CatmullRomCurve3([new THREE.Vector3(26,44,200),new THREE.Vector3(10,16,140),new THREE.Vector3(1.5,3.2,80),new THREE.Vector3(-.6,2.4,42),new THREE.Vector3(0,2.5,20)]);
+const L=new THREE.CatmullRomCurve3([new THREE.Vector3(0,4,50),new THREE.Vector3(0,6,20),new THREE.Vector3(0,7,0),new THREE.Vector3(0,8,0),new THREE.Vector3(0,10.5,0)]);
+function draw3d(t){const k=io(cl(t/12));cam.position.copy(P.getPoint(k));cam.lookAt(L.getPoint(k));R.render(S,cam)}
+
+// ---------- timeline ----------
+const set=(id,o)=>Object.assign($(id).style,o);
+window.render=function(t){
+ // S1 intro
+ const o1=1-lin(t,4.0,4.6);set('s1',{opacity:o1,display:o1>0?'flex':'none'});
+ $('lp').style.strokeDasharray=1;$('lp').style.strokeDashoffset=1-seg(t,.2,1.8);
+ const ti=seg(t,.9,2.0);set('s1',{transform:`scale(${1+.04*lin(t,0,4.6)})`});
+ document.querySelector('#s1 h1').style.cssText=`opacity:${ti};transform:translateY(${(1-ti)*30}px)`;
+ document.querySelector('#s1 .ln').style.width=seg(t,1.6,2.6)*520+'px';
+ const sp=seg(t,2.2,3.0);document.querySelector('#s1 p').style.cssText=`opacity:${sp};transform:translateY(${(1-sp)*16}px)`;
+ document.querySelector('#s1 .url').style.opacity=seg(t,2.6,3.3);
+ // 3D
+ const g3=lin(t,10.9,11.5)*(1-lin(t,23.0,23.6));
+ set('gl',{opacity:g3});set('vig',{opacity:g3});
+ if(g3>0)draw3d(t-10.9);
+ const cp=seg(t,12.6,13.6)*(1-seg(t,21.8,22.6));
+ set('s3cap',{opacity:cp,transform:`translateX(${(1-seg(t,12.6,13.6))*-40}px)`});set('tag',{opacity:cp});
+ // browser
+ let wo=0,wtr='';const W=$('win');
+ const ih=$('ih'),ie=$('ie'),iO=$('io');
+ if(t<11.6){ // home
+  const up=seg(t,3.9,5.0);wo=lin(t,3.9,4.5);
+  const sc=seg(t,6.3,8.8)*2165;ih.style.transform=`translateY(${-sc}px)`;ih.style.opacity=1;ie.style.opacity=0;iO.style.opacity=0;
+  $('path').textContent='';
+  const z=Math.pow(seg(t,10.25,11.5),2.2);const sZ=1+z*9;
+  W.style.transformOrigin='420px 512px';wtr=`translateY(${(1-up)*160}px) scale(${(.94+.06*up)*sZ})`;
+  wo*=1-lin(t,11.0,11.45);
+  // cursor
+  const ca=seg(t,8.6,9.9);const cx=mix(1350,420,ca),cy=mix(900,555,ca);
+  const co=lin(t,8.4,8.7)*(1-lin(t,10.3,10.5));const press=t>10.0&&t<10.2?.85:1;
+  set('cur',{opacity:co,transform:`translate(${cx}px,${cy}px) scale(${press})`});
+  const rp=lin(t,10.05,10.6);set('rip',{opacity:rp>0&&rp<1?1-rp:0,transform:`translate(${420-45}px,${555-45}px) scale(${.3+rp*1.2})`});
+ }else{
+  set('cur',{opacity:0});set('rip',{opacity:0});
+  wo=lin(t,23.0,23.6)*(1-lin(t,37.6,38.3));
+  const s=1.05-.05*seg(t,23.0,24.0);W.style.transformOrigin='960px 540px';
+  const shrink=seg(t,31.0,32.4);
+  wtr=`translate(${-200*shrink}px,${10*shrink}px) scale(${s*(1-.16*shrink)})`;
+  const sw=lin(t,29.4,30.0);ih.style.opacity=0;ie.style.opacity=1-sw;iO.style.opacity=sw;
+  ie.style.transform=`translateY(${-seg(t,25.0,27.2)*1300}px)`;
+  iO.style.transform=`translateY(${-seg(t,33.5,36.5)*360}px)`;
+  $('path').textContent=t<29.7?'/yer/efes':'/ogretmenler';
+ }
+ W.style.opacity=wo;W.style.transform=wtr;W.style.display=wo>0?'block':'none';
+ // chips
+ const c4=seg(t,25.3,26.0)*(1-seg(t,29.0,29.5));set('c4',{opacity:c4,transform:`translateY(${(1-seg(t,25.3,26))*30}px)`});
+ const c5=seg(t,30.3,31.0)*(1-seg(t,37.3,37.9));set('c5',{opacity:c5,transform:`translateY(${(1-seg(t,30.3,31))*30}px)`});
+ document.querySelectorAll('#c5 li').forEach((e,i)=>{const k=seg(t,32.6+i*.5,33.2+i*.5);e.style.opacity=k;e.style.transform=`translateX(${(1-k)*-24}px)`});
+ // sheets
+ const f1=seg(t,31.8,33.2),f2=seg(t,32.3,33.7),out=1-lin(t,37.3,37.9);
+ set('sh1',{left:'1210px',top:'130px',opacity:f1*out,transform:`perspective(1800px) translateX(${(1-f1)*900}px) rotateY(${-28+16*f1}deg) rotateZ(${2-1*f1}deg) translateY(${-seg(t,33.5,37.5)*18}px)`});
+ set('sh2',{left:'1080px',top:'100px',opacity:f2*out*.97,transform:`perspective(1800px) translateX(${(1-f2)*900}px) rotateY(${-30+14*f2}deg) rotateZ(${-5+1*f2}deg) scale(.92)`});
+ // outro
+ const o6=lin(t,37.6,38.3);set('s6',{opacity:o6,display:o6>0?'block':'none'});
+ set('s6bg',{transform:`scale(${1.05+.08*lin(t,37.6,46)})`});
+ const a=seg(t,38.2,39.0)*(1-seg(t,43.4,44.0));set('s6a',{opacity:a,transform:`translateY(${(1-seg(t,38.2,39))*24}px)`});
+ document.querySelector('#s6a .ln').style.width=seg(t,38.6,39.4)*360+'px';
+ document.querySelectorAll('.it').forEach((e,i)=>{const k=seg(t,39.3+i*.75,39.9+i*.75);e.style.opacity=k;e.style.transform=`translateX(${(1-k)*-30}px)`});
+ const b=seg(t,43.9,44.7);set('s6b',{opacity:b,transform:`scale(${.96+.04*b})`});
+ set('black',{opacity:lin(t,45.3,46.0)});
+};
+window.ready=true;
+</script></body></html>
