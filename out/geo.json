@@ -1,0 +1,172 @@
+{
+"Y1560": {
+"nom": [
+[
+"Arabahmet Camii, Lefkoşa",
+[
+[
+"Arabahmet Camii, Şerabioğlu Sokak, Arabahmet Mahallesi, Lefkoşa, Lefkoşa Türk Belediyesi, Lefkoşa ilçesi, Kuzey Kıbrıs, 99010, Κύπρος - Kıbr",
+"35.1770583",
+"33.3579846",
+"place_of_worship"
+]
+]
+],
+[
+"Arab Ahmet Mosque, Nicosia",
+[
+[
+"Arabahmet Camii, Şerabioğlu Sokak, Arabahmet Mahallesi, Lefkoşa, Lefkoşa Türk Belediyesi, Lefkoşa ilçesi, Kuzey Kıbrıs, 99010, Κύπρος - Kıbr",
+"35.1770583",
+"33.3579846",
+"place_of_worship"
+]
+]
+]
+],
+"wd": [
+[
+"Arab Ahmet Mosque",
+"Q4542914",
+"Arabahmet Camii",
+35.1771,
+33.3579
+]
+]
+},
+"Y1561": {
+"nom": [
+[
+"Orhan Camii, Adapazarı",
+[
+[
+"Orhan Camii, Atatürk Bulvarı, Semerciler Mahallesi, Sakarya, Adapazarı, Sakarya, Marmara Bölgesi, 54050, Türkiye",
+"40.7790300",
+"30.4004271",
+"place_of_worship"
+]
+]
+],
+[
+"Orhan Gazi Camii, Adapazarı",
+[]
+]
+],
+"wd": []
+},
+"Y1562": {
+"nom": [
+[
+"Orta Camii, Adapazarı",
+[
+[
+"Orta Camii, Tenekeciler Çarşısı Sokağı, Cumhuriyet Mahallesi, Sakarya, Adapazarı, Sakarya, Marmara Bölgesi, 54040, Türkiye",
+"40.7795852",
+"30.4014956",
+"place_of_worship"
+]
+]
+]
+],
+"wd": []
+},
+"Y1563": {
+"nom": [
+[
+"Mevlevihane Camii, Kilis",
+[]
+],
+[
+"Kilis Mevlevihanesi",
+[
+[
+"Kilis Mevlevihanesi, Küçük Çarşı Cd., Tekye Mahallesi, Kilis Merkez, Kilis, Güneydoğu Anadolu Bölgesi, 79103, Türkiye",
+"36.7155786",
+"37.1144010",
+"place_of_worship"
+]
+]
+]
+],
+"wd": [
+[
+"Kilis Mevlevihane",
+"Q132134419",
+"Kilis Mevlevihanesi",
+36.7155495,
+37.1143875
+]
+]
+},
+"Y1564": {
+"nom": [
+[
+"Çalık Camii, Kilis",
+[
+[
+"Çalık Camii, Murtaza Caddesi, Deveciler Mahallesi, Kilis Merkez, Kilis, Güneydoğu Anadolu Bölgesi, 79103, Türkiye",
+"36.7175815",
+"37.1185397",
+"place_of_worship"
+]
+]
+]
+],
+"wd": []
+},
+"Y1565": {
+"nom": [
+[
+"Hersekzade Ahmet Paşa Camii, Altınova",
+[]
+],
+[
+"Hersek, Altınova",
+[
+[
+"Hersek Mahallesi, Altınova, Yalova, Marmara Bölgesi, Türkiye",
+"40.7240592",
+"29.5050100",
+"administrative"
+]
+]
+]
+],
+"wd": [
+[
+"Hersekzade Ahmed Pasha Mosque",
+"Q127786768",
+"Hersekzade Ahmed Paşa Camii",
+40.8545113,
+26.6284237
+],
+[
+"Hersekzade Ahmed Pasha Mosque",
+"Q127786769",
+"Hersekzade Ahmed Paşa Türbesi",
+40.7231789,
+29.504591
+]
+]
+},
+"Y1566": {
+"nom": [
+[
+"Konuralp Türbesi, Düzce",
+[]
+],
+[
+"Konuralp Camii, Düzce",
+[
+[
+"Konuralp Camii, Konuralp Hürriyet Caddesi, Çiftepınarlar Mah., Konuralp, Terzialiler, Yakaköy, Düzce Merkez, Düzce, Karadeniz Bölgesi, 81110",
+"40.9051146",
+"31.1477698",
+"place_of_worship"
+]
+]
+]
+],
+"wd": []
+}
+}
