@@ -84,7 +84,7 @@ jobs:
             simdi=$(date +%s)
             if [[ "$nabiz" =~ ^[0-9]+$ ]] && [ $((simdi - nabiz)) -lt 2400 ]; then cron=evet; else cron=hayir; fi
             echo "Sunucu paket açıcısı çalışıyor mu: $cron"
-            if [ "$N" -ge 300 ] && [ "$cron" = evet ]; then mod=paket; else mod=tek; fi
+            if [ "$N" -ge 1 ] && [ "$cron" = evet ]; then mod=paket; else mod=tek; fi
           else
             echo "Son başarılı yayın bulunamadı; eski FTP eşitleme yöntemi kullanılacak."
           fi
@@ -138,8 +138,8 @@ jobs:
           open("parca.txt","w").write(str(K))
           PY
           echo "$(wc -l < degisen.txt) dosya $(cat parca.txt) paralel bağlantıyla yükleniyor, $(wc -l < silinen.txt) dosya siliniyor…"
-          lftp -f yukle0.lftp > lftp0.log 2>&1 || true
-          for i in $(seq 1 $(cat parca.txt)); do lftp -f yukle$i.lftp > lftp$i.log 2>&1 & done; wait
+          timeout 600 lftp -f yukle0.lftp > lftp0.log 2>&1 || true
+          for i in $(seq 1 $(cat parca.txt)); do timeout 1500 lftp -f yukle$i.lftp > lftp$i.log 2>&1 & done; wait
           cat lftp*.log > lftp.log; rm -f yukle*.lftp
           H=$(grep -ciE "access failed|login failed|fatal error|not connected|could not" lftp.log || true)
           echo "Hata satırı: $H"; grep -iE "access failed|login failed|fatal error|not connected|could not" lftp.log | grep -v "rm: " | head -5 || true
