@@ -1493,3 +1493,6 @@ Y1564|36.71758|37.11854|5.0|Çalık Camii (Kilis)
 Y1565|40.72330|29.50470|5.0|Hersekzade Ahmed Paşa Camii ve Türbesi
 Y1566|40.90511|31.14777|5.0|Konuralp Camii ve Türbesi
 Y1567|35.32104|33.06057|5.0|Mavi Köşk
+Y1568|35.28746|33.41019|5.0|Buffavento Kalesi
+Y1569|41.44306|31.83139|5.0|Gökgöl Mağarası
+Y1570|40.02694|40.51944|5.0|Kop Dağı Müdafaası Tarihi Milli Parkı
