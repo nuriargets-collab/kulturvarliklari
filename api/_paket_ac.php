@@ -42,8 +42,8 @@ $yasak = fn(string $p) => $p === '' || str_contains($p, '..') || str_starts_with
 if (!class_exists('ZipArchive')) { @file_put_contents("$DIR/son.json", json_encode(['hata' => 'Sunucuda PHP zip eklentisi yok', 'zaman' => date('c')])); exit(1); }
 $jsonlar = glob("$DIR/paket-*.json") ?: [];
 sort($jsonlar);
-// Eski paketler yeni pakete dahil; uygulanmaz, silinmeden .eski olarak kenara alınır
-while (count($jsonlar) > 1) { $e = array_shift($jsonlar); @rename($e, $e . '.eski'); $ez = substr($e, 0, -5) . '.zip'; if (is_file($ez)) @rename($ez, $ez . '.eski'); }
+// Paketler sırayla (eskiden yeniye) uygulanır. Yeni paket eskisini KAPSAMAZ: GitHub farkı son "başarılı"
+// yayına göre hesaplar ve bir yayın, paketi açılmadan başarılı sayılabilir (13.12.2026'da bu yüzden dosyalar kayboldu).
 foreach ($jsonlar as $jf) {
     $m = json_decode((string)@file_get_contents($jf), true);
     if (!is_array($m) || empty($m['id'])) { @rename($jf, $jf . '.bozuk'); continue; }

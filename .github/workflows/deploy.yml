@@ -11,6 +11,11 @@ on:
     paths-ignore:
       - '.github/gorsel/**'
   workflow_dispatch:
+    inputs:
+      taban:
+        description: "Farkın hesaplanacağı eski sürüm (commit). Boşsa son başarılı yayın."
+        required: false
+        default: ""
 # Aynı anda tek yayın: yeni gönderim, süren yüklemenin bitmesini bekler
 concurrency:
   group: ftp-yayin
@@ -67,6 +72,7 @@ jobs:
         run: |
           # Son başarılı yayının sürümünü bul; değişen dosyaları ona göre hesapla.
           BASE=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/deploy.yml/runs?status=success&branch=main&per_page=1" -q '.workflow_runs[0].head_sha' 2>/dev/null || true)
+          if [ -n "${{ github.event.inputs.taban }}" ]; then BASE="${{ github.event.inputs.taban }}"; echo "Taban elle verildi: ${BASE::10}"; fi
           mod=eski
           if [ -n "$BASE" ] && [ "$BASE" != "$GITHUB_SHA" ] && git fetch -q --depth=1 origin "$BASE" 2>/dev/null; then
             ex='^(\.git|\.github/|\.cpanel\.yml$|README\.md$|KURULUM\.md$|api/config\.php$|ses/)'
