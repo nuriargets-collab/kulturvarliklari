@@ -39,7 +39,7 @@ for L in DILLER:
     yeni = (f'<section class="hero sm acil-hero"><div class="in"><div class="eyebrow">Kültür Varlıkları</div>'
             f'<h1>🚑 {h1}</h1></div></section><main id="icerik" class="prose acil">{govde}</main>')
     gov = gov.replace(main_eski, yeni)
-    gov = re.sub(r'(ds\.css|app\.js)\?v=[0-9a-f]+', r'\1?v=20261213a', gov); bas = re.sub(r'(ds\.css|app\.js)\?v=[0-9a-f]+', r'\1?v=20261213a', bas)
+    gov = re.sub(r'(ds\.css|app\.js)\?v=[0-9a-f]+', r'\1?v=20261213b', gov); bas = re.sub(r'(ds\.css|app\.js)\?v=[0-9a-f]+', r'\1?v=20261213a', bas)
     cikis = os.path.join(SITE, '' if L == 'tr' else L, 'acil.html')
     open(cikis, 'w', encoding='utf-8').write(bas + '</header>' + gov)
     print('yazıldı', cikis, len(bas + gov))

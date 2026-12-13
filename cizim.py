@@ -109,7 +109,7 @@ class Harita:
         return [f for f in self.d.get('feats', []) if f['k'] == k]
 
 
-def svg_panel(H, sid, ad, L, panel, temel):
+def svg_panel(H, sid, ad, L, panel, temel, tur=None):
     Y = YAZI.get(L, YAZI['en'])
     p = [f'<svg class="zsvg" viewBox="0 0 340 300" role="img" aria-label="{e(Y["t" + str(panel)])}">',
          '<rect x="4" y="4" width="332" height="252" rx="12" fill="#E3EDC8" stroke="#D9CFBB" stroke-width=".8"/>',
@@ -146,6 +146,8 @@ def svg_panel(H, sid, ad, L, panel, temel):
     def bos(x, y, gen=60):
         return all(abs(x - a) > (gen + b) / 2 or abs(y - c) > 13 for a, c, b in etiket) and abs(y - 102.5) > 12 or abs(x - 170) > 70
     def yaz(x, y, t, boy='10', kal='500', renk='#4A3B26'):
+        w = len(t) * float(boy) * 0.56
+        x = min(max(x, 10 + w / 2), 330 - w / 2)
         etiket.append((x, y, len(t) * 6))
         return (f'<text x="{f1(x)}" y="{f1(y)}" text-anchor="middle" font-size="{boy}" font-weight="{kal}" fill="{renk}" '
                 f'stroke="#FFFDF7" stroke-width="3" paint-order="stroke" font-family="inherit">{e(t)}</text>')
@@ -187,28 +189,34 @@ def svg_panel(H, sid, ad, L, panel, temel):
             p.append(f'<path d="M{f1(x - 9)} {f1(y + 7.5)}L{f1(x)} {f1(y - 7.5)}L{f1(x + 9)} {f1(y + 7.5)}Z" fill="#7A5C3A" stroke="#fff" stroke-width="1.5"/>')
             ty = y + 24.5 if y < 200 else y - 14
             p.append(yaz(x, ty, Y['tepe'], '11', '700', '#5A3F22'))
-        su = None
+        su = None; su_et = None
         for f in [r for r in H.ogeler('river') if r.get('sub') != 'stream'] + H.ogeler('water') + H.ogeler('coast'):
             for a, b in f.get('pts', []):
                 x, y = H.xy(a, b)
                 if H.ici(x, y, 20):
                     dd = math.hypot(x - 170, y - 130)
-                    if 18 < dd < 110 and (su is None or dd < su[0]):
+                    if 30 < dd < 110 and (su is None or dd < su[0]):
                         su = (dd, x, y, f['k'])
         if su:
             _, x, y, kk = su
             p.append(f'<circle cx="{f1(x)}" cy="{f1(y)}" r="7" fill="#185FA5" stroke="#fff" stroke-width="1.5"/>')
             ty = y + 30.5 if y < 200 else y - 14
-            p.append(yaz(x + (20 if x < 290 else -20), ty, Y['kiyi'] if kk == 'coast' else Y['su'], '11', '700', '#185FA5'))
+            su_et = (x + (20 if x < 290 else -20), ty)
+            p.append(yaz(su_et[0], ty, Y['kiyi'] if kk == 'coast' else Y['su'], '11', '700', '#185FA5'))
         gy = np.hypot(*np.gradient(zz))
         dus = np.where(ins & (zz > 0.5) & (zz < H.lo + (H.hi - H.lo) * 0.3 + 1), gy, 1e9)
         if dus.min() < 1e8 and (H.hi - H.lo < 80 or dus.min() < (H.hi - H.lo) / 60):
             r, c = np.unravel_index(np.argmin(dus + np.hypot(X[None, :] - 170, Yk[:, None] - 130) * 0.02), dus.shape)
             x, y = float(X[c]), float(Yk[r])
-            if math.hypot(x - 170, y - 130) < 20:
+            if math.hypot(x - 170, y - 130) < 40:
                 x, y = 200.0, 175.0
             p.append(f'<path d="M{f1(x - 8)} {f1(y)}V{f1(y - 8)}M{f1(x)} {f1(y)}V{f1(y - 11)}M{f1(x + 8)} {f1(y)}V{f1(y - 8)}" stroke="#4E7A2A" stroke-width="2.4" stroke-linecap="round"/>')
-            p.append(yaz(x + 35 if x < 280 else x - 35, y - 12 if y > 40 else y + 20, Y['ova'], '11', '700', '#3D6B1F'))
+            ox, oy = (x + 35 if x < 280 else x - 35), (y - 12 if y > 40 else y + 20)
+            if su_et and abs(su_et[0] - ox) < 60 and abs(su_et[1] - oy) < 16:
+                oy = y + 20 if oy < y else y - 12
+                if abs(su_et[1] - oy) < 16:
+                    oy = su_et[1] + 16
+            p.append(yaz(ox, oy, Y['ova'], '11', '700', '#3D6B1F'))
     if panel == 3:
         yer = []
         for f in H.ogeler('place'):
@@ -222,7 +230,7 @@ def svg_panel(H, sid, ad, L, panel, temel):
             p.append(f'<rect x="{f1(x - 3.5)}" y="{f1(y - 3.5)}" width="7" height="7" fill="#3B3B38" stroke="#fff" stroke-width="1.2"/>')
             tx = x if x < 300 else x - 27.6
             p.append(yaz(tx, y - 7, ad_, '10.5', '500', '#3B3B38'))
-    merkez = Y['oren'] if panel == 3 else ad
+    merkez = Y['oren'] if panel == 3 and tur in (None, 'Ören Yeri') else ad
     p.append('<circle cx="170.0" cy="130.0" r="7" fill="#B5532F" stroke="#fff" stroke-width="2"/>')
     p.append(f'<text x="170.0" y="102.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2C2C2A" stroke="#FFFDF7" stroke-width="3" paint-order="stroke" font-family="inherit">{e(merkez)}</text>')
     if panel == 1:
@@ -236,8 +244,8 @@ def svg_panel(H, sid, ad, L, panel, temel):
     return ''.join(p)
 
 
-def cizimler(cog, sid, ad, L):
+def cizimler(cog, sid, ad, L, tur=None):
     """Üç çizim, art arda (zgrid içeriği)."""
     H = Harita(cog)
     temel = H.kusaklar()
-    return ''.join(svg_panel(H, sid, ad, L, i, temel) for i in (1, 2, 3))
+    return ''.join(svg_panel(H, sid, ad, L, i, temel, tur) for i in (1, 2, 3))

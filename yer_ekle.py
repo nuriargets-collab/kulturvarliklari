@@ -503,7 +503,7 @@ class Site:
         if not cog:
             return ''
         import cizim
-        return cizim.cizimler(cog, x['sid'], self.ad(x, L), L)
+        return cizim.cizimler(cog, x['sid'], self.ad(x, L), L, x.get('type'))
 
     # ---- örnek sayfalardan alınan bölümler ----
     GIRIS = [('liste_disi', 'Bu alan Bakanlığın biletli'), ('bakanlik', 'Bakanlığa bağlı müze'), ('duzensiz', 'Bu alan ziyarete düzenlenmiş'),

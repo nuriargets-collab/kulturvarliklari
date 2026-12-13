@@ -53,6 +53,18 @@ class Ekle:
         mevcut = {x['sid'] for x in data}
         cat = self.oku('api/catalog.txt').rstrip('\n').split('\n')
         cog = self.oku('.github/gorsel/cografya.txt').rstrip('\n').split('\n')
+        def sade(t):
+            t = t.lower().replace('ı', 'i').replace('İ', 'i')
+            t = t.translate(str.maketrans('çğöşüâîû', 'cgosuaiu'))
+            return re.sub(r'[^a-z0-9]', '', re.sub(r'\(.*?\)', '', t))
+        for x in self.K:
+            for y in data:
+                if y['sid'] == x['sid']:
+                    continue
+                if y['slug'] == x['slug'] or (sade(y['name']) == sade(x['name'])) or \
+                   (y['city'] == x['city'] and min(len(sade(y['name'])), len(sade(x['name']))) > 6 and
+                    (sade(y['name']) in sade(x['name']) or sade(x['name']) in sade(y['name']))):
+                    raise SystemExit(f"MÜKERRER: {x['sid']} {x['name']} ~ {y['sid']} {y['name']} ({y['slug']})")
         for x in self.K:
             # il adının diğer dillerdeki karşılığı (aynı ildeki bir yerden)
             ayni = next((y for y in data if y['city'] == x['city'] and y.get('c')), None)
