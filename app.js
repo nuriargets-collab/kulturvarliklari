@@ -972,3 +972,9 @@
   if (vb && vb.nextSibling) side.insertBefore(box, vb.nextSibling); else side.appendChild(box);
   konumAraci(box.querySelector('.acil-konum'), yer);
 })();
+
+/* ---------- "Hatalı ya da eski bilgi" kutusu açık gelsin ---------- */
+(function () {
+  var b = document.querySelectorAll('details.dzbox');
+  if (b.length) b[b.length - 1].open = true;
+})();
