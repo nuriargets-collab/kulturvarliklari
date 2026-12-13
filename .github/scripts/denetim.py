@@ -38,13 +38,14 @@ for s in sorted(x for x in dosyalar if x.endswith('.html')):
         p = coz(s, u)
         if not p or p.startswith(ATLA) or p.startswith('..'): continue
         if p not in dosyalar: eksik.setdefault(p, []).append(s)
-kirik_dis = []
+kirik_dis, ulasilamayan = [], []
 if DIS_KONTROL and dis:
     ctx = ssl.create_default_context()
     def yokla(u):
         for yontem in ('HEAD', 'GET'):
             try:
-                r = urllib.request.Request(u, method=yontem, headers={'User-Agent': 'Mozilla/5.0 (kv-denetim)'})
+                uq = urllib.parse.quote(u, safe=':/?&=%#@+,;~!$*()[]')
+                r = urllib.request.Request(uq, method=yontem, headers={'User-Agent': 'Mozilla/5.0 (kv-denetim)'})
                 with urllib.request.urlopen(r, timeout=20, context=ctx) as y: return u, y.status
             except urllib.error.HTTPError as e:
                 if yontem == 'GET' or e.code not in (403, 405, 400, 429): return u, e.code
@@ -53,7 +54,8 @@ if DIS_KONTROL and dis:
         return u, '?'
     with cf.ThreadPoolExecutor(16) as ex:
         for u, c in ex.map(yokla, sorted(dis)):
-            if c in (404, 410) or isinstance(c, str): kirik_dis.append((u, c, dis[u]))
+            if c in (404, 410): kirik_dis.append((u, c, dis[u]))
+            elif isinstance(c, str): ulasilamayan.append((u, c, dis[u]))
 with open('rapor.md', 'w', encoding='utf-8') as r:
     r.write(f'Taranan sayfa: {sayi} · Tekil dış adres: {len(dis)}\n\n')
     r.write(f'## Eksik iç dosya / görsel: {len(eksik)}\n')
@@ -62,5 +64,7 @@ with open('rapor.md', 'w', encoding='utf-8') as r:
     if DIS_KONTROL:
         r.write(f'\n## Kırık dış bağlantı (404/410/erişilemiyor): {len(kirik_dis)}\n')
         for u, c, s in kirik_dis[:300]: r.write(f'- {u} → {c} (ör. `{s}`)\n')
+        r.write(f'\n## Denetim sunucusundan ulaşılamayan (bilgi; Türkiye\'den açılıyor olabilir): {len(ulasilamayan)}\n')
+        for u, c, s in ulasilamayan[:300]: r.write(f'- {u} → {c}\n')
 print(open('rapor.md').read()[:4000])
 json.dump({'eksik': len(eksik), 'dis': len(kirik_dis)}, open('ozet.json', 'w'))
