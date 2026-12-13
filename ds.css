@@ -112,3 +112,4 @@ section.hs,.home-sec,main .sec{padding-top:clamp(22px,3.5vw,40px)!important;padd
 .acilbox .acil-nums{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
 .acilbox .acil-nums a{text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-weight:700}
 a[href^="mailto:"]{overflow-wrap:anywhere;hyphens:none;-webkit-hyphens:none}
+.acil-big{text-align:left!important}

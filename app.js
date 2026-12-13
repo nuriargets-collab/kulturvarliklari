@@ -952,10 +952,10 @@
   } catch (e) {}
   var kktc = yer && yer.lat > 34.4 && yer.lat < 35.75 && yer.lng > 32.2 && yer.lng < 34.7;
   var nums = kktc
-    ? '<a href="tel:112">📞 112 ' + esc(t.amb) + '</a><a href="tel:155">155 ' + esc(t.pol) + '</a><a href="tel:199">199 ' + esc(t.itf) + '</a>'
+    ? '<a href="tel:112"><b>📞 112</b> ' + esc(t.amb) + '</a><a href="tel:155">155 ' + esc(t.pol) + '</a><a href="tel:199">199 ' + esc(t.itf) + '</a>'
     : '<a class="acil-tel" href="tel:112">📞 112</a><span>' + esc(t.all) + '</span>';
   var box = document.createElement('section');
-  box.className = 'box acilbox'; box.id = 'acil';
+  box.className = 'box acilbox'; box.id = 'acil'; box.style.border = '2px solid #b3261e';
   box.innerHTML = '<h2>🚑 ' + esc(t.h) + '</h2><p>' + esc(t.p) + '</p><div class="acil-nums">' + nums + '</div><div class="acil-konum"></div>' +
     '<p><a href="' + R + (L === 'tr' ? '' : L + '/') + 'acil.html">' + esc(t.more) + '</a></p>';
   var vb = side.querySelector('.vbox');
