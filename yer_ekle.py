@@ -486,12 +486,19 @@ class Site:
         blok = re.sub(r'(<div class="zstory">).*?(</div>)', lambda m: m.group(1) + ''.join(f'<p class="story">{h(c)}</p>' for c in oyku) + m.group(2), blok, count=1, flags=re.S)
         blok = blok.replace(f'data-zsid="Z{k["sid"]}"', f'data-zsid="Z{x["sid"]}"')
         cz = self.zaman_cizim(x, L, blok)
-        if cz is not None:
+        if cz:
             blok = re.sub(r'(<div class="zgrid[^"]*"[^>]*>).*?(</div><table class="ztbl">)', lambda m: m.group(1) + cz + m.group(2), blok, count=1, flags=re.S)
+        elif cz == '':
+            blok = re.sub(r'<div class="zgrid[^"]*"[^>]*>.*?</div>(<table class="ztbl">)', r'\1', blok, count=1, flags=re.S)
         return blok
 
     def zaman_cizim(self, x, L, blok):
-        return None  # çizim üreticisi: cizim.py (ayrı)
+        """Coğrafya verisi varsa üç çizim (cizim.py); yoksa çizim alanı kaldırılır."""
+        cog = x.get('cog')
+        if not cog:
+            return ''
+        import cizim
+        return cizim.cizimler(cog, x['sid'], self.ad(x, L), L)
 
     # ---- örnek sayfalardan alınan bölümler ----
     GIRIS = [('liste_disi', 'Bu alan Bakanlığın biletli'), ('bakanlik', 'Bakanlığa bağlı müze'), ('duzensiz', 'Bu alan ziyarete düzenlenmiş'),
