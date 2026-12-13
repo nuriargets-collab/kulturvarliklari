@@ -85,6 +85,8 @@ ExpiresByType font/woff2 "access plus 1 year"
 ExpiresByType audio/mpeg "access plus 1 year"
 ExpiresByType text/css "access plus 10 minutes"
 ExpiresByType application/javascript "access plus 10 minutes"
+ExpiresByType text/javascript "access plus 10 minutes"
+ExpiresByType application/x-javascript "access plus 10 minutes"
 </IfModule>
 <IfModule mod_deflate.c>
 AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml application/xml text/plain application/manifest+json

@@ -909,10 +909,13 @@
   function satir(etiket, lat, lng, extra) {
     var ll = lat.toFixed(5) + ', ' + lng.toFixed(5), txt = etiket + ': ' + ll + (extra || '') + ' — https://maps.google.com/?q=' + lat.toFixed(5) + ',' + lng.toFixed(5);
     var d = document.createElement('div');
-    d.innerHTML = '<output>' + esc(etiket) + ': ' + esc(ll + (extra || '')) + '</output>' +
+    d.style.cssText = 'margin:8px 0 4px';
+    d.innerHTML = '<div style="display:block;font-size:.9em;color:var(--stone,#6a5d4f)">' + esc(etiket) + (extra ? ' · ' + esc(extra.trim()) : '') + '</div>' +
+      '<output style="display:block;font-weight:700;font-size:1.05em;margin:2px 0 6px;word-break:break-all">' + esc(ll) + '</output>' +
+      '<div style="display:flex;flex-wrap:wrap;gap:6px">' +
       '<button type="button" class="act" data-a="c">' + esc(t.copy) + '</button>' +
       (navigator.share ? '<button type="button" class="act" data-a="s">' + esc(t.share) + '</button>' : '') +
-      '<a class="act" target="_blank" rel="noopener" href="https://maps.google.com/?q=' + lat.toFixed(5) + ',' + lng.toFixed(5) + '">' + esc(t.map) + '</a>';
+      '<a class="act" target="_blank" rel="noopener" href="https://maps.google.com/?q=' + lat.toFixed(5) + ',' + lng.toFixed(5) + '">' + esc(t.map) + '</a></div>';
     d.addEventListener('click', function (e) {
       var a = e.target.getAttribute && e.target.getAttribute('data-a');
       if (a === 'c') kopya(txt, e.target);
