@@ -125,7 +125,8 @@ class Site:
     def kalip_sec(self, x, haric=()):
         def puan(y):
             s = 0
-            s += 8 if y.get('sub') == x.get('sub') else (3 if y['type'] == x['type'] else 0)
+            s += 8 if y.get('sub') == x.get('sub') else 0
+            s += 6 if y['type'] == x['type'] else 0
             s += 4 if bool(y.get('img')) == bool(x.get('img')) else 0
             s += 4 if (y['region'] == 'KKTC') == (x['region'] == 'KKTC') else 0
             c = self.cat.get(y['sid']); s += 2 if c and c[5] == x.get('durum', '') else 0
@@ -228,6 +229,10 @@ class Site:
             self._varyant(e, a, b, tr)
         self._varyant(e, f"{k['konum']}, {self.il(k, L)}", f"{x['konum']}, {self.il(x, L)}", tr)
         self._varyant(e, k['konum'], x['konum'], tr)
+        if k['type'] != x['type']:
+            tt = self.turetiket()
+            self._varyant(e, tt.get(k['type'], {}).get(L, k['type']), tt.get(x['type'], {}).get(L, x['type']), tr)
+            self._varyant(e, f'data-t="{k["type"]}"', f'data-t="{x["type"]}"', False)
         self._varyant(e, self.donem(k, L, s), self.donem(x, L), tr)
         e[f'"addressRegion": "{k["city"]}"'] = f'"addressRegion": "{x["city"]}"'
         e[k['slug']] = x['slug']
