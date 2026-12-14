@@ -40,7 +40,7 @@ for L, s in S.items():
     slider = f'<section class="slider" id="slider" aria-roledescription="carousel">{"".join(sl)}{ctrl}</section>'
     # ---- Benim ilim
     ilim = (f'<section class="ilimband" style="max-width:1440px;margin:22px auto 0;padding:0 clamp(16px,4vw,48px)"><div style="background:#16120f;color:#fff;border-radius:18px;padding:20px 24px;display:flex;gap:16px;align-items:center;flex-wrap:wrap"><div style="flex:1;min-width:240px"><div style="color:#e0b95a;font-size:12px;font-weight:800;letter-spacing:.12em">{e(s["il_tag"])}</div><b style="font-family:Cormorant Garamond,Georgia,serif;font-size:28px;line-height:1.1;display:block;margin-top:4px">{e(s["il_h"])}</b><span style="opacity:.85;font-size:14.5px">{e(s["il_p"])}</span></div>'
-            f'<select id="ilimSel" aria-label="{e(s["il_sel"])}" style="font:inherit;font-size:16px;padding:10px 12px;border-radius:10px;min-height:46px;max-width:100%" onchange="if(this.value)location.href=\'../ilim/\'+this.value+\'.html\'"><option value="">{e(s["il_sel"])}</option>{ilsel}<a href="../ilim/" style="color:#e0b95a;font-weight:700">{e(s["il_all"])}</a></div></section>')
+            f'<select id="ilimSel" aria-label="{e(s["il_sel"])}" style="font:inherit;font-size:16px;padding:10px 12px;border-radius:10px;min-height:46px;max-width:100%" onchange="if(this.value)location.href=\'ilim/\'+this.value+\'.html\'"><option value="">{e(s["il_sel"])}</option>{ilsel}<a href="ilim/" style="color:#e0b95a;font-weight:700">{e(s["il_all"])}</a></div></section>')
     # ---- istatistik + ilham + rehber bandı
     vals = list(D.values())
     st = [len(vals), sum(1 for x in vals if x['type'] == 'Müze'), sum(1 for x in vals if x['type'] == 'Ören Yeri'), len({x['city'] for x in vals})]

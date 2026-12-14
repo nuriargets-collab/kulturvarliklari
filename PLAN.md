@@ -57,3 +57,5 @@ Eski sitegen/gen.py ortam sıfırlanınca kayboldu (GitHub'da hiç yoktu). Bu da
   Eksik: ilim/<il>.html dönem kartları güncellenmiyor.
 
 - 14 Ara: ilim_eser.py ile 7 eser ilim sayfalarına eklendi. Y138 Misis Mozaik Müzesi: kapatıldı, mozaikler Adana Müze Kompleksi Mozaik Teşhir Salonu (2018) — kullanıcıya soruldu.
+
+- 14 Ara: ilim_dil.py — TR ilim sayfalarından 7 dil üretir (ilim_eser.py ya da TR ilim değişikliğinden sonra yeniden çalıştır). ark_dil.py — arkeoloji.html 7 dil. surum.py ESKI YENI — JS/CSS sürüm etiketi.
