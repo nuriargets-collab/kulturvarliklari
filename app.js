@@ -946,6 +946,12 @@
   if (ak) konumAraci(ak, null);
   // "Daha fazla" menüsüne Acil durum bağlantısı
   var MN = { tr: 'Acil durum', en: 'Emergencies', de: 'Notfall', es: 'Emergencias', ar: 'الطوارئ', zh: '紧急情况', ja: '緊急時', hi: 'आपात स्थिति' };
+  var KN = { tr: 'Katkı yap', en: 'Contribute', de: 'Mitmachen', es: 'Colabora', ar: 'شارك معنا', zh: '参与贡献', ja: '情報をお寄せください', hi: 'योगदान दें' };
+  var mi0 = document.querySelector('.more-in');
+  if (mi0 && !mi0.querySelector('a[href$="katki.html"]')) {
+    var ka = document.createElement('a'); ka.href = R + (L === 'tr' ? '' : L + '/') + 'katki.html'; ka.textContent = '🤝 ' + (KN[L] || KN.en);
+    mi0.insertBefore(ka, mi0.firstChild);
+  }
   var mi = document.querySelector('.more-in');
   if (mi && !mi.querySelector('a[href$="acil.html"]')) {
     var ma = document.createElement('a'); ma.href = R + (L === 'tr' ? '' : L + '/') + 'acil.html'; ma.textContent = '🚑 ' + (MN[L] || MN.en);

@@ -28,7 +28,7 @@ $clean = fn($s, $n) => mb_substr(trim(preg_replace('/[\x00-\x08\x0B\x0C\x0E-\x1F
 $read = fn(): array => is_file($file) ? array_values(array_filter(array_map(fn($l) => json_decode($l, true), file($file, FILE_IGNORE_NEW_LINES)))) : [];
 $write = function (array $rows) use ($file): void { @file_put_contents($file, implode('', array_map(fn($r) => json_encode($r, JSON_UNESCAPED_UNICODE) . "\n", $rows)), LOCK_EX); };
 $h = fn($s) => htmlspecialchars((string)$s, ENT_QUOTES, 'UTF-8');
-$ALAN = ['saat' => 'Açılış saati / ücret', 'kapali' => 'Kapandı / restorasyonda', 'konum' => 'Konum / adres', 'bilgi' => 'Tarihî bilgi', 'foto' => 'Fotoğraf', 'diger' => 'Diğer', 'kazi_yayin' => 'Kazı: yayın önerisi (akademik)', 'kazi_duz' => 'Kazı: bilgi düzeltmesi (akademik)'];
+$ALAN = ['saat' => 'Açılış saati / ücret', 'kapali' => 'Kapandı / restorasyonda', 'konum' => 'Konum / adres', 'bilgi' => 'Tarihî bilgi', 'foto' => 'Fotoğraf', 'diger' => 'Diğer', 'kazi_yayin' => 'Kazı: yayın önerisi (akademik)', 'kazi_duz' => 'Kazı: bilgi düzeltmesi (akademik)', 'oneri' => 'Katkı: yeni yer önerisi', 'hikaye' => 'Katkı: anı / hikâye', 'genel' => 'Katkı: genel öneri'];
 
 if ($_SERVER['REQUEST_METHOD'] === 'GET' && isset($_GET['rapor'])) {
     if (!kv_yetki($KEY, $_GET['rapor'])) { http_response_code(403); exit('Parola hatalı ya da tanımlı değil.'); }
@@ -65,7 +65,9 @@ $in = json_decode((string)file_get_contents('php://input', false, null, 0, 8192)
 if (!is_array($in)) jout(400, ['error' => 'json']);
 if (!empty($in['web'])) jout(200, ['ok' => true]);
 $sid = strtoupper(preg_replace('/[^A-Za-z0-9]/', '', (string)($in['sid'] ?? '')));
-if (!isset($texts[$sid])) jout(400, ['error' => 'sid']);
+$GENEL = in_array((string)($in['alan'] ?? ''), ['oneri', 'hikaye', 'genel'], true);
+if ($GENEL && ($sid === '' || $sid === 'GENEL')) $sid = 'GENEL';
+elseif (!isset($texts[$sid])) jout(400, ['error' => 'sid']);
 $alan = isset($ALAN[$in['alan'] ?? '']) ? (string)$in['alan'] : 'diger';
 $metin = $clean($in['metin'] ?? '', 1500);
 if (mb_strlen($metin) < 10) jout(400, ['error' => 'kisa']);
@@ -82,7 +84,7 @@ if (is_file($file) && filesize($file) > 3 * 1024 * 1024) jout(507, ['error' => '
 $dil = preg_match('/^[a-z]{2}$/', (string)($in['dil'] ?? '')) ? (string)$in['dil'] : 'tr';
 $rec = ['id' => bin2hex(random_bytes(6)), 'zaman' => date('c'), 'sid' => $sid, 'alan' => $alan, 'metin' => $metin, 'eposta' => $ep, 'dil' => $dil];
 if (@file_put_contents($file, json_encode($rec, JSON_UNESCAPED_UNICODE) . "\n", FILE_APPEND | LOCK_EX) === false) jout(500, ['error' => 'yazma']);
-$yer = $texts[$sid]['name'] ?? $sid;
+$yer = $sid === 'GENEL' ? 'Katkı yap sayfası' : ($texts[$sid]['name'] ?? $sid);
 $kod = 'K-' . strtoupper(substr($rec['id'], 0, 6));
 kv_bildir($CONFIG, "[Katkı $kod] Düzeltme – " . $yer . ' – ' . $ALAN[$alan], "Kod: $kod\nYer: $yer ($sid)\nKonu: {$ALAN[$alan]}\nDil: $dil\n" . ($ep ? "E-posta: $ep\n" : '') . "\n$metin\n\nTüm bildirimler: https://kulturvarliklari.com.tr/api/duzelt.php?rapor=", $ep);
 jout(200, ['ok' => true]);
