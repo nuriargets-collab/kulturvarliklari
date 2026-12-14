@@ -449,6 +449,7 @@
         list.scrollIntoView({ behavior: 'smooth' });
       }, function () { nb.disabled = false; list.innerHTML = '<p class="note">' + esc(I.near_err) + '</p>'; }, { enableHighAccuracy: false, timeout: 15000, maximumAge: 600000 });
     });
+    if (nb && /[?&]yakin\b/.test(location.search)) nb.click();
   });
 
   /* küçük haritalar (yer ve rota sayfaları) */
@@ -977,4 +978,23 @@
 (function () {
   var b = document.querySelectorAll('details.dzbox');
   if (b.length) b[b.length - 1].open = true;
+})();
+/* yer sayfaları: "Buradan günübirlik rota" bağlantısı (rotalar/planla.html) */
+(function () {
+  var H = document.documentElement, sid = H.getAttribute('data-sid'), side = document.querySelector('.pside');
+  if (!sid || !side || side.querySelector('.rpbox')) return;
+  var L = (H.getAttribute('data-lang') || 'tr').slice(0, 2), R = H.getAttribute('data-root') || '';
+  var T = { tr: ['Günübirlik rota', 'Buradan başlayarak yakındaki yerlerle bir günlük rota oluşturun.', 'Rotayı oluştur'],
+    en: ['Day trip', 'Build a one-day route to nearby places starting from here.', 'Build route'],
+    de: ['Tagesausflug', 'Erstellen Sie von hier aus eine Tagesroute zu nahen Orten.', 'Route erstellen'],
+    es: ['Excursión de un día', 'Cree una ruta de un día por lugares cercanos a partir de aquí.', 'Crear ruta'],
+    ar: ['رحلة يوم واحد', 'أنشئ مسار يوم واحد إلى أماكن قريبة انطلاقاً من هنا.', 'أنشئ المسار'],
+    zh: ['一日游', '从这里出发，生成一条游览附近地点的一日路线。', '生成路线'],
+    hi: ['एक-दिवसीय यात्रा', 'यहाँ से शुरू करके पास के स्थानों का एक दिन का मार्ग बनाएँ।', 'मार्ग बनाएँ'],
+    ja: ['日帰りルート', 'ここを出発点に、近くの場所を回る日帰りルートを作成します。', 'ルートを作成'] }[L] || null;
+  if (!T) return;
+  var b = document.createElement('section'); b.className = 'box rpbox';
+  b.innerHTML = '<h2>🧭 ' + T[0] + '</h2><p>' + T[1] + '</p><p><a class="act" href="' + R + (L === 'tr' ? '' : L + '/') + 'rotalar/planla.html?b=' + encodeURIComponent(sid) + '">' + T[2] + ' →</a></p>';
+  var a = side.querySelector('.acilbox');
+  if (a && a.nextSibling) side.insertBefore(b, a.nextSibling); else side.appendChild(b);
 })();
