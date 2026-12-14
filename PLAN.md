@@ -38,3 +38,11 @@ Eski sitegen/gen.py ortam sıfırlanınca kayboldu (GitHub'da hiç yoktu). Bu da
 - Giriş sınıfları: liste_disi, bakanlik, duzensiz, ibadet, kurum, kktc, ozel, yok (doğal alan).
 - Sıradaki: site geneli güncelleyiciler (data.json, texts, metinler, catalog, sitemap, il sayfaları, komşu sayfalar, index KV listeleri,
   zaman-cizelgesi, oyun, ogretmenler/kagitlar/mufredat/gezi-planla, derleme-*), zaman çizimi (cizim.py), og kartı, zaman PDF.
+
+## Durum (14.12 sabah)
+- ws_zaman.py: zaman kâğıdı üreticisi (HTML → headless Chrome → A4 PDF, çizimler sayfadaki zaman kutusundan, QR sayfa#zaman).
+  pdf_oku() mevcut kâğıttan içerik okur (onarım için); yeni_kayit() elle yazılan içerikten kayıt kurar.
+- ws_onar.py + ws_toplu.py: çizimsiz kalmış 621 kâğıt (TR+EN) çizimli yeniden üretildi.
+- ws_ekle.py gNN: yeni kâğıtları üretir ve sayfa/kagitlar.json/ogretmenler/teachers/gezi-planla/mufredat/sayıları günceller.
+  İçerik dosyası biçimi: g/ws76.py.
+- Yeni grup eklenince: g/wsNN.py yaz → python3 ws_ekle.py wsNN.
