@@ -952,6 +952,11 @@
     var ka = document.createElement('a'); ka.href = R + (L === 'tr' ? '' : L + '/') + 'katki.html'; ka.textContent = '🤝 ' + (KN[L] || KN.en);
     mi0.insertBefore(ka, mi0.firstChild);
   }
+  var AB = { en: 'Archaeology & Science', de: 'Archäologie & Wissenschaft', es: 'Arqueología y Ciencia', ar: 'الآثار والعلوم', zh: '考古与科学', ja: '考古学と研究', hi: 'पुरातत्व और विज्ञान' };
+  if (mi0 && AB[L] && !mi0.querySelector('a[href$="arkeoloji.html"]')) {
+    var ab = document.createElement('a'); ab.href = R + L + '/arkeoloji.html'; ab.textContent = '⛏️ ' + AB[L];
+    mi0.appendChild(ab);
+  }
   var mi = document.querySelector('.more-in');
   if (mi && !mi.querySelector('a[href$="acil.html"]')) {
     var ma = document.createElement('a'); ma.href = R + (L === 'tr' ? '' : L + '/') + 'acil.html'; ma.textContent = '🚑 ' + (MN[L] || MN.en);
