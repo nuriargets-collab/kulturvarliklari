@@ -51,3 +51,7 @@ Eski sitegen/gen.py ortam sıfırlanınca kayboldu (GitHub'da hiç yoktu). Bu da
 - 14.12: 2. tur uzatma (g/uzat2.py): İznik surları, Lystra, Beykoz Cam ve Billur, Tavium, Bursa Kent Müzesi.
   Tavium konumu Sorgun → Büyüknefes (Yozgat merkez) düzeltildi (sayfalar, katalog, index, gezi-planla, öğretmenler, kâğıtlar).
   Sayaç raporu bu turda okunamadı (parolalı, bilgisayar bağlı değildi): seçim en kısa metinli tanınmış yerlerden yapıldı.
+- eser_ekle.py gNN (14.12): yıldız eser ekleyici yeniden kuruldu (8 dil sayfa, eserler dizini+sayılar+ItemList, müze/buluntu yeri
+  sayfaları, haftanın gizemi, site haritaları, kagitlar/ogretmenler, TR/EN eser inceleme PDF). Görsel: gorsel-aday.yml (aday → secim.json → indir),
+  /tmp/eser_img/<eid>.jpg. İlk grup g/eser92.py: E92 Trabzon Hermes, E93 Salamis Artemis (Güzelyurt), E94 Amasya Teşup.
+  Eksik: ilim/<il>.html dönem kartları güncellenmiyor.
