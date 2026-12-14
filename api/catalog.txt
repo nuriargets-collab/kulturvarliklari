@@ -531,7 +531,7 @@ Y066 | Atatürk Müzesi (Şişli) | Şişli/İstanbul | Müze | Cumhuriyet |  | 
 Y067 | Yahya Kemal Müzesi | Fatih/İstanbul | Müze | Cumhuriyet |  | 41.01,28.97 | Yahya Kemal Müzesi, Beyazıt'ta Çarşıkapı'daki tarihî bir medrese yapısında, şair ve diplomat Yahya Kemal Beyatlı'nın hayatını ve eserlerini tanıtır.
 Y068 | Sait Faik Abasıyanık Müzesi | Adalar/İstanbul | Müze | Cumhuriyet |  | 40.88,29.07 | Sait Faik Abasıyanık Müzesi, Burgaz Adası'nda öykücünün annesiyle yaşadığı ahşap köşktür.
 Y069 | İsmet İnönü Evi Müzesi | Adalar/İstanbul | Müze | Cumhuriyet |  | 40.88,29.09 | İsmet İnönü Evi Müzesi, Heybeliada'da Türkiye'nin ikinci Cumhurbaşkanı İsmet İnönü'nün 1930'lardan itibaren yazları geçirdiği köşktür.
-Y070 | Beykoz Cam ve Billur Müzesi | Beykoz/İstanbul | Müze | Osmanlı |  | 41.14,29.10 | Beykoz Cam ve Billur Müzesi, Beykoz'da Milli Saraylar'a bağlı olarak açılmış, adını 19.
+Y070 | Beykoz Cam ve Billur Müzesi | Beykoz/İstanbul | Müze | Osmanlı |  | 41.14,29.10 | Beykoz Cam ve Billur Müzesi, İstanbul'un Anadolu yakasında, Beykoz'daki Abraham Paşa Korusu'nda yer alan ve Milli Saraylar Başkanlığı'na bağlı…
 Y071 | Miniatürk | Beyoğlu/İstanbul | Müze | Günümüz |  | 41.06,28.95 | Miniatürk, Haliç kıyısında Sütlüce'de 2003'te açılan, Türkiye'nin ve eski Osmanlı coğrafyasının önemli yapılarının küçültülmüş maketlerinin…
 Y072 | Rami Kışlası (Rami Kütüphanesi) | Eyüpsultan/İstanbul | Kale & Tarihi Yapı | Osmanlı (18. yy) |  | 41.05,28.92 | Rami Kışlası, Eyüpsultan'da III.
 Y073 | Anıtkabir | Çankaya/Ankara | Müze | Cumhuriyet |  | 39.92,32.84 | Anıtkabir, Ankara'nın Rasattepe'sinde Mustafa Kemal Atatürk'ün anıt mezarıdır.
@@ -552,7 +552,7 @@ Y088 | Türk Hava Kurumu Müzesi | Etimesgut/Ankara | Müze | Cumhuriyet |  | 39
 Y089 | Gökyay Vakfı Satranç Müzesi | Altındağ/Ankara | Müze | Günümüz |  | 39.93,32.86 | Gökyay Vakfı Satranç Müzesi, Ankara Altındağ'da 2015'te açılmış, dünyanın en büyük satranç takımı koleksiyonlarından birine ev sahipliği yapan…
 Y090 | Beypazarı Yaşayan Müze | Beypazarı/Ankara | Müze | Osmanlı |  | 40.17,31.92 | Beypazarı Yaşayan Müze, Ankara'nın Beypazarı ilçesinde 19.
 Y091 | Tofaş Anadolu Arabaları Müzesi | Osmangazi/Bursa | Müze | Osmanlı / Cumhuriyet |  | 40.18,29.07 | Tofaş Anadolu Arabaları Müzesi, Bursa Umurbey'de eski bir ipek fabrikasında kurulmuş, Türkiye'nin ilk araba müzesidir.
-Y092 | Bursa Kent Müzesi | Osmangazi/Bursa | Müze | Çok Dönemli |  | 40.18,29.07 | Bursa Kent Müzesi, Heykel'de eski adliye binasında 2004'ten beri hizmet verir.
+Y092 | Bursa Kent Müzesi | Osmangazi/Bursa | Müze | Çok Dönemli |  | 40.18,29.07 | Bursa Kent Müzesi, Bursa'nın merkezinde, Heykel'e yakın Atatürk Caddesi'nde, 1926'da tamamlanan ve 75 yıl boyunca adliye olarak kullanılan…
 Y093 | Gölyazı (Apollonia ad Rhyndacum) | Nilüfer/Bursa | Ören Yeri | Helenistik / Roma |  | 40.17,28.68 | Gölyazı, Bursa Nilüfer'de Uluabat Gölü'ne uzanan küçük bir yarımada köyüdür ve antik Apollonia ad Rhyndacum kentinin üzerinde kurulmuştur.
 Y094 | Koza Han | Osmangazi/Bursa | Kale & Tarihi Yapı | Osmanlı |  | 40.18,29.06 | Koza Han, Bursa Hanlar Bölgesi'nde Ulu Cami ile Orhan Camii arasında, II.
 Y095 | Cumalıkızık Köyü | Yıldırım/Bursa | Kale & Tarihi Yapı | Osmanlı |  | 40.18,29.17 | Cumalıkızık, Uludağ'ın kuzey eteğinde, Bursa merkezine 11 km uzaklıkta Osmanlı'nın erken döneminden kalma bir vakıf köyüdür.
@@ -904,9 +904,9 @@ XTG01 | Güre Tümülüsleri (Aktepe, İkiztepe, Toptepe) | Merkez/Uşak | Ören
 XTV01 | Belevi Tümülüsü ve Mozolesi | Selçuk/İzmir | Ören Yeri | Helenistik |  | 38.01,27.47 | Belevi Mozolesi, Selçuk'un yaklaşık 15 km kuzeydoğusunda, Efes'e yakın Belevi köyü yakınında yükselen, Halikarnas Mozolesi'nden sonra Anadolu'nun en…
 XTZ01 | Kızöldün ve Dedetepe Tümülüsleri | Biga/Çanakkale | Ören Yeri | Pers (Akhaimenid) |  | 40.27,27.30 | Kızöldün ve Dedetepe tümülüsleri, Çanakkale'nin Biga ilçesine bağlı Gümüşçay çevresinde, antik Granikos (Biga Çayı) vadisinde yer alan, Pers…
 XTS01 | Sesönk (Dikilitaş) Tümülüsü | Besni/Adıyaman | Ören Yeri | Kommagene |  | 37.49,38.07 | Sesönk (Dikilitaş) Tümülüsü, Adıyaman'ın Besni ilçesine bağlı Dikilitaş köyü yakınında, yüksek ve kayalık bir tepede yer alan bir Kommagene kraliyet…
-Y501 | İznik (Nikaia) Surları ve Roma Tiyatrosu | İznik/Bursa | Ören Yeri | Roma / Bizans |  | 40.42,29.72 | İznik, antik adıyla Nikaia, Hristiyanlık tarihinin iki ekümenik konsiline ev sahipliği yapmış bir Roma ve Bizans kentidir.
+Y501 | İznik (Nikaia) Surları ve Roma Tiyatrosu | İznik/Bursa | Ören Yeri | Roma / Bizans |  | 40.42,29.72 | İznik, antik adıyla Nikaia, Bursa'nın doğusunda, İznik Gölü'nün doğu kıyısında kurulmuş bir Roma, Bizans ve Osmanlı kentidir.
 Y502 | Nikomedia Antik Kenti | İzmit/Kocaeli | Ören Yeri | Roma |  | 40.76,29.92 | Nikomedia, Bithynia kralı I.
-Y503 | Lystra Antik Kenti | Meram/Konya | Ören Yeri | Roma |  | 37.60,32.34 | Lystra, Konya'nın güneybatısındaki Hatunsaray yakınında, Roma İmparatoru Augustus döneminde koloni olan küçük bir Likaonia kentidir.
+Y503 | Lystra Antik Kenti | Meram/Konya | Ören Yeri | Roma |  | 37.60,32.34 | Lystra, Konya'nın yaklaşık 30 kilometre güneybatısında, Meram ilçesine bağlı Hatunsaray Mahallesi'nin 500 metre kadar kuzeyindeki Zoldera…
 Y504 | Kolossai Höyüğü | Honaz/Denizli | Ören Yeri | Roma |  | 37.79,29.26 | Kolossai, Honaz Dağı'nın eteğinde, Lykos vadisinde bir zamanlar yün ve boya ticaretiyle zengin bir Frigya kentiydi.
 Y505 | Tabae Antik Kenti | Kale/Denizli | Ören Yeri | Hellenistik / Roma |  | 37.43,28.85 | Tabae, Denizli'nin Kale ilçesinde, yüksek bir platonun üzerinde kurulmuş bir Karya-Frigya sınır kentidir.
 Y506 | Attouda Antik Kenti | Sarayköy/Denizli | Ören Yeri | Roma |  | 37.84,28.81 | Attouda, Denizli'nin Sarayköy ilçesindeki Hisarköy yakınında, Büyük Menderes vadisine bakan bir Frigya kentidir.
@@ -924,7 +924,7 @@ Y517 | Elaious Antik Kenti | Eceabat/Çanakkale | Ören Yeri | Arkaik / Roma |  
 Y518 | Epiphaneia Antik Kenti | Erzin/Hatay | Ören Yeri | Roma |  | 36.97,36.19 | Epiphaneia, Hatay'ın Erzin ilçesinde, Amanos Dağları'nın eteğinde kurulmuş bir Kilikya kentidir.
 Y519 | Kinet Höyük (Issos) | Dörtyol/Hatay | Ören Yeri | Tunç Çağı / Hellenistik |  | 36.85,36.16 | Kinet Höyük, Hatay'ın Dörtyol ilçesinde, İskenderun Körfezi kıyısında binlerce yıl boyunca kullanılmış bir liman yerleşimidir.
 Y520 | Perinthos Antik Kenti | Marmaraereğlisi/Tekirdağ | Ören Yeri | Roma |  | 40.97,27.95 | Perinthos, Tekirdağ'ın Marmaraereğlisi ilçesinde, Marmara kıyısında kurulmuş bir Samos kolonisidir.
-Y521 | Tavium Antik Kenti | Sorgun/Yozgat | Ören Yeri | Galat / Roma |  | 39.86,34.51 | Tavium, Yozgat'ın Sorgun ilçesindeki Büyüknefes köyünde, Anadolu'ya MÖ 3.
+Y521 | Tavium Antik Kenti | Büyüknefes/Yozgat | Ören Yeri | Galat / Roma |  | 39.86,34.51 | Tavium, Yozgat'ın batısında, Yozgat merkeze bağlı Büyüknefes köyünde, Kızılırmak'ın doğusundaki verimli bir ovada yer alan antik bir kenttir.
 Y522 | Karadeniz Ereğli Kalesi (Herakleia Pontike) | Karadeniz Ereğli/Zonguldak | Kale & Tarihi Yapı | Antik / Ceneviz |  | 41.28,31.41 | Karadeniz Ereğli, MÖ 6.
 Y523 | İkiztepe Höyüğü | Bafra/Samsun | Ören Yeri | Tunç Çağı |  | 41.61,35.87 | İkiztepe, Samsun'un Bafra ilçesinde, Kızılırmak deltasının kenarında yükselen bir grup höyükten oluşur.
 Y524 | Balatlar Kilisesi ve Roma Hamamı | Merkez/Sinop | Ören Yeri | Roma / Bizans |  | 42.03,35.16 | Balatlar Kilisesi, Sinop kent merkezinde, Roma döneminden kalma bir hamamın kalıntıları üzerine kurulmuş bir Bizans yapısıdır.
