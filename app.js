@@ -1067,7 +1067,7 @@
     var head = document.querySelector('header'); if (!head) return;
     var b = document.createElement('button'); b.type = 'button'; b.className = 'kv-install'; b.hidden = true;
     b.innerHTML = '📲<span class="t"></span>'; b.querySelector('.t').textContent = ' ' + T[0].replace('📲 ', ''); b.setAttribute('aria-label', T[0].replace('📲 ', '')); b.title = T[0].replace('📲 ', '');
-    var cs = document.createElement('style'); cs.textContent = '.kv-install[hidden],.kv-instbar[hidden]{display:none!important}.kv-instbar{display:none}@media(max-width:640px){header .kv-install{display:none!important}.kv-instbar{display:flex;align-items:center;gap:10px;background:#16120f;color:#fff;padding:8px 12px;font-size:14px}.kv-instbar b{flex:1}.kv-instbar button{font:inherit;border:0;border-radius:999px;padding:6px 12px;font-weight:700;cursor:pointer}.kv-instbar .go{background:#c9a24a;color:#16120f}.kv-instbar .x{background:transparent;color:#fff;opacity:.7;padding:6px 8px}}'; document.head.appendChild(cs);
+    var cs = document.createElement('style'); cs.textContent = '.kv-install[hidden],.kv-instbar[hidden]{display:none!important}.kv-instbar{display:none}@media(max-width:640px){header .kv-install{display:none!important}.kv-instbar{display:flex;align-items:center;gap:10px;background:#16120f;color:#fff;padding:10px 12px;font-size:14px;position:fixed;left:10px;right:10px;bottom:calc(var(--kvbn,0px) + 10px + env(safe-area-inset-bottom));z-index:80;border-radius:14px;box-shadow:0 8px 28px rgba(0,0,0,.35);border:1px solid rgba(201,162,74,.5)}.kv-instbar b{flex:1}.kv-instbar button{font:inherit;border:0;border-radius:999px;padding:6px 12px;font-weight:700;cursor:pointer}.kv-instbar .go{background:#c9a24a;color:#16120f}.kv-instbar .x{background:transparent;color:#fff;opacity:.7;padding:6px 8px}}'; document.head.appendChild(cs);
     b.style.cssText = 'font:inherit;font-size:13.5px;font-weight:700;background:#c9a24a;color:#16120f;border:0;border-radius:999px;padding:7px 12px;cursor:pointer;white-space:nowrap;margin-inline-start:8px';
     var spot = head.querySelector('details.more') || head.querySelector('details'); if (spot) head.insertBefore(b, spot); else head.appendChild(b);
     var bar = null, xk = 'kv_inst_x';
@@ -1076,7 +1076,8 @@
       bar = document.createElement('div'); bar.className = 'kv-instbar'; bar.hidden = true;
       bar.innerHTML = '<span aria-hidden="true">📲</span><b></b><button type="button" class="go"></button><button type="button" class="x" aria-label="✕">✕</button>';
       bar.querySelector('b').textContent = T[1]; bar.querySelector('.go').textContent = T[0].replace('📲 ', '');
-      head.parentNode.insertBefore(bar, head.nextSibling);
+      document.body.appendChild(bar);
+      var bn = document.querySelector('.bnav'); if (bn) document.documentElement.style.setProperty('--kvbn', bn.offsetHeight + 'px');
       bar.querySelector('.x').onclick = function () { bar.hidden = true; try { localStorage.setItem(xk, Date.now() + 30 * 864e5); } catch (e) {} };
       bar.querySelector('.go').onclick = function () { b.click(); };
     }

@@ -109,4 +109,4 @@ a.icard{display:block;text-decoration:none}
 .p-explore .slide .actions .btn{height:auto;min-height:0;width:auto;flex:0 0 auto;padding:12px 22px;font-size:15px;line-height:1.2;border-radius:999px;font-weight:700}
 .p-explore .slide .actions .btn-gold{background:var(--gold);color:var(--ink);border:0}
 .p-explore .slide .play-ic{width:14px;height:14px;flex:0 0 14px}
-@media(max-width:600px){.p-explore .slide p{font-size:15px;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}.p-explore .slide .txt{padding-bottom:96px}}
+@media(max-width:600px){.p-explore .slide p{font-size:15px;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}}
