@@ -86,10 +86,27 @@ $hits = is_file($ipFile) ? (json_decode((string)file_get_contents($ipFile), true
 $hits = array_values(array_filter($hits, fn($x) => $x > time() - 86400));
 if (count($hits) >= 10) jout(429, ['error' => 'rate']);
 $hits[] = time(); @file_put_contents($ipFile, json_encode($hits), LOCK_EX);
+/* 60 günden eski gönderiler (yayımlanan ya da reddedilen) sunucudan silinir */
+$keep = []; $deg = false;
+foreach ($read() as $r) { if (strtotime((string)($r['zaman'] ?? '')) < time() - 60 * 86400) { @unlink($dir . '/' . $r['dosya']); $deg = true; continue; } $keep[] = $r; }
+if ($deg) @file_put_contents($log, implode('', array_map(fn($r) => json_encode($r, JSON_UNESCAPED_UNICODE) . "\n", $keep)), LOCK_EX);
 $used = 0; foreach (glob($dir . '/*.{jpg,png,webp}', GLOB_BRACE) ?: [] as $x) $used += filesize($x);
 if ($used > 500 * 1024 * 1024) jout(507, ['error' => 'dolu']);
 $id = bin2hex(random_bytes(6)); $fn = $id . '.' . $tips[$info['mime']];
 if (!move_uploaded_file($f['tmp_name'], $dir . '/' . $fn)) jout(500, ['error' => 'yazma']);
+/* Üstveriyi (EXIF: GPS konumu, cihaz, tarih) sil: görüntüyü yeniden kodla. GD yoksa dosya olduğu gibi kalır. */
+if (function_exists('imagecreatefromstring')) {
+    $yol = $dir . '/' . $fn; $im = @imagecreatefromstring((string)@file_get_contents($yol));
+    if ($im) {
+        if ($info['mime'] === 'image/jpeg' && function_exists('exif_read_data')) {
+            $o = (int)((@exif_read_data($yol) ?: [])['Orientation'] ?? 1);
+            if (in_array($o, [3, 6, 8], true)) { $r = @imagerotate($im, [3 => 180, 6 => -90, 8 => 90][$o], 0); if ($r) { imagedestroy($im); $im = $r; } }
+        }
+        $ok = $info['mime'] === 'image/png' ? @imagepng($im, $yol . '.t', 6) : ($info['mime'] === 'image/webp' && function_exists('imagewebp') ? @imagewebp($im, $yol . '.t', 92) : @imagejpeg($im, $yol . '.t', 92));
+        if ($ok) @rename($yol . '.t', $yol); else @unlink($yol . '.t');
+        imagedestroy($im);
+    }
+}
 $rec = ['id' => $id, 'zaman' => date('c'), 'sid' => $sid, 'ad' => $ad, 'dosya' => $fn, 'tip' => $info['mime'], 'en' => $info[0], 'boy' => $info[1], 'lisans' => 'CC BY-SA 4.0'];
 @file_put_contents($log, json_encode($rec, JSON_UNESCAPED_UNICODE) . "\n", FILE_APPEND | LOCK_EX);
 $yer = $texts[$sid]['name'] ?? $sid;

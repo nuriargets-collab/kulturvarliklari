@@ -740,7 +740,8 @@
       x.onclick = function () { save(v); d.remove(); load(v === 'red'); };
       return x;
     }
-    d.appendChild(p); d.appendChild(btn(b[2], false, 'red')); d.appendChild(btn(b[1], true, 'kabul'));
+    var RJ = { tr: 'Kişiselleştirmeyi reddet', en: 'Reject personalisation', de: 'Personalisierung ablehnen', es: 'Rechazar personalización', ar: 'رفض التخصيص', zh: '拒绝个性化', hi: 'वैयक्तिकरण अस्वीकार करें', ja: 'パーソナライズを拒否' };
+    d.appendChild(p); d.appendChild(btn(RJ[LANG] || b[2], false, 'red')); d.appendChild(btn(b[1], true, 'kabul'));
     (document.body ? Promise.resolve() : new Promise(function (r) { document.addEventListener('DOMContentLoaded', r); })).then(function () { document.body.appendChild(d); });
   })();
 

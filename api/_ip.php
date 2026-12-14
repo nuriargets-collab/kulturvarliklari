@@ -29,3 +29,25 @@ function kv_client_ip(): string {
     }
     return $remote;
 }
+
+/**
+ * Geçici hız sınırı dosyalarını temizler (KVKK: IP özetleri en fazla 1 saat tutulur).
+ * Ziyaretçi başına dosyalar (ip_, not_, dz_, acc_, tr_, tts_, yon_) son yazımdan 1 saat, fotoğraf sınırı (ft_) 24 saat sonra,
+ * günlük sayaçlar (*day_*, bildirim_*) 2 gün sonra silinir. Her ~20 istekte bir çalışır.
+ */
+function kv_gecici_temizle(bool $zorla = false): int {
+    if (!$zorla && mt_rand(1, 20) !== 1) return 0;
+    $dir = sys_get_temp_dir() . '/kv_rehber';
+    if (!is_dir($dir)) return 0;
+    $n = 0; $now = time();
+    foreach (glob($dir . '/*') ?: [] as $f) {
+        if (!is_file($f)) continue;
+        $b = basename($f);
+        $sure = preg_match('/^ft_[0-9a-f]{64}\.json$/', $b) ? 86400
+              : (preg_match('/^(ip|not|dz|acc|tr|tts|yon)_[0-9a-f]{64}\.json$/', $b) ? 3600
+              : (preg_match('/(day_|bildirim_)\d{8}\.txt$/', $b) ? 2 * 86400 : 0));
+        if ($sure && @filemtime($f) < $now - $sure && @unlink($f)) $n++;
+    }
+    return $n;
+}
+kv_gecici_temizle();

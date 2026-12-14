@@ -171,6 +171,8 @@ $ips[$h] = ($ips[$h] ?? 0) + 1; @file_put_contents($ipf, json_encode($ips), LOCK
 foreach (glob($DIR . '/ip-*.json') ?: [] as $old) if ($old !== $ipf) @unlink($old);
 
 $db = load_db();
+/* 7 günde onaylanmayan kayıtlar silinir */
+$db = array_values(array_filter($db, fn($r) => ($r['d'] ?? '') !== 'bekliyor' || strtotime((string)($r['t'] ?? '')) > time() - 7 * 86400));
 foreach ($db as $r) if ($r['e'] === $email && ($r['d'] ?? '') === 'etkin') { echo '{"ok":1}'; exit; }
 $db = array_values(array_filter($db, function ($r) use ($email) { return $r['e'] !== $email; }));
 $on = bin2hex(random_bytes(16)); $ck = bin2hex(random_bytes(16));
