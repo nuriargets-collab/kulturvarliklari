@@ -114,3 +114,6 @@ if SLUG + '\\.html' not in h:
 print('değişen', len(out)); print('silinen', len(sil)); print('\n'.join(sil))
 left = subprocess.run(['git','grep','-n','-I','-E',r'%s|\b%s\b' % (SLUG, SID)], capture_output=True, text=True).stdout
 print('KALAN:\n' + left[:3000])
+
+import subprocess as _sp
+_sp.run(['python3', '.github/scripts/sayi_esitle.py'])

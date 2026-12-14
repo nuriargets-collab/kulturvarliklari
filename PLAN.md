@@ -59,3 +59,7 @@ Eski sitegen/gen.py ortam sıfırlanınca kayboldu (GitHub'da hiç yoktu). Bu da
 - 14 Ara: ilim_eser.py ile 7 eser ilim sayfalarına eklendi. Y138 Misis Mozaik Müzesi: kapatıldı, mozaikler Adana Müze Kompleksi Mozaik Teşhir Salonu (2018) — kullanıcıya soruldu.
 
 - 14 Ara: ilim_dil.py — TR ilim sayfalarından 7 dil üretir (ilim_eser.py ya da TR ilim değişikliğinden sonra yeniden çalıştır). ark_dil.py — arkeoloji.html 7 dil. surum.py ESKI YENI — JS/CSS sürüm etiketi.
+
+## Kültür varlığı sayısı (14 Ara 2026)
+- Tek kaynak data.json. Yer ekleyip/sildikten sonra: `python3 .github/scripts/sayi_esitle.py` (ana sayfa, basın, destek; 8 dil; meta + istatistik + xcount). yer_sil.py bunu kendisi çağırır.
+- Metindeki sayılar <span data-kvsay>; /sayi.js canlıda /api/sayi.php'den (data.json'u okur) günceller.
