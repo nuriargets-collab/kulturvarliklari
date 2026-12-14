@@ -179,7 +179,6 @@ Y134|Tarsus Gözlükule|Mersin
 Y135|Tarsus Kleopatra Kapısı ve Antik Yol|Mersin
 Y136|Yılankale|Adana
 Y137|Misis (Mopsuestia) Antik Kenti|Adana
-Y138|Misis Mozaik Müzesi|Adana
 Y139|Magarsus Antik Kenti|Adana
 Y140|Ayas (Yumurtalık) Kalesi|Adana
 Y141|Varda Köprüsü|Adana
