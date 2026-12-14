@@ -998,3 +998,43 @@
   var a = side.querySelector('.acilbox');
   if (a && a.nextSibling) side.insertBefore(b, a.nextSibling); else side.appendChild(b);
 })();
+/* ana sayfa: "Bugün tarihte" kutusu (bugun.json) */
+(function () {
+  var H = document.documentElement, L = (H.getAttribute('data-lang') || 'tr').slice(0, 2), R = H.getAttribute('data-root') || '';
+  var yer = document.querySelector('section.ilham') || document.querySelector('main#kesfet');
+  if (!yer || H.getAttribute('data-sid') || !window.fetch) return;
+  var T = { tr: ['Bugün tarihte', 'Takvimde sıradaki', 'Bu ay', 'yıl önce', 'Yerini gör'], en: ['On this day', 'Coming up', 'This month', 'years ago', 'See the place'],
+    de: ['Heute vor …', 'Demnächst', 'Diesen Monat', 'Jahren', 'Zum Ort'], es: ['Tal día como hoy', 'Próximamente', 'Este mes', 'años', 'Ver el lugar'],
+    ar: ['في مثل هذا اليوم', 'قريباً', 'هذا الشهر', 'سنة', 'شاهد المكان'], zh: ['历史上的今天', '即将到来', '本月', '年前', '查看地点'],
+    hi: ['आज के दिन', 'आगे', 'इस महीने', 'वर्ष पहले', 'स्थान देखें'], ja: ['今日は何の日', '次の記念日', '今月', '年前', '場所を見る'] }[L] || null;
+  if (!T) return;
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  var now = new Date(), y = now.getFullYear(), md = ('0' + (now.getMonth() + 1)).slice(-2) + '-' + ('0' + now.getDate()).slice(-2);
+  var loc = { tr: 'tr-TR', en: 'en-GB', de: 'de-DE', es: 'es-ES', ar: 'ar', zh: 'zh-CN', hi: 'hi-IN', ja: 'ja-JP' }[L];
+  function gun(d, long) { var p = d.split('-'); return new Date(2000, +p[0] - 1, +p[1]).toLocaleDateString(loc, long ? { day: 'numeric', month: 'long' } : { month: 'long' }); }
+  Promise.all([fetch(R + 'bugun.json').then(function (r) { return r.json(); }), (window.KV && KV.data) ? KV.data() : Promise.resolve([])]).then(function (a) {
+    var E = a[0], by = {}; a[1].forEach(function (p) { by[p.sid] = p; });
+    E.sort(function (a, b) { return a.d < b.d ? -1 : a.d > b.d ? 1 : a.y - b.y; });
+    var bugun = E.filter(function (e) { return e.d === md; });
+    var sonraki = E.filter(function (e) { return e.d > md; })[0] || E[0];
+    var ay = E.filter(function (e) { return e.d.slice(0, 2) === md.slice(0, 2) && e.d !== md; });
+    function satir(e, buyuk) {
+      var p = by[e.s], ad = p ? ((p.n && p.n[L]) || p.name) : '', u = p ? R + (L === 'tr' ? '' : L + '/') + 'yer/' + p.slug + '.html' : '#';
+      return '<a class="btg' + (buyuk ? ' b' : '') + '" href="' + u + '">' + (buyuk && p && p.img ? '<img loading="lazy" src="' + R + p.img + '" alt="">' : '') +
+        '<span><time>' + gun(e.d, 1) + ' ' + e.y + ' · ' + (y - e.y) + ' ' + esc(T[3]) + '</time><b>' + esc(e.t[L] || e.t.en) + '</b>' + (ad ? '<small>📍 ' + esc(ad) + '</small>' : '') + '</span></a>';
+    }
+    var h = '<h2>📅 ' + esc(T[0]) + ' · ' + gun(md, 1) + '</h2>';
+    if (bugun.length) h += bugun.map(function (e) { return satir(e, 1); }).join('');
+    else h += '<p class="btk">' + esc(T[1]) + '</p>' + satir(sonraki, 1);
+    ay = ay.filter(function (e) { return bugun.length || e !== sonraki; });
+    if (ay.length) h += '<p class="btk">' + esc(T[2]) + ' · ' + gun(md, 0) + '</p>' + ay.map(function (e) { return satir(e, 0); }).join('');
+    var b = document.createElement('section'); b.className = 'btbox'; b.innerHTML = h;
+    var st = document.createElement('style');
+    st.textContent = '.btbox{max-width:1100px;margin:22px auto;padding:20px 22px;border:1px solid #e6dccb;border-radius:18px;background:#fffaf2}.btbox h2{font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;margin:0 0 12px}' +
+      '.btg{display:flex;gap:14px;align-items:center;text-decoration:none;color:inherit;padding:8px 0;border-top:1px solid #efe6d6}.btg:first-of-type{border-top:0}.btg img{width:120px;height:80px;object-fit:cover;border-radius:10px;flex:none}' +
+      '.btg span{display:flex;flex-direction:column;gap:3px}.btg time{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#b5532f}.btg b{font-weight:600;line-height:1.4}.btg.b b{font-size:17px}.btg small{opacity:.7}' +
+      '.btk{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;opacity:.6;margin:12px 0 2px}@media(max-width:600px){.btg img{width:84px;height:60px}}';
+    document.head.appendChild(st);
+    if (yer.tagName === 'MAIN') yer.insertBefore(b, yer.firstChild); else yer.parentNode.insertBefore(b, yer);
+  }).catch(function () {});
+})();
