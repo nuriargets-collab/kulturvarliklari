@@ -1427,12 +1427,10 @@ Y1528|Aydınoğlu Süleyman Şah Türbesi|İzmir
 Y1529|Biddulph Kapısı (Gazimağusa)|Gazimağusa
 Y1530|Mihrimah Sultan Camii (Üsküdar İskele Camii)|İstanbul
 Y1531|Zeyrek Çinili Hamam|İstanbul
-Y1533|Öşvank Manastırı (Oşki)|Erzurum
 Y1534|Narmanlı Camii|Erzurum
 Y1535|Abdurrahman Gazi Türbesi|Erzurum
 Y1536|Torul Kalesi ve Cam Seyir Terası|Gümüşhane
 Y1537|Kov Kalesi|Gümüşhane
-Y1538|Zil Kale|Rize
 Y1539|Kale-i Bala|Rize
 Y1540|Kemaliye Taş Yolu|Erzincan
 Y1542|Boyabat Kalesi|Sinop
