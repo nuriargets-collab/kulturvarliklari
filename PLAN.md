@@ -63,3 +63,6 @@ Eski sitegen/gen.py ortam sıfırlanınca kayboldu (GitHub'da hiç yoktu). Bu da
 ## Kültür varlığı sayısı (14 Ara 2026)
 - Tek kaynak data.json. Yer ekleyip/sildikten sonra: `python3 .github/scripts/sayi_esitle.py` (ana sayfa, basın, destek; 8 dil; meta + istatistik + xcount). yer_sil.py bunu kendisi çağırır.
 - Metindeki sayılar <span data-kvsay>; /sayi.js canlıda /api/sayi.php'den (data.json'u okur) günceller.
+
+## Fotoğraf ekleme (14 Ara 2026)
+- Fotoğrafsız yere görsel: img/, img/md, img/hd (+webp) hazırla → foto_ekle.py kayit.json → kunye_satir.py (künye satırı). Mükerrer silme: yer_sil.py SID SLUG yer/HEDEF.html; sonra .htaccess kuralını /$1yer/... yap, gezilecek 'stop' ve zaman bağlantılarını kontrol et.
