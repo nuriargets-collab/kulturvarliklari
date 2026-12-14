@@ -1,0 +1,41 @@
+# -*- coding: utf-8 -*-
+SPEC = {'kapadokya': dict(de='Kappadokien',es='Capadocia',ar='كابادوكيا',zh='卡帕多奇亚',hi='कप्पादोकिया',ja='カッパドキア'),
+        'bergama': dict(de='Bergama',es='Bérgamo (Bergama)',ar='برغامة',zh='贝尔加马',hi='बेर्गामा',ja='ベルガマ'),
+        'safranbolu': dict(de='Safranbolu',es='Safranbolu',ar='صفرانبولو',zh='番红花城',hi='सफ़रानबोलु',ja='サフランボル')}
+CITYKEY = {'sanliurfa':'Şanlıurfa','adiyaman':'Adıyaman','denizli':'Denizli','mardin':'Mardin','trabzon':'Trabzon','kars':'Kars','istanbul':'İstanbul','konya':'Konya','gazimagusa':'Gazimağusa','bursa':'Bursa','edirne':'Edirne','gaziantep':'Gaziantep','antalya':'Antalya','canakkale':'Çanakkale','van':'Van','diyarbakir':'Diyarbakır','girne':'Girne'}
+TAG = {
+'kapadokya': dict(de='Ein Morgen zwischen den Feenkaminen',es='Una mañana entre chimeneas de hadas',ar='صباح بين المداخن الخرافية',zh='在仙人烟囱间的一个早晨',hi='परी चिमनियों के बीच एक सुबह',ja='妖精の煙突の間で過ごす朝'),
+'sanliurfa': dict(de='Von Göbeklitepe zu den heiligen Fischteichen',es='De Göbeklitepe a los estanques de peces sagrados',ar='من غوبكلي تبه إلى برك الأسماك المقدسة',zh='从哥贝克力石阵到圣鱼池',hi='ग्योबेक्लीटेपे से पवित्र मछली तालाबों तक',ja='ギョベクリ・テペから聖なる魚の池へ'),
+'adiyaman': dict(de='Das Gipfelheiligtum von Kommagene',es='El santuario de Comagene en la cima del monte',ar='معبد كوماجيني على قمة الجبل',zh='科马基尼的山顶圣所',hi='कोमागेने का पर्वत-शिखर पवित्र स्थल',ja='コンマゲネの山頂の聖域'),
+'denizli': dict(de='Weiße Sinterterrassen und antike Städte',es='Travertinos blancos y ciudades antiguas',ar='مدرجات كلسية بيضاء ومدن قديمة',zh='白色石灰华与古城',hi='सफ़ेद ट्रैवर्टीन और प्राचीन नगर',ja='白い石灰華と古代都市'),
+'mardin': dict(de='Eine Stadt aus goldenem Stein',es='Una ciudad de piedra dorada',ar='مدينة من الحجر الذهبي',zh='金色石头之城',hi='सुनहरे पत्थर का शहर',ja='黄金色の石の町'),
+'trabzon': dict(de='Ein in den Fels gehauenes Kloster',es='Un monasterio excavado en el acantilado',ar='دير منحوت في الجرف',zh='凿入悬崖的修道院',hi='चट्टान में बना मठ',ja='断崖に刻まれた修道院'),
+'kars': dict(de='Ani, die Stadt der tausend Kirchen',es='Ani, la ciudad de las mil iglesias',ar='آني، مدينة الألف كنيسة',zh='阿尼，千座教堂之城',hi='आनी, हज़ार गिरजाघरों का नगर',ja='千の教会の町アニ'),
+'safranbolu': dict(de='Eine erhaltene osmanische Stadt',es='Una ciudad otomana conservada',ar='بلدة عثمانية محفوظة',zh='保存完好的奥斯曼小城',hi='एक संरक्षित उस्मानी क़स्बा',ja='残されたオスマンの町並み'),
+'istanbul': dict(de='Die historische Halbinsel',es='La Península Histórica',ar='شبه الجزيرة التاريخية',zh='历史半岛',hi='ऐतिहासिक प्रायद्वीप',ja='歴史半島'),
+'konya': dict(de='Die Hauptstadt der Seldschuken',es='La capital selyúcida',ar='عاصمة السلاجقة',zh='塞尔柱的都城',hi='सेल्जुकों की राजधानी',ja='セルジューク朝の都'),
+'gazimagusa': dict(de='Eine mittelalterliche Stadt in ihren Mauern',es='Una ciudad medieval dentro de sus murallas',ar='مدينة من العصور الوسطى داخل أسوارها',zh='城墙环抱的中世纪城市',hi='परकोटे के भीतर एक मध्यकालीन नगर',ja='城壁に囲まれた中世の町'),
+'bursa': dict(de='Die erste osmanische Hauptstadt',es='La primera capital otomana',ar='أول عاصمة عثمانية',zh='奥斯曼帝国的第一座都城',hi='उस्मानियों की पहली राजधानी',ja='オスマン帝国最初の都'),
+'edirne': dict(de='Sinans Meisterwerk',es='La obra maestra de Sinan',ar='تحفة سنان',zh='锡南的杰作',hi='सिनान की उत्कृष्ट कृति',ja='ミマール・スィナンの傑作'),
+'gaziantep': dict(de='Mosaike und eine Burg',es='Mosaicos y un castillo',ar='فسيفساء وقلعة',zh='马赛克与城堡',hi='मोज़ेक और एक क़िला',ja='モザイクと城'),
+'antalya': dict(de='Von Aspendos bis zur Altstadt',es='De Aspendos al casco antiguo',ar='من أسبندوس إلى البلدة القديمة',zh='从阿斯潘多斯到老城',hi='आस्पेन्दोस से पुराने शहर तक',ja='アスペンドスから旧市街へ'),
+'canakkale': dict(de='Von Troja zu den Dardanellen',es='De Troya a los Dardanelos',ar='من طروادة إلى الدردنيل',zh='从特洛伊到达达尼尔海峡',hi='ट्रॉय से डार्डनेलीज़ तक',ja='トロイからダーダネルス海峡へ'),
+'bergama': dict(de='Die Schichten von Pergamon',es='Las capas de Pérgamo',ar='طبقات برغامون',zh='帕加马的层层历史',hi='पेर्गामोन की परतें',ja='ペルガモンの重なる歴史'),
+'van': dict(de='Von Urartu bis Akdamar',es='De Urartu a Akdamar',ar='من أورارتو إلى أكدامار',zh='从乌拉尔图到阿克达玛尔',hi='उरार्तु से अकदमार तक',ja='ウラルトゥからアクダマルへ'),
+'diyarbakir': dict(de='Stadtmauern und der Tigris',es='Murallas y el Tigris',ar='الأسوار ونهر دجلة',zh='城墙与底格里斯河',hi='परकोटा और दजला नदी',ja='城壁とティグリス川'),
+'girne': dict(de='Burg, Abtei und Berg',es='Castillo, abadía y montaña',ar='قلعة ودير وجبل',zh='城堡、修道院与山峦',hi='क़िला, मठ और पहाड़',ja='城、修道院、山'),
+}
+U = {
+'films': dict(de='Kurzfilme',es='Cortometrajes',ar='أفلام قصيرة',zh='短片',hi='लघु फ़िल्में',ja='ショートフィルム'),
+'hero': dict(de='Kurze Kulturrouten durch die Türkei und Nordzypern, Region für Region. Sehen Sie einen Film und springen Sie dann zu den Seiten der gezeigten Orte. Die Filme sind auf Englisch und laden erst, wenn Sie auf Abspielen drücken.',es='Breves rutas culturales por Turquía y el norte de Chipre, región a región. Mira una película y luego salta a las páginas de los lugares que aparecen. Las películas están en inglés y solo se cargan al pulsar reproducir.',ar='مسارات ثقافية قصيرة عبر تركيا وشمال قبرص، منطقة بعد منطقة. شاهد فيلماً ثم انتقل إلى صفحات الأماكن التي يعرضها. الأفلام بالإنجليزية ولا تُحمَّل إلا عند الضغط على التشغيل.',zh='按地区介绍土耳其和北塞浦路斯的简短文化路线。看完短片后，可直接跳转到片中地点的页面。短片为英语，点击播放后才会加载。',hi='तुर्किये और उत्तरी साइप्रस में क्षेत्रवार छोटी सांस्कृतिक यात्राएँ। फ़िल्म देखें, फिर उसमें दिखाए स्थलों के पृष्ठों पर जाएँ। फ़िल्में अंग्रेज़ी में हैं और चलाने पर ही लोड होती हैं।',ja='トルコと北キプロスを地域ごとにめぐる短い文化ルート。映像を見たら、登場する場所のページへ移動できます。映像は英語で、再生ボタンを押したときだけ読み込まれます。'),
+'explore': dict(de='{x} entdecken',es='Descubre {x}',ar='اكتشف {x}',zh='探索{x}',hi='{x} देखें',ja='{x}を探索'),
+'again': dict(de='↻ Noch einmal ansehen',es='↻ Ver de nuevo',ar='↻ شاهد مجدداً',zh='↻ 再看一遍',hi='↻ फिर देखें',ja='↻ もう一度見る'),
+'visit': dict(de='Diese Orte besuchen →',es='Visita estos lugares →',ar='زر هذه الأماكن ←',zh='参观这些地方 →',hi='ये स्थल देखें →',ja='これらの場所へ →'),
+'photos': dict(de='Fotos:',es='Fotos:',ar='الصور:',zh='图片：',hi='फ़ोटो:',ja='写真：'),
+'play': dict(de='Film über {x} abspielen',es='Reproducir la película de {x}',ar='تشغيل فيلم {x}',zh='播放{x}短片',hi='{x} फ़िल्म चलाएँ',ja='{x}の映像を再生'),
+'alt': dict(de='Kurzfilm über {x}',es='Cortometraje de {x}',ar='فيلم قصير عن {x}',zh='{x}短片',hi='{x} लघु फ़िल्म',ja='{x}のショートフィルム'),
+'inthis': dict(de='Orte in diesem Film',es='Lugares de esta película',ar='أماكن في هذا الفيلم',zh='片中地点',hi='इस फ़िल्म के स्थल',ja='この映像の場所'),
+'all': dict(de='← Alle Kurzfilme',es='← Todos los cortometrajes',ar='← كل الأفلام القصيرة',zh='← 全部短片',hi='← सभी लघु फ़िल्में',ja='← ショートフィルム一覧'),
+'note': dict(de='Die Fotos in diesen Filmen sind frei lizenzierte Bilder von Wikimedia Commons; Fotograf und Lizenz stehen unter jedem Film. Sie dürfen die Filme gern im Unterricht oder in sozialen Medien mit einem Link auf unsere Website teilen.',es='Las fotos de estas películas son imágenes con licencia libre de Wikimedia Commons; el autor y la licencia figuran bajo cada película. Puedes compartirlas en clase o en redes sociales con un enlace a nuestro sitio.',ar='الصور في هذه الأفلام صور مرخّصة ترخيصاً حراً من ويكيميديا كومنز، ويُذكر المصوّر والترخيص تحت كل فيلم. يمكنك مشاركة الأفلام في الصف أو على وسائل التواصل مع رابط إلى موقعنا.',zh='这些短片中的照片均为维基共享资源上的自由授权图片，每部短片下方注明了摄影者和许可协议。欢迎在课堂或社交媒体上分享，并附上本站链接。',hi='इन फ़िल्मों की तस्वीरें विकिमीडिया कॉमन्स की मुक्त लाइसेंस वाली छवियाँ हैं; हर फ़िल्म के नीचे फ़ोटोग्राफ़र और लाइसेंस दिया है। हमारी साइट के लिंक के साथ आप इन्हें कक्षा या सोशल मीडिया पर साझा कर सकते हैं।',ja='映像内の写真はウィキメディア・コモンズの自由ライセンス画像で、撮影者とライセンスは各映像の下に記載しています。当サイトへのリンクを添えて、授業やSNSで自由に共有できます。'),
+'en': dict(de='Film auf Englisch',es='Película en inglés',ar='الفيلم بالإنجليزية',zh='英语短片',hi='फ़िल्म अंग्रेज़ी में',ja='映像は英語'),
+}
