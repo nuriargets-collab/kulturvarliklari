@@ -55,3 +55,5 @@ Eski sitegen/gen.py ortam sıfırlanınca kayboldu (GitHub'da hiç yoktu). Bu da
   sayfaları, haftanın gizemi, site haritaları, kagitlar/ogretmenler, TR/EN eser inceleme PDF). Görsel: gorsel-aday.yml (aday → secim.json → indir),
   /tmp/eser_img/<eid>.jpg. İlk grup g/eser92.py: E92 Trabzon Hermes, E93 Salamis Artemis (Güzelyurt), E94 Amasya Teşup.
   Eksik: ilim/<il>.html dönem kartları güncellenmiyor.
+
+- 14 Ara: ilim_eser.py ile 7 eser ilim sayfalarına eklendi. Y138 Misis Mozaik Müzesi: kapatıldı, mozaikler Adana Müze Kompleksi Mozaik Teşhir Salonu (2018) — kullanıcıya soruldu.
