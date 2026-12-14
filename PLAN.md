@@ -46,3 +46,8 @@ Eski sitegen/gen.py ortam sıfırlanınca kayboldu (GitHub'da hiç yoktu). Bu da
 - ws_ekle.py gNN: yeni kâğıtları üretir ve sayfa/kagitlar.json/ogretmenler/teachers/gezi-planla/mufredat/sayıları günceller.
   İçerik dosyası biçimi: g/ws76.py.
 - Yeni grup eklenince: g/wsNN.py yaz → python3 ws_ekle.py wsNN.
+- metin_guncelle.py gNN: var olan yerin metnini 8 dilde günceller (texts.json, metinler.json, catalog, index TEXTS, 8 dil sayfa:
+  meta/og/ld açıklama, hikâye, KV_TEXT, ses adı). uzatilan.json: uzatılan yerlerin listesi (tekrar seçme).
+- 14.12: 2. tur uzatma (g/uzat2.py): İznik surları, Lystra, Beykoz Cam ve Billur, Tavium, Bursa Kent Müzesi.
+  Tavium konumu Sorgun → Büyüknefes (Yozgat merkez) düzeltildi (sayfalar, katalog, index, gezi-planla, öğretmenler, kâğıtlar).
+  Sayaç raporu bu turda okunamadı (parolalı, bilgisayar bağlı değildi): seçim en kısa metinli tanınmış yerlerden yapıldı.
