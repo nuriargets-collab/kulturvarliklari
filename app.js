@@ -1044,3 +1044,58 @@
     if (yer.tagName === 'MAIN') yer.insertBefore(b, yer.firstChild); else yer.parentNode.insertBefore(b, yer);
   }).catch(function () {});
 })();
+
+/* ---- Uygulamayı indir (ana ekrana / masaüstüne ekle) ---- */
+(function () {
+  try {
+    var H = document.documentElement, L = (H.getAttribute('data-lang') || H.getAttribute('lang') || 'tr').slice(0, 2);
+    var T = {
+      tr: ['📲 Uygulamayı indir', 'Ana ekrana ekleyin', 'Safari\'de alttaki Paylaş düğmesine (□↑) dokunun, ardından “Ana Ekrana Ekle”yi seçin.', 'Safari\'de Dosya menüsünden “Dock\'a Ekle”yi seçin.', 'Tamam'],
+      en: ['📲 Get the app', 'Add to your home screen', 'In Safari, tap the Share button (□↑) at the bottom, then choose “Add to Home Screen”.', 'In Safari, open the File menu and choose “Add to Dock”.', 'OK'],
+      de: ['📲 App installieren', 'Zum Home-Bildschirm hinzufügen', 'Tippen Sie in Safari unten auf „Teilen“ (□↑) und wählen Sie „Zum Home-Bildschirm“.', 'Wählen Sie in Safari im Menü „Ablage“ den Befehl „Zum Dock hinzufügen“.', 'OK'],
+      es: ['📲 Instalar la app', 'Añadir a la pantalla de inicio', 'En Safari, toca el botón Compartir (□↑) abajo y elige «Añadir a pantalla de inicio».', 'En Safari, abre el menú Archivo y elige «Añadir al Dock».', 'Aceptar'],
+      ar: ['📲 ثبّت التطبيق', 'أضِفه إلى الشاشة الرئيسية', 'في Safari اضغط زر المشاركة (□↑) في الأسفل ثم اختر «إضافة إلى الشاشة الرئيسية».', 'في Safari افتح قائمة «ملف» واختر «إضافة إلى Dock».', 'حسناً'],
+      zh: ['📲 安装应用', '添加到主屏幕', '在 Safari 中点按底部的“分享”按钮（□↑），然后选择“添加到主屏幕”。', '在 Safari 中打开“文件”菜单，选择“添加到程序坞”。', '好'],
+      hi: ['📲 ऐप इंस्टॉल करें', 'होम स्क्रीन पर जोड़ें', 'Safari में नीचे शेयर बटन (□↑) दबाएँ, फिर “Add to Home Screen” चुनें।', 'Safari में File मेनू खोलें और “Add to Dock” चुनें।', 'ठीक है'],
+      ja: ['📲 アプリを入手', 'ホーム画面に追加', 'Safari で下部の共有ボタン（□↑）をタップし、「ホーム画面に追加」を選びます。', 'Safari の「ファイル」メニューから「Dock に追加」を選びます。', 'OK']
+    }[L] || null;
+    if (!T) return;
+    var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+    if (standalone) return;
+    var ua = navigator.userAgent, iOS = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    var macSafari = !iOS && /Macintosh/.test(ua) && /Safari\//.test(ua) && !/Chrome|Chromium|Edg|OPR|Firefox/.test(ua);
+    var head = document.querySelector('header'); if (!head) return;
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'kv-install'; b.hidden = true;
+    b.innerHTML = '📲<span class="t"></span>'; b.querySelector('.t').textContent = ' ' + T[0].replace('📲 ', ''); b.setAttribute('aria-label', T[0].replace('📲 ', '')); b.title = T[0].replace('📲 ', '');
+    var cs = document.createElement('style'); cs.textContent = '.kv-install[hidden],.kv-instbar[hidden]{display:none!important}.kv-instbar{display:none}@media(max-width:640px){header .kv-install{display:none!important}.kv-instbar{display:flex;align-items:center;gap:10px;background:#16120f;color:#fff;padding:8px 12px;font-size:14px}.kv-instbar b{flex:1}.kv-instbar button{font:inherit;border:0;border-radius:999px;padding:6px 12px;font-weight:700;cursor:pointer}.kv-instbar .go{background:#c9a24a;color:#16120f}.kv-instbar .x{background:transparent;color:#fff;opacity:.7;padding:6px 8px}}'; document.head.appendChild(cs);
+    b.style.cssText = 'font:inherit;font-size:13.5px;font-weight:700;background:#c9a24a;color:#16120f;border:0;border-radius:999px;padding:7px 12px;cursor:pointer;white-space:nowrap;margin-inline-start:8px';
+    var spot = head.querySelector('details.more') || head.querySelector('details'); if (spot) head.insertBefore(b, spot); else head.appendChild(b);
+    var bar = null, xk = 'kv_inst_x';
+    try { if (+localStorage.getItem(xk) > Date.now()) bar = false; } catch (e) {}
+    if (bar !== false) {
+      bar = document.createElement('div'); bar.className = 'kv-instbar'; bar.hidden = true;
+      bar.innerHTML = '<span aria-hidden="true">📲</span><b></b><button type="button" class="go"></button><button type="button" class="x" aria-label="✕">✕</button>';
+      bar.querySelector('b').textContent = T[1]; bar.querySelector('.go').textContent = T[0].replace('📲 ', '');
+      head.parentNode.insertBefore(bar, head.nextSibling);
+      bar.querySelector('.x').onclick = function () { bar.hidden = true; try { localStorage.setItem(xk, Date.now() + 30 * 864e5); } catch (e) {} };
+      bar.querySelector('.go').onclick = function () { b.click(); };
+    }
+    var show = function (v) { b.hidden = !v; if (bar) bar.hidden = !v; };
+    var ev = null;
+    window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); ev = e; show(true); });
+    window.addEventListener('appinstalled', function () { show(false); ev = null; });
+    function help(txt) {
+      var w = document.createElement('div'); w.setAttribute('role', 'dialog'); w.setAttribute('aria-modal', 'true');
+      w.style.cssText = 'position:fixed;inset:0;z-index:9999;background:rgba(10,8,6,.55);display:flex;align-items:flex-end;justify-content:center;padding:16px';
+      w.innerHTML = '<div style="background:#fffdf9;color:#16120f;border-radius:16px;max-width:420px;width:100%;padding:20px 20px 16px;box-shadow:0 10px 40px rgba(0,0,0,.3)"><b style="font-size:18px;display:block;margin-bottom:8px"></b><p style="margin:0 0 14px;line-height:1.5"></p><button type="button" style="font:inherit;font-weight:700;background:#16120f;color:#fff;border:0;border-radius:10px;padding:10px 18px;cursor:pointer"></button></div>';
+      w.querySelector('b').textContent = T[1]; w.querySelector('p').textContent = txt; w.querySelector('button').textContent = T[4];
+      w.addEventListener('click', function (e) { if (e.target === w || e.target.tagName === 'BUTTON') w.remove(); });
+      document.body.appendChild(w); w.querySelector('button').focus();
+    }
+    b.addEventListener('click', function () {
+      if (ev) { ev.prompt(); ev.userChoice.then(function (c) { if (c && c.outcome === 'accepted') show(false); ev = null; }); return; }
+      help(iOS ? T[2] : T[3]);
+    });
+    if (iOS || macSafari) show(true);
+  } catch (e) {}
+})();
