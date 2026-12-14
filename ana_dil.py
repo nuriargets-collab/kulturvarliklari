@@ -5,7 +5,7 @@ import json, re, html, os, sys
 sys.path.insert(0, '/home/claude/kaynak/g')
 from ana_s import S
 KOK = '/home/claude/kulturvarliklari'; os.chdir(KOK)
-V = sys.argv[1] if len(sys.argv) > 1 else '20261215a'
+V = sys.argv[1] if len(sys.argv) > 1 else '20261215b'
 D = {x['sid']: x for x in json.load(open('data.json'))}
 TX = json.load(open('api/texts.json'))
 F = ["EFS01", "SGT01", "GRM01", "PMK01", "ASP01", "Y073", "TRV01", "BGO02", "AKR01", "SML01", "Y034", "ANI01", "PRG01", "IAR01", "Y126", "MEV01", "AFR01", "Y113", "KAU02", "HAR01", "Y280", "MYR01", "Y230", "Y228"]
