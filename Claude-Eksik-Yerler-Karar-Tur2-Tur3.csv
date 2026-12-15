@@ -26,7 +26,7 @@ T2-014,Muratlı Cami,Artvin,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Si
 T2-016,Arapapıştı Kanyonu,Aydın,Kanyon,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/aydin/gezilecekyer/arapapisti-kanyonu
 T2-015,Cihanoğlu Camii,Aydın,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/aydin/gezilecekyer/cihanoglu
 T2-017,Ayışığı Manastırı,Balıkesir,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/balikesir/gezilecekyer/ayisigi-manastiri
-T2-018,Balamba Tabiat Parkı,Bartın,Doğal Alan,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/bartin/gezilecekyer/balamba-tabiat-parki
+T2-018,Balamba Tabiat Parkı,Bartın,Doğal Alan,EKLENDİ,Sitede Y1629,https://www.kulturportali.gov.tr/turkiye/bartin/gezilecekyer/balamba-tabiat-parki
 T2-019,Arıca Mor Aho Manastırı,Batman,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/batman/gezilecekyer/kefre-mor-aho-manastiri
 T2-021,Kenan Yavuz Etnografya Müzesi,Bayburt,Müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/bayburt/gezilecekyer/kenan-yavuz-etnografya-muzesi-
 T2-020,Sırakayalar Şelalesi,Bayburt,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/bayburt/gezilecekyer/sirakayalar-selalesi
@@ -86,9 +86,9 @@ T2-051,Doğançay Müzesi,İstanbul,Müze,EKLE (sırayla doğrulanıp eklenecek)
 T2-053,Kestanepazarı Camii,İzmir,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/izmir/gezilecekyer/kestanepazari-camii
 T2-054,Abdülhamithan Camisi,Kahramanmaraş,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/kahramanmaras/gezilecekyer/abdulhamithan-camisi
 T2-145,Yedikuyular Kayak Merkezi,Kahramanmaraş,Kayak Merkezi,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/kahramanmaras/gezilecekyer/yedikuyular-kayak-merkezi
-T2-056,Bulak / Mencilis Mağarası,Karabük,Doğal Alan,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/karabuk/gezilecekyer/bulak-mencilis-magarasi
-T2-055,Şeker Kanyonu,Karabük,Kanyon,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/karabuk/gezilecekyer/seker-kanyonu
-T2-155,Yenice Ormanları Doğa Yürüyüş Parkurları,Karabük,Yürüyüş Rotası,İLİŞKİLENDİR,Şeker Kanyonu (T2-055) sayfasına rota olarak bağlanacak.,https://yenice.gov.tr/doga-ve-turizm
+T2-056,Bulak / Mencilis Mağarası,Karabük,Doğal Alan,EKLENDİ,Sitede Y1626,https://www.kulturportali.gov.tr/turkiye/karabuk/gezilecekyer/bulak-mencilis-magarasi
+T2-055,Şeker Kanyonu,Karabük,Kanyon,EKLENDİ,Sitede Y1627,https://www.kulturportali.gov.tr/turkiye/karabuk/gezilecekyer/seker-kanyonu
+T2-155,Yenice Ormanları Doğa Yürüyüş Parkurları,Karabük,Yürüyüş Rotası,İLİŞKİLENDİR,Şeker Kanyonu (Y1627) sayfasında Yenice Ormanları parkurlarıyla birlikte anıldı; ayrı sayfa açılmadı.,https://yenice.gov.tr/doga-ve-turizm
 T2-057,Çeşmeli Kilise,Karaman,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/karaman/gezilecekyer/cesmeli-kilise
 T2-058,Aygır Gölü,Kars,Göl,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/kars/gezilecekyer/aygir-golu-
 T2-059,Sepetçioğlu Konağı,Kastamonu,Kale & Tarihi Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/kastamonu/gezilecekyer/sepetcoglu-konagi
@@ -153,8 +153,8 @@ T2-107,Sudüşen Şelalesi,Yalova,Şelale,BEKLET,"Kaynaklar şelaleyi kimi Yalov
 T2-109,Yalova Kent Müzesi,Yalova,Müze,EKLENDİ,Sitede Y1623,https://www.kulturportali.gov.tr/turkiye/yalova/gezilecekyer/yalova-kent-muzesi
 T2-110,Nakıpzade Camii,Yozgat,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/yozgat/gezilecekyer/nakipzade-camii
 T2-154,Çanakçılar Özel Etnografya ve Arkeoloji Müzesi,Zonguldak,Müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/zonguldak/gezilecekyer/canakcilar-ozel-etnografya-ve-artkeoloji-muzesi
-T2-111,Gazi Alemdar Gemisi Müzesi,Zonguldak,Müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/zonguldak/gezilecekyer/gazi-alemdar-gemisi-muzesi
-T2-112,Harmankaya Şelaleleri,Zonguldak,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/zonguldak/gezilecekyer/harmankaya-selaleleri
+T2-111,Gazi Alemdar Gemisi Müzesi,Zonguldak,Müze,EKLENDİ,Sitede Y1628,https://www.kulturportali.gov.tr/turkiye/zonguldak/gezilecekyer/gazi-alemdar-gemisi-muzesi
+T2-112,Harmankaya Şelaleleri,Zonguldak,Şelale,BEKLET,Kaynaklarda yeri Elvanpazarcık/Kokaksu olarak geçiyor ama koordinat doğrulanamadı (aynı adlı Çaycuma mahallesiyle karışıyor).,https://www.kulturportali.gov.tr/turkiye/zonguldak/gezilecekyer/harmankaya-selaleleri
 T3-001,Bahri Paşa Çeşmesi,Adana,Tarihî yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,
 T3-002,Sinema Müzesi,Adana,Belediye bağlantılı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
 T3-003,Altıgöz Köprüsü,Afyonkarahisar,Tarihî yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,
@@ -294,4 +294,4 @@ T3-136,Özel İbrahim Müteferrika Kağıt Müzesi,Yalova,Belediye bağlantılı
 T3-137,Çınçınlı Sultan Hanı / Eski Han,Yozgat,Tarihî yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,
 T3-138,Miralay Şerif Bey Konağı / Sakarya İlkokulu,Yozgat,Tarihî yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,
 T3-139,Tuzla Köprüsü,Yozgat,Tarihî yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,
-T3-140,Zonguldak Kömür Jeopark Müzesi,Zonguldak,Diğer özel müze,EKLE (ziyaret düzeni teyitli),"Kurum müzesi; randevulu olabilir, ziyaret koşulu doğrulanıp eklenecek.",Bakanlık Özel Müzeler listesi
+T3-140,Zonguldak Kömür Jeopark Müzesi,Zonguldak,Diğer özel müze,BEKLET,Sitede Zonguldak Maden Müzesi (ZMM02) var; Kömür Jeopark Müzesi için ayrı ziyaret bilgisi bulunamadı.,Bakanlık Özel Müzeler listesi
