@@ -33,21 +33,7 @@ dict(
   hi="डेनिज़ली के साक़ीज़जिलार में चाल पर्वत पर लगभग 30 मीटर ऊँचा झरना (रोती चट्टान), डेनिज़ली से लगभग 40 किमी; नीचे ट्राउट फ़ार्म।",
   ja="デニズリ県サクズジュラル村、チャル山の斜面にある高さ約30mの滝（「泣く岩」）。デニズリから約40km、下にはマス養殖場がある。")),
 dict(
- sid='Y1702', slug='sebastopolis-antik-kenti-tavas', name='Sebastopolis Antik Kenti', city='Denizli', region='Ege',
- type='Ören Yeri', sub='o_kent', lat=37.48263, lng=29.17722, img=None, kod='ACIK',
- konum='Tavas, Kızılca Mahallesi', donem='Helenistik – Bizans',
- n=_n('Sebastopolis (Caria)', 'Sebastopolis (Karien)', 'Sebastópolis (Caria)', 'سيباستوبوليس (كاريا)', '塞巴斯托波利斯（卡里亚）', 'सेबास्टोपोलिस (कारिया)', 'セバストポリス（カリア）'),
- texts=dict(
-  tr="Sebastopolis, Denizli'nin Tavas ilçesine bağlı Kızılca Mahallesi'nin yaklaşık 2 kilometre doğusunda, Kızılca ile Aydoğdu arasında kalan çanak biçimli bir vadinin ortasında yer alan antik bir Karia kentidir. Antik kaynaklarda Saleia adıyla da anılan kent, Helenistik, Roma ve Bizans dönemlerinde iskân görmüş; adını Roma imparatoruna atıfla 'Sebastos' sözcüğünden almıştır ve kendi adına sikke basmıştır. Tavas ovasındaki Apollonia Salbake ve Herakleia Salbake gibi kentlerle aynı tarihi coğrafyada bulunur; Apollonia'dan Likya'ya uzanan antik yol 'Sebastopolis yolu' olarak bilinir. Alan açık arazide olup kazısı sınırlıdır; görünür kalıntılar dağınıktır. Tavas'a yaklaşık 19 kilometre uzaklıktadır.",
-  en="Sebastopolis is an ancient Carian city about 2 km east of the Kızılca neighbourhood of Tavas district, Denizli, in the middle of a bowl-shaped valley between Kızılca and Aydoğdu. Also known in ancient sources as Saleia, it was inhabited in the Hellenistic, Roman and Byzantine periods; its name derives from 'Sebastos', in reference to the Roman emperor, and it minted its own coins. It lies in the same historical landscape as Apollonia Salbake and Herakleia Salbake on the Tavas plain; the ancient road from Apollonia to Lycia is known as the Sebastopolis road. The site is open countryside with limited excavation, and its visible remains are scattered. It is about 19 km from Tavas.",
-  de="Antike karische Stadt (auch Saleia) bei Kızılca, rund 19 km von Tavas (Denizli); hellenistisch bis byzantinisch, eigene Münzprägung, verstreute Ruinen.",
-  es="Antigua ciudad caria (también Saleia) cerca de Kızılca, a unos 19 km de Tavas (Denizli); helenística a bizantina, con acuñación propia y ruinas dispersas.",
-  ar="مدينة كارية قديمة (سالييا أيضًا) قرب كيزيلجا على بعد نحو 19 كم من تافاس (دنيزلي)؛ من الهلنستي إلى البيزنطي، سكت عملتها، وأطلالها متفرقة.",
-  zh="代尼兹利省塔瓦斯附近克泽尔贾村旁的卡里亚古城（又名萨莱亚），希腊化至拜占庭时期，曾铸造钱币，遗迹零散。",
-  hi="डेनिज़ली के तवास से लगभग 19 किमी, क़िज़िलजा के पास प्राचीन कारियाई नगर (सालेइया); हेलेनिस्टिक से बीजान्टिन, अपने सिक्के ढाले, बिखरे अवशेष।",
-  ja="デニズリ県タヴァス近郊クズルジャ村の東にあるカリアの古代都市（別名サレイア）。ヘレニズム〜ビザンツ期、独自の貨幣を鋳造、遺構は散在。")),
-dict(
- sid='Y1703', slug='nilufer-fotograf-muzesi-misi', name='Mysia (Nilüfer Belediyesi) Fotoğraf Müzesi', city='Bursa', region='Marmara',
+ sid='Y1702', slug='nilufer-fotograf-muzesi-misi', name='Mysia (Nilüfer Belediyesi) Fotoğraf Müzesi', city='Bursa', region='Marmara',
  type='Müze', sub='m_san', lat=40.17732, lng=28.96985, img=None, kod='DIGER',
  konum='Nilüfer, Gümüştepe (Misi), Pınar Caddesi', donem='Cumhuriyet',
  n=_n('Mysia Photography Museum (Nilüfer)', 'Fotomuseum Mysia (Nilüfer)', 'Museo de Fotografía Mysia', 'متحف ميسيا للتصوير', '米西亚摄影博物馆', 'मीसिया फ़ोटोग्राफ़ी संग्रहालय', 'ミュシア写真博物館'),
