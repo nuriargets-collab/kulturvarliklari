@@ -1644,3 +1644,10 @@ Y1717|38.97673|34.34342|5.0|Kepez Yeraltı Şehri
 Y1718|37.15162|38.78436|5.0|Kızılkoyun Nekropolü
 Y1719|37.15170|38.79701|5.0|Urfa Kent Müzesi (Mahmutoğlu Kulesi)
 Y1720|39.24931|39.86668|5.0|Dereova Şelalesi (Gelin Pınarı)
+Y1721|39.60932|42.99124|5.0|Hamur Kümbeti
+Y1722|39.04866|40.66248|5.0|Çır Şelalesi
+Y1723|37.50731|43.72828|5.0|Ava Ore Şelalesi
+Y1724|37.52741|43.49812|5.0|Kaval Şelalesi
+Y1725|40.76358|43.00668|5.0|Aygır Gölü (Kars)
+Y1726|37.48508|31.92892|5.0|Vasada Antik Kenti
+Y1727|37.92714|32.41246|5.0|Zaman Müzesi (Sille)
