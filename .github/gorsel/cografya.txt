@@ -1562,3 +1562,4 @@ Y1635|40.98176|37.87298|5.0|Kahraman Sağra Fındık Müzesi
 Y1636|40.31578|36.54493|5.0|Deveciler Hanı
 Y1637|41.28075|36.34977|5.0|Cerrahi Aletler ve Sağlık Müzesi
 Y1638|41.24450|32.69350|5.0|Türkiye Kahve Müzesi
+Y1639|40.91732|29.75939|5.0|Kutluca Taşköprü (Roma Köprüsü)
