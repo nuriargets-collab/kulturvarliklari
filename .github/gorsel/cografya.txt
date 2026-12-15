@@ -1600,3 +1600,8 @@ Y1673|39.07685|30.19641|5.0|Çakırsaz Han
 Y1674|39.08867|28.98001|5.0|Simav Kent Müzesi
 Y1675|38.76969|30.54864|5.0|Altıgöz Köprüsü
 Y1676|38.75354|30.53154|5.0|Millet Hamamı (Afyonkarahisar)
+Y1677|36.57490|34.03294|5.0|Cambazlı Kilisesi
+Y1678|36.80012|34.62821|5.0|Mustafa Erim Mersin Kent Tarihi Müzesi
+Y1679|36.38300|33.91700|5.0|Tekir (Tekfur) Ambarı Sarnıcı
+Y1680|41.00790|39.72458|5.0|Alacahan (Trabzon)
+Y1681|40.98018|39.83234|5.0|İnteraktif Taşkın Müzesi (DSİ)
