@@ -44,6 +44,10 @@ for L in KW:
                 for old, v in zip(b, ST): r = r.replace(old, f'<div><b>{v}</b>', 1)
                 return r
             t2 = re.sub(r'<div class="stats">.*?</div></div>', st, t2, count=1, flags=re.S)
+        if s == 'index.html':
+            import collections as _c
+            _R = _c.Counter(x['region'] for x in json.load(open('data.json', encoding='utf-8')))
+            t2 = re.sub(r'(data-x?reg="([^"]+)">(?:(?!</button>).)*?<em>)(\d+)', lambda m: m.group(1) + str(_R.get(m.group(2), m.group(3))), t2, flags=re.S)
         if '<span data-kvsay>' in t2 and 'sayi.js' not in t2:
             t2 = t2.replace('</body>', '<script src="/sayi.js" defer></script></body>', 1) if '</body>' in t2 else t2 + '<script src="/sayi.js" defer></script>\n'
         if t2 != t:
