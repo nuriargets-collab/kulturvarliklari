@@ -81,8 +81,8 @@ T2-046,Kaval Şelalesi,Hakkari,Şelale,EKLE (sırayla doğrulanıp eklenecek),Si
 T2-048,Hatay Şehir Müzesi,Hatay,Müze,BEKLET,Deprem sonrası kurum durumu belirsiz.,https://www.kulturportali.gov.tr/turkiye/hatay/gezilecekyer/hatay-sehir-muzesi
 T2-049,Gökkuşağı Tepeleri,Iğdır,Doğal Alan,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/igdir/gezilecekyer/gokkusagi-tepeleri-
 T2-050,Hoyran Kaya Mezarları,Isparta,Ören Yeri,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/isparta/gezilecekyer/hoyran-kaya-mezarlari-
-T2-052,Aşiyan Müzesi,İstanbul,Müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/istanbul/gezilecekyer/asiyan-muzesi
-T2-051,Doğançay Müzesi,İstanbul,Müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/istanbul/gezilecekyer/dogancay-muzesi
+T2-052,Aşiyan Müzesi,İstanbul,Müze,EKLENDİ Y1689,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/istanbul/gezilecekyer/asiyan-muzesi
+T2-051,Doğançay Müzesi,İstanbul,Müze,BEKLET,Müzenin kapalı olduğu bildiriliyor (Birlik köşe yazısı),https://www.kulturportali.gov.tr/turkiye/istanbul/gezilecekyer/dogancay-muzesi
 T2-053,Kestanepazarı Camii,İzmir,Dini Yapı,BEKLET,2020 depremi sonrası restorasyonda (ibadete kapalı),Akşam 2024
 T2-054,Abdülhamithan Camisi,Kahramanmaraş,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/kahramanmaras/gezilecekyer/abdulhamithan-camisi
 T2-145,Yedikuyular Kayak Merkezi,Kahramanmaraş,Kayak Merkezi,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/kahramanmaras/gezilecekyer/yedikuyular-kayak-merkezi
@@ -221,12 +221,12 @@ T3-063,Udma Peynir Müzesi,Gaziantep,Belediye bağlantılı,BEKLET,Kaynak buluna
 T3-064,Yağlıdere Ağa Köprüsü,Giresun,Tarihî yapı,BEKLET,Kaynak ve koordinat bulunamadı,
 T3-065,Cirimbolu Köprüsü ve Su Kemeri,Isparta,Tarihî yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,
 T3-066,Prof. Dr. Turan Yazgan Etnografya Halı ve Kilim Müzesi,Isparta,Belediye bağlantılı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
-T3-067,500. Yıl Vakfı Türk Musevileri Müzesi,İstanbul,Diğer özel müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
-T3-068,Ayşe ve Ercüment Kalmık Müzesi,İstanbul,Diğer özel müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
-T3-069,Darüşşafaka Cemiyeti Müzesi,İstanbul,Diğer özel müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
-T3-070,Diş Sağlığı Müzesi,İstanbul,Diğer özel müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
-T3-071,Galatasaray Stadyum Müzesi,İstanbul,Diğer özel müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
-T3-072,Haluk Perk Müzesi,İstanbul,Diğer özel müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
+T3-067,500. Yıl Vakfı Türk Musevileri Müzesi,İstanbul,Diğer özel müze,EKLENDİ Y1690,Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
+T3-068,Ayşe ve Ercüment Kalmık Müzesi,İstanbul,Diğer özel müze,BEKLET,Koordinat bulunamadı,Bakanlık Özel Müzeler listesi
+T3-069,Darüşşafaka Cemiyeti Müzesi,İstanbul,Diğer özel müze,BEKLET,Koordinat bulunamadı,Bakanlık Özel Müzeler listesi
+T3-070,Diş Sağlığı Müzesi,İstanbul,Diğer özel müze,BEKLET,Koordinat bulunamadı,Bakanlık Özel Müzeler listesi
+T3-071,Galatasaray Stadyum Müzesi,İstanbul,Diğer özel müze,EKLENDİ Y1691,Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
+T3-072,Haluk Perk Müzesi,İstanbul,Diğer özel müze,BEKLET,Koordinat bulunamadı,Bakanlık Özel Müzeler listesi
 T3-073,Hanım Sultanlar Müzesi,İstanbul,Belediye bağlantılı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
 T3-074,İmzalı ve Birinci Baskı Kitaplar Müzesi,İstanbul,Belediye bağlantılı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
 T3-075,İSKİ Su Medeniyetleri Müzesi,İstanbul,Belediye bağlantılı,BEKLET,Mağlova Su Kemeri kaydından ayrı müze; ziyaret düzeni teyit edilmeli.,Bakanlık Özel Müzeler listesi
