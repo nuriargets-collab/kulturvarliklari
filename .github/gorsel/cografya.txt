@@ -1516,3 +1516,8 @@ Y1590|40.62941|37.93602|5.0|Çambaşı Kayak Merkezi
 Y1591|41.66646|32.22379|5.0|İnkumu Plajı
 Y1592|40.42895|31.59783|5.0|Solaklar Kaya Evleri
 Y1587|40.54429|39.40289|5.0|Karaca Mağarası
+Y1593|41.04944|28.99417|5.0|Teşvikiye Camii
+Y1594|38.41694|27.13250|5.0|Salepçioğlu Camii
+Y1595|37.88062|41.28170|5.0|Mor Kiryakus Manastırı
+Y1596|38.21401|39.72852|5.0|Hilar Mağaraları (Kaya Mezarları)
+Y1597|36.76861|35.77694|5.0|Süleyman Kulesi (Yumurtalık)
