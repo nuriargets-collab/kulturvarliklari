@@ -1,0 +1,16 @@
+# Salt bağlantı denemesi: sunucuda SSH/SFTP hangi portta açık? Giriş yapmaz, yalnız TCP bağlantısı ve SSH karşılama satırını dener.
+name: SSH port denemesi
+on:
+  push:
+    branches: [main]
+    paths: ['.github/ssh-port-dene.txt']
+permissions:
+  contents: read
+jobs:
+  p22: { runs-on: ubuntu-latest, steps: [ { run: 'timeout 10 bash -c "exec 3<>/dev/tcp/mremium8.guzelhosting.com/22; head -c 7 <&3 | grep -q SSH"' } ] }
+  p2222: { runs-on: ubuntu-latest, steps: [ { run: 'timeout 10 bash -c "exec 3<>/dev/tcp/mremium8.guzelhosting.com/2222; head -c 7 <&3 | grep -q SSH"' } ] }
+  p2200: { runs-on: ubuntu-latest, steps: [ { run: 'timeout 10 bash -c "exec 3<>/dev/tcp/mremium8.guzelhosting.com/2200; head -c 7 <&3 | grep -q SSH"' } ] }
+  p7822: { runs-on: ubuntu-latest, steps: [ { run: 'timeout 10 bash -c "exec 3<>/dev/tcp/mremium8.guzelhosting.com/7822; head -c 7 <&3 | grep -q SSH"' } ] }
+  p22222: { runs-on: ubuntu-latest, steps: [ { run: 'timeout 10 bash -c "exec 3<>/dev/tcp/mremium8.guzelhosting.com/22222; head -c 7 <&3 | grep -q SSH"' } ] }
+  p2022: { runs-on: ubuntu-latest, steps: [ { run: 'timeout 10 bash -c "exec 3<>/dev/tcp/mremium8.guzelhosting.com/2022; head -c 7 <&3 | grep -q SSH"' } ] }
+  ftps_host: { runs-on: ubuntu-latest, steps: [ { run: 'echo | timeout 20 openssl s_client -starttls ftp -connect mremium8.guzelhosting.com:21 -servername mremium8.guzelhosting.com 2>&1 | grep -q "BEGIN CERTIFICATE"' } ] }
