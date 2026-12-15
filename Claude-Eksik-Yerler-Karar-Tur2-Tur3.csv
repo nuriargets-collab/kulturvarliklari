@@ -39,7 +39,7 @@ T2-123,Kocaçatak Şelalesi,Burdur,Şelale,BEKLET,Web aramasında doğrulanabili
 T2-124,Milyos (Milias) Ören Yeri,Burdur,Ören Yeri,EKLENDİ Y1668,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/burdur/gezilecekyer/milyos--milias--oren-yeri
 T2-027,Serençay Kanyonu,Burdur,Kanyon,EKLENDİ Y1669,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/burdur/gezilecekyer/serencay-kanyonu
 T2-125,Sia Ören Yeri / Taşandam,Burdur,Ören Yeri,EKLENDİ Y1670,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/burdur/gezilecekyer/sia-tasdandam
-T2-126,Alaçam Şelalesi ve Kanyonu,Bursa,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/bursa/gezilecekyer/alacam-selalesi-ve-kanyonu
+T2-126,Alaçam Şelalesi ve Kanyonu,Bursa,Şelale,BEKLET,Koordinat bulunamadı,https://www.kulturportali.gov.tr/turkiye/bursa/gezilecekyer/alacam-selalesi-ve-kanyonu
 T2-127,Aras Şelalesi,Bursa,Şelale,BEKLET,Uludağ zirve yürüyüşüyle ulaşılıyor; şelalenin koordinatı güvenilir kaynaktan doğrulanamadı.,https://www.kulturportali.gov.tr/turkiye/bursa/gezilecekyer/aras-selalesi
 T2-028,Basın Müzesi,Bursa,Müze,BEKLET,BGC Basın Kültür Sarayı içindeki Basın Tarihi Müzesi; ziyaret düzeni bulunamadı.,https://www.kulturportali.gov.tr/turkiye/bursa/gezilecekyer/basin-muzesi
 T2-128,Bursa Merinos Enerji Müzesi,Bursa,Müze,BEKLET,Restorasyon nedeniyle kapalı olduğuna dair ziyaretçi notu var; güncel açıklık teyit edilmeli.,https://www.kulturportali.gov.tr/turkiye/bursa/gezilecekyer/bursa-enerji-muzesi
@@ -52,10 +52,10 @@ T2-029,Çanakkale Kent Müzesi ve Arşivi,Çanakkale,Müze,EKLE (sırayla doğru
 T2-134,Hüyük Yeraltı Şehri,Çankırı,Yeraltı Şehri,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/cankiri/gezilecekyer/huyuk-yeralti-sehri
 T2-030,Sakaeli Kaya Mezarları,Çankırı,Ören Yeri,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/cankiri/gezilecekyer/sakaeli-kaya-mezarlari-ve-peri-bacasi-olusumlari
 T2-031,İncesu Kanyonu,Çorum,Kanyon,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/corum/gezilecekyer/ncesu-kanyonu
-T2-032,Güney Şelalesi,Denizli,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/denizli/gezilecekyer/guney-selalesi
-T2-033,Homa (Gümüşsu) Şelalesi,Denizli,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/denizli/gezilecekyer/homa-gumus-su-selalesi
-T2-135,Sakızcılar Asmaaltı Şelalesi,Denizli,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/denizli/gezilecekyer/sakizcilar-asma-alti-aglayan-kaya-selalesi
-T2-136,Sebastapolis Antik Kenti,Denizli,Ören Yeri,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/denizli/gezilecekyer/sebastapolis-antik-kenti
+T2-032,Güney Şelalesi,Denizli,Şelale,EKLENDİ Y1700,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/denizli/gezilecekyer/guney-selalesi
+T2-033,Homa (Gümüşsu) Şelalesi,Denizli,Şelale,BEKLET,Koordinat bulunamadı,https://www.kulturportali.gov.tr/turkiye/denizli/gezilecekyer/homa-gumus-su-selalesi
+T2-135,Sakızcılar Asmaaltı Şelalesi,Denizli,Şelale,EKLENDİ Y1701,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/denizli/gezilecekyer/sakizcilar-asma-alti-aglayan-kaya-selalesi
+T2-136,Sebastapolis Antik Kenti,Denizli,Ören Yeri,EKLENDİ Y1702,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/denizli/gezilecekyer/sebastapolis-antik-kenti
 T2-034,Melik Ahmet Paşa Cami,Diyarbakır,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/diyarbakir/gezilecekyer/melk-ahmet-cam
 T2-035,Aydınpınar Şelalesi Tabiat Parkı,Düzce,Şelale,EKLENDİ,Sitede Y1616,https://www.kulturportali.gov.tr/turkiye/duzce/gezilecekyer/aydinpinar-selaleler
 T2-137,Harmankaya Şelalesi,Düzce,Şelale,EKLENDİ,Sitede Y1617,https://www.kulturportali.gov.tr/turkiye/duzce/gezilecekyer/cumayer-harmankaya-selales
@@ -192,9 +192,9 @@ T3-034,Bolu Tabaklar Hamamı,Bolu,Tarihî yapı,EKLE (sırayla doğrulanıp ekle
 T3-035,Taş Oda Konağı,Burdur,Tarihî yapı,EKLENDİ Y1671,Sitede eş kayıt bulunmadı (ad/il taraması).,
 T3-036,Bursa Göç Tarihi Müzesi,Bursa,Belediye bağlantılı,EKLENDİ,Sitede Y1602,Bakanlık Özel Müzeler listesi
 T3-037,Bursa Merinos Tekstil Sanayi Müzesi,Bursa,Belediye bağlantılı,EKLENDİ,Sitede Y1613,Bakanlık Özel Müzeler listesi
-T3-038,Bursa Vakıf Kültürü Müzesi,Bursa,Belediye bağlantılı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
-T3-039,İnegöl Mobilya ve Ağaç Sanayi Müzesi,Bursa,Belediye bağlantılı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
-T3-040,Mysia Fotoğraf Müzesi,Bursa,Belediye bağlantılı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
+T3-038,Bursa Vakıf Kültürü Müzesi,Bursa,Belediye bağlantılı,BEKLET,Koordinat bulunamadı,Bakanlık Özel Müzeler listesi
+T3-039,İnegöl Mobilya ve Ağaç Sanayi Müzesi,Bursa,Belediye bağlantılı,BEKLET,Koordinat bulunamadı,Bakanlık Özel Müzeler listesi
+T3-040,Mysia Fotoğraf Müzesi,Bursa,Belediye bağlantılı,EKLENDİ Y1703,Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
 T3-041,Panorama 1326 Bursa Fetih Müzesi,Bursa,Belediye bağlantılı,EKLENDİ,Sitede Y1603,Bakanlık Özel Müzeler listesi
 T3-042,Çanakkale Belediyesi Seramik Müzesi,Çanakkale,Belediye bağlantılı,EKLENDİ,Sitede Y1604,Bakanlık Özel Müzeler listesi
 T3-043,Bayramören Köprüsü,Çankırı,Tarihî yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,
