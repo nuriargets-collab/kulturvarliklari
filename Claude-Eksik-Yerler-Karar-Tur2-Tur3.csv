@@ -134,11 +134,11 @@ T2-093,Terelek Kaya Mezarı,Sinop,Ören Yeri,BEKLET,Paşa Tabyası şu an ziyare
 T2-095,Mor Dodo Kilisesi,Şırnak,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/sirnak/gezilecekyer/dl-haberlbasbrn-mor-dodo-klses
 T2-094,Yeşiltepe Höyüğü,Şırnak,Ören Yeri,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/sirnak/gezilecekyer/yesltepe-hoyugu
 T2-151,Değirmenaltı Şelalesi,Sivas,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/sivas/gezilecekyer/degirmenalti-selalesi
-T2-152,Dipsiz Göl Şelalesi,Sivas,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/sivas/gezilecekyer/dipsiz-gol-selalesi
-T2-096,Gökpınar Gölü,Sivas,Göl,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/sivas/gezilecekyer/gokpinar-golu
-T2-098,Savaş Atları Müzesi,Sivas,Müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/sivas/gezilecekyer/savas-atlari-muzesi
-T2-153,Sivas Şehir Müzesi,Sivas,Müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/sivas/gezilecekyer/sivas-sehir-muzesi
-T2-097,Sızır Şelalesi,Sivas,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/sivas/gezilecekyer/sizir-selales
+T2-152,Dipsiz Göl Şelalesi,Sivas,Şelale,EKLENDİ Y1650,Tabiat parkı 41 ha,DKMP/TRT
+T2-096,Gökpınar Gölü,Sivas,Göl,EKLENDİ Y1647,Kesin korunacak hassas alan,AA/CNN Türk
+T2-098,Savaş Atları Müzesi,Sivas,Müze,EKLENDİ Y1648,2021 açılış,AA/DHA
+T2-153,Sivas Şehir Müzesi,Sivas,Müze,BEKLET,Bina/konum çelişkili (Hükümet Konağı mı Sanayi Mektebi mi),https://www.kulturportali.gov.tr/turkiye/sivas/gezilecekyer/sivas-sehir-muzesi
+T2-097,Sızır Şelalesi,Sivas,Şelale,EKLENDİ Y1649,Mesire alanı,DHA/Kure
 T2-099,Bahçeköy Papaz Deresi Şelaleleri,Tekirdağ,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/tekirdag/gezilecekyer/bahcekoy-papaz-deresi-selaleleri
 T2-100,Zinav Gölü,Tokat,Göl,EKLENDİ Y1631,"Tabiat parkı (2011), tesisler teyitli",Kure/İstiklal/GoTürkiye
 T2-101,Cevdet Sunay Müzesi,Trabzon,Müze,BEKLET,Güncel ziyaret bilgisi bulunamadı,https://www.kulturportali.gov.tr/turkiye/trabzon/gezilecekyer/cevdet-sunay-muzesi
