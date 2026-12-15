@@ -1560,3 +1560,5 @@ Y1633|40.81144|37.66169|5.0|Ohtamış Şelalesi
 Y1634|40.94859|37.69990|5.0|Çiseli (Karaoluk) Şelalesi
 Y1635|40.98176|37.87298|5.0|Kahraman Sağra Fındık Müzesi
 Y1636|40.31578|36.54493|5.0|Deveciler Hanı
+Y1637|41.28075|36.34977|5.0|Cerrahi Aletler ve Sağlık Müzesi
+Y1638|41.24450|32.69350|5.0|Türkiye Kahve Müzesi
