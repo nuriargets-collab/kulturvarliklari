@@ -82,7 +82,7 @@ dict(
       "Today, walking through the restored gate, you can imagine how this quiet courtyard once lived."])),
 dict(
  sid='Y1596', slug='hilar-magaralari', name='Hilar Mağaraları (Kaya Mezarları)', city='Diyarbakır', region='Güneydoğu Anadolu',
- type='Ören Yeri', sub='o_mezar', lat=38.21401, lng=39.72852, img=None, kod='ACIK',
+ type='Ören Yeri', sub='o_mezar', lat=38.21401, lng=39.72852, img=None, kod='MRK',
  konum='Ergani, Sesverenpınar (Çayönü yakını)', donem='Roma',
  n=_n('Hilar Caves (Rock Tombs)', 'Hilar-Höhlen (Felsgräber)', 'Cuevas de Hilar (tumbas rupestres)', 'كهوف هيلار (المقابر الصخرية)', '希拉尔洞穴（岩墓）', 'हिलार गुफाएँ (शैल समाधियाँ)', 'ヒラル洞窟（岩窟墓）'),
  texts=dict(
