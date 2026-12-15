@@ -66,3 +66,6 @@ Eski sitegen/gen.py ortam sıfırlanınca kayboldu (GitHub'da hiç yoktu). Bu da
 
 ## Fotoğraf ekleme (14 Ara 2026)
 - Fotoğrafsız yere görsel: img/, img/md, img/hd (+webp) hazırla → foto_ekle.py kayit.json → kunye_satir.py (künye satırı). Mükerrer silme: yer_sil.py SID SLUG yer/HEDEF.html; sonra .htaccess kuralını /$1yer/... yap, gezilecek 'stop' ve zaman bağlantılarını kontrol et.
+
+## Kalıcı kural (15 Ara 2026, kullanıcı)
+- Türkçe sayfa her zaman esastır. Diğer dillerin sayfa yapısı (bölüm sırası, bölümler) Türkçe ana sayfaya göre olur. TR değişince ana_dil.py yeniden çalıştırılır.
