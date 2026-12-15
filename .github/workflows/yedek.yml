@@ -18,6 +18,10 @@ jobs:
       contents: read
       actions: read
     steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          sparse-checkout: .github/scripts
+          persist-credentials: false
       - name: Süren site yayını varsa bitmesini bekle (aynı anda FTP bağlantıları dolmasın)
         env:
           GH_TOKEN: ${{ github.token }}
