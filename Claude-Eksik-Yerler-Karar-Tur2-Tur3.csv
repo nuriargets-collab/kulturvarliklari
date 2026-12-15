@@ -74,7 +74,7 @@ T2-143,Gaziantep Oyun ve Oyuncak Müzesi,Gaziantep,Müze,EKLE (sırayla doğrula
 T2-042,Ömeriye Cami,Gaziantep,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/gaziantep/gezilecekyer/tarihi-camiler719433
 T2-144,Çamoluk Yenice Şelaleleri,Giresun,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/giresun/gezilecekyer/camoluk-yenice-selaleleri
 T2-044,Mavi Göl,Giresun,Göl,EKLENDİ Y1632,"Kuzalan TP yanı, ziyarete açık",Giresun İKTM/CNN Türk
-T2-043,Paşaca Şelalesi,Giresun,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/giresun/gezilecekyer/gorele-pasaca-selalesi
+T2-043,Paşaca Şelalesi,Giresun,Şelale,BEKLET,Güvenilir kaynak ve koordinat yetersiz,https://www.kulturportali.gov.tr/turkiye/giresun/gezilecekyer/gorele-pasaca-selalesi
 T2-045,İmera Manastırı,Gümüşhane,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/gumushane/gezilecekyer/olucak--imera--koyu-imera-manastiri
 T2-047,Ava Ore Şelalesi,Hakkari,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/hakkari/gezilecekyer/ava-ore-selalesi
 T2-046,Kaval Şelalesi,Hakkari,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/hakkari/gezilecekyer/kaval-selalesi
@@ -118,15 +118,15 @@ T2-079,Karatlı Kuş Kayası Kaya Mezarları,Niğde,Ören Yeri,EKLE (sırayla do
 T2-080,Çamaş Kanyonu,Ordu,Kanyon,BEKLET,Turizm altyapı çalışmaları sürüyor; güvenilir koordinat yok,Aydınlık 2026/Hürriyet DN
 T2-149,Kadıncık Şelalesi,Ordu,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/ordu/gezilecekyer/kadincik-selalesi
 T2-150,Kapılı (Cıngırt) Kazankaya Şelaleleri,Ordu,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/ordu/gezilecekyer/kapili-cingirt-kazankaya-selaleleri
-T2-082,Karaoluk Şelalesi,Ordu,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/ordu/gezilecekyer/karaoluk-selalesi
-T2-081,Ohtamış Şelalesi,Ordu,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/ordu/gezilecekyer/ohtamis-selalesi
+T2-082,Karaoluk Şelalesi,Ordu,Şelale,EKLENDİ Y1634,"Çiseli adıyla; ücretsiz, her gün",AA/Haber7
+T2-081,Ohtamış Şelalesi,Ordu,Şelale,EKLENDİ Y1633,"30 m, Ulubey; ziyarete açık",AA/Ordu İKTM
 T2-083,Karaçay Şelalesi ve Mesire Yeri,Osmaniye,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/osmaniye/gezilecekyer/karacay-selalesi-ve-mesire-yeri
 T2-084,Deli Göl,Rize,Göl,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/rize/gezilecekyer/deli-gol
 T2-086,Doğançay Şelalesi,Sakarya,Şelale,EKLENDİ,Sitede Y1619,https://www.kulturportali.gov.tr/turkiye/sakarya/gezilecekyer/dogancay-selalesi
 T2-085,Poyrazlar Gölü,Sakarya,Göl,EKLENDİ,Sitede Y1621,https://www.kulturportali.gov.tr/turkiye/sakarya/gezilecekyer/poyrazlar-golu
 T2-087,Soğucak Şelalesi,Sakarya,Şelale,EKLENDİ,Sitede Y1620 (nokta: yayla),https://www.kulturportali.gov.tr/turkiye/sakarya/gezilecekyer/sogucak-selalesi
 T2-088,Şahinkaya Kanyonu,Samsun,Kanyon,EKLENDİ Y1630,"Tekne turları, tabiat parkı (2015) teyitli",AA/CNN Türk
-T2-089,Yaşar Doğu Müze Evi,Samsun,Müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/samsun/gezilecekyer/yasar-dogu-muze-evi
+T2-089,Yaşar Doğu Müze Evi,Samsun,Müze,BEKLET,Müze evin güncel ziyaret düzeni doğrulanamadı,https://www.kulturportali.gov.tr/turkiye/samsun/gezilecekyer/yasar-dogu-muze-evi
 T2-090,Kızılkoyun Nekropolü,Şanlıurfa,Ören Yeri,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/sanliurfa/gezilecekyer/kizilkoyun-nekropolu
 T2-091,Urfa Kent Müzesi,Şanlıurfa,Müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/sanliurfa/gezilecekyer/urfa-kent-muzesi
 T2-092,Şeyh Hamza El-Kebir Türbesi,Siirt,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/siirt/gezilecekyer/seyh-hamza-el-kebir
@@ -270,17 +270,17 @@ T3-112,Arıcılık Müzesi,Muğla,Diğer özel müze,EKLE (sırayla doğrulanıp
 T3-113,Güray Müze,Nevşehir,Diğer özel müze,EKLENDİ,Sitede Y1608,Bakanlık Özel Müzeler listesi
 T3-114,Kahve Müzesi,Nevşehir,Diğer özel müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
 T3-115,Akoluk Köprüsü,Ordu,Tarihî yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,
-T3-116,Kahraman Sağra Fındık Müzesi,Ordu,Belediye bağlantılı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
+T3-116,Kahraman Sağra Fındık Müzesi,Ordu,Belediye bağlantılı,EKLENDİ Y1635,2020 açılış; her gün 08-17 ücretsiz,AA/Ordu BB
 T3-117,Kadirli Kent Müzesi,Osmaniye,Belediye bağlantılı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
 T3-118,Ahmet Hamdi İshakoğlu Doğal Yaşam Müzesi,Rize,Belediye bağlantılı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
 T3-119,Paşalar Kalesi,Sakarya,Tarihî yapı,BEKLET,"2026 haberleri: koruma altına alınmayı bekliyor, define kazılarıyla tahrip; düzenli ziyaret yok.",
 T3-120,Serdivan Kent Müzesi,Sakarya,Belediye bağlantılı,BEKLET,Müzenin açılış ve ziyaret bilgisi bulunamadı.,Bakanlık Özel Müzeler listesi
 T3-121,Cerrahi Aletler ve Sağlık Müzesi,Samsun,Diğer özel müze,EKLE (ziyaret düzeni teyitli),"Kurum müzesi; randevulu olabilir, ziyaret koşulu doğrulanıp eklenecek.",Bakanlık Özel Müzeler listesi
 T3-122,Jüstinyen Su Kemeri,Şanlıurfa,Tarihî yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,
-T3-123,Paşa Tabyaları,Sinop,Tarihî yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,
+T3-123,Paşa Tabyaları,Sinop,Tarihî yapı,BEKLET,T2-093 ile aynı yer; şu an ziyarete kapalı görünüyor,castles.nl
 T3-124,Akaylar Konağı,Sivas,Tarihî yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,
 T3-125,Susamışlar Konağı,Sivas,Tarihî yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,
-T3-126,Deveciler Hanı,Tokat,Tarihî yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,
+T3-126,Deveciler Hanı,Tokat,Tarihî yapı,EKLENDİ Y1636,Han bugün butik otel; dış cephe serbest,Vakıflar/DHA/LonelyPlanet
 T3-127,TOGÜ-Biyoçeşitlilik Müzesi,Tokat,Diğer özel müze,EKLE (ziyaret düzeni teyitli),"Kurum müzesi; randevulu olabilir, ziyaret koşulu doğrulanıp eklenecek.",Bakanlık Özel Müzeler listesi
 T3-128,Alaca Han,Trabzon,Tarihî yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,
 T3-129,DSİ Taşkın Müzesi,Trabzon,Diğer özel müze,EKLE (ziyaret düzeni teyitli),"Kurum müzesi; randevulu olabilir, ziyaret koşulu doğrulanıp eklenecek.",Bakanlık Özel Müzeler listesi
