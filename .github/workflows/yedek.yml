@@ -62,7 +62,7 @@ jobs:
           openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -in yedek.tar.gz -out yedek-$(date -u +%Y%m%d).tar.gz.enc -pass env:YS
           rm -rf y yedek.tar.gz
           ls -la *.enc
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: yedek-${{ github.run_number }}
           path: '*.enc'

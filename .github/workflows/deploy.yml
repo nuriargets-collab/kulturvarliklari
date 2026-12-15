@@ -28,7 +28,7 @@ jobs:
       contents: read
       actions: read
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           fetch-depth: 10
       - name: Ayarları kontrol et
@@ -154,7 +154,7 @@ jobs:
         id: f1
         if: steps.yol.outputs.mod == 'eski' || steps.tek.outcome == 'failure'
         continue-on-error: true
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        uses: SamKirkland/FTP-Deploy-Action@8e83cea8672e3fbcbb9fdafff34debf6ae4c5f65 # v4.3.5
         with:
           server: ${{ steps.ayar.outputs.host }}
           username: ${{ steps.ayar.outputs.user }}
@@ -179,7 +179,7 @@ jobs:
         id: f2
         if: steps.f1.outcome == 'failure'
         continue-on-error: true
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        uses: SamKirkland/FTP-Deploy-Action@8e83cea8672e3fbcbb9fdafff34debf6ae4c5f65 # v4.3.5
         with:
           server: ${{ steps.ayar.outputs.host }}
           username: ${{ steps.ayar.outputs.user }}
@@ -204,7 +204,7 @@ jobs:
         id: f3
         if: steps.f1.outcome == 'failure' && steps.f2.outcome == 'failure'
         continue-on-error: true
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        uses: SamKirkland/FTP-Deploy-Action@8e83cea8672e3fbcbb9fdafff34debf6ae4c5f65 # v4.3.5
         with:
           server: ${{ steps.ayar.outputs.host }}
           username: ${{ steps.ayar.outputs.user }}
