@@ -57,10 +57,10 @@ T2-033,Homa (Gümüşsu) Şelalesi,Denizli,Şelale,EKLE (sırayla doğrulanıp e
 T2-135,Sakızcılar Asmaaltı Şelalesi,Denizli,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/denizli/gezilecekyer/sakizcilar-asma-alti-aglayan-kaya-selalesi
 T2-136,Sebastapolis Antik Kenti,Denizli,Ören Yeri,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/denizli/gezilecekyer/sebastapolis-antik-kenti
 T2-034,Melik Ahmet Paşa Cami,Diyarbakır,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/diyarbakir/gezilecekyer/melk-ahmet-cam
-T2-035,Aydınpınar Şelalesi Tabiat Parkı,Düzce,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/duzce/gezilecekyer/aydinpinar-selaleler
-T2-137,Harmankaya Şelalesi,Düzce,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/duzce/gezilecekyer/cumayer-harmankaya-selales
-T2-138,Saklıkent Şelalesi,Düzce,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/duzce/gezilecekyer/saklikent-selalesi-1
-T2-036,Yoğunpelit Şelalesi,Düzce,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/duzce/gezilecekyer/yogunpelit-selalesi-1
+T2-035,Aydınpınar Şelalesi Tabiat Parkı,Düzce,Şelale,EKLENDİ,Sitede Y1616,https://www.kulturportali.gov.tr/turkiye/duzce/gezilecekyer/aydinpinar-selaleler
+T2-137,Harmankaya Şelalesi,Düzce,Şelale,EKLENDİ,Sitede Y1617,https://www.kulturportali.gov.tr/turkiye/duzce/gezilecekyer/cumayer-harmankaya-selales
+T2-138,Saklıkent Şelalesi,Düzce,Şelale,EKLENDİ,Sitede Y1618 (nokta yaklaşık),https://www.kulturportali.gov.tr/turkiye/duzce/gezilecekyer/saklikent-selalesi-1
+T2-036,Yoğunpelit Şelalesi,Düzce,Şelale,BEKLET,Kaynaklarda yalnızca köy ve genel tanım var; şelalenin yeri ve ulaşımı doğrulanamadı.,https://www.kulturportali.gov.tr/turkiye/duzce/gezilecekyer/yogunpelit-selalesi-1
 T2-037,Ayşekadın Camii,Edirne,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/edirne/gezilecekyer/aysekadin-camii
 T2-139,Erikli Plajı,Edirne,Koy & Plaj,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/edirne/gezilecekyer/erikli-plaji
 T2-038,Sori Şelalesi,Elâzığ,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/elazig/gezilecekyer/sori-selalesi
@@ -122,9 +122,9 @@ T2-082,Karaoluk Şelalesi,Ordu,Şelale,EKLE (sırayla doğrulanıp eklenecek),Si
 T2-081,Ohtamış Şelalesi,Ordu,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/ordu/gezilecekyer/ohtamis-selalesi
 T2-083,Karaçay Şelalesi ve Mesire Yeri,Osmaniye,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/osmaniye/gezilecekyer/karacay-selalesi-ve-mesire-yeri
 T2-084,Deli Göl,Rize,Göl,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/rize/gezilecekyer/deli-gol
-T2-086,Doğançay Şelalesi,Sakarya,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/sakarya/gezilecekyer/dogancay-selalesi
-T2-085,Poyrazlar Gölü,Sakarya,Göl,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/sakarya/gezilecekyer/poyrazlar-golu
-T2-087,Soğucak Şelalesi,Sakarya,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/sakarya/gezilecekyer/sogucak-selalesi
+T2-086,Doğançay Şelalesi,Sakarya,Şelale,EKLENDİ,Sitede Y1619,https://www.kulturportali.gov.tr/turkiye/sakarya/gezilecekyer/dogancay-selalesi
+T2-085,Poyrazlar Gölü,Sakarya,Göl,EKLENDİ,Sitede Y1621,https://www.kulturportali.gov.tr/turkiye/sakarya/gezilecekyer/poyrazlar-golu
+T2-087,Soğucak Şelalesi,Sakarya,Şelale,EKLENDİ,Sitede Y1620 (nokta: yayla),https://www.kulturportali.gov.tr/turkiye/sakarya/gezilecekyer/sogucak-selalesi
 T2-088,Şahinkaya Kanyonu,Samsun,Kanyon,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/samsun/gezilecekyer/sahinkaya-kanyonu
 T2-089,Yaşar Doğu Müze Evi,Samsun,Müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/samsun/gezilecekyer/yasar-dogu-muze-evi
 T2-090,Kızılkoyun Nekropolü,Şanlıurfa,Ören Yeri,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/sanliurfa/gezilecekyer/kizilkoyun-nekropolu
