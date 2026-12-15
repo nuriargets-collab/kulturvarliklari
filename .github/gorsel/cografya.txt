@@ -1615,3 +1615,4 @@ Y1688|39.93830|32.86267|5.0|Kelime Müzesi
 Y1689|41.08266|29.05345|5.0|Aşiyan Müzesi
 Y1690|41.02679|28.97273|5.0|500. Yıl Vakfı Türk Musevileri Müzesi
 Y1691|41.10337|28.99095|5.0|Galatasaray Stadyum Müzesi
+Y1692|40.91675|29.22031|5.0|Kartal Belediyesi Masal Müzesi
