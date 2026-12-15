@@ -7,7 +7,7 @@ T2-005,Bininler Kaya Evleri,Afyonkarahisar,Ören Yeri,BEKLET,Web aramasında do�
 T2-004,Emre Gölü,Afyonkarahisar,Göl,EKLENDİ Y1666,Frig Vadisi TP,AA/NTV
 T2-007,Diyadin Kanyonu,Ağrı,Kanyon,BEKLET,Konum bulunamadı,https://www.kulturportali.gov.tr/turkiye/agri/gezilecekyer/diyadin-kanyonu
 T2-006,Hamur Kümbeti,Ağrı,Dini Yapı,EKLENDİ Y1721,konum yaklaşık,https://www.kulturportali.gov.tr/turkiye/agri/gezilecekyer/hamur-kumbeti
-T2-008,Çanlı Kilise,Aksaray,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/aksaray/gezilecekyer/canli-kilise
+T2-008,Çanlı Kilise,Aksaray,Dini Yapı,EKLENDİ Y1728,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/aksaray/gezilecekyer/canli-kilise
 T2-009,Boraboy Gölü,Amasya,Göl,EKLENDİ Y1640,"Tabiat parkı, tesisler",Amasya İKTM/Wikipedia
 T2-010,Ağaç Ayak Cami,Ankara,Dini Yapı,BEKLET,"Cami duvarları yıkıldı, kullanılamaz durumda (haber)",https://www.kulturportali.gov.tr/turkiye/ankara/gezilecekyer/agac-ayak-camii-1
 T2-114,Ankara Vakıf Eserleri Müzesi,Ankara,Müze,EKLENDİ Y1682,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/ankara/gezilecekyer/ankara-vakif-eserler-muzes
@@ -33,7 +33,7 @@ T2-020,Sırakayalar Şelalesi,Bayburt,Şelale,EKLENDİ Y1645,Çevre düzenlemesi
 T2-022,Harmankaya Kanyonu,Bilecik,Kanyon,EKLENDİ Y1707,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/bilecik/gezilecekyer/harmankaya-kanyonu
 T2-023,Çır Şelalesi,Bingöl,Şelale,EKLENDİ Y1722,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/bingol/gezilecekyer/cir-selalesi
 T2-024,Gerendal Gölü,Bingöl,Göl,BEKLET,Konum bulunamadı,https://www.kulturportali.gov.tr/turkiye/bingol/gezilecekyer/gerendal-golu
-T2-025,Gökmeydan Camii,Bitlis,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/bitlis/gezilecekyer/gokmeydan-camii
+T2-025,Gökmeydan Camii,Bitlis,Dini Yapı,EKLENDİ Y1729,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/bitlis/gezilecekyer/gokmeydan-camii
 T2-026,Darkaya Şelalesi,Bolu,Şelale,BEKLET,Konum bulunamadı,https://www.kulturportali.gov.tr/turkiye/bolu/gezilecekyer/darkaya-selalesi
 T2-123,Kocaçatak Şelalesi,Burdur,Şelale,BEKLET,Web aramasında doğrulanabilir kaynak bulunamadı,https://www.kulturportali.gov.tr/turkiye/burdur/gezilecekyer/kocacatak-selalesi
 T2-124,Milyos (Milias) Ören Yeri,Burdur,Ören Yeri,EKLENDİ Y1668,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/burdur/gezilecekyer/milyos--milias--oren-yeri
@@ -48,7 +48,7 @@ T2-130,Celal Bayar Müzesi,Bursa,Müze,EKLENDİ,Sitede Y1615,https://www.kulturp
 T2-131,Kösehoroz Şelalesi,Bursa,Şelale,EKLENDİ,Sitede Y1612 (nokta: yürüyüşün başladığı köy),https://www.kulturportali.gov.tr/turkiye/bursa/gezilecekyer/kosehoroz-selalesi
 T2-132,Küreklidere Şelalesi,Bursa,Şelale,EKLENDİ,Sitede Y1611,https://www.kulturportali.gov.tr/turkiye/bursa/gezilecekyer/kureklidere-selalesi
 T2-133,Saitabat Şelalesi,Bursa,Şelale,EKLENDİ,Sitede Y1610,https://www.kulturportali.gov.tr/turkiye/bursa/gezilecekyer/saitabat-selalesi
-T2-029,Çanakkale Kent Müzesi ve Arşivi,Çanakkale,Müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/canakkale/gezilecekyer/canakkale-kent-muzesi-ve-arsivi
+T2-029,Çanakkale Kent Müzesi ve Arşivi,Çanakkale,Müze,BEKLET,Konum bulunamadı,https://www.kulturportali.gov.tr/turkiye/canakkale/gezilecekyer/canakkale-kent-muzesi-ve-arsivi
 T2-134,Hüyük Yeraltı Şehri,Çankırı,Yeraltı Şehri,BEKLET,Koordinat bulunamadı,https://www.kulturportali.gov.tr/turkiye/cankiri/gezilecekyer/huyuk-yeralti-sehri
 T2-030,Sakaeli Kaya Mezarları,Çankırı,Ören Yeri,BEKLET,Kaya mezarlarına özgü kaynak/konum doğrulanamadı (bölgede peribacası haberleri var),https://www.kulturportali.gov.tr/turkiye/cankiri/gezilecekyer/sakaeli-kaya-mezarlari-ve-peri-bacasi-olusumlari
 T2-031,İncesu Kanyonu,Çorum,Kanyon,EKLENDİ Y1711,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/corum/gezilecekyer/ncesu-kanyonu
@@ -56,7 +56,7 @@ T2-032,Güney Şelalesi,Denizli,Şelale,EKLENDİ Y1700,Sitede eş kayıt bulunma
 T2-033,Homa (Gümüşsu) Şelalesi,Denizli,Şelale,BEKLET,Koordinat bulunamadı,https://www.kulturportali.gov.tr/turkiye/denizli/gezilecekyer/homa-gumus-su-selalesi
 T2-135,Sakızcılar Asmaaltı Şelalesi,Denizli,Şelale,EKLENDİ Y1701,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/denizli/gezilecekyer/sakizcilar-asma-alti-aglayan-kaya-selalesi
 T2-136,Sebastapolis Antik Kenti,Denizli,Ören Yeri,İLİŞKİLENDİR,Sitede Y376 Sebastopolis Antik Kenti olarak mevcut (mükerrer),https://www.kulturportali.gov.tr/turkiye/denizli/gezilecekyer/sebastapolis-antik-kenti
-T2-034,Melik Ahmet Paşa Cami,Diyarbakır,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/diyarbakir/gezilecekyer/melk-ahmet-cam
+T2-034,Melik Ahmet Paşa Cami,Diyarbakır,Dini Yapı,İLİŞKİLENDİR,Mevcut Y1286 Melek Ahmet Paşa Camii,https://www.kulturportali.gov.tr/turkiye/diyarbakir/gezilecekyer/melk-ahmet-cam
 T2-035,Aydınpınar Şelalesi Tabiat Parkı,Düzce,Şelale,EKLENDİ,Sitede Y1616,https://www.kulturportali.gov.tr/turkiye/duzce/gezilecekyer/aydinpinar-selaleler
 T2-137,Harmankaya Şelalesi,Düzce,Şelale,EKLENDİ,Sitede Y1617,https://www.kulturportali.gov.tr/turkiye/duzce/gezilecekyer/cumayer-harmankaya-selales
 T2-138,Saklıkent Şelalesi,Düzce,Şelale,EKLENDİ,Sitede Y1618 (nokta yaklaşık),https://www.kulturportali.gov.tr/turkiye/duzce/gezilecekyer/saklikent-selalesi-1
@@ -64,7 +64,7 @@ T2-036,Yoğunpelit Şelalesi,Düzce,Şelale,BEKLET,Kaynaklarda yalnızca köy ve
 T2-037,Ayşekadın Camii,Edirne,Dini Yapı,EKLENDİ Y1655,1468 kitabe,TDV İA
 T2-139,Erikli Plajı,Edirne,Koy & Plaj,EKLENDİ Y1657,Halk plajı ücretsiz,https://www.kulturportali.gov.tr/turkiye/edirne/gezilecekyer/erikli-plaji
 T2-038,Sori Şelalesi,Elâzığ,Şelale,BEKLET,Konum bulunamadı,https://www.kulturportali.gov.tr/turkiye/elazig/gezilecekyer/sori-selalesi
-T2-039,Abrenk Kilisesi,Erzincan,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/erzincan/gezilecekyer/abrenk-kilisesi
+T2-039,Abrenk Kilisesi,Erzincan,Dini Yapı,EKLENDİ Y1730,konum yaklaşık; Tercan/Üçpınar,https://www.kulturportali.gov.tr/turkiye/erzincan/gezilecekyer/abrenk-kilisesi
 T2-040,Caferiye Cami,Erzurum,Dini Yapı,EKLENDİ Y1703,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/erzurum/gezilecekyer/caferiye-cami
 T2-140,ESOGÜ Zooloji Müzesi,Eskişehir,Müze,BEKLET,Üniversite müzesi; ziyaret düzeni doğrulanamadı,https://www.kulturportali.gov.tr/turkiye/eskisehir/gezilecekyer/esogu-zooloji-muzesi
 T2-041,Fethiye Örenyeri,Eskişehir,Ören Yeri,BEKLET,Ziyaret düzeni/konum doğrulanamadı,https://www.kulturportali.gov.tr/turkiye/eskisehir/gezilecekyer/fethiye-nleronu-orenyeri
@@ -79,7 +79,7 @@ T2-045,İmera Manastırı,Gümüşhane,Dini Yapı,EKLENDİ Y1641,2020 kısmi res
 T2-047,Ava Ore Şelalesi,Hakkari,Şelale,EKLENDİ Y1723,konum yaklaşık,https://www.kulturportali.gov.tr/turkiye/hakkari/gezilecekyer/ava-ore-selalesi
 T2-046,Kaval Şelalesi,Hakkari,Şelale,EKLENDİ Y1724,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/hakkari/gezilecekyer/kaval-selalesi
 T2-048,Hatay Şehir Müzesi,Hatay,Müze,BEKLET,Deprem sonrası kurum durumu belirsiz.,https://www.kulturportali.gov.tr/turkiye/hatay/gezilecekyer/hatay-sehir-muzesi
-T2-049,Gökkuşağı Tepeleri,Iğdır,Doğal Alan,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/igdir/gezilecekyer/gokkusagi-tepeleri-
+T2-049,Gökkuşağı Tepeleri,Iğdır,Doğal Alan,BEKLET,Konum bulunamadı,https://www.kulturportali.gov.tr/turkiye/igdir/gezilecekyer/gokkusagi-tepeleri-
 T2-050,Hoyran Kaya Mezarları,Isparta,Ören Yeri,EKLENDİ Y1713,konum yaklaşık,https://www.kulturportali.gov.tr/turkiye/isparta/gezilecekyer/hoyran-kaya-mezarlari-
 T2-052,Aşiyan Müzesi,İstanbul,Müze,EKLENDİ Y1689,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/istanbul/gezilecekyer/asiyan-muzesi
 T2-051,Doğançay Müzesi,İstanbul,Müze,BEKLET,Müzenin kapalı olduğu bildiriliyor (Birlik köşe yazısı),https://www.kulturportali.gov.tr/turkiye/istanbul/gezilecekyer/dogancay-muzesi
@@ -89,12 +89,12 @@ T2-145,Yedikuyular Kayak Merkezi,Kahramanmaraş,Kayak Merkezi,EKLENDİ Y1715,Sit
 T2-056,Bulak / Mencilis Mağarası,Karabük,Doğal Alan,EKLENDİ,Sitede Y1626,https://www.kulturportali.gov.tr/turkiye/karabuk/gezilecekyer/bulak-mencilis-magarasi
 T2-055,Şeker Kanyonu,Karabük,Kanyon,EKLENDİ,Sitede Y1627,https://www.kulturportali.gov.tr/turkiye/karabuk/gezilecekyer/seker-kanyonu
 T2-155,Yenice Ormanları Doğa Yürüyüş Parkurları,Karabük,Yürüyüş Rotası,İLİŞKİLENDİR,Şeker Kanyonu (Y1627) sayfasında Yenice Ormanları parkurlarıyla birlikte anıldı; ayrı sayfa açılmadı.,https://yenice.gov.tr/doga-ve-turizm
-T2-057,Çeşmeli Kilise,Karaman,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/karaman/gezilecekyer/cesmeli-kilise
+T2-057,Çeşmeli Kilise,Karaman,Dini Yapı,EKLENDİ Y1731,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/karaman/gezilecekyer/cesmeli-kilise
 T2-058,Aygır Gölü,Kars,Göl,EKLENDİ Y1725,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/kars/gezilecekyer/aygir-golu-
-T2-059,Sepetçioğlu Konağı,Kastamonu,Kale & Tarihi Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/kastamonu/gezilecekyer/sepetcoglu-konagi
+T2-059,Sepetçioğlu Konağı,Kastamonu,Kale & Tarihi Yapı,BEKLET,Ziyaret durumu/işlevi doğrulanmadı,https://www.kulturportali.gov.tr/turkiye/kastamonu/gezilecekyer/sepetcoglu-konagi
 T2-060,Gülük Camii,Kayseri,Dini Yapı,İLİŞKİLENDİR,"Mevcut ""Kölük Camii"" ile aynı yapı",https://www.kulturportali.gov.tr/turkiye/kayseri/gezilecekyer/guluk-camii
-T2-061,Cüneyne Cami,Kilis,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/kilis/gezilecekyer/cuneyne
-T2-062,Ceritkale Kaya Mezarları,Kırıkkale,Ören Yeri,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/kirikkale/gezilecekyer/ceritkale-kaya-mezarlari
+T2-061,Cüneyne Cami,Kilis,Dini Yapı,EKLENDİ Y1732,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/kilis/gezilecekyer/cuneyne
+T2-062,Ceritkale Kaya Mezarları,Kırıkkale,Ören Yeri,EKLENDİ Y1733,konum yaklaşık,https://www.kulturportali.gov.tr/turkiye/kirikkale/gezilecekyer/ceritkale-kaya-mezarlari
 T2-063,Kapan Camii,Kırklareli,Dini Yapı,BEKLET,Tarihi niteliği kaynakla doğrulanamadı,https://www.kulturportali.gov.tr/turkiye/kirklareli/gezilecekyer/kapan-camii
 T2-146,Dulkadirli Yer Altı Şehri,Kırşehir,Yeraltı Şehri,EKLENDİ Y1716,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/kirsehir/gezilecekyer/dulkadrl--yer-alti-sehr
 T2-064,Kapucu Camii,Kırşehir,Dini Yapı,BEKLET,Konum bulunamadı,https://www.kulturportali.gov.tr/turkiye/kirsehir/gezilecekyer/kapucu-cam
@@ -106,21 +106,21 @@ T2-067,Vasada Antik Tiyatrosu,Konya,Ören Yeri,EKLENDİ Y1726,Sitede eş kayıt 
 T2-068,Çinili Camii,Kütahya,Dini Yapı,BEKLET,Cami yıkılıp aslına uygun yeniden inşa sürecinde (çiniler söküldü),https://www.kulturportali.gov.tr/turkiye/kutahya/gezilecekyer/cnl-cam
 T2-070,Girmana Kanyonu,Malatya,Kanyon,EKLENDİ Y1705,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/malatya/gezilecekyer/girmana-kanyonu
 T2-069,Günpınar Şelalesi,Malatya,Şelale,EKLENDİ Y1704,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/malatya/gezilecekyer/gunpinar-selalesi
-T2-071,İvaz Paşa Camii,Manisa,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/manisa/gezilecekyer/vaz-pasa-camii
-T2-072,Emineddin Külliyesi,Mardin,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/mardin/gezilecekyer/emineddin-kulliyesi
+T2-071,İvaz Paşa Camii,Manisa,Dini Yapı,EKLENDİ Y1734,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/manisa/gezilecekyer/vaz-pasa-camii
+T2-072,Emineddin Külliyesi,Mardin,Dini Yapı,BEKLET,Konum bulunamadı,https://www.kulturportali.gov.tr/turkiye/mardin/gezilecekyer/emineddin-kulliyesi
 T2-074,Cambazlı Kilisesi,Mersin,Dini Yapı,EKLENDİ Y1677,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/mersin/gezilecekyer/cambazli-kilisesi
 T2-073,Emirler Ören Yeri,Mersin,Ören Yeri,BEKLET,Müzenin güncel açıklığı doğrulanamadı (yalnız Wikipedia),https://www.kulturportali.gov.tr/turkiye/mersin/gezilecekyer/emirler-orenyeri-ve-kent-ormani-muzesi
 T2-076,Hippou Kome Antik Kenti,Muğla,Ören Yeri,BEKLET,Konum bulunamadı,https://www.kulturportali.gov.tr/turkiye/mugla/gezilecekyer/hippokome
 T2-075,Mobolla Antik Kenti,Muğla,Ören Yeri,BEKLET,Konum bulunamadı,https://www.kulturportali.gov.tr/turkiye/mugla/gezilecekyer/mabolla-mobollaantik-kenti
-T2-077,Mercimekkale Höyüğü,Muş,Ören Yeri,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/mus/gezilecekyer/mercimekkale-hoyugu-
-T2-078,Aziz Theodore Kilisesi,Nevşehir,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/nevsehir/gezilecekyer/tagar-st-theodore-kilisesi189994
-T2-079,Karatlı Kuş Kayası Kaya Mezarları,Niğde,Ören Yeri,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/nigde/gezilecekyer/karatli-kus-kayasi-kaya-mezarlari
+T2-077,Mercimekkale Höyüğü,Muş,Ören Yeri,BEKLET,Höyük tamamen toprakla örtülü; görülebilir kalıntı yok,https://www.kulturportali.gov.tr/turkiye/mus/gezilecekyer/mercimekkale-hoyugu-
+T2-078,Aziz Theodore Kilisesi,Nevşehir,Dini Yapı,EKLENDİ Y1735,Tağar Kilisesi,https://www.kulturportali.gov.tr/turkiye/nevsehir/gezilecekyer/tagar-st-theodore-kilisesi189994
+T2-079,Karatlı Kuş Kayası Kaya Mezarları,Niğde,Ören Yeri,EKLENDİ Y1736,konum yaklaşık,https://www.kulturportali.gov.tr/turkiye/nigde/gezilecekyer/karatli-kus-kayasi-kaya-mezarlari
 T2-080,Çamaş Kanyonu,Ordu,Kanyon,BEKLET,Turizm altyapı çalışmaları sürüyor; güvenilir koordinat yok,Aydınlık 2026/Hürriyet DN
 T2-149,Kadıncık Şelalesi,Ordu,Şelale,BEKLET,Şelale hakkında yer/erişim bilgisi yetersiz,https://www.kulturportali.gov.tr/turkiye/ordu/gezilecekyer/kadincik-selalesi
 T2-150,Kapılı (Cıngırt) Kazankaya Şelaleleri,Ordu,Şelale,BEKLET,Güncel kaynak/koordinat bulunamadı,https://www.kulturportali.gov.tr/turkiye/ordu/gezilecekyer/kapili-cingirt-kazankaya-selaleleri
 T2-082,Karaoluk Şelalesi,Ordu,Şelale,EKLENDİ Y1634,"Çiseli adıyla; ücretsiz, her gün",AA/Haber7
 T2-081,Ohtamış Şelalesi,Ordu,Şelale,EKLENDİ Y1633,"30 m, Ulubey; ziyarete açık",AA/Ordu İKTM
-T2-083,Karaçay Şelalesi ve Mesire Yeri,Osmaniye,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/osmaniye/gezilecekyer/karacay-selalesi-ve-mesire-yeri
+T2-083,Karaçay Şelalesi ve Mesire Yeri,Osmaniye,Şelale,EKLENDİ Y1737,konum yaklaşık,https://www.kulturportali.gov.tr/turkiye/osmaniye/gezilecekyer/karacay-selalesi-ve-mesire-yeri
 T2-084,Deli Göl,Rize,Göl,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/rize/gezilecekyer/deli-gol
 T2-086,Doğançay Şelalesi,Sakarya,Şelale,EKLENDİ,Sitede Y1619,https://www.kulturportali.gov.tr/turkiye/sakarya/gezilecekyer/dogancay-selalesi
 T2-085,Poyrazlar Gölü,Sakarya,Göl,EKLENDİ,Sitede Y1621,https://www.kulturportali.gov.tr/turkiye/sakarya/gezilecekyer/poyrazlar-golu
