@@ -1578,3 +1578,7 @@ Y1651|37.06132|37.37713|5.0|Gaziantep Oyun ve Oyuncak Müzesi
 Y1652|37.06373|37.38010|5.0|Ömeriye Camii
 Y1653|37.06477|37.38421|5.0|Baklava Müzesi (Millet Hanı)
 Y1654|37.05840|37.38608|5.0|Şire Han
+Y1655|41.67128|26.56367|5.0|Ayşekadın Camii
+Y1656|40.84962|26.63796|5.0|Keşan Kent Müzesi
+Y1658|39.29980|31.49403|5.0|M.S.Ö. Hava ve Uzay Müzesi
+Y1657|40.61437|26.47148|5.0|Erikli Plajı
