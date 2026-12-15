@@ -31,6 +31,8 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           fetch-depth: 10
+      - name: Arama dizini ve dil metinleri (metinler.json'dan)
+        run: python3 .github/scripts/metin_bol.py || echo "::warning::metin_bol çalışmadı; depodaki ara.json/metin kullanılacak"
       - name: Ayarları kontrol et
         id: ayar
         env:
