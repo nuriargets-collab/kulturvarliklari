@@ -1623,3 +1623,6 @@ Y1696|36.75749|32.15328|5.0|Uçansu Şelalesi (Gündoğmuş)
 Y1697|36.55604|32.19412|5.0|Dim Çayı
 Y1698|36.99612|35.32430|5.0|Bahri Paşa Çeşmesi
 Y1699|36.98846|35.33193|5.0|Adana Sinema Müzesi
+Y1700|38.11963|29.06103|5.0|Güney Şelalesi
+Y1701|38.02732|29.27190|5.0|Sakızcılar Asmaaltı Şelalesi (Ağlayan Kaya)
+Y1702|40.17732|28.96985|5.0|Mysia (Nilüfer Belediyesi) Fotoğraf Müzesi
