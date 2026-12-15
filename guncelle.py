@@ -59,7 +59,7 @@ class Ekle:
             return re.sub(r'[^a-z0-9]', '', re.sub(r'\(.*?\)', '', t))
         for x in self.K:
             for y in data:
-                if y['sid'] == x['sid']:
+                if y['sid'] == x['sid'] or y['sid'] in x.get('ayri', ()):
                     continue
                 if y['slug'] == x['slug'] or (sade(y['name']) == sade(x['name'])) or \
                    (y['city'] == x['city'] and min(len(sade(y['name'])), len(sade(x['name']))) > 6 and

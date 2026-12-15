@@ -1,0 +1,121 @@
+# 77. grup: şelale, göl, kanyon, longoz (GPT eksik yerler 1. tur, doğrulandı 15.12.2026)
+# Konumlar: OpenStreetMap/Nominatim. Kaynaklar: Tarım ve Orman Bak. (DKMP), KTB/Kültür Portalı, il kültür müdürlükleri,
+# AA/DHA/İHA, Wikipedia, showcaves.com, Lonely Planet, DergiPark, BirdLife IBA bilgi sayfası.
+def _n(en, de, es, ar, zh, hi, ja):
+    return dict(en=en, de=de, es=es, ar=ar, zh=zh, hi=hi, ja=ja)
+
+K = [
+dict(
+ sid='Y1579', slug='ulukaya-selalesi', name='Ulukaya Şelalesi', city='Bartın', region='Karadeniz',
+ type='Şelale', sub='Şelale', lat=41.67119, lng=32.76315, img=None, kod='DOGA',
+ konum='Ulus, Ulukaya köyü (Küre Dağları Milli Parkı)', donem='Doğal Alan',
+ n=_n('Ulukaya Waterfall', 'Ulukaya-Wasserfall', 'Cascada de Ulukaya', 'شلال أولوكايا', '乌卢卡亚瀑布', 'उलुकाया जलप्रपात', 'ウルカヤの滝'),
+ texts=dict(
+  tr="Ulukaya Şelalesi, Bartın'ın Ulus ilçesine bağlı Ulukaya köyünde, Küre Dağları Milli Parkı sınırları içinde yer alır. Bir kaya oyuğundan çıkan su yaklaşık 25 metre yükseklikten dökülür ve yaklaşık 1 kilometre uzunluğundaki dar bir kanyondan geçerek Ulus Çayı'na ulaşır. Yörede anlatılan bir efsaneye göre burası, aşk tanrısı Eros'un eşini dönüştürdüğü yerdir; bu yüzden şelale \"aşk acısını dindiren şelale\" adıyla tanıtılır. Kanyon ve şelale \"kesin korunacak hassas alan\" olarak tescil edilmiştir ve tepeden izlemek için bir seyir terası yapılmıştır. Ulus ilçe merkezine yaklaşık 17 kilometre uzaklıktadır. Şelale aynı zamanda Ulus'un içme suyu kaynağıdır; kurak yazlarda debisi belirgin biçimde azalabilir.",
+  en="Ulukaya Waterfall is in the village of Ulukaya in the Ulus district of Bartın, within Küre Mountains National Park. Water emerging from a rock cavity falls about 25 metres and then runs through a narrow canyon about 1 km long to the Ulus Stream. According to a local legend this is where Eros, god of love, transformed his wife, so the falls are promoted as \"the waterfall that heals heartache\". The canyon and falls are registered as a strictly protected sensitive area, and a viewing terrace has been built to look down on them. It is about 17 km from the centre of Ulus. The waterfall also supplies Ulus with drinking water, and in dry summers its flow can drop markedly.",
+  de="Wasserfall bei Ulukaya (Ulus, Bartın) im Küre-Gebirge-Nationalpark: Wasser tritt aus einer Felshöhle, fällt etwa 25 m und durchfließt eine schmale Schlucht; Aussichtsterrasse, im Sommer oft wasserarm.",
+  es="Cascada de Ulukaya (Ulus, Bartın), en el Parque Nacional de los Montes Küre: el agua brota de una cavidad, cae unos 25 m y recorre un estrecho cañón; mirador, con poco caudal en veranos secos.",
+  ar="شلال في قرية أولوكايا بقضاء أولوس (بارتين) داخل منتزه جبال كوره الوطني: تخرج المياه من تجويف صخري وتسقط نحو 25 مترًا ثم تعبر واديًا ضيقًا؛ فيه مصطبة مشاهدة.",
+  zh="位于巴尔腾省乌卢斯县乌卢卡亚村、居雷山国家公园内的瀑布：水从岩洞涌出，落差约25米，再流经狭窄峡谷；设有观景台，干旱夏季水量较少。",
+  hi="बार्तिन के उलुस ज़िले में उलुकाया गाँव के पास क्युरे पर्वत राष्ट्रीय उद्यान में जलप्रपात: चट्टान की गुफा से निकला पानी लगभग 25 मीटर गिरकर संकरी घाटी से बहता है; दर्शन-छज्जा है।",
+  ja="バルトゥン県ウルス郡ウルカヤ村、キュレ山地国立公園内の滝。岩の穴から湧く水が約25m落ち、細い峡谷を流れる。展望テラスがあり、乾燥した夏は水量が減る。")),
+dict(
+ sid='Y1580', slug='tarsus-selalesi', name='Tarsus Şelalesi', city='Mersin', region='Akdeniz',
+ type='Şelale', sub='Şelale', lat=36.93331, lng=34.89835, img=None, kod='DOGA',
+ konum='Tarsus, Çağlayan Mahallesi (Berdan Çayı)', donem='Doğal Alan',
+ n=_n('Tarsus Waterfall', 'Wasserfall von Tarsus', 'Cascada de Tarso', 'شلال طرسوس', '塔尔苏斯瀑布', 'तारसुस जलप्रपात', 'タルススの滝'),
+ texts=dict(
+  tr="Tarsus Şelalesi, Mersin'in Tarsus ilçesinde, kent merkezinin birkaç kilometre kuzeyinde, Berdan Çayı üzerinde yer alır. Berdan Çayı, antik çağda Kydnos adıyla bilinen ve tarih boyunca Tarsus'un yaşamını belirleyen akarsudur. Su, geniş bir kaya basamağından yaklaşık 15 metre yükseklikten dökülür. Şelalenin çevresi kent içi bir mesire alanı gibidir; çay bahçeleri, lokantalar ve yürüyüş yerleri bulunur, giriş ücretsizdir. Kent merkezinden dolmuşla kolayca ulaşılabilir. Tarsus'taki Kleopatra Kapısı, St. Paul Kuyusu ve tarihi çarşıyla aynı gün gezilebilir. Debisi kış ve ilkbahar yağışlarıyla artar.",
+  en="Tarsus Waterfall is in the Tarsus district of Mersin, a few kilometres north of the town centre on the Berdan Stream, known in antiquity as the Kydnos (Cydnus), the river that shaped life in Tarsus throughout its history. The water pours about 15 metres over a broad rock step. The area around the falls works as an urban recreation spot, with tea gardens, restaurants and places to walk, and entry is free. It is easy to reach by minibus from the centre, and can be combined in a day with Cleopatra's Gate, St Paul's Well and the old bazaar of Tarsus. Its flow increases with winter and spring rains.",
+  de="Wasserfall am Berdan (antik Kydnos) wenige Kilometer nördlich von Tarsus, etwa 15 m über eine breite Felsstufe; Ausflugsort mit Teegärten und Restaurants, Eintritt frei.",
+  es="Cascada del río Berdan (el antiguo Cidno), a pocos kilómetros al norte de Tarso; cae unos 15 m por un ancho escalón rocoso. Zona de paseo con teterías y restaurantes, entrada libre.",
+  ar="شلال على نهر بردان (كيدنوس قديمًا) على بعد بضعة كيلومترات شمال طرسوس، يسقط نحو 15 مترًا فوق درجة صخرية عريضة؛ متنزه فيه حدائق شاي ومطاعم، والدخول مجاني.",
+  zh="位于塔尔苏斯城北数公里的贝尔丹河（古称基德努斯河）上，河水从宽阔岩阶跌落约15米；周边有茶园和餐馆，免费开放。",
+  hi="तारसुस नगर से कुछ किलोमीटर उत्तर में बेर्दान नदी (प्राचीन किड्नोस) पर जलप्रपात, जो चौड़ी चट्टानी सीढ़ी से लगभग 15 मीटर गिरता है; चाय-बाग़ और भोजनालय, प्रवेश निःशुल्क।",
+  ja="タルスス市街の数km北、ベルダン川（古名キュドノス）にかかる滝。幅広い岩の段を約15m落ちる。周囲はチャイガーデンや食堂のある憩いの場で、入場無料。")),
+dict(
+ sid='Y1581', slug='karagol-savsat', name='Karagöl (Şavşat)', city='Artvin', region='Karadeniz',
+ type='Göl', sub='Göl', lat=41.30814, lng=42.48400, img=None, kod='DOGA',
+ konum='Şavşat, Meşeli köyü yakını (Karagöl-Sahara Milli Parkı)', donem='Doğal Alan', ayri=('GKA01',),
+ n=_n('Lake Karagöl (Şavşat)', 'Karagöl-See (Şavşat)', 'Lago Karagöl (Şavşat)', 'بحيرة قره غول (شافشات)', '卡拉湖（沙夫沙特）', 'कारागोल झील (शावशात)', 'カラギョル湖（シャヴシャト）'),
+ texts=dict(
+  tr="Karagöl, Artvin'in \"sakin şehir\" unvanlı Şavşat ilçesinde, 1994'te ilan edilen Karagöl-Sahara Milli Parkı'nın Karagöl bölümünde yer alan bir dağ gölüdür. Milli park, birbirinden ayrı iki alandan oluşur: ladin ve çam ormanlarıyla çevrili Karagöl çevresi ile Sahara Yaylası. Gölün çevresinde yürüyüş yolları, piknik yerleri ve kamp alanları bulunur; havadan bakıldığında kalbe benzeyen biçimiyle de tanınır. Ormanın suya yansıması her mevsim farklı bir görüntü sunar; sonbahar renkleri özellikle ilgi görür. Şavşat ilçe merkezinden virajlı bir orman yoluyla ulaşılır; kışın yol karla kapanabilir. Borçka'daki Karagöl ile karıştırılmamalıdır; o göl ayrı bir tabiat parkıdır.",
+  en="Karagöl is a mountain lake in the \"cittaslow\" district of Şavşat in Artvin, in the Karagöl section of Karagöl-Sahara National Park, established in 1994. The national park consists of two separate areas: the surroundings of Karagöl, ringed by spruce and pine forest, and the Sahara Plateau. Around the lake are walking paths, picnic spots and camping areas, and from the air the lake is known for its heart-like shape. The forest reflected in the water looks different in every season, and the autumn colours are especially popular. It is reached from the centre of Şavşat on a winding forest road, which can be closed by snow in winter. Do not confuse it with Karagöl in Borçka, which is a separate nature park.",
+  de="Bergsee im Karagöl-Sahara-Nationalpark (seit 1994) bei Şavşat (Artvin), umgeben von Fichten- und Kiefernwald, mit Wanderwegen und Picknickplätzen; nicht zu verwechseln mit dem Karagöl bei Borçka.",
+  es="Lago de montaña del Parque Nacional Karagöl-Sahara (1994), en Şavşat (Artvin), rodeado de abetos y pinos, con senderos y merenderos; no confundir con el Karagöl de Borçka.",
+  ar="بحيرة جبلية في منتزه قره غول–صحارى الوطني (منذ 1994) قرب شافشات (أرتفين)، تحيط بها غابات التنوب والصنوبر وفيها ممرات ومواقع تنزه؛ تختلف عن قره غول بورچقا.",
+  zh="阿尔特温省沙夫沙特县卡拉湖—萨哈拉国家公园（1994年设立）内的高山湖泊，四周云杉松林环绕，有步道和野餐区；与博尔恰的卡拉湖不同。",
+  hi="आर्टविन के शावशात में कारागोल-सहारा राष्ट्रीय उद्यान (1994) की पर्वतीय झील, स्प्रूस और चीड़ के वनों से घिरी, पैदल पथ और पिकनिक स्थल; बोर्चका की कारागोल झील से अलग।",
+  ja="アルトヴィン県シャヴシャトのカラギョル・サハラ国立公園（1994年）にある山の湖。トウヒやマツの森に囲まれ、遊歩道やピクニック場がある。ボルチカのカラギョルとは別。")),
+dict(
+ sid='Y1582', slug='aktas-golu', name='Aktaş Gölü', city='Ardahan', region='Doğu Anadolu',
+ type='Göl', sub='Göl', lat=41.19040, lng=43.16541, img=None, kod='DOGA',
+ konum='Çıldır, Kenarbel köyü (Türkiye–Gürcistan sınırı)', donem='Doğal Alan',
+ n=_n('Lake Aktaş', 'Aktaş-See', 'Lago Aktaş', 'بحيرة آقطاش', '阿克塔什湖', 'अक्ताश झील', 'アクタシュ湖'),
+ texts=dict(
+  tr="Aktaş Gölü, Ardahan'ın Çıldır ilçesinde, Türkiye ile Gürcistan arasındaki sınırın üzerinde yer alan tektonik kökenli bir göldür; gölün bir bölümü Türkiye'de, bir bölümü Gürcistan'dadır. Suyu sodalıdır ve üzerinde irili ufaklı on iki adacık bulunur. Göl, tepeli pelikan gibi nesli tehlike altındaki türlerin de aralarında olduğu pek çok su kuşu için önemli bir üreme ve beslenme alanıdır; göçmen kuşları korumak için Aktaş Sınır Kapısı yolu boyunca yaklaşık 2.600 metrelik ses bariyeri yapılmıştır. Kışın yüzeyi buz tutar. Türkiye kıyısında Kenarbel köyü bulunur; göle Çıldır'dan Aktaş yönüne giden yoldan bakılabilir. Sınır bölgesi olduğundan işaretli askerî alanlara girilmemeli ve fotoğraf çekerken uyarılara uyulmalıdır.",
+  en="Lake Aktaş is a tectonic lake in the Çıldır district of Ardahan, lying on the border between Türkiye and Georgia, so part of it is in each country. Its water is alkaline (soda), and it has twelve small islands. The lake is an important breeding and feeding area for many waterbirds, including endangered species such as the Dalmatian pelican; to protect migratory birds a sound barrier about 2,600 metres long has been built along the road to the Aktaş border gate. In winter its surface freezes. The village of Kenarbel lies on the Turkish shore, and the lake can be viewed from the road running from Çıldır towards Aktaş. As this is a border zone, do not enter marked military areas and follow any warnings when taking photographs.",
+  de="Tektonischer Sodasee an der türkisch-georgischen Grenze bei Çıldır (Ardahan) mit zwölf Inselchen; wichtiges Brutgebiet für Wasservögel wie den Krauskopfpelikan. Grenzgebiet: militärische Zonen nicht betreten.",
+  es="Lago tectónico de aguas sódicas en la frontera turco-georgiana, en Çıldır (Ardahan), con doce islotes; importante zona de cría de aves acuáticas como el pelícano ceñudo. Zona fronteriza: no entrar en áreas militares.",
+  ar="بحيرة تكتونية صودية على الحدود التركية الجورجية قرب چلدر (أردهان) فيها اثنتا عشرة جزيرة صغيرة؛ موطن تكاثر مهم للطيور المائية كالبجع الدلماسي. منطقة حدودية: لا تدخل المناطق العسكرية.",
+  zh="位于阿尔达汉省奇尔德尔县、横跨土耳其与格鲁吉亚边界的构造碱水湖，有十二个小岛；是卷羽鹈鹕等水鸟的重要繁殖地。边境地区，勿进入军事区。",
+  hi="अर्दाहान के चिल्दिर ज़िले में तुर्किये-जॉर्जिया सीमा पर विवर्तनिक सोडा झील, बारह छोटे द्वीप; डालमेशियन पेलिकन जैसे जलपक्षियों का महत्वपूर्ण प्रजनन क्षेत्र। सीमा क्षेत्र: सैन्य क्षेत्रों में न जाएँ।",
+  ja="アルダハン県チュルドゥル郡、トルコとジョージアの国境にまたがる構造湖。ソーダ質の水と12の小島があり、ニシハイイロペリカンなど水鳥の重要な繁殖地。国境地帯のため軍事区域には入らないこと。")),
+dict(
+ sid='Y1583', slug='acigol', name='Acıgöl', city='Afyonkarahisar', region='Ege',
+ type='Göl', sub='Göl', lat=37.82940, lng=29.88380, img=None, kod='DOGA',
+ konum='Dazkırı–Başmakçı (Afyonkarahisar) ve Çardak (Denizli) arası', donem='Doğal Alan',
+ n=_n('Lake Acıgöl', 'Acıgöl-See', 'Lago Acıgöl', 'بحيرة أجي غول', '阿哲湖', 'अजीगोल झील', 'アジュ湖'),
+ texts=dict(
+  tr="Acıgöl, Afyonkarahisar'ın Dazkırı ve Başmakçı ilçeleri ile Denizli'nin Çardak ilçesi arasında uzanan, tektonik kökenli, sığ ve tuzlu bir göldür. Suyundaki sodyum sülfat oranı bakımından Türkiye'de Tuz Gölü'nden sonra ikinci sırada gelir; kıyısında tuz tarlaları bulunur. Göl, flamingoların üreme ve beslenme alanı olmasıyla tanınır ve 160'ın üzerinde kuş türüne ev sahipliği yapar; BirdLife International'ın Önemli Kuş Alanları listesindedir. Yüzölçümü mevsime göre büyük ölçüde değişir: ilkbaharda genişleyen göl yaz sonunda belirgin biçimde küçülür. Son yıllarda yaşanan kuraklık nedeniyle bazı kıyılarda su bir kilometreye kadar çekilmiştir. Göl, İzmir–Afyonkarahisar kara yolunun Denizli–Dinar arasındaki bölümünden görülebilir; kuş gözlemi için en uygun dönem ilkbahar ve yaz sonudur.",
+  en="Acıgöl is a shallow, salty tectonic lake lying between the Dazkırı and Başmakçı districts of Afyonkarahisar and the Çardak district of Denizli. In sodium sulphate content it ranks second in Türkiye after Lake Tuz, and there are salt pans on its shore. The lake is known as a breeding and feeding ground for flamingos, hosts more than 160 bird species, and is listed by BirdLife International as an Important Bird Area. Its area varies greatly with the seasons: it expands in spring and shrinks markedly by late summer. Recent droughts have made the water retreat by up to a kilometre along some shores. It can be seen from the İzmir–Afyonkarahisar highway between Denizli and Dinar; spring and late summer are the best times for birdwatching.",
+  de="Flacher Salzsee zwischen Afyonkarahisar und Denizli, nach dem Tuz Gölü der zweitreichste an Natriumsulfat; Brutgebiet von Flamingos und über 160 Vogelarten, schrumpft im Sommer und durch Dürre.",
+  es="Lago salado y poco profundo entre Afyonkarahisar y Denizli, segundo de Turquía en sulfato sódico tras el lago Tuz; zona de cría de flamencos con más de 160 especies de aves; se reduce en verano y con la sequía.",
+  ar="بحيرة مالحة ضحلة بين أفيون قره حصار ودنيزلي، الثانية في تركيا من حيث كبريتات الصوديوم بعد بحيرة الملح؛ موطن تكاثر للنحام وأكثر من 160 نوعًا من الطيور، وتتقلص صيفًا ومع الجفاف.",
+  zh="位于阿菲永卡拉希萨尔与代尼兹利之间的浅咸水湖，硫酸钠含量仅次于图兹湖；火烈鸟繁殖地，有160多种鸟类，夏季和干旱时面积缩小。",
+  hi="अफ़्योनकाराहिसार और देनिज़्ली के बीच उथली खारी झील, सोडियम सल्फ़ेट में तुज़ झील के बाद दूसरी; राजहंसों का प्रजनन क्षेत्र, 160 से अधिक पक्षी प्रजातियाँ; गर्मी और सूखे में सिकुड़ती है।",
+  ja="アフィヨンカラヒサルとデニズリの間にある浅い塩湖。硫酸ナトリウム含有量はトゥズ湖に次ぐ国内2位。フラミンゴの繁殖地で160種以上の鳥が見られ、夏や干ばつで縮小する。")),
+dict(
+ sid='Y1584', slug='tokatli-kanyonu', name='Tokatlı Kanyonu', city='Karabük', region='Karadeniz',
+ type='Kanyon', sub='Kanyon', lat=41.27384, lng=32.68640, img=None, kod='DOGA',
+ konum='Safranbolu, Tokatlı köyü – İncekaya Su Kemeri', donem='Doğal Alan',
+ n=_n('Tokatlı Canyon', 'Tokatlı-Schlucht', 'Cañón de Tokatlı', 'وادي توكاتلي', '托卡特勒峡谷', 'तोकातली घाटी', 'トカトル渓谷'),
+ texts=dict(
+  tr="Tokatlı Kanyonu, Karabük'ün Safranbolu ilçesinde, tarihi çarşının bulunduğu Gümüş Mahallesi'nden kuzeyde Tokatlı köyüne kadar uzanan bir kanyondur. Kanyonun üzerinde, 18. yüzyılın sonlarında Safranbolulu sadrazam İzzet Mehmet Paşa tarafından onartılan, altı kemerli, 116 metre uzunluğundaki İncekaya Su Kemeri yer alır. Kemerin yanındaki girişten kanyona inen ahşap yürüyüş yolu, kayalıklar ve dere boyunca yaklaşık yirmi dakikalık kolay bir yürüyüş sunar; yürüyüş yolundan su kemeri aşağıdan izlenebilir. Yakınındaki Kristal Teras, kanyonun yaklaşık 80 metre üzerine uzanan cam zeminli bir seyir terasıdır; terastan su kemeri görülmez. Safranbolu merkezine yaklaşık 7 kilometre uzaklıktadır; yürüyüş yolu ve teras ücretlidir.",
+  en="Tokatlı Canyon runs north from Gümüş, the quarter of Safranbolu's historic bazaar, to the village of Tokatlı in Karabük province. Spanning the canyon is the İncekaya Aqueduct, 116 metres long with six arches, restored in the late 18th century by the grand vizier İzzet Mehmet Pasha, a native of Safranbolu. From an entrance beside the aqueduct, a wooden walkway leads down into the canyon for an easy walk of about twenty minutes along the rocks and stream, with views up to the aqueduct. Nearby, the Crystal Terrace is a glass-floored viewing platform about 80 metres above the canyon floor, though the aqueduct cannot be seen from it. It is about 7 km from the centre of Safranbolu; there are fees for the walkway and the terrace.",
+  de="Schlucht nördlich der Altstadt von Safranbolu mit dem İncekaya-Aquädukt (116 m, sechs Bögen, Ende 18. Jh. erneuert); Holzsteg durch die Schlucht und gläserne Aussichtsterrasse etwa 80 m über dem Grund.",
+  es="Cañón al norte del casco histórico de Safranbolu, con el acueducto de İncekaya (116 m, seis arcos, restaurado a fines del s. XVIII); pasarela de madera y mirador de cristal a unos 80 m de altura.",
+  ar="وادٍ شمال البلدة القديمة في صفرانبولو يعبره جسر قناة إنجه قايا (116 مترًا بستة أقواس، رُمّم أواخر القرن 18)؛ ممشى خشبي داخل الوادي ومصطبة زجاجية على ارتفاع نحو 80 مترًا.",
+  zh="位于萨夫兰博卢老城北面的峡谷，跨有因杰卡亚引水渡槽（长116米、六拱，18世纪末修复）；谷中有木栈道，附近有离谷底约80米的玻璃观景台。",
+  hi="सफ़्रानबोलू के पुराने बाज़ार के उत्तर में घाटी, जिस पर इंजेकाया जलसेतु (116 मीटर, छह मेहराब, 18वीं सदी के अंत में मरम्मत) है; घाटी में लकड़ी का पथ और लगभग 80 मीटर ऊँचा काँच का दर्शन-छज्जा।",
+  ja="サフランボル旧市街の北に延びる渓谷。長さ116m・6連アーチのインジェカヤ水道橋（18世紀末修復）が架かる。谷底を歩く木道と、谷底から約80mの高さのガラス床展望台がある。")),
+dict(
+ sid='Y1585', slug='catak-kanyonu', name='Çatak Kanyonu', city='Kastamonu', region='Karadeniz',
+ type='Kanyon', sub='Kanyon', lat=41.65594, lng=33.23554, img=None, kod='DOGA',
+ konum='Azdavay, Karakuşlu köyü yakını (cam seyir terası)', donem='Doğal Alan',
+ n=_n('Çatak Canyon', 'Çatak-Schlucht', 'Cañón de Çatak', 'وادي چاتاق', '恰塔克峡谷', 'चातक घाटी', 'チャタク渓谷'),
+ texts=dict(
+  tr="Çatak Kanyonu, Kastamonu'nun Azdavay ilçesinde, Küre Dağları Milli Parkı içinde, Devrekani Çayı'nın binlerce yılda oyduğu yaklaşık 7 kilometre uzunluğunda derin bir kanyondur. Kanyonun doğu yamacında, Azdavay Belediyesince Eylül 2017'de ziyarete açılan cam zeminli seyir terası, kanyon tabanından yaklaşık 450 metre yüksektedir ve Türkiye'nin en yüksek cam teraslarından biri olarak tanıtılır. Terastan kanyonun büyük bölümü ve çevredeki orman kuşbakışı izlenir. Azdavay ilçe merkezine yaklaşık 7 kilometre uzaklıktadır; araçla terasın yakınına kadar gidilir. Kanyonun içi zor ve donanım gerektiren bir arazidir; ziyaretçilerin büyük çoğunluğu kanyonu terastan izler. Sonbaharda ormanın renkleri özellikle etkileyicidir.",
+  en="Çatak Canyon is a deep gorge about 7 km long in the Azdavay district of Kastamonu, within Küre Mountains National Park, carved over thousands of years by the Devrekani Stream. On its eastern slope, a glass-floored viewing terrace opened by the Azdavay municipality in September 2017 stands about 450 metres above the canyon floor and is promoted as one of the highest glass terraces in Türkiye. From it you look down over much of the canyon and the surrounding forest. It is about 7 km from Azdavay, and you can drive close to the terrace. The canyon floor itself is difficult terrain requiring equipment, so most visitors see it from the terrace. Autumn colours in the forest are especially striking.",
+  de="Rund 7 km lange Schlucht des Devrekani im Küre-Gebirge-Nationalpark bei Azdavay (Kastamonu); gläserne Aussichtsterrasse (seit 2017) etwa 450 m über dem Grund.",
+  es="Cañón de unos 7 km del río Devrekani, en el Parque Nacional de los Montes Küre, en Azdavay (Kastamonu); mirador de cristal (2017) a unos 450 m sobre el fondo.",
+  ar="وادٍ بطول نحو 7 كم حفره جدول دوركاني في منتزه جبال كوره الوطني قرب أزداواي (قسطموني)؛ مصطبة زجاجية (منذ 2017) على ارتفاع نحو 450 مترًا فوق القاع.",
+  zh="卡斯塔莫努省阿兹达瓦伊县居雷山国家公园内德夫雷卡尼溪切出的约7公里长峡谷；2017年开放的玻璃观景台高出谷底约450米。",
+  hi="कस्तामोनु के अज़दावाय ज़िले में क्युरे पर्वत राष्ट्रीय उद्यान में देव्रेकानी धारा की लगभग 7 किमी लंबी घाटी; तल से लगभग 450 मीटर ऊँचा काँच का दर्शन-छज्जा (2017)।",
+  ja="カスタモヌ県アズダヴァイ郡、キュレ山地国立公園内でデヴレカニ川が刻んだ長さ約7kmの峡谷。2017年開設のガラス床展望台は谷底から約450mの高さにある。")),
+dict(
+ sid='Y1586', slug='igneada-longoz-ormanlari-milli-parki', name='İğneada Longoz Ormanları Milli Parkı', city='Kırklareli', region='Marmara',
+ type='Doğal Alan', sub='Doğal Alan', lat=41.82332, lng=27.95650, img=None, kod='DOGA',
+ konum='Demirköy, İğneada', donem='Doğal Alan',
+ n=_n('İğneada Floodplain Forests National Park', 'Nationalpark Auwälder von İğneada', 'Parque Nacional de los Bosques Inundables de İğneada', 'منتزه غابات إغنه أضه الفيضية الوطني',
+      '伊内阿达漫滩森林国家公园', 'इग्नेआदा बाढ़-मैदानी वन राष्ट्रीय उद्यान', 'イーネアダ氾濫原森林国立公園'),
+ texts=dict(
+  tr="İğneada Longoz Ormanları Milli Parkı, Kırklareli'nin Demirköy ilçesinde, Karadeniz kıyısındaki İğneada beldesinin çevresinde yer alır ve 13 Kasım 2007'de milli park ilan edilmiştir. Yaklaşık 3.155 hektarlık park, Istranca (Yıldız) Dağları'ndan denize inen derelerin taşıdığı alüvyonların kıyıda set oluşturmasıyla meydana gelen longoz, yani yılın bir bölümünde sular altında kalan subasar ormanlarını korur. Bu ormanlar Avrupa'nın en iyi korunmuş longozları arasında sayılır. Parkta Erikli, Mert, Saka, Hamam ve Pedina gibi göller ile kumul alanları bulunur; Saka Gölü çevresi ayrıca tabiatı koruma alanıdır. Mert Gölü'nde kano ile longozun içinde gezilebilir; yürüyüş yolları ve gözlem noktaları da vardır. Bulgaristan sınırına yaklaşık 12 kilometre uzaklıktadır. Sivrisineğe karşı önlem alınması ve işaretli yolların dışına çıkılmaması önerilir.",
+  en="İğneada Floodplain Forests National Park surrounds the small town of İğneada on the Black Sea coast in the Demirköy district of Kırklareli, and was declared a national park on 13 November 2007. Covering about 3,155 hectares, it protects longoz – floodplain forests that stand under water for part of the year, formed where alluvium carried by streams from the Istranca (Yıldız) Mountains built up barriers along the coast. They are counted among the best-preserved floodplain forests in Europe. The park includes lakes such as Erikli, Mert, Saka, Hamam and Pedina, as well as sand dunes; the area around Lake Saka is also a nature reserve. On Lake Mert you can paddle a canoe into the flooded forest, and there are footpaths and viewpoints. The Bulgarian border is about 12 km away. Bring protection against mosquitoes and keep to marked paths.",
+  de="Nationalpark (2007) bei İğneada (Kırklareli) zum Schutz von Auwäldern, die zeitweise unter Wasser stehen; Seen wie Mert und Saka, Dünen, Kanutouren auf dem Mert-See.",
+  es="Parque nacional (2007) junto a İğneada (Kırklareli) que protege bosques inundables; lagos como Mert y Saka, dunas y paseos en canoa por el lago Mert.",
+  ar="منتزه وطني (2007) قرب إغنه أضه (قرقلر إيلي) يحمي غابات فيضية تغمرها المياه جزءًا من السنة؛ فيه بحيرات مثل ميرت وساقا وكثبان رملية وجولات بالكانو.",
+  zh="克尔克拉雷利省伊内阿达附近的国家公园（2007年），保护一年中部分时间被淹没的漫滩森林；有梅尔特湖、萨卡湖等湖泊和沙丘，可在梅尔特湖划独木舟。",
+  hi="किर्कलारेली के इग्नेआदा के पास राष्ट्रीय उद्यान (2007), जो साल के कुछ समय जलमग्न रहने वाले बाढ़-मैदानी वनों की रक्षा करता है; मेर्त और साका झीलें, रेत के टीले और डोंगी सैर।",
+  ja="クルクラレリ県イーネアダ近くの国立公園（2007年）。一年の一部が水没する氾濫原森林を保護し、メルト湖やサカ湖、砂丘があり、メルト湖ではカヌーで森を巡れる。")),
+]
