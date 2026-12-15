@@ -1,0 +1,128 @@
+
+body.yeni{--pet:#0f3b3c;--pet2:#0a2c2d;--iv:#f7f2e8;--parch:#efe3c8;--brz:#a9772f;--gold:#dcb76d;--ink:#1c2a2a;background:var(--iv);color:var(--ink)}
+body.yeni h1,body.yeni h2,body.yeni h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;letter-spacing:.2px}
+.yeni .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.yeni .ik{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.onz-bant{background:#ac4823;color:#fff;font-size:13px;text-align:center;padding:6px 12px}.onz-bant a{color:#fff;font-weight:700}
+body.yeni>header,body.yeni>header.solid,body.yeni>header:not(.solid){position:sticky;top:0;background:var(--pet);backdrop-filter:none;padding:12px clamp(16px,4vw,48px);color:#fff;box-shadow:0 1px 0 #ffffff14}
+body.yeni>header .logo svg{color:var(--gold)}
+body.yeni>header nav a{color:#fff;font-weight:600}
+body.yeni>header nav a:hover{color:var(--gold)}
+.yeni #slider{display:none!important}
+/* hero */
+.nhero{background:linear-gradient(90deg,var(--pet2) 0%,var(--pet) 46%,#0f3b3c00 70%),var(--pet);color:#fff;overflow:hidden}
+.nhero-in{max-width:1320px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);min-height:440px}
+.nhero-txt{padding:56px clamp(16px,4vw,48px) 40px;display:flex;flex-direction:column;justify-content:center;gap:16px;position:relative;z-index:1}
+.neye{color:var(--gold);font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:800;display:flex;align-items:center;gap:12px}.neye:after{content:"";width:60px;height:1px;background:var(--gold)}
+.nhero h1{font-size:clamp(38px,5vw,62px);line-height:1.02;margin:0;color:#fff;text-wrap:balance}
+.nsearch{display:flex;align-items:center;gap:8px;background:#fff;border-radius:10px;padding:6px 6px 6px 14px;max-width:520px;box-shadow:0 8px 24px #0004}
+.nsearch .ik{width:20px;height:20px;color:#55605f}
+.nsearch input{flex:1;border:0;font:inherit;font-size:16px;padding:8px 4px;min-width:0;background:transparent;color:var(--ink)}.nsearch input:focus{outline:none}
+.nsearch button{background:var(--pet);color:#fff;border:0;border-radius:8px;font:inherit;font-weight:700;padding:10px 22px;cursor:pointer}.nsearch button:hover{background:var(--brz)}
+.nhero-links{display:flex;gap:22px;flex-wrap:wrap}.nhero-links a,.nhero-links button{display:inline-flex;align-items:center;gap:8px;color:#fff;background:none;border:0;font:inherit;font-weight:600;cursor:pointer;text-decoration:none;padding:4px 0}
+.nhero-links .ik{width:22px;height:22px}.nhero-links a:hover,.nhero-links button:hover{color:var(--gold)}
+.yeni .nhero .stats{display:flex;gap:22px;flex-wrap:wrap;margin:6px 0 0;padding:0;background:none;box-shadow:none}
+.yeni .nhero .stats div{display:flex;flex-direction:column;background:none;padding:0;border:0}.yeni .nhero .stats b{font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;color:var(--gold);line-height:1}.yeni .nhero .stats span{font-size:12.5px;opacity:.8;color:#fff}
+.nhero-img{margin:0;position:relative;min-height:320px}
+.nhero-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%);mask-image:linear-gradient(90deg,transparent 0,#000 22%)}
+.nhero-img figcaption{position:absolute;right:12px;bottom:10px;text-align:right;font-size:12.5px;text-shadow:0 1px 3px #000}
+.nhero-img figcaption small{display:block;font-size:10.5px;opacity:.85}.nhero-img figcaption a{color:#fff}
+/* kategori şeridi */
+.ncat{display:grid;grid-template-columns:repeat(6,1fr);max-width:1240px;margin:0 auto;padding:18px clamp(16px,4vw,48px);border-bottom:1px solid #a9772f33}
+.ncat>*{display:flex;flex-direction:column;align-items:center;gap:6px;background:none;border:0;border-right:1px solid #a9772f40;font:600 17px 'Cormorant Garamond',Georgia,serif;color:var(--ink);cursor:pointer;text-decoration:none;padding:6px 4px}
+.ncat>*:last-child{border-right:0}.ncat .ik{width:42px;height:42px;color:var(--brz);stroke-width:1.3}.ncat>*:hover{color:var(--brz)}
+/* bölümler */
+.nsec{max-width:1240px;margin:0 auto;padding:34px clamp(16px,4vw,48px) 10px}
+.nhd{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+.nhd h2{font-size:clamp(30px,3.4vw,44px);margin:0;color:var(--pet)}
+.nmore{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--pet);text-decoration:none}.nmore .ik{width:18px;height:18px}
+.ncards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ncard{display:block;text-align:left;background:none;border:0;padding:0;cursor:pointer;font:inherit;color:inherit}
+.ncard img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:6px;display:block;background:#ddd;transition:transform .3s}
+.ncard:hover img{transform:scale(1.02)}.ncard b{display:block;font:600 24px/1.15 'Cormorant Garamond',Georgia,serif;margin-top:8px;color:var(--ink)}.ncard small{color:#59615f;font-size:14px}
+.yeni main#icerik{max-width:1240px;margin:0 auto;padding:6px clamp(16px,4vw,48px) 20px}
+.yeni .filters{border:1px solid #a9772f40;border-radius:10px;background:#fff;margin-top:14px}
+/* benim ilim */
+.nilim{background:radial-gradient(circle at 70% 40%,#f6edd8,var(--parch) 70%);border-top:1px solid #a9772f33;border-bottom:1px solid #a9772f33;margin-top:24px}
+.nilim-in{max-width:1240px;margin:auto;padding:36px clamp(16px,4vw,48px) 10px;display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.6fr);gap:20px;align-items:center}
+.nilim h2{font-size:clamp(38px,4.4vw,56px);margin:0;color:var(--pet)}.nsub{font:600 26px 'Cormorant Garamond',Georgia,serif;color:var(--brz);margin:0 0 6px}
+.nilim-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}.nilim-row select{font:inherit;font-size:16px;padding:10px 12px;border-radius:8px;border:1px solid #a9772f88;background:#fff;min-height:46px;max-width:100%}
+.nbtn{display:inline-flex;align-items:center;gap:8px;background:var(--pet);color:#fff;font-weight:700;padding:11px 18px;border-radius:8px;text-decoration:none}.nbtn .ik{width:18px;height:18px}.nbtn:hover{background:var(--brz)}
+.trmap{width:100%;height:auto;display:block}.trmap path{fill:#dcc59a;stroke:#8a6a3a;stroke-width:.8;transition:fill .15s}.trmap a:hover path,.trmap a:focus path{fill:var(--brz)}.trmap .kktc{fill:#d3b98a}
+.nilim-map small{display:block;text-align:right;font-size:11px;color:#6b5a3e}.nilim-map small a{color:inherit}
+.nreg{max-width:1240px;margin:auto;padding:8px clamp(16px,4vw,48px) 20px;display:flex;flex-wrap:wrap;justify-content:space-between;border-top:1px solid #a9772f33}
+.nreg button{background:none;border:0;border-right:1px solid #a9772f55;font:inherit;font-weight:600;color:var(--pet);padding:8px 12px;cursor:pointer;flex:1}.nreg button:last-child{border-right:0}.nreg button:hover{color:var(--brz)}
+/* tarihte yolculuk */
+.ntarih{background:var(--pet);color:#fff;padding:34px clamp(16px,4vw,48px) 22px}
+.ntarih>*{max-width:1240px;margin-left:auto;margin-right:auto}.ntarih .nhd h2{color:#fff}
+.nlinks{display:flex;gap:18px;flex-wrap:wrap}.nlinks a{color:var(--gold);font-weight:700;text-decoration:underline;text-underline-offset:5px}
+.nwide{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.nbig{position:relative;display:block;border-radius:6px;overflow:hidden;aspect-ratio:16/9;color:#fff;text-decoration:none}
+.nbig img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}.nbig:hover img{transform:scale(1.03)}
+.nbig span{position:absolute;inset:auto 0 0 0;padding:60px 22px 18px;background:linear-gradient(transparent,#000c)}
+.nbig em{font-style:normal;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:800}
+.nbig b{display:block;font:600 clamp(34px,4vw,48px)/1 'Cormorant Garamond',Georgia,serif}.nbig i{font-style:normal;opacity:.9;font-size:15px}
+.nkun{font-size:11px;opacity:.7;margin:10px auto 0}.nkun a{color:inherit}
+/* rotalar */
+.nmevsim summary{cursor:pointer;font-weight:700;color:var(--pet)}.nmevsim[open]{flex-basis:100%}.nmevsim h3{font-size:24px;margin:10px 0}
+.ntlinks{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 0;margin:16px 0 4px}
+.ntlinks>*{background:none;border:0;border-right:1px solid #a9772f55;font:inherit;font-size:15px;color:var(--pet);padding:4px 16px;cursor:pointer;text-decoration:none}.ntlinks>*:last-child{border-right:0}.ntlinks>*:hover{color:var(--brz)}
+/* gezi rehberi */
+.yeni .ngezi{border-top:1px solid #a9772f33;margin-top:20px}
+.npanels{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.yeni .npanels .feat{background:#efe5cf;border:1px solid #a9772f33;border-radius:10px;padding:20px;margin:0;box-shadow:none;color:var(--ink)}
+.yeni .npanels .ftag{color:var(--brz)}.yeni .npanels h4{font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;margin:4px 0 10px}
+.nptitle{display:flex;align-items:center;gap:10px}.nptitle h3{font-size:28px;margin:0;color:var(--pet)}.nptitle .ik{color:var(--brz)}
+.nwave{display:flex;align-items:center;gap:3px;height:34px;margin-top:14px;opacity:.6}.nwave i{display:block;width:3px;background:var(--brz);border-radius:2px}
+.nshort{display:grid;grid-template-columns:repeat(6,1fr);margin:22px 0 6px;border-top:1px solid #a9772f33;border-bottom:1px solid #a9772f33}
+.nshort a{display:flex;flex-direction:column;align-items:center;gap:6px;padding:16px 6px;text-align:center;color:var(--ink);text-decoration:none;font-size:14.5px;border-right:1px solid #a9772f33}.nshort a:last-child{border-right:0}.nshort .ik{color:var(--brz)}.nshort a:hover{color:var(--brz)}
+/* akademi */
+.nakad-in{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:26px;align-items:start}
+.nakad figure{margin:0}.nakad figure img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px;display:block}.nakad figcaption{font-size:11px;color:#626a68;margin-top:6px}.nakad figcaption a{color:inherit}
+.nlist{list-style:none;margin:0;padding:0}.nlist a{display:flex;align-items:center;gap:12px;padding:11px 4px;border-bottom:1px solid #a9772f33;color:var(--ink);text-decoration:none;font-weight:600}
+.nlist a span{margin-left:auto}.nlist .ik{width:24px;height:24px;color:var(--brz)}.nlist a span .ik{width:18px;height:18px;color:var(--ink)}.nlist a:hover{color:var(--brz)}
+.nmedia{display:grid;grid-template-columns:repeat(4,1fr);margin:20px 0 10px;border-top:1px solid #a9772f33}
+.nmedia a{display:flex;align-items:center;justify-content:center;gap:10px;padding:14px 6px;color:var(--ink);text-decoration:none;font-weight:600;border-right:1px solid #a9772f33}.nmedia a:last-child{border-right:0}.nmedia .ik{width:26px;height:26px;color:var(--brz)}
+/* bülten */
+.nbulten{background:linear-gradient(180deg,#efe3c8,#e8d9b6);border-top:1px solid #a9772f33;margin-top:26px}
+.nbulten-in{max-width:1240px;margin:auto;padding:26px clamp(16px,4vw,48px)}
+.yeni .nbulten .nlform{background:none;border:0;padding:0;color:var(--ink);max-width:760px}
+.yeni .nbulten .nlform>b{font:600 clamp(28px,3vw,38px) 'Cormorant Garamond',Georgia,serif;color:var(--pet);display:block}
+.yeni .nbulten .nlform button{background:var(--pet);color:#fff}
+/* altbilgi */
+body.yeni>footer{background:var(--pet);color:#efe9dc}
+body.yeni>footer a{color:#efe9dc}body.yeni>footer .fcol b{color:var(--gold)}
+body.yeni>footer .mkband,body.yeni>footer .ytband{background:#ffffff10;color:#fff;border-color:#ffffff22}
+.yeni main#icerik:not(.acik) #grid>:nth-child(n+11){display:none}
+.yeni .more-wrap{text-align:center;margin:14px 0}.yeni .more-wrap .more{background:var(--pet)!important;color:#fff!important;border:0!important}
+.yeni .more .mham,.yeni .more-in .mob{display:none}
+.yeni .npanels .feat,.yeni .npanels .feat.guide{grid-column:auto}
+body.yeni footer{background:var(--pet)!important;color:#efe9dc;text-align:left}
+body.yeni footer .fnote,body.yeni footer .frights{text-align:center}
+.yeni footer details.fcol summary{list-style:none;cursor:default}.yeni footer details.fcol summary::-webkit-details-marker{display:none}
+.yeni footer details.fcol>div{display:flex;flex-direction:column}
+body.yeni .bnav{background:var(--pet)!important}body.yeni .bnav a.on{color:var(--gold)!important}
+/* mobil */
+@media (max-width:900px){
+ .nhero{background:var(--pet)}
+ .nhero-in{grid-template-columns:1fr;position:relative;min-height:0}
+ .nhero-img{position:absolute;inset:0;min-height:0}.nhero-img img{-webkit-mask-image:none;mask-image:none;object-position:62% 40%}
+ .nhero-img:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0a2c2df2 0%,#0a2c2db0 55%,#0a2c2d40 100%),linear-gradient(0deg,#0a2c2de6 0%,transparent 45%)}
+ .nhero-img figcaption{z-index:2;top:8px;bottom:auto;font-size:11px}.nhero-img figcaption small{font-size:9.5px}
+ .nhero-txt{padding:64px 16px 22px;gap:14px}.nhero h1{font-size:40px}
+ .nsearch{max-width:none}
+ .yeni .nhero .stats{gap:16px}.yeni .nhero .stats b{font-size:22px}
+ .ncat{grid-template-columns:repeat(3,1fr);padding:8px 10px}.ncat>*{border-bottom:1px solid #a9772f33;padding:12px 4px;font-size:16px}.ncat>*:nth-child(3n){border-right:0}.ncat>*:nth-child(n+4){border-bottom:0}
+ .ncards{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:47%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.ncards>*{scroll-snap-align:start}.ncard b{font-size:19px}
+ .nwide{grid-template-columns:1fr 1fr!important;gap:10px}.nbig{aspect-ratio:4/5}.nbig b{font-size:26px}.nbig i,.nbig em{display:none}.nbig span{padding:40px 10px 10px}
+ .yeni footer details.fcol{border-bottom:1px solid #ffffff22}.yeni footer details.fcol summary{cursor:pointer;padding:12px 0;display:flex;justify-content:space-between}.yeni footer details.fcol summary:after{content:"+";color:var(--gold);font-size:20px}.yeni footer details.fcol[open] summary:after{content:"–"}
+ .yeni footer .flinks{display:block}
+ body.yeni>header>nav{display:none!important}.yeni .more .mtx{display:none}.yeni .more .mham{display:inline;font-size:22px;line-height:1}.yeni .more-in .mob{display:block}
+ body.yeni>header details.more summary{border:0;padding:4px 8px}
+ .yeni main#icerik:not(.acik) #grid>:nth-child(n+3){display:none}
+ .nilim-in,.npanels,.nakad-in{grid-template-columns:1fr}
+ .nreg{justify-content:flex-start}.nreg button{flex:0 0 auto;border-right:0;padding:8px 10px;text-decoration:underline;text-underline-offset:4px}
+ .nshort{grid-template-columns:repeat(3,1fr)}.nshort a:nth-child(3n){border-right:0}.nshort a{border-bottom:1px solid #a9772f22}
+ .nmedia{grid-template-columns:1fr 1fr}.nmedia a:nth-child(2n){border-right:0}
+ .ntlinks>*{border-right:0;text-decoration:underline;text-underline-offset:4px;padding:4px 10px}
+}
