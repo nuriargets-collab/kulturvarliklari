@@ -1154,7 +1154,7 @@ Y1211|41.66410|26.56320|5.0|Mezit Bey (Yeşilce) Camii
 Y1212|36.80110|34.63390|5.0|Aziz Antuan Latin Katolik Kilisesi (Mersin)
 Y1213|36.64440|33.43610|5.0|Laal Paşa (Lal Ağa) Camii
 Y1214|36.64140|32.89030|5.0|Ermenek Ulu Camii
-Y1215|40.18500|36.33150|5.0|Ali Paşa Camii (Tokat)
+Y1215|40.31470|36.55030|5.0|Ali Paşa Camii (Tokat)
 Y1216|40.26750|27.60230|5.0|Güvercin Köprüsü (Aisepos Köprüsü)
 Y1217|41.22360|42.03530|5.0|Opiza Manastırı
 Y1218|41.25190|41.99000|5.0|Parehi Manastırı
