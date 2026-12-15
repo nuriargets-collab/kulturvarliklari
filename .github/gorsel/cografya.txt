@@ -1510,3 +1510,9 @@ Y1583|37.82940|29.88380|5.0|Acıgöl
 Y1584|41.27384|32.68640|5.0|Tokatlı Kanyonu
 Y1585|41.65594|33.23554|5.0|Çatak Kanyonu
 Y1586|41.82332|27.95650|5.0|İğneada Longoz Ormanları Milli Parkı
+Y1588|41.12239|30.49253|5.0|Acarlar Longozu
+Y1589|41.97858|33.75990|5.0|İstiklal Yolu (İnebolu–Kastamonu)
+Y1590|40.62941|37.93602|5.0|Çambaşı Kayak Merkezi
+Y1591|41.66646|32.22379|5.0|İnkumu Plajı
+Y1592|40.42895|31.59783|5.0|Solaklar Kaya Evleri
+Y1587|40.54429|39.40289|5.0|Karaca Mağarası
