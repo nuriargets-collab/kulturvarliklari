@@ -1612,3 +1612,6 @@ Y1685|39.93816|32.85471|5.0|PTT Pul Müzesi
 Y1686|39.92762|32.88257|5.0|Abidin Paşa Köşkü Milli Mücadele Müzesi
 Y1687|39.93160|32.86200|5.0|Hacettepe Sanat Müzesi
 Y1688|39.93830|32.86267|5.0|Kelime Müzesi
+Y1689|41.08266|29.05345|5.0|Aşiyan Müzesi
+Y1690|41.02679|28.97273|5.0|500. Yıl Vakfı Türk Musevileri Müzesi
+Y1691|41.10337|28.99095|5.0|Galatasaray Stadyum Müzesi
