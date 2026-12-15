@@ -1616,3 +1616,10 @@ Y1689|41.08266|29.05345|5.0|Aşiyan Müzesi
 Y1690|41.02679|28.97273|5.0|500. Yıl Vakfı Türk Musevileri Müzesi
 Y1691|41.10337|28.99095|5.0|Galatasaray Stadyum Müzesi
 Y1692|40.91675|29.22031|5.0|Kartal Belediyesi Masal Müzesi
+Y1693|36.98542|35.33035|5.0|Akça Mescit (Adana)
+Y1694|37.68996|35.50294|5.0|Küp Şelaleleri
+Y1695|36.53021|32.31448|5.0|Sapadere Kanyonu
+Y1696|36.75749|32.15328|5.0|Uçansu Şelalesi (Gündoğmuş)
+Y1697|36.55604|32.19412|5.0|Dim Çayı
+Y1698|36.99612|35.32430|5.0|Bahri Paşa Çeşmesi
+Y1699|36.98846|35.33193|5.0|Adana Sinema Müzesi
