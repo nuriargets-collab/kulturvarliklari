@@ -131,3 +131,14 @@ a[href^="mailto:"]{overflow-wrap:anywhere;hyphens:none;-webkit-hyphens:none}
  .top .more-in .mob{display:block}.top .more-in .mob.son{border-bottom:1px solid #ffffff2a;margin-bottom:4px;padding-bottom:12px}
  .top .more-in{max-height:calc(100vh - 80px);overflow:auto}
 }
+/* Altbilgi düzeni (16 Ara 2026): solda dar kart sütunu, sağda 4 geniş sütun */
+footer .mkband{display:grid!important;gap:6px;text-decoration:none!important;padding:16px 18px!important;text-align:start}
+footer .mkband *{text-decoration:none!important}footer .mkband b{color:#dcb76d;font-size:17px}
+footer .mkband span{font-size:13px;line-height:1.55;opacity:.85}footer .mkband i{font-size:13.5px}
+footer a.ytband,footer a.ytband *{text-decoration:none!important}
+@media(min-width:900px){
+ footer .fgrid{grid-template-columns:minmax(260px,330px) minmax(0,1fr)!important;gap:28px 64px!important}
+ footer .fgrid .flinks.fcols{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:28px 32px!important;padding-top:4px}
+ footer .fnote{max-width:1240px;margin:8px auto 0}
+}
+@media(min-width:900px) and (max-width:1100px){footer .fgrid{grid-template-columns:1fr!important}footer .fside{grid-template-columns:1fr 1fr}}

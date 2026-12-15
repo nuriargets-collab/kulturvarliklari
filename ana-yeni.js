@@ -20,3 +20,6 @@ if(g&&B.length){
 }
 var dar=matchMedia('(max-width:900px)');function alt(){document.querySelectorAll('footer details.fcol').forEach(function(d){d.open=!dar.matches;});}alt();if(dar.addEventListener)dar.addEventListener('change',alt);
 })();
+
+/* rehber paneli: odaklanınca açılır (rehber.acik) */
+(function(){var r=document.getElementById('rehber');if(!r)return;function a(){r.classList.add('acik');}r.addEventListener('focusin',a);r.addEventListener('submit',a);})();

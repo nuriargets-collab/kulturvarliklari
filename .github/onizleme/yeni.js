@@ -33,3 +33,6 @@ try{
   $('bugun').addEventListener('click',function(ev){var c=ev.target.closest('[data-sid]');if(c&&typeof openPlace==='function')openPlace(c.dataset.sid);});
 }catch(err){var bg=$('bugun');if(bg)bg.closest('section').hidden=true;}
 })();
+
+/* rehber paneli: odaklanınca açılır (rehber.acik) */
+(function(){var r=document.getElementById('rehber');if(!r)return;function a(){r.classList.add('acik');}r.addEventListener('focusin',a);r.addEventListener('submit',a);})();

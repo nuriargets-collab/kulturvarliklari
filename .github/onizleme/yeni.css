@@ -144,3 +144,17 @@ body.yeni .bnav{background:var(--pet)!important}body.yeni .bnav a.on{color:var(-
 .nshort a.n112k{color:#b3261e}.nshort a.n112k .ik{color:#b3261e}
 .nshort{grid-template-columns:repeat(7,1fr)!important}
 @media (max-width:900px){.nshort{grid-template-columns:repeat(3,1fr)!important}.nshort a:nth-child(3n){border-right:0}.n112{padding:5px 10px;font-size:13px;margin-right:4px}}
+/* Gezi rehberi: tasarımdaki gibi sade (16 Ara 2026) */
+.yeni .npanels{align-items:start}
+.yeni .npanels .feat{padding:18px 22px}
+.yeni #rehber .ftag{font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-weight:700;letter-spacing:0;text-transform:none;color:var(--pet);margin:0 0 12px;line-height:1.1}
+.yeni #rehber h4{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.yeni #rehber .askform{margin:0}
+.yeni #rehber:not(.acik) .chat,.yeni #rehber:not(.acik) .fchips,.yeni #rehber:not(.acik) .gnote{display:none}
+.yeni #rehber.acik .chat{margin:0 0 12px}.yeni #rehber .gnote{font-size:11.5px;line-height:1.45;margin-top:8px}
+.yeni .ntour{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.yeni .ntour .nptitle{flex-basis:100%;margin-bottom:0}.yeni .ntour>p{display:none}
+.yeni .ntour .frow{margin:0;display:flex;gap:8px;flex-wrap:wrap}.yeni .ntour .nwave{flex:1;min-width:110px;margin:0;justify-content:center}
+.yeni .tbwrap{margin:16px 0 0}.yeni .tband{padding:14px 22px!important;border-radius:10px!important}
+.yeni .tband b{font-size:21px!important;margin:2px 0!important}.yeni .tband em{font-size:13.5px}.yeni .tband i{padding:9px 18px!important;font-size:14.5px!important}
+@media(max-width:900px){.yeni .tband em{display:none}.yeni .ntour .nwave{display:none}}
