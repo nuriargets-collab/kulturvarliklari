@@ -1,7 +1,7 @@
 ﻿Kod,Ad,İl,Tür,Karar,Gerekçe,Kaynak
-T2-001,Akça Mescit,Adana,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/adana/gezilecekyer/akca-mescit
+T2-001,Akça Mescit,Adana,Dini Yapı,EKLENDİ Y1693,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/adana/gezilecekyer/akca-mescit
 T2-113,Ayas (Aigeai) Antik Kenti,Adana,Ören Yeri,İLİŞKİLENDİR,Y140 Ayas (Yumurtalık) Kalesi sayfası Aigeai/Ayas antik kentini zaten kapsıyor; ayrı sayfa yerine Y140 metni genişletilecek.,https://www.kulturportali.gov.tr/turkiye/adana/gezilecekyer/yumurtalik-ayas-antik-kenti
-T2-002,Küp Şelaleleri,Adana,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/adana/gezilecekyer/kup-selaleleri-1
+T2-002,Küp Şelaleleri,Adana,Şelale,EKLENDİ Y1694,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/adana/gezilecekyer/kup-selaleleri-1
 T2-003,Kab Camii,Adıyaman,Dini Yapı,BEKLET,Deprem sonrası restorasyon bildiriliyor; açılış teyit edilince.,https://www.kulturportali.gov.tr/turkiye/adiyaman/gezilecekyer/kap-cami
 T2-005,Bininler Kaya Evleri,Afyonkarahisar,Ören Yeri,BEKLET,Web aramasında doğrulanabilir kaynak bulunamadı,https://www.kulturportali.gov.tr/turkiye/afyonkarahisar/gezilecekyer/bininler-kaya-evleri
 T2-004,Emre Gölü,Afyonkarahisar,Göl,EKLENDİ Y1666,Frig Vadisi TP,AA/NTV
@@ -14,11 +14,11 @@ T2-114,Ankara Vakıf Eserleri Müzesi,Ankara,Müze,EKLENDİ Y1682,Sitede eş kay
 T2-115,Cin Ali Müzesi,Ankara,Müze,EKLENDİ Y1683,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/ankara/gezilecekyer/cin-ali-muzesi
 T2-116,Müze Evliyagil,Ankara,Müze,EKLENDİ Y1684,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/ankara/gezilecekyer/muze-evliyagil
 T2-117,PTT Pul Müzesi,Ankara,Müze,EKLENDİ Y1685,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/ankara/gezilecekyer/ptt-pul-muzes
-T2-118,Dim Çayı,Antalya,Akarsu,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/antalya/gezilecekyer/dim-cayi
+T2-118,Dim Çayı,Antalya,Akarsu,EKLENDİ Y1697,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/antalya/gezilecekyer/dim-cayi
 T2-119,Mnara Antik Kenti,Antalya,Ören Yeri,BEKLET,Erişim ve ziyaret düzeni teyit edilmeli.,https://www.kulturportali.gov.tr/turkiye/antalya/gezilecekyer/mnara
-T2-012,Sapadere Kanyonu,Antalya,Kanyon,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/antalya/gezilecekyer/sapadere-kanyonu
-T2-120,Theimiussa Antik Kenti,Antalya,Ören Yeri,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/antalya/gezilecekyer/theimiussa
-T2-011,Uçansu Şelalesi,Antalya,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/antalya/gezilecekyer/ucansu-selalesi
+T2-012,Sapadere Kanyonu,Antalya,Kanyon,EKLENDİ Y1695,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/antalya/gezilecekyer/sapadere-kanyonu
+T2-120,Theimiussa Antik Kenti,Antalya,Ören Yeri,İLİŞKİLENDİR,Sitede “Teimiussa Antik Kenti” olarak mevcut (mükerrer),https://www.kulturportali.gov.tr/turkiye/antalya/gezilecekyer/theimiussa
+T2-011,Uçansu Şelalesi,Antalya,Şelale,EKLENDİ Y1696,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/antalya/gezilecekyer/ucansu-selalesi
 T2-013,Ramazan Tabyası,Ardahan,Kale & Tarihi Yapı,BEKLET,Portal kaydında il karışıklığı; SERKA kaydıyla teyit edilmeli.,https://www.kulturportali.gov.tr/turkiye/ardahan/gezilecekyer/ramazan-tabyasi
 T2-121,Atabarı Kayak Merkezi ve Mersivan Yaylası,Artvin,Kayak Merkezi,EKLENDİ Y1642,GSB işletir; sezon kar durumuna bağlı,AA/GoTürkiye
 T2-122,Kemalpaşa Plajı,Artvin,Koy & Plaj,BEKLET,Yalnızca ticari plaj rehberi kaynağı,https://www.kulturportali.gov.tr/turkiye/artvin/gezilecekyer/kemalpasa--plaji-1
@@ -155,8 +155,8 @@ T2-110,Nakıpzade Camii,Yozgat,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek)
 T2-154,Çanakçılar Özel Etnografya ve Arkeoloji Müzesi,Zonguldak,Müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/zonguldak/gezilecekyer/canakcilar-ozel-etnografya-ve-artkeoloji-muzesi
 T2-111,Gazi Alemdar Gemisi Müzesi,Zonguldak,Müze,EKLENDİ,Sitede Y1628,https://www.kulturportali.gov.tr/turkiye/zonguldak/gezilecekyer/gazi-alemdar-gemisi-muzesi
 T2-112,Harmankaya Şelaleleri,Zonguldak,Şelale,BEKLET,Kaynaklarda yeri Elvanpazarcık/Kokaksu olarak geçiyor ama koordinat doğrulanamadı (aynı adlı Çaycuma mahallesiyle karışıyor).,https://www.kulturportali.gov.tr/turkiye/zonguldak/gezilecekyer/harmankaya-selaleleri
-T3-001,Bahri Paşa Çeşmesi,Adana,Tarihî yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,
-T3-002,Sinema Müzesi,Adana,Belediye bağlantılı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
+T3-001,Bahri Paşa Çeşmesi,Adana,Tarihî yapı,EKLENDİ Y1698,Sitede eş kayıt bulunmadı (ad/il taraması).,
+T3-002,Sinema Müzesi,Adana,Belediye bağlantılı,EKLENDİ Y1699,Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
 T3-003,Altıgöz Köprüsü,Afyonkarahisar,Tarihî yapı,EKLENDİ Y1675,Sitede eş kayıt bulunmadı (ad/il taraması).,
 T3-004,Bolvadin Müzesi,Afyonkarahisar,Belediye bağlantılı,BEKLET,Ziyaretçi yorumlarında sık kapalı; düzen belirsiz,Bakanlık Özel Müzeler listesi
 T3-005,Millet Hamamı,Afyonkarahisar,Tarihî yapı,EKLENDİ Y1676,Sitede eş kayıt bulunmadı (ad/il taraması).,
