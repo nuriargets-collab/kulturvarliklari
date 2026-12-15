@@ -1661,3 +1661,6 @@ Y1734|38.60701|27.42214|5.0|İvaz Paşa Camii (Çaybaşı Camii)
 Y1735|38.54728|34.99008|5.0|Tağar (Aziz Theodore) Kilisesi
 Y1736|38.13148|34.96773|5.0|Karatlı Kuş Kayası Kaya Mezarları
 Y1737|37.04639|36.26968|5.0|Karaçay Şelalesi (Saklı Şelale)
+Y1738|37.31046|41.62017|5.0|Mor Dodo Kilisesi (Haberli)
+Y1739|38.62632|28.95063|5.0|Taşyaran Vadisi Tabiat Parkı
+Y1740|40.65111|35.83174|5.0|Amasya Bedesteni
