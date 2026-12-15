@@ -214,6 +214,8 @@ class Site:
         # zaman kutusu
         if x.get('z') and '<section class="box zbox"' in s:
             s = re.sub(r'<section class="box zbox".*?</section>', lambda m: koy('zaman', self.zaman(m.group(0), x, k, L)), s, count=1, flags=re.S)
+        elif not x.get('z') and k['sid'] != x['sid']:
+            s = re.sub(r'<section class="box zbox" id="zaman">.*?</section>\s*', '', s, count=1, flags=re.S)  # başka yerin zaman kutusu taşınmaz
         # dış bağlantı sorguları
         def q(t):
             return urllib.parse.quote(t, safe='')
