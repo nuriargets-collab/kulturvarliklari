@@ -1651,3 +1651,13 @@ Y1724|37.52741|43.49812|5.0|Kaval Şelalesi
 Y1725|40.76358|43.00668|5.0|Aygır Gölü (Kars)
 Y1726|37.48508|31.92892|5.0|Vasada Antik Kenti
 Y1727|37.92714|32.41246|5.0|Zaman Müzesi (Sille)
+Y1728|38.29861|34.13528|5.0|Çanlı Kilise (Akhisar)
+Y1729|38.40799|42.10820|5.0|Gökmeydan Camii
+Y1730|39.67396|40.28942|5.0|Abrenk Kilisesi (Vank)
+Y1731|37.17852|33.21874|5.0|Çeşmeli Kilise (Surp Asdvadzadzin)
+Y1732|36.71432|37.11872|5.0|Cüneyne Camii
+Y1733|39.58223|33.58179|5.0|Ceritkale Kaya Mezarları
+Y1734|38.60701|27.42214|5.0|İvaz Paşa Camii (Çaybaşı Camii)
+Y1735|38.54728|34.99008|5.0|Tağar (Aziz Theodore) Kilisesi
+Y1736|38.13148|34.96773|5.0|Karatlı Kuş Kayası Kaya Mezarları
+Y1737|37.04639|36.26968|5.0|Karaçay Şelalesi (Saklı Şelale)
