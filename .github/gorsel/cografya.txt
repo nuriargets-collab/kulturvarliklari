@@ -1494,3 +1494,11 @@ Y1567|35.32104|33.06057|5.0|Mavi Köşk
 Y1568|35.34429|33.24158|5.0|Barış ve Özgürlük Müzesi
 Y1569|41.44306|31.83139|5.0|Gökgöl Mağarası
 Y1570|40.02694|40.51944|5.0|Kop Dağı Müdafaası Tarihi Milli Parkı
+Y1571|36.53444|33.23222|5.0|Yerköprü Şelalesi (Mut)
+Y1572|40.07851|39.04422|5.0|Tomara Şelalesi
+Y1573|40.72386|31.04984|5.0|Güzeldere Şelalesi Tabiat Parkı
+Y1574|40.68940|31.26007|5.0|Samandere Şelalesi
+Y1575|41.50245|41.95817|5.0|Maral Şelalesi
+Y1576|41.25466|41.35199|5.0|Mençuna Şelalesi
+Y1577|41.65427|33.14150|5.0|Ilıca Şelalesi (Pınarbaşı)
+Y1578|40.63256|38.39129|5.0|Kuzalan Şelalesi Tabiat Parkı
