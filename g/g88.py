@@ -1,0 +1,35 @@
+# 88. grup: Samsun, Karabük (GPT 3. tur; doğrulandı 15.12.2026)
+# Konumlar: Wikipedia (Cerrahi), Safranbolu çarşı yaklaşık (Kahve). Kaynaklar: Habertürk, Sözcü, Wikipedia, AA, Hürriyet DN, Daily Sabah.
+def _n(en, de, es, ar, zh, hi, ja):
+    return dict(en=en, de=de, es=es, ar=ar, zh=zh, hi=hi, ja=ja)
+
+K = [
+dict(
+ sid='Y1637', slug='cerrahi-aletler-ve-saglik-muzesi', name='Cerrahi Aletler ve Sağlık Müzesi', city='Samsun', region='Karadeniz',
+ type='Müze', sub='m_bil', lat=41.28075, lng=36.34977, img=None, kod='OZEL',
+ konum='İlkadım, eski TCDD lokomotif atölyesi', donem='Cumhuriyet (müze 2021)',
+ n=_n('Surgical Instruments and Health Museum', 'Museum für chirurgische Instrumente und Gesundheit', 'Museo de Instrumentos Quirúrgicos y Salud', 'متحف الأدوات الجراحية والصحة', '外科器械与健康博物馆', 'शल्य उपकरण एवं स्वास्थ्य संग्रहालय', '外科器具と健康の博物館'),
+ texts=dict(
+  tr="Cerrahi Aletler ve Sağlık Müzesi, Samsun'un İlkadım ilçesinde, Samsun–Sivas demiryolu hattında 1926'da TCDD lokomotif bakım onarım atölyesi olarak hizmete giren tarihi bir binada yer alır. Uzun süre boş kalan yapı restore edilerek 3 Aralık 2021'de müze olarak açılmıştır. Müze; Samsun Valiliği, Büyükşehir Belediyesi, İl Sağlık Müdürlüğü, Orta Karadeniz Kalkınma Ajansı ve Samsun Medikal İnovasyon Kümesi Derneği (MEDİKÜM) iş birliğiyle kurulmuştur. Samsun, cerrahi el aletleri ve tıbbi cihaz üretiminde Türkiye'nin önde gelen merkezlerinden biridir; müze de bu kimliği tıp tarihiyle birlikte anlatır. Sergide yaklaşık 280 türde tıbbi cihaz ve eşya bulunur: eski protezler, dişçi koltuğu, hasta sedyesi, ahşap tekerlekli sandalye, kadın doğum, kulak burun boğaz ve diş hekimliğinde kullanılmış aletler; yaklaşık 200 yıllık diş protezleri ile 250–300 yıllık diş çekme penseleri bunlar arasındadır. Bir bina yıkımında duvar içinde bulunan, yaklaşık 170 yıllık olduğu değerlendirilen sentetik boya şişesi de sergilenir. Samsun'da üretilen güncel cerrahi aletlerin tanıtıldığı bir bölüm ve atölye çalışmaları da vardır. Müze pazartesi hariç 09.00–17.00 arasında açıktır; ziyaret öncesi güncel saatlerin teyit edilmesi önerilir.",
+  en="The Surgical Instruments and Health Museum is in İlkadım, Samsun, in a historic building that opened in 1926 as a TCDD locomotive maintenance workshop on the Samsun–Sivas railway. Long disused, the building was restored and opened as a museum on 3 December 2021. It was set up through cooperation between the Samsun Governorship, the Metropolitan Municipality, the Provincial Health Directorate, the Central Black Sea Development Agency and the Samsun Medical Innovation Cluster Association (MEDİKÜM). Samsun is one of Türkiye's leading centres for making surgical hand instruments and medical devices, and the museum presents this identity together with the history of medicine. About 280 kinds of medical devices and objects are on display, including old prostheses, a dentist's chair, a stretcher, a wooden wheelchair and instruments used in obstetrics, ENT and dentistry; among them are dentures about 200 years old and dental extraction forceps 250–300 years old. A bottle of synthetic dye thought to be about 170 years old, found inside a wall during a demolition, is also shown. A section introduces surgical instruments made in Samsun today, and workshops are held. The museum is open 09:00–17:00 except Mondays; checking current hours before visiting is advised.",
+  de="Medizinhistorisches Museum (2021) in einer Lokomotivwerkstatt von 1926 in Samsun; rund 280 Arten von Instrumenten und Geräten; montags geschlossen.",
+  es="Museo de historia de la medicina (2021) en un taller de locomotoras de 1926 en Samsun; unas 280 clases de instrumentos y aparatos; cerrado los lunes.",
+  ar="متحف لتاريخ الطب (2021) في ورشة قاطرات تعود إلى 1926 في سامسون؛ نحو 280 نوعًا من الأدوات والأجهزة؛ مغلق أيام الاثنين.",
+  zh="萨姆松的医学史博物馆（2021年），设于1926年的机车维修车间内，展出约280类医疗器械与物品；周一闭馆。",
+  hi="सामसुन में 1926 की लोकोमोटिव कार्यशाला में चिकित्सा इतिहास संग्रहालय (2021); लगभग 280 प्रकार के उपकरण; सोमवार बंद।",
+  ja="サムスンの1926年築の機関車整備工場を改修した医学史博物館（2021年開館）。約280種の医療器具を展示。月曜休館。")),
+dict(
+ sid='Y1638', slug='turkiye-kahve-muzesi-safranbolu', name='Türkiye Kahve Müzesi', city='Karabük', region='Karadeniz',
+ type='Müze', sub='m_tem', lat=41.2445, lng=32.6935, img=None, kod='OZEL',
+ konum='Safranbolu, tarihi çarşı (konum yaklaşık)', donem='Cumhuriyet (müze 2019)',
+ n=_n('Turkish Coffee Museum', 'Türkisches Kaffeemuseum', 'Museo del Café Turco', 'متحف القهوة التركية', '土耳其咖啡博物馆', 'तुर्की कॉफ़ी संग्रहालय', 'トルココーヒー博物館'),
+ texts=dict(
+  tr="Türkiye Kahve Müzesi, Karabük'ün UNESCO Dünya Mirası Listesi'ndeki Safranbolu ilçesinde, tarihi kent dokusu içinde 2019'da açılmış ve Türkiye'nin ilk kahve müzesi olarak tanıtılmıştır. \"Anadolu'nun Kayıp Kahveleri\" kitabının yazarları Atilla Narin ve Naim Koca ile safrandan kahve yapan Semih Yıldırım tarafından, dört yıllık bir çalışmanın ardından kurulmuştur; Kültür ve Turizm Bakanlığınca özel müze statüsüne alınmıştır. Müze, Anadolu'da yaklaşık 500 yıllık geçmişe sahip kahve kültürünü; kahvenin hazırlanışından sunumuna, kahvehane geleneğinden kız isteme törenlerine kadar uzanan gelenekleriyle anlatır. Kurucuların Anadolu'da yeniden gün yüzüne çıkardığı yöresel kahveler de tanıtılır ve tadılabilir. Müze, ziyaretçi sayısı hızla artan Safranbolu duraklarından biridir. 2026'da Safranbolu'daki tarihi bir konağa taşındığı haberlere yansımıştır; haritadaki nokta tarihi çarşıyı gösterir ve yaklaşıktır, güncel adres ve saatlerin ziyaret öncesi teyit edilmesi önerilir.",
+  en="The Turkish Coffee Museum opened in 2019 in the historic town of Safranbolu, Karabük, a UNESCO World Heritage Site, and is promoted as Türkiye's first coffee museum. It was founded after four years of work by Atilla Narin and Naim Koca, authors of the book \"Lost Coffees of Anatolia\", and Semih Yıldırım, known for making coffee with saffron; the Ministry of Culture and Tourism has given it private-museum status. The museum tells the story of Anatolia's roughly 500-year-old coffee culture, from preparation and serving to coffeehouse tradition and the custom of serving coffee at marriage proposals. Regional coffees that the founders revived from across Anatolia are introduced and can be tasted. It has become one of Safranbolu's busiest stops. News reports in 2026 said it had moved into a historic mansion in Safranbolu; the map point marks the old bazaar and is approximate, so check the current address and hours before visiting.",
+  de="Erstes Kaffeemuseum der Türkei (2019) in Safranbolu; erzählt 500 Jahre anatolische Kaffeekultur, mit regionalen Kaffeesorten zum Probieren.",
+  es="Primer museo del café de Turquía (2019) en Safranbolu; recorre 500 años de cultura cafetera anatolia, con cafés regionales para probar.",
+  ar="أول متحف للقهوة في تركيا (2019) في سفرانبولو؛ يروي 500 عام من ثقافة القهوة الأناضولية مع أنواع محلية للتذوق.",
+  zh="土耳其首座咖啡博物馆（2019年），位于番红花城，讲述安纳托利亚500年咖啡文化，可品尝地方咖啡。",
+  hi="सफ़रानबोलू में तुर्किये का पहला कॉफ़ी संग्रहालय (2019); अनातोलिया की 500 वर्ष पुरानी कॉफ़ी संस्कृति, स्थानीय कॉफ़ी चखने का अवसर।",
+  ja="サフランボルにあるトルコ初のコーヒー博物館（2019年開館）。アナトリア500年のコーヒー文化を紹介し、地方のコーヒーを試飲できる。")),
+]
