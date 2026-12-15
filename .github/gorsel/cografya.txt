@@ -1545,3 +1545,7 @@ Y1618|40.96066|31.47899|5.0|Saklıkent Şelalesi (Yığılca)
 Y1619|40.60000|30.37167|5.0|Doğançay Şelalesi
 Y1620|40.61083|30.17466|5.0|Soğucak Şelalesi (Sapanca)
 Y1621|40.83968|30.46597|5.0|Poyrazlar Gölü Tabiat Parkı
+Y1622|40.58474|29.02174|5.0|Erikli Çifte Şelale
+Y1623|40.65877|29.27008|5.0|Yalova Kent Müzesi
+Y1624|40.74450|29.51250|5.0|Dilburnu Deniz Feneri Müzesi
+Y1625|40.78430|29.61319|5.0|Hereke Kalesi
