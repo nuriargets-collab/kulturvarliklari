@@ -140,3 +140,7 @@ body.yeni .bnav{background:var(--pet)!important}body.yeni .bnav a.on{color:var(-
  .nmedia{grid-template-columns:1fr 1fr}.nmedia a:nth-child(2n){border-right:0}
  .ntlinks>*{border-right:0;text-decoration:underline;text-underline-offset:4px;padding:4px 10px}
 }
+.n112{display:inline-flex;align-items:center;gap:4px;background:#b3261e;color:#fff!important;font-weight:800;font-size:14px;padding:6px 12px;border-radius:999px;text-decoration:none;margin-right:8px}.n112:hover{background:#8f1d17}
+.nshort a.n112k{color:#b3261e}.nshort a.n112k .ik{color:#b3261e}
+.nshort{grid-template-columns:repeat(7,1fr)!important}
+@media (max-width:900px){.nshort{grid-template-columns:repeat(3,1fr)!important}.nshort a:nth-child(3n){border-right:0}.n112{padding:5px 10px;font-size:13px;margin-right:4px}}

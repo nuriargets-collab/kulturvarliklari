@@ -67,6 +67,7 @@ def ikon(ad):
      'kitap': '<path d="M16 8c-3-2-7-3-11-2v19c4-1 8 0 11 2 3-2 7-3 11-2V6c-4-1-8 0-11 2z"/><path d="M16 8v19"/>',
      'oyun': '<rect x="4" y="10" width="24" height="14" rx="7"/><path d="M10 14v6M7 17h6"/><circle cx="21" cy="15" r="1"/><circle cx="24" cy="18" r="1"/>',
      'soru': '<path d="M5 7h22v14H14l-6 5v-5H5z"/><path d="M11 13h.01M16 13h.01M21 13h.01"/>',
+     'tel': '<path d="M7 5h6l2 6-3 2a14 14 0 0 0 7 7l2-3 6 2v6a2 2 0 0 1-2 2A22 22 0 0 1 5 7a2 2 0 0 1 2-2z"/>',
      'kulak': '<path d="M6 19v-3a10 10 0 0 1 20 0v3"/><rect x="4" y="18" width="5" height="8" rx="2"/><rect x="23" y="18" width="5" height="8" rx="2"/>',
     }
     return f'<svg class="ik" viewBox="0 0 32 32" aria-hidden="true">{I[ad]}</svg>'
@@ -76,7 +77,7 @@ govde = f'''<body class="yeni">
 <div class="onz-bant" role="note">Önizleme · Yeni ana sayfa taslağı. Arama motorlarına kapalıdır; yayındaki ana sayfa değişmedi. <a href="./">Mevcut ana sayfa ▸</a></div>
 <header>
   {logo}
-  <button type="button" class="hsrch" data-ksrch aria-label="Ara" title="Ara">🔍</button><nav aria-label="Ana menü"><a href="#kesfet">Keşfet</a><a href="harita.html">Harita</a><a href="#tarih">Tarih</a><a href="rotalar/">Rotalar</a><a href="#akademi">Akademi</a><a href="listem.html">Listem</a><a href="#ara" class="nsrch" data-ksrch>Ara</a></nav><details class="more"><summary><span class="mtx">Daha fazla</span><span class="mham" aria-hidden="true">☰</span><span class="sr">Menü</span></summary><div class="more-in"><a class="mob" href="#kesfet">Keşfet</a><a class="mob" href="harita.html">Harita</a><a class="mob" href="#tarih">Tarih</a><a class="mob" href="rotalar/">Rotalar</a><a class="mob" href="#akademi">Akademi</a><a class="mob" href="listem.html">Listem</a><a href="uygarliklar/">Uygarlıklar</a><a href="tanitim/">Tanıtım filmleri</a><a href="arkeoloji.html">Arkeoloji ve Bilim</a><a href="eserler/">Yıldız eserler</a><a href="doga/">Doğa</a><a href="zaman-cizelgesi.html">Zaman Çizelgesi</a><a href="#rehber">Rehbere Sor</a><a href="ogretmenler.html">Öğretmenler için</a><a href="https://muze.gov.tr/MuseumPass" target="_blank" rel="noopener">MüzeKart ↗</a></div></details>{langs}
+  <a class="n112" href="acil.html" title="Acil durumda 112'yi arayın: ilk yardım ve konum paylaşımı"><span aria-hidden="true">🚑</span> 112</a><button type="button" class="hsrch" data-ksrch aria-label="Ara" title="Ara">🔍</button><nav aria-label="Ana menü"><a href="#kesfet">Keşfet</a><a href="harita.html">Harita</a><a href="#tarih">Tarih</a><a href="rotalar/">Rotalar</a><a href="#akademi">Akademi</a><a href="listem.html">Listem</a><a href="#ara" class="nsrch" data-ksrch>Ara</a></nav><details class="more"><summary><span class="mtx">Daha fazla</span><span class="mham" aria-hidden="true">☰</span><span class="sr">Menü</span></summary><div class="more-in"><a class="mob" href="#kesfet">Keşfet</a><a class="mob" href="harita.html">Harita</a><a class="mob" href="#tarih">Tarih</a><a class="mob" href="rotalar/">Rotalar</a><a class="mob" href="#akademi">Akademi</a><a class="mob" href="listem.html">Listem</a><a href="uygarliklar/">Uygarlıklar</a><a href="tanitim/">Tanıtım filmleri</a><a href="arkeoloji.html">Arkeoloji ve Bilim</a><a href="eserler/">Yıldız eserler</a><a href="doga/">Doğa</a><a href="zaman-cizelgesi.html">Zaman Çizelgesi</a><a href="#rehber">Rehbere Sor</a><a href="ogretmenler.html">Öğretmenler için</a><a href="https://muze.gov.tr/MuseumPass" target="_blank" rel="noopener">MüzeKart ↗</a></div></details>{langs}
 </header>
 
 <section class="nhero" aria-labelledby="nh1">
@@ -158,6 +159,7 @@ govde = f'''<body class="yeni">
     <a href="etkinlikler.html">{ikon('takvim')}<span>Etkinlik takvimi</span></a>
     <a href="engelsiz.html">{ikon('engel')}<span>Engelsiz erişim</span></a>
     <a href="listem.html">{ikon('indir')}<span>Listem ve çevrimdışı kayıt</span></a>
+    <a href="acil.html" class="n112k">{ikon('tel')}<span>Acil durum · 112</span></a>
     <a href="pratik.html">{ikon('kitap')}<span>Pratik bilgiler</span></a>
   </div>
 </section>
