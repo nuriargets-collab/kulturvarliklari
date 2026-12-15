@@ -1574,3 +1574,7 @@ Y1647|38.65600|37.30445|5.0|Gökpınar Gölü
 Y1648|39.72391|36.92633|5.0|Savaş Atları Müzesi
 Y1649|39.30550|35.94702|5.0|Sızır Şelalesi
 Y1650|40.09199|37.56671|5.0|Dipsizgöl Şelalesi Tabiat Parkı
+Y1651|37.06132|37.37713|5.0|Gaziantep Oyun ve Oyuncak Müzesi
+Y1652|37.06373|37.38010|5.0|Ömeriye Camii
+Y1653|37.06477|37.38421|5.0|Baklava Müzesi (Millet Hanı)
+Y1654|37.05840|37.38608|5.0|Şire Han
