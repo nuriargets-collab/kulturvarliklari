@@ -1556,3 +1556,7 @@ Y1629|41.62841|32.36449|5.0|Balamba Tabiat Parkı
 Y1630|41.27079|35.40571|5.0|Şahinkaya Kanyonu
 Y1631|40.44825|37.27258|5.0|Zinav Gölü Tabiat Parkı
 Y1632|40.63542|38.38240|5.0|Mavi Göl (Dereli)
+Y1633|40.81144|37.66169|5.0|Ohtamış Şelalesi
+Y1634|40.94859|37.69990|5.0|Çiseli (Karaoluk) Şelalesi
+Y1635|40.98176|37.87298|5.0|Kahraman Sağra Fındık Müzesi
+Y1636|40.31578|36.54493|5.0|Deveciler Hanı
