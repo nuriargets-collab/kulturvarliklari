@@ -1591,3 +1591,12 @@ Y1664|37.52356|28.57944|5.0|Arapapıştı (İnceğiz) Kanyonu
 Y1665|37.85321|27.83975|5.0|Cihanoğlu Camii ve Külliyesi
 Y1666|39.10855|30.43490|5.0|Emre Gölü
 Y1667|37.85498|27.25531|5.0|Ayla Adanalı Oyuncak Müzesi
+Y1668|37.30338|30.75398|5.0|Milyos (Milias) Ören Yeri
+Y1669|37.73910|30.36700|5.0|Serençay Kanyonu ve Teke Sarayı
+Y1670|37.26480|30.59920|5.0|Sia (Taştandam) Antik Kenti
+Y1671|37.71850|30.28750|5.0|Taşoda Konağı (Yaşayan Miras Müzesi)
+Y1672|39.41231|29.98984|5.0|Özel Ahmet Yakupoğlu Müzesi
+Y1673|39.07685|30.19641|5.0|Çakırsaz Han
+Y1674|39.08867|28.98001|5.0|Simav Kent Müzesi
+Y1675|38.76969|30.54864|5.0|Altıgöz Köprüsü
+Y1676|38.75354|30.53154|5.0|Millet Hamamı (Afyonkarahisar)
