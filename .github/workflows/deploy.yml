@@ -1,8 +1,6 @@
-# Depoya her gönderimde siteyi FTP ile hosting'e yükler.
-# Gerekli gizli ayarlar (GitHub > Settings > Secrets and variables > Actions > Repository secrets):
-#   Sunucu:       FTP_SERVER veya SERVER      (ör. ftp.kulturvarliklari.com.tr  — başına ftp:// yazmayın)
-#   Kullanıcı:    FTP_USERNAME veya USERNAME
-#   Şifre:        FTP_PASSWORD veya PASSWORD
+# Depoya her gönderimde değişen dosyaları tek paket hâlinde HTTPS ile hosting'e gönderir (FTP kullanılmaz, 15 Ara 2026).
+# Gerekli gizli ayar: KV_YAYIN_ANAHTARI (ECDSA özel anahtarı; sunucuda yalnız açık anahtar api/yayin_anahtar.pub.pem durur).
+# Sunucuda api/_paket_ac.php cron ile paketi açar.
 name: Siteyi yayınla
 on:
   push:
@@ -37,81 +35,42 @@ jobs:
         run: python3 .github/scripts/durum_uygula.py || echo "::warning::durum_uygula çalışmadı"
       - name: Taşın Dili / Suyun İzinde bağlantıları
         run: python3 .github/scripts/kesif_uygula.py || echo "::warning::kesif_uygula çalışmadı"
-      - name: Ayarları kontrol et
-        id: ayar
-        env:
-          S1: ${{ secrets.FTP_SERVER || vars.FTP_SERVER }}
-          S2: ${{ secrets.SERVER || vars.SERVER }}
-          U: ${{ secrets.FTP_USERNAME || secrets.USERNAME || vars.FTP_USERNAME }}
-          P: ${{ secrets.FTP_PASSWORD || secrets.PASSWORD || vars.FTP_PASSWORD }}
-        run: |
-          temizle() { echo "$1" | tr -d '[:space:]' | sed -E 's#^[a-zA-Z]+://##; s#/.*$##; s#:[0-9]+$##'; }
-          [ -z "$U" ] && { echo "::error::Kullanıcı adı ayarı yok (FTP_USERNAME veya USERNAME)."; exit 1; }
-          [ -z "$P" ] && { echo "::error::Şifre ayarı yok (FTP_PASSWORD veya PASSWORD)."; exit 1; }
-          U2=$(printf '%s' "$U" | sed -E 's/^[[:space:]]+//; s/[[:space:]]+$//')
-          P2=$(printf '%s' "$P" | sed -E 's/^[[:space:]]+//; s/[[:space:]]+$//')
-          [ "$U2" != "$U" ] && echo "Not: kullanıcı adının başında/sonunda boşluk vardı, temizlendi."
-          [ "$P2" != "$P" ] && echo "Not: şifrenin başında/sonunda boşluk vardı, temizlendi."
-          case "$U2" in *@*) at="evet";; *) at="hayır";; esac
-          echo "Kontrol: kullanıcı adı ${#U2} karakter (@ içeriyor: $at), şifre ${#P2} karakter."
-          echo "::add-mask::$U2"; echo "::add-mask::$P2"
-          { echo "user=$U2"; echo "pass=$P2"; } >> "$GITHUB_OUTPUT"
-          HOST=""
-          for aday in "ftp.kulturvarliklari.com.tr" "$S1" "$S2" "kulturvarliklari.com.tr"; do   # alan adı önce: hosting sunucu IP'si değişirse eski IP ayarı yayını bozmasın
-            h=$(temizle "$aday"); [ -z "$h" ] && continue
-            if getent hosts "$h" >/dev/null; then HOST="$h"; break; else echo "Bulunamadı: bir sunucu adresi çözülemedi, sıradakine geçiliyor."; fi
-          done
-          [ -z "$HOST" ] && { echo "::error::Sunucu adresi bulunamadı. FTP_SERVER / SERVER değerini kontrol edin (ör. ftp.kulturvarliklari.com.tr)."; exit 1; }
-          V4=$(getent ahostsv4 "$HOST" | awk 'NR==1{print $1}')
-          [ -n "$V4" ] && { HOST="$V4"; echo "IPv4 adresi kullanılacak (GitHub sunucuları IPv6 ile bağlanamıyor)."; }
-          echo "Sunucu adresi bulundu (${#HOST} karakter)."
-          echo "::add-mask::$HOST"
-          echo "host=$HOST" >> "$GITHUB_OUTPUT"
-          echo "Ayarlar tamam."
       - name: Yükleme yolunu seç (R18)
         id: yol
         env:
           GH_TOKEN: ${{ github.token }}
-          HOST: ${{ steps.ayar.outputs.host }}
-          FU: ${{ steps.ayar.outputs.user }}
-          FP: ${{ steps.ayar.outputs.pass }}
           KV_YAYIN_ANAHTARI: ${{ secrets.KV_YAYIN_ANAHTARI }}
         run: |
-          # Son başarılı yayının sürümünü bul; değişen dosyaları ona göre hesapla.
+          [ -z "$KV_YAYIN_ANAHTARI" ] && { echo "::error::KV_YAYIN_ANAHTARI gizli ayarı yok; yayın yapılamaz."; exit 1; }
+          ex='^(\.git|\.github/|\.cpanel\.yml$|README\.md$|KURULUM\.md$|api/config\.php$|ses/)'
+          # Son başarılı yayının sürümünü bul; değişen dosyaları ona göre hesapla. Bulunamazsa bütün site gönderilir.
           BASE=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/deploy.yml/runs?status=success&branch=main&per_page=1" -q '.workflow_runs[0].head_sha' 2>/dev/null || true)
           if [ -n "${{ github.event.inputs.taban }}" ]; then BASE="${{ github.event.inputs.taban }}"; echo "Taban elle verildi: ${BASE::10}"; fi
-          mod=eski
           if [ -n "$BASE" ] && [ "$BASE" != "$GITHUB_SHA" ] && git fetch -q --depth=1 origin "$BASE" 2>/dev/null; then
-            ex='^(\.git|\.github/|\.cpanel\.yml$|README\.md$|KURULUM\.md$|api/config\.php$|ses/)'
             git diff --no-renames --name-only --diff-filter=ACMT "$BASE" "$GITHUB_SHA" | grep -Ev "$ex" > degisen.txt || true
             git diff --no-renames --name-only --diff-filter=D "$BASE" "$GITHUB_SHA" | grep -Ev "$ex" > silinen.txt || true
-            N=$(wc -l < degisen.txt); D=$(wc -l < silinen.txt)
-            echo "Son başarılı yayından bu yana değişen: $N dosya, silinen: $D dosya."
-            # Önce HTTPS (imzalı, şifre taşımaz); anahtar yoksa ya da olmazsa düz FTP
-            nabiz=$(python3 .github/scripts/paket_gonder.py nabiz 2>/dev/null | tail -1 || true)
-            if [[ "$nabiz" =~ ^[0-9]+$ ]] && [ "$nabiz" -gt 0 ]; then echo "::notice::Nabız HTTPS ile okundu."; else
-              nabiz=""; for d in 1 2 3 4; do nabiz=$(curl -4 -s --max-time 60 --user "$FU:$FP" "ftp://$HOST/kv_paket/nabiz.txt" || true); [[ "$nabiz" =~ ^[0-9]+$ ]] && break; sleep 20; done
-            fi
-            simdi=$(date +%s)
-            if [[ "$nabiz" =~ ^[0-9]+$ ]] && [ $((simdi - nabiz)) -lt 2400 ]; then cron=evet; else cron=hayir; fi
-            echo "Sunucu paket açıcısı çalışıyor mu: $cron"
-            if [ "$N" -ge 1 ] && [ "$cron" = evet ]; then mod=paket; else mod=tek; fi
           else
-            echo "Son başarılı yayın bulunamadı; eski FTP eşitleme yöntemi kullanılacak."
+            echo "Son başarılı yayın bulunamadı; bütün site tek paket olarak gönderilecek."
+            git ls-files | grep -Ev "$ex" > degisen.txt || true; : > silinen.txt
           fi
+          N=$(wc -l < degisen.txt); D=$(wc -l < silinen.txt)
+          echo "Gönderilecek: $N dosya, silinecek: $D dosya."
+          # Sunucudaki paket açıcı (cron) son 40 dakikada çalışmış mı? Yalnız HTTPS ile (imzalı) okunur.
+          nabiz=""; for d in 1 2 3; do nabiz=$(python3 .github/scripts/paket_gonder.py nabiz 2>/dev/null | tail -1 || true); [[ "$nabiz" =~ ^[0-9]+$ ]] && break; sleep 20; done
+          [[ "$nabiz" =~ ^[0-9]+$ ]] || { echo "::error::Sunucuya HTTPS ile ulaşılamadı (api/paket_al.php)."; exit 1; }
+          echo "::notice::Nabız HTTPS ile okundu."
+          [ $(( $(date +%s) - nabiz )) -lt 2400 ] || { echo "::error::Sunucudaki paket açıcı (cron: api/_paket_ac.php) 40 dakikadır çalışmamış. cPanel > Cron Jobs'u kontrol edin."; exit 1; }
+          if [ "$N" -ge 1 ] || [ "$D" -ge 1 ]; then mod=paket; else mod=yok; echo "Yüklenecek dosya yok."; fi
           echo "Seçilen yol: $mod"
           echo "mod=$mod" >> "$GITHUB_OUTPUT"
-      - name: Hızlı yükleme — tek paket (R18)
+      - name: Paketi HTTPS ile gönder (R18)
         id: paket
         if: steps.yol.outputs.mod == 'paket'
         env:
-          HOST: ${{ steps.ayar.outputs.host }}
-          FU: ${{ steps.ayar.outputs.user }}
-          FP: ${{ steps.ayar.outputs.pass }}
           KV_YAYIN_ANAHTARI: ${{ secrets.KV_YAYIN_ANAHTARI }}
         run: |
           ID=$(date +%Y%m%d%H%M%S)-${GITHUB_SHA::7}
-          zip -q -X "paket-$ID.zip" -@ < degisen.txt
+          if [ -s degisen.txt ]; then zip -q -X "paket-$ID.zip" -@ < degisen.txt; else zip -q -X "paket-$ID.zip" -r -@ < /dev/null || python3 -c "import zipfile;zipfile.ZipFile('paket-$ID.zip','w').close()"; fi
           BOYUT=$(stat -c%s "paket-$ID.zip")
           echo "Paket: $(wc -l < degisen.txt) dosya, $((BOYUT/1024/1024)) MB"
           python3 - "$ID" "$BOYUT" "$GITHUB_SHA" <<'PY'
@@ -119,136 +78,19 @@ jobs:
           sil=[l.strip() for l in open("silinen.txt") if l.strip()]
           json.dump({"id":sys.argv[1],"boyut":int(sys.argv[2]),"sha":sys.argv[3],"sil":sil},open(f"paket-{sys.argv[1]}.json","w"))
           PY
-          # Önce HTTPS ile imzalı parçalar (api/paket_al.php); json en son gider ("hazır" işareti). Olmazsa düz FTP.
-          if timeout 2400 python3 .github/scripts/paket_gonder.py gonder "paket-$ID.zip" "paket-$ID.json"; then
-            echo "::notice::Paket HTTPS ile gönderildi (FTP kullanılmadı)."
-          else
-            echo "::warning::HTTPS gönderimi olmadı; düz FTP ile gönderiliyor."
-            curl -4 -sS --retry 5 --retry-delay 30 --max-time 3000 --ftp-create-dirs --user "$FU:$FP" -T "paket-$ID.zip" "ftp://$HOST/kv_paket/"
-            curl -4 -sS --retry 5 --retry-delay 10 --max-time 120 --user "$FU:$FP" -T "paket-$ID.json" "ftp://$HOST/kv_paket/"
-          fi
+          # İmzalı parçalar (api/paket_al.php); json en son gider ("hazır" işareti). FTP kullanılmaz.
+          ok=0
+          for d in 1 2 3; do
+            if timeout 2400 python3 .github/scripts/paket_gonder.py gonder "paket-$ID.zip" "paket-$ID.json"; then ok=1; break; fi
+            echo "Deneme $d olmadı; 60 sn sonra kaldığı yerden sürecek."; sleep 60
+          done
+          [ $ok = 1 ] || { echo "::error::Paket HTTPS ile gönderilemedi."; exit 1; }
+          echo "::notice::Paket HTTPS ile gönderildi (FTP kullanılmadı)."
           echo "Paket yüklendi; sunucu birkaç dakika içinde açacak."
-      - name: Hızlı yükleme — yalnız değişen dosyalar (R18)
-        id: tek
-        if: steps.yol.outputs.mod == 'tek'
-        continue-on-error: true
-        env:
-          HOST: ${{ steps.ayar.outputs.host }}
-          FU: ${{ steps.ayar.outputs.user }}
-          FP: ${{ steps.ayar.outputs.pass }}
-        run: |
-          sudo apt-get -qq install -y lftp >/dev/null 2>&1 || { sudo apt-get -qq update >/dev/null 2>&1; sudo apt-get -qq install -y lftp >/dev/null; }
-          python3 - <<'PY'
-          import os
-          q=lambda p:'"'+p.replace('\\','\\\\').replace('"','\\"')+'"'
-          deg=[l.strip() for l in open("degisen.txt") if l.strip()]
-          sil=[l.strip() for l in open("silinen.txt") if l.strip()]
-          L=["set dns:order inet","set ftp:ssl-allow no","set net:timeout 60","set net:max-retries 5","set net:reconnect-interval-base 10","set cmd:fail-exit no",
-             'open -u "$FU","$FP" "$HOST"'.replace("$FU",os.environ["FU"].replace('"','\\"')).replace("$FP",os.environ["FP"].replace('"','\\"')).replace("$HOST",os.environ["HOST"]),
-             "cd public_html"]
-          # R19: önce klasörler ve silmeler, sonra dosyalar 4 paralel bağlantıyla (çok dosyalı yayınlar süre sınırına takılmasın)
-          M=L+["mkdir -p -f "+q(d) for d in sorted({os.path.dirname(p) for p in deg if os.path.dirname(p)})]+["rm -f "+q(p) for p in sil]
-          open("yukle0.lftp","w").write("\n".join(M)+"\n")
-          K=4 if len(deg)>40 else 1
-          for i in range(K):
-              P=L+["put -O "+q(os.path.dirname(p) or ".")+" "+q(p) for p in deg[i::K]]
-              open(f"yukle{i+1}.lftp","w").write("\n".join(P)+"\n")
-          open("parca.txt","w").write(str(K))
-          PY
-          echo "$(wc -l < degisen.txt) dosya $(cat parca.txt) paralel bağlantıyla yükleniyor, $(wc -l < silinen.txt) dosya siliniyor…"
-          timeout 600 lftp -f yukle0.lftp > lftp0.log 2>&1 || true
-          for i in $(seq 1 $(cat parca.txt)); do timeout 1500 lftp -f yukle$i.lftp > lftp$i.log 2>&1 & done; wait
-          cat lftp*.log > lftp.log; rm -f yukle*.lftp
-          H=$(grep -ciE "access failed|login failed|fatal error|not connected|could not" lftp.log || true)
-          echo "Hata satırı: $H"; grep -iE "access failed|login failed|fatal error|not connected|could not" lftp.log | grep -v "rm: " | head -5 || true
-          # silme hataları (dosya zaten yoksa) önemsizdir; yükleme hatası varsa eski yönteme geç
-          Y=$(grep -iE "access failed|login failed|fatal error|not connected|could not" lftp.log | grep -vc "rm: " || true)
-          [ "$Y" -gt 0 ] && { echo "::warning::Bazı dosyalar yüklenemedi; eski yöntem çalışacak."; exit 1; }
-          echo "Tamam."
-      - name: Hızlı yükleme olmadıysa eski yönteme geç
-        if: steps.yol.outputs.mod == 'tek' && steps.tek.outcome == 'failure'
-        run: echo "Tek tek yükleme hata verdi; eski FTP eşitleme yöntemi çalışacak."
-      - name: FTP yükleme (deneme 1)
-        id: f1
-        if: steps.yol.outputs.mod == 'eski' || steps.tek.outcome == 'failure'
-        continue-on-error: true
-        uses: SamKirkland/FTP-Deploy-Action@8e83cea8672e3fbcbb9fdafff34debf6ae4c5f65 # v4.3.5
-        with:
-          server: ${{ steps.ayar.outputs.host }}
-          username: ${{ steps.ayar.outputs.user }}
-          password: ${{ steps.ayar.outputs.pass }}
-          protocol: ftp           # hosting şifreli FTP (FTPS) desteklemiyor
-          server-dir: public_html/   # FTP hesabı /home/kulturva'ya açılıyor; site kökü public_html
-          timeout: 180000         # yavaş sunucuda bağlantı zaman aşımını önler
-          state-name: .ftp-deploy-sync-state-v3.json   # public_html için yeni durum dosyası
-          exclude: |
-            **/.git*
-            **/.git*/**
-            .github/**
-            .cpanel.yml
-            README.md
-            KURULUM.md
-            api/config.php
-            ses/**
-      - name: Sunucu bağlantıyı reddettiyse bekle
-        if: steps.f1.outcome == 'failure'
-        run: sleep 300
-      - name: FTP yükleme (deneme 2)
-        id: f2
-        if: steps.f1.outcome == 'failure'
-        continue-on-error: true
-        uses: SamKirkland/FTP-Deploy-Action@8e83cea8672e3fbcbb9fdafff34debf6ae4c5f65 # v4.3.5
-        with:
-          server: ${{ steps.ayar.outputs.host }}
-          username: ${{ steps.ayar.outputs.user }}
-          password: ${{ steps.ayar.outputs.pass }}
-          protocol: ftp           # hosting şifreli FTP (FTPS) desteklemiyor
-          server-dir: public_html/   # FTP hesabı /home/kulturva'ya açılıyor; site kökü public_html
-          timeout: 180000         # yavaş sunucuda bağlantı zaman aşımını önler
-          state-name: .ftp-deploy-sync-state-v3.json   # public_html için yeni durum dosyası
-          exclude: |
-            **/.git*
-            **/.git*/**
-            .github/**
-            .cpanel.yml
-            README.md
-            KURULUM.md
-            api/config.php
-            ses/**
-      - name: Yine olmadıysa bekle
-        if: steps.f1.outcome == 'failure' && steps.f2.outcome == 'failure'
-        run: sleep 600
-      - name: FTP yükleme (deneme 3)
-        id: f3
-        if: steps.f1.outcome == 'failure' && steps.f2.outcome == 'failure'
-        continue-on-error: true
-        uses: SamKirkland/FTP-Deploy-Action@8e83cea8672e3fbcbb9fdafff34debf6ae4c5f65 # v4.3.5
-        with:
-          server: ${{ steps.ayar.outputs.host }}
-          username: ${{ steps.ayar.outputs.user }}
-          password: ${{ steps.ayar.outputs.pass }}
-          protocol: ftp           # hosting şifreli FTP (FTPS) desteklemiyor
-          server-dir: public_html/   # FTP hesabı /home/kulturva'ya açılıyor; site kökü public_html
-          timeout: 180000         # yavaş sunucuda bağlantı zaman aşımını önler
-          state-name: .ftp-deploy-sync-state-v3.json   # public_html için yeni durum dosyası
-          exclude: |
-            **/.git*
-            **/.git*/**
-            .github/**
-            .cpanel.yml
-            README.md
-            KURULUM.md
-            api/config.php
-            ses/**
-      - name: Yükleme sonucu
-        if: steps.f1.outcome == 'failure' && steps.f2.outcome == 'failure' && steps.f3.outcome == 'failure'
-        run: |
-          echo "::error::FTP sunucusu üç denemede de bağlantıyı kabul etmedi."
-          exit 1
       - name: Canlı sitede yeni sürümü doğrula
         run: |
           beklenen=$(grep -o "const V = '[^']*'" sw.js)
-          SAY=12; [ "${{ steps.yol.outputs.mod }}" = paket ] && SAY=420   # paket: büyük paketler birkaç cron turunda açılır (70 dk); bu sürede yeni paket gönderilmez, açma yarıda kesilmez
+          SAY=12; [ "${{ steps.yol.outputs.mod }}" = paket ] && SAY=420; [ "${{ steps.yol.outputs.mod }}" = yok ] && SAY=1   # paket: büyük paketler birkaç cron turunda açılır (70 dk); bu sürede yeni paket gönderilmez, açma yarıda kesilmez
           for i in $(seq 1 $SAY); do
             canli=$(curl -s --max-time 30 -A "kv-izleme" "https://kulturvarliklari.com.tr/sw.js?t=$(date +%s)" | grep -o "const V = '[^']*'" || true)
             [ "$canli" = "$beklenen" ] && { echo "Canlı site güncel: $canli"; exit 0; }

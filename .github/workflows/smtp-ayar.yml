@@ -1,5 +1,6 @@
 # Bülten e-postaları için SMTP şifresini sunucuya yazar (kv_smtp.php, public_html dışında).
 # Şifre yalnızca GitHub gizli ayarında durur: SMTP_PASS. İsteğe bağlı: SMTP_USER (varsayılan bulten@kulturvarliklari.com.tr).
+# NOT (15 Ara 2026): Bu iş FTP ile yazar; FTP artık kullanılmıyor (GitHub sunucularına kapalı, şifre değişti). Gerekirse kv_smtp.php cPanel Dosya Yöneticisi ile güncellenir.
 name: SMTP ayarını sunucuya yaz
 on:
   workflow_dispatch:
