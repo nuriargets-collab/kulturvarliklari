@@ -20,8 +20,7 @@
 20 İstiklal Yolu (İnebolu–Kastamonu 95 km) — EKLE (Yürüyüş Rotası). İstiklal Yolu Tarihi MP; her yıl 9-12 Haziran yürüyüşü.
 21 Çambaşı Kayak Merkezi (Kabadüz) — EKLE. 2000 m, 2017 açıldı.
 22 İnkum (İnkumu) Plajı (Bartın) — EKLE (Koy & Plaj). 3 km, mavi bayrak.
-23 Susurluk Çayı — BEKLET? (ziyaret noktası belirsiz) — kontrol
-24 Seben → Solaklar Kaya Evleri olarak EKLE (Ören Yeri/o_kaya?). Frig, restore edildi, Seben Bld. Muslar Kaya Evleri ayrıca.
+24 Seben Solaklar Kaya Evleri (Bolu) — EKLE. Seben adayı Solaklar Kaya Evleri olarak (Ören Yeri). Frig, restore edildi, Seben Bld. Muslar Kaya Evleri ayrıca.
 25 Özlüce Yeraltı Şehri — BEKLET. Göçük riski nedeniyle ziyarete kapalı (showcaves 2020, Küre).
 26 Neve Şalom Sinagogu (1951) — BEKLET/ÖNERİ: "tarihi ibadet" kuralına uymuyor (1951); içindeki Türk Musevileri Müzesi ayrıca değerlendirilebilir.
 27 Teşvikiye Camii (Şişli) — EKLE. 1854 Abdülmecid, neo-barok; 41.04944,28.99417.
