@@ -9,11 +9,11 @@ T2-007,Diyadin Kanyonu,Ağrı,Kanyon,EKLE (sırayla doğrulanıp eklenecek),Site
 T2-006,Hamur Kümbeti,Ağrı,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/agri/gezilecekyer/hamur-kumbeti
 T2-008,Çanlı Kilise,Aksaray,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/aksaray/gezilecekyer/canli-kilise
 T2-009,Boraboy Gölü,Amasya,Göl,EKLENDİ Y1640,"Tabiat parkı, tesisler",Amasya İKTM/Wikipedia
-T2-010,Ağaç Ayak Cami,Ankara,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/ankara/gezilecekyer/agac-ayak-camii-1
-T2-114,Ankara Vakıf Eserleri Müzesi,Ankara,Müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/ankara/gezilecekyer/ankara-vakif-eserler-muzes
-T2-115,Cin Ali Müzesi,Ankara,Müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/ankara/gezilecekyer/cin-ali-muzesi
-T2-116,Müze Evliyagil,Ankara,Müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/ankara/gezilecekyer/muze-evliyagil
-T2-117,PTT Pul Müzesi,Ankara,Müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/ankara/gezilecekyer/ptt-pul-muzes
+T2-010,Ağaç Ayak Cami,Ankara,Dini Yapı,BEKLET,"Cami duvarları yıkıldı, kullanılamaz durumda (haber)",https://www.kulturportali.gov.tr/turkiye/ankara/gezilecekyer/agac-ayak-camii-1
+T2-114,Ankara Vakıf Eserleri Müzesi,Ankara,Müze,EKLENDİ Y1682,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/ankara/gezilecekyer/ankara-vakif-eserler-muzes
+T2-115,Cin Ali Müzesi,Ankara,Müze,EKLENDİ Y1683,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/ankara/gezilecekyer/cin-ali-muzesi
+T2-116,Müze Evliyagil,Ankara,Müze,EKLENDİ Y1684,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/ankara/gezilecekyer/muze-evliyagil
+T2-117,PTT Pul Müzesi,Ankara,Müze,EKLENDİ Y1685,Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/ankara/gezilecekyer/ptt-pul-muzes
 T2-118,Dim Çayı,Antalya,Akarsu,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/antalya/gezilecekyer/dim-cayi
 T2-119,Mnara Antik Kenti,Antalya,Ören Yeri,BEKLET,Erişim ve ziyaret düzeni teyit edilmeli.,https://www.kulturportali.gov.tr/turkiye/antalya/gezilecekyer/mnara
 T2-012,Sapadere Kanyonu,Antalya,Kanyon,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/antalya/gezilecekyer/sapadere-kanyonu
@@ -164,10 +164,10 @@ T3-006,Alpaslan Belediye Müzesi,Amasya,Belediye bağlantılı,EKLE (sırayla do
 T3-007,Amasya Bedesteni,Amasya,Tarihî yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,
 T3-008,Gümüşhacıköy Bedesteni ve Saat Kulesi,Amasya,Tarihî yapı,BEKLET,Bedesten için ayrıntılı kaynak bulunamadı,
 T3-009,Kumacık Hamamı,Amasya,Tarihî yapı,BEKLET,Ziyaret/işletme durumu bulunamadı,Vakıflar Dergisi
-T3-010,Abidinpaşa Köşkü Milli Mücadele Müzesi,Ankara,Belediye bağlantılı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
-T3-011,Anne Müzesi,Ankara,Diğer özel müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
-T3-012,Gaz Lambası Müzesi,Ankara,Belediye bağlantılı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
-T3-013,Hacettepe Sanat Müzesi,Ankara,Diğer özel müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
+T3-010,Abidinpaşa Köşkü Milli Mücadele Müzesi,Ankara,Belediye bağlantılı,EKLENDİ Y1686,Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
+T3-011,Anne Müzesi,Ankara,Diğer özel müze,BEKLET,Doğrulandı ama koordinat bulunamadı,Bakanlık Özel Müzeler listesi
+T3-012,Gaz Lambası Müzesi,Ankara,Belediye bağlantılı,BEKLET,Beypazarı’nda; doğrulandı ama koordinat bulunamadı,Bakanlık Özel Müzeler listesi
+T3-013,Hacettepe Sanat Müzesi,Ankara,Diğer özel müze,EKLENDİ Y1687,Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
 T3-014,Hamiye Çolakoğlu Seramik Müzesi,Ankara,Diğer özel müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
 T3-015,Kelime Müzesi,Ankara,Diğer özel müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
 T3-016,Müze Kumbaram,Ankara,Diğer özel müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
