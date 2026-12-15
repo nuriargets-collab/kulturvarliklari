@@ -69,3 +69,8 @@ Eski sitegen/gen.py ortam sıfırlanınca kayboldu (GitHub'da hiç yoktu). Bu da
 
 ## Kalıcı kural (15 Ara 2026, kullanıcı)
 - Türkçe sayfa her zaman esastır. Diğer dillerin sayfa yapısı (bölüm sırası, bölümler) Türkçe ana sayfaya göre olur. TR değişince ana_dil.py yeniden çalıştırılır.
+
+## Tur 2-3 ekleme süreci (15.12.2026)
+- Karar listesi: Claude-Eksik-Yerler-Karar-Tur2-Tur3.csv (Karar sütunu güncel tutulur).
+- Gruplar g82'den itibaren il il; her yer web'de doğrulanır, koordinat Nominatim (tarayıcı sekmesi "seed").
+- yer_ekle.py: başka yerin kalıbından gelen zaman kutusu artık otomatik kaldırılıyor.
