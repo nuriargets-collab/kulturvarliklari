@@ -104,3 +104,7 @@ for L, s in S.items():
     t = t.replace('</head>', css + '</head>', 1)
     t = t.replace('</body>', scr + '</body>', 1)
     open(f, 'w').write(t); print(L, len(t))
+
+# Yeni tasarım (16 Ara 2026): blokları TR düzenine çevir
+import subprocess as _sp
+_sp.run([sys.executable, "/home/claude/kaynak/ana_yeni.py"], check=True)
