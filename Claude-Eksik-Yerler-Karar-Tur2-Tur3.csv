@@ -66,8 +66,8 @@ T2-139,Erikli Plajı,Edirne,Koy & Plaj,EKLENDİ Y1657,Halk plajı ücretsiz,http
 T2-038,Sori Şelalesi,Elâzığ,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/elazig/gezilecekyer/sori-selalesi
 T2-039,Abrenk Kilisesi,Erzincan,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/erzincan/gezilecekyer/abrenk-kilisesi
 T2-040,Caferiye Cami,Erzurum,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/erzurum/gezilecekyer/caferiye-cami
-T2-140,ESOGÜ Zooloji Müzesi,Eskişehir,Müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/eskisehir/gezilecekyer/esogu-zooloji-muzesi
-T2-041,Fethiye Örenyeri,Eskişehir,Ören Yeri,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/eskisehir/gezilecekyer/fethiye-nleronu-orenyeri
+T2-140,ESOGÜ Zooloji Müzesi,Eskişehir,Müze,BEKLET,Üniversite müzesi; ziyaret düzeni doğrulanamadı,https://www.kulturportali.gov.tr/turkiye/eskisehir/gezilecekyer/esogu-zooloji-muzesi
+T2-041,Fethiye Örenyeri,Eskişehir,Ören Yeri,BEKLET,Ziyaret düzeni/konum doğrulanamadı,https://www.kulturportali.gov.tr/turkiye/eskisehir/gezilecekyer/fethiye-nleronu-orenyeri
 T2-141,Han Yeraltı Şehri ve Çevresi,Eskişehir,Yeraltı Şehri,BEKLET,Kazılar durmuş; ziyaret düzeni belirsiz,AA
 T2-142,Gaziantep Kültür Tarihi Müzesi,Gaziantep,Müze,BEKLET,Üniversite kampüsünde; güncel ziyaret bilgisi yok,https://www.kulturportali.gov.tr/turkiye/gaziantep/gezilecekyer/gaziantep-kultur-tarihi-muzesi
 T2-143,Gaziantep Oyun ve Oyuncak Müzesi,Gaziantep,Müze,EKLENDİ Y1651,2013 açılış,AA/Gaziantep İKTM
@@ -202,22 +202,22 @@ T3-044,Çorum Belediyesi Sanat Müzesi,Çorum,Belediye bağlantılı,EKLE (sıra
 T3-045,Veli Paşa Hanı,Çorum,Tarihî yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,
 T3-046,Adalet Kasrı,Edirne,Tarihî yapı,BEKLET,Edirne Sarayı ihyası sürüyor (açılış 2027 hedefi),DHA
 T3-047,Edirne Kent Belleği Müzesi,Edirne,Belediye bağlantılı,BEKLET,Açılış/ziyaret durumu doğrulanamadı,Bakanlık Özel Müzeler listesi
-T3-048,Edirne Osman İnci Müzesi,Edirne,Diğer özel müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
+T3-048,Edirne Osman İnci Müzesi,Edirne,Diğer özel müze,BEKLET,Ayrıntılı ziyaret bilgisi bulunamadı,Bakanlık Özel Müzeler listesi
 T3-049,Keşan Kent Müzesi,Edirne,Belediye bağlantılı,EKLENDİ Y1656,"2024 açılış, özel müze",NTV/AA
 T3-050,Cimşit Bey Hamamı,Elâzığ,Tarihî yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,
 T3-051,Kahve Fincanı Müzesi,Elâzığ,Diğer özel müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
 T3-052,Aras Elektrik Müzesi,Erzurum,Diğer özel müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
 T3-053,Ata Buz Müzesi,Erzurum,Diğer özel müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
 T3-054,Hurufat Baskı Müzesi,Erzurum,Diğer özel müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
-T3-055,Eskişehir Ticaret ve Sanayi Müzesi,Eskişehir,Diğer özel müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
+T3-055,Eskişehir Ticaret ve Sanayi Müzesi,Eskişehir,Diğer özel müze,EKLENDİ Y1659,2017; pzt hariç ücretsiz,TRT/nomadicniko
 T3-056,İmren Erşen Oya Müzesi,Eskişehir,Belediye bağlantılı,EKLENDİ,Sitede Y1605,Bakanlık Özel Müzeler listesi
 T3-057,M.S.Ö Hava ve Uzay Müzesi,Eskişehir,Diğer özel müze,EKLENDİ Y1658,"Pzt hariç, ücretsiz",Wikipedia/haber.aero
-T3-058,Tülomsaş Müzesi,Eskişehir,Diğer özel müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
+T3-058,Tülomsaş Müzesi,Eskişehir,Diğer özel müze,İLİŞKİLENDİR,Mevcut Devrim Arabaları Müzesi ile aynı tesis; ayrı ziyaret bilgisi yok,Bakanlık Özel Müzeler listesi
 T3-059,Baklava Müzesi,Gaziantep,Diğer özel müze,EKLENDİ Y1653,Millet Hanı; 2018 müze statüsü,TRT Haber
 T3-060,Gaziantep Fıstık Müzesi,Gaziantep,Belediye bağlantılı,EKLENDİ,Sitede Y1606,Bakanlık Özel Müzeler listesi
-T3-061,Hışva Han,Gaziantep,Tarihî yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,
+T3-061,Hışva Han,Gaziantep,Tarihî yapı,EKLENDİ Y1660,16. yy; bugün otel-restoran,NTV/YÖK tez
 T3-062,Şire Han,Gaziantep,Tarihî yapı,EKLENDİ Y1654,1885; bugün otel,AA/NTV
-T3-063,Udma Peynir Müzesi,Gaziantep,Belediye bağlantılı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
+T3-063,Udma Peynir Müzesi,Gaziantep,Belediye bağlantılı,BEKLET,Kaynak bulunamadı,Bakanlık Özel Müzeler listesi
 T3-064,Yağlıdere Ağa Köprüsü,Giresun,Tarihî yapı,BEKLET,Kaynak ve koordinat bulunamadı,
 T3-065,Cirimbolu Köprüsü ve Su Kemeri,Isparta,Tarihî yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,
 T3-066,Prof. Dr. Turan Yazgan Etnografya Halı ve Kilim Müzesi,Isparta,Belediye bağlantılı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
