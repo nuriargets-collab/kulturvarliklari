@@ -1533,3 +1533,9 @@ Y1606|37.05848|37.34206|5.0|Gaziantep Fıstık Müzesi
 Y1607|37.87616|32.49067|5.0|Velespit Müzesi
 Y1608|38.70999|34.83468|5.0|Güray Müze (Yeraltı Seramik Müzesi)
 Y1609|40.65156|29.26235|5.0|İbrahim Müteferrika Kâğıt Müzesi
+Y1610|40.14743|29.22499|5.0|Saitabat Şelalesi
+Y1611|40.15291|29.20317|5.0|Küreklidere Şelalesi
+Y1612|39.92656|28.52796|5.0|Kösehoroz Şelalesi
+Y1613|40.19969|29.05157|5.0|Merinos Tekstil Sanayi Müzesi
+Y1614|40.19990|29.03293|5.0|Bursa Ormancılık Müzesi
+Y1615|40.41600|29.18231|5.0|Celal Bayar Müzesi (Umurbey)
