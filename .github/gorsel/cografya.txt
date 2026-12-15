@@ -1584,3 +1584,6 @@ Y1658|39.29980|31.49403|5.0|M.S.Ö. Hava ve Uzay Müzesi
 Y1657|40.61437|26.47148|5.0|Erikli Plajı
 Y1659|39.76485|30.52433|5.0|Eskişehir Ticaret ve Sanayi Müzesi (ETO Müze)
 Y1660|37.06520|37.38280|5.0|Hışva Han (Lala Mustafa Paşa Hanı)
+Y1661|38.42110|27.14232|5.0|İzmir Kadın Müzesi
+Y1662|38.42090|27.14190|5.0|Radyo ve Demokrasi Müzesi
+Y1663|38.41347|27.12677|5.0|Ümran Baradan Oyun ve Oyuncak Müzesi
