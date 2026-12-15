@@ -40,7 +40,7 @@ jobs:
           echo "::add-mask::$FU"; echo "::add-mask::$FP"
           # Önce HTTPS (api/yedek_ver.php, imzalı; kv_config.php ağda açık gitmez). Olmazsa eski düz FTP yolu.
           rm -rf y; mkdir -p y
-          if timeout 9000 python3 .github/scripts/yedek_al.py y; then echo "Yedek HTTPS ile indirildi (FTP kullanılmadı)."; https_ok=1; else echo "::warning::HTTPS yedek olmadı; düz FTP ile indiriliyor."; https_ok=0; fi
+          if timeout 9000 python3 .github/scripts/yedek_al.py y; then echo "::notice::Yedek HTTPS ile indirildi (FTP kullanılmadı)."; https_ok=1; else echo "::warning::HTTPS yedek olmadı; düz FTP ile indiriliyor."; https_ok=0; fi
           if [ "$https_ok" = 0 ]; then
           HOST=$(getent ahostsv4 ftp.kulturvarliklari.com.tr | awk 'NR==1{print $1}'); [ -z "$HOST" ] && HOST=$(getent ahostsv4 kulturvarliklari.com.tr | awk 'NR==1{print $1}')
           echo "::add-mask::$HOST"

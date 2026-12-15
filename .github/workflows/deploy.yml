@@ -87,7 +87,7 @@ jobs:
             echo "Son başarılı yayından bu yana değişen: $N dosya, silinen: $D dosya."
             # Önce HTTPS (imzalı, şifre taşımaz); anahtar yoksa ya da olmazsa düz FTP
             nabiz=$(python3 .github/scripts/paket_gonder.py nabiz 2>/dev/null | tail -1 || true)
-            if [[ "$nabiz" =~ ^[0-9]+$ ]] && [ "$nabiz" -gt 0 ]; then echo "Nabız HTTPS ile okundu."; else
+            if [[ "$nabiz" =~ ^[0-9]+$ ]] && [ "$nabiz" -gt 0 ]; then echo "::notice::Nabız HTTPS ile okundu."; else
               nabiz=""; for d in 1 2 3 4; do nabiz=$(curl -4 -s --max-time 60 --user "$FU:$FP" "ftp://$HOST/kv_paket/nabiz.txt" || true); [[ "$nabiz" =~ ^[0-9]+$ ]] && break; sleep 20; done
             fi
             simdi=$(date +%s)
@@ -119,7 +119,7 @@ jobs:
           PY
           # Önce HTTPS ile imzalı parçalar (api/paket_al.php); json en son gider ("hazır" işareti). Olmazsa düz FTP.
           if timeout 2400 python3 .github/scripts/paket_gonder.py gonder "paket-$ID.zip" "paket-$ID.json"; then
-            echo "Paket HTTPS ile gönderildi (FTP kullanılmadı)."
+            echo "::notice::Paket HTTPS ile gönderildi (FTP kullanılmadı)."
           else
             echo "::warning::HTTPS gönderimi olmadı; düz FTP ile gönderiliyor."
             curl -4 -sS --retry 5 --retry-delay 30 --max-time 3000 --ftp-create-dirs --user "$FU:$FP" -T "paket-$ID.zip" "ftp://$HOST/kv_paket/"
