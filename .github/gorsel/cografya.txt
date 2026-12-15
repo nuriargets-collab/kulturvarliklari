@@ -1605,3 +1605,9 @@ Y1678|36.80012|34.62821|5.0|Mustafa Erim Mersin Kent Tarihi Müzesi
 Y1679|36.38300|33.91700|5.0|Tekir (Tekfur) Ambarı Sarnıcı
 Y1680|41.00790|39.72458|5.0|Alacahan (Trabzon)
 Y1681|40.98018|39.83234|5.0|İnteraktif Taşkın Müzesi (DSİ)
+Y1682|39.93565|32.85495|5.0|Ankara Vakıf Eserleri Müzesi
+Y1683|39.90568|32.86264|5.0|Cin Ali Müzesi
+Y1684|39.79253|32.69786|5.0|Müze Evliyagil
+Y1685|39.93816|32.85471|5.0|PTT Pul Müzesi
+Y1686|39.92762|32.88257|5.0|Abidin Paşa Köşkü Milli Mücadele Müzesi
+Y1687|39.93160|32.86200|5.0|Hacettepe Sanat Müzesi
