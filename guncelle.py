@@ -161,6 +161,10 @@ class Ekle:
                 s = re.sub(r'<a class="(?:btn|act)" href="' + re.escape(kok) + r'ogretmen/([^"]+\.pdf)" download>.*?</a>', pdf, s)
                 if not x.get('img'):
                     s = s.replace(f'img/hd/{x["sid"]}.jpg', f'img/og/{x["sid"]}.jpg')
+                    # görselli kalıptan gelen hero görseli ve fotoğraf künyesini kaldır (görselsiz düzen)
+                    s = re.sub(r'<section class="hero hero-place" style="">\s*<img [^>]*>\s*(<a class="fkun"[^>]*>.*?</a>)?\s*',
+                               '<section class="hero hero-place" style="background:linear-gradient(135deg,#2a1a12,#8c5a34)">\n', s, count=1, flags=re.S)
+                    s = re.sub(r'data-offline="([./]*)img/(?:og/)?' + x['sid'] + r'\.jpg"', r'data-offline="\1"', s)
                 self.yaz(f'{self.dpre(L)}yer/{x["slug"]}.html', s)
             if not x.get('img'):
                 import ogkart
