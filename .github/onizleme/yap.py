@@ -32,6 +32,10 @@ nlform = re.search(r'<form class="nlform".*?</form>', footer, re.S).group(0)
 footer = footer.replace(nlform, '')
 footer = re.sub(r'<div class="fcol"><b>(.*?)</b>(.*?)</div>', r'<details class="fcol" open><summary><b>\1</b></summary><div>\2</div></details>', footer)
 tail = s[s.index('</footer>') + 9:]
+gband = re.search(r'<a class="gband".*?</a>', s, re.S).group(0)
+igrid = re.search(r'<div class="igrid">.*?</div>', s, re.S).group(0)
+rgrid = re.search(r'<div class="rgrid2">.*?</div>', s, re.S).group(0)
+tband = re.search(r'<div class="tbwrap">.*?</div>', s, re.S).group(0)
 
 def ikon(ad):
     I = {
@@ -71,7 +75,6 @@ govde = f'''<body class="yeni">
   {logo}
   <button type="button" class="hsrch" data-ksrch aria-label="Ara" title="Ara">🔍</button><nav aria-label="Ana menü"><a href="#kesfet">Keşfet</a><a href="harita.html">Harita</a><a href="#tarih">Tarih</a><a href="rotalar/">Rotalar</a><a href="#akademi">Akademi</a><a href="listem.html">Listem</a><a href="#ara" class="nsrch" data-ksrch>Ara</a></nav><details class="more"><summary><span class="mtx">Daha fazla</span><span class="mham" aria-hidden="true">☰</span><span class="sr">Menü</span></summary><div class="more-in"><a class="mob" href="#kesfet">Keşfet</a><a class="mob" href="harita.html">Harita</a><a class="mob" href="#tarih">Tarih</a><a class="mob" href="rotalar/">Rotalar</a><a class="mob" href="#akademi">Akademi</a><a class="mob" href="listem.html">Listem</a><a href="uygarliklar/">Uygarlıklar</a><a href="tanitim/">Tanıtım filmleri</a><a href="arkeoloji.html">Arkeoloji ve Bilim</a><a href="eserler/">Yıldız eserler</a><a href="doga/">Doğa</a><a href="zaman-cizelgesi.html">Zaman Çizelgesi</a><a href="#rehber">Rehbere Sor</a><a href="ogretmenler.html">Öğretmenler için</a><a href="https://muze.gov.tr/MuseumPass" target="_blank" rel="noopener">MüzeKart ↗</a></div></details>{langs}
 </header>
-<section class="slider" id="slider" aria-hidden="true"></section>
 
 <section class="nhero" aria-labelledby="nh1">
   <div class="nhero-in">
@@ -82,7 +85,7 @@ govde = f'''<body class="yeni">
       <div class="nhero-links"><a href="harita.html">{ikon('harita')}Haritada keşfet</a><button type="button" id="heroNear">{ikon('konum')}Yakınımdakiler</button></div>
       <div class="stats" id="stats"></div>
     </div>
-    <figure class="nhero-img"><img src="img/hd/EFS01.jpg" alt="Efes'teki Celsus Kütüphanesi'nin iki katlı sütunlu cephesi" fetchpriority="high" decoding="async"><figcaption><span>📍 Celsus Kütüphanesi · Efes, İzmir</span><small>{kunye('EFS01')}</small></figcaption></figure>
+    <div class="nhero-sl"><section class="slider" id="slider" aria-roledescription="carousel" aria-label="Öne çıkan yerler"></section></div>
   </div>
 </section>
 
@@ -98,6 +101,7 @@ govde = f'''<body class="yeni">
 <section class="nsec" id="kesfet" aria-labelledby="bkh">
   <div class="nhd"><h2 id="bkh">Bugünün keşifleri</h2><a class="nmore" href="#icerik">Tümünü gör {ikon('ok')}</a></div>
   <div class="ncards" id="bugun"></div>
+  <div class="ilham ngb">{gband}</div>
 </section>
 
 <main id="icerik">
@@ -109,14 +113,13 @@ govde = f'''<body class="yeni">
     <div class="nilim-txt">
       <h2 id="ilh">Benim İlim</h2>
       <p class="nsub">81 il ve KKTC</p>
+      <p class="nlead">İlinin kaç bin yıllık tarihi var?</p>
       <p>İlini seç; ilk köylerden bugüne zaman yolculuğunu izle, kartını paylaş.</p>
       <div class="nilim-row">{ilim_sel}<a class="nbtn" href="ilim/">Haritayı aç {ikon('ok')}</a></div>
     </div>
     <div class="nilim-map">{trmap}<small>Harita: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> katkıda bulunanlar (ODbL) · Natural Earth</small></div>
   </div>
-  <div class="nreg" role="group" aria-label="Bölgeler">
-    <button type="button" data-nreg="Ege">Ege</button><button type="button" data-nreg="Akdeniz">Akdeniz</button><button type="button" data-nreg="Marmara">Marmara</button><button type="button" data-nreg="İç Anadolu">İç Anadolu</button><button type="button" data-nreg="Karadeniz">Karadeniz</button><button type="button" data-nreg="Doğu Anadolu">Doğu Anadolu</button><button type="button" data-nreg="Güneydoğu Anadolu">Güneydoğu Anadolu</button><button type="button" data-nreg="KKTC">KKTC</button>
-  </div>
+  <div class="ilham nbolge"><div class="ihd"><span class="eyebrow">Bölgeler</span><h3>Türkiye'yi bölge bölge gezin</h3></div>{rgrid}</div>
 </section>
 
 <section class="ntarih" id="tarih" aria-labelledby="tyh">
@@ -129,15 +132,11 @@ govde = f'''<body class="yeni">
 </section>
 
 <section class="nsec" id="rotalar-bolum" aria-labelledby="krh">
-  <div class="nhd"><h2 id="krh">Kültür rotaları</h2><details class="nmevsim"><summary>Mevsimine göre</summary><div id="buay" hidden><h3 id="buayh"></h3><div class="igrid" id="buayg"></div></div></details></div>
-  <div class="ncards">
-    <button type="button" class="ncard" data-nq="Hitit"><img loading="lazy" src="img/md/BGO02.jpg" alt="Hattuşa'daki Aslanlı Kapı"><b>Hitit izleri</b></button>
-    <button type="button" class="ncard" data-nq="Likya"><img loading="lazy" src="img/md/PTR01.jpg" alt="Patara antik kenti kalıntıları"><b>Likya kentleri</b></button>
-    <button type="button" class="ncard" data-nq="mozaik"><img loading="lazy" src="img/md/GZN01.jpg" alt="Zeugma Mozaik Müzesi'nden bir mozaik"><b>Mozaik hazineleri</b></button>
-  </div>
-  <div class="ntlinks"><button type="button" data-nq="tiyatro">Antik tiyatrolar</button><button type="button" data-nq="yeraltı şehri">Yeraltı şehirleri</button><button type="button" data-nq="UNESCO">UNESCO mirası</button><a href="sualti.html">Su altındaki miras</a><a href="rotalar/">Tüm rotalar</a><a href="gezilecek/">İl il gezilecek yerler</a><a href="derlemeler.html">Derlemeler</a></div>
-  <p class="nkun">Görseller: Hattuşa — {kunye('BGO02')} · Patara — {kunye('PTR01')} · Zeugma — {kunye('GZN01')}</p>
-</section>
+  <div class="nhd"><h2 id="krh">Kültür rotaları</h2><a class="nmore" href="#buay">Mevsimine göre {ikon('ok')}</a></div>
+  <div class="ilham ntema"><span class="eyebrow">İlham alın</span>{igrid}</div>
+  <div class="ilham nbuay"><div id="buay" hidden><div class="ihd"><span class="eyebrow">Mevsimine göre</span><h3 id="buayh"></h3></div><div class="igrid" id="buayg"></div></div></div>
+  <div class="ntlinks"><a href="sualti.html">Su altındaki miras</a><a href="rotalar/">Tüm rotalar</a><a href="gezilecek/">İl il gezilecek yerler</a><a href="derlemeler.html">Derlemeler</a></div>
+  </section>
 
 <section class="nsec ngezi" id="ozellikler" aria-labelledby="grh">
   <div class="nhd"><h2 id="grh">Gezi rehberi</h2></div>
@@ -149,6 +148,7 @@ govde = f'''<body class="yeni">
       <div class="nwave" aria-hidden="true">{''.join(f'<i style="height:{h}px"></i>' for h in [8,14,22,12,30,18,26,10,20,28,16,9,24,14,30,12,22,8,18,26,12,20])}</div>
     </div>
   </div>
+  {tband}
   <div class="nshort">
     <a href="turlar.html">{ikon('tur')}<span>Turlar ve Rehberler</span></a>
     <a href="https://muze.gov.tr/MuseumPass" target="_blank" rel="noopener">{ikon('kart')}<span>MüzeKart ↗</span></a>
