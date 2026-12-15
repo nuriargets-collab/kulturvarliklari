@@ -1,7 +1,10 @@
 """Yeni ana sayfa önizlemesi: index.html'deki bütün betikler ve kimlikler korunarak yeni düzen (yeni-ana-sayfa.html, noindex)."""
 import re, json, html, os
 KOK = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..')); os.chdir(KOK)
-s = open('index.html', encoding='utf-8').read()
+import sys
+FINAL = '--final' in sys.argv
+KAYNAK = '.github/onizleme/eski-index.html' if os.path.exists('.github/onizleme/eski-index.html') else 'index.html'
+s = open(KAYNAK, encoding='utf-8').read()
 K = json.load(open('fotokunye.json', encoding='utf-8'))
 e = lambda t: html.escape(t, quote=True)
 
@@ -11,9 +14,9 @@ def kunye(sid):
     return f'Fotoğraf: <a href="{e(k["p"])}" target="_blank" rel="noopener">{e(k["a"])}</a> · {lic}'
 
 head = s[:s.index('<body')]
-head = re.sub(r'<link rel="(canonical|alternate)"[^>]*>\n?', '', head)
-head = head.replace('<meta name="robots" content="max-image-preview:large">', '<meta name="robots" content="noindex, nofollow">')
-head = re.sub(r'<title>[^<]*</title>', '<title>Önizleme · Yeni ana sayfa | Kültür Varlıkları</title>', head, count=1)
+if not FINAL: head = re.sub(r'<link rel="(canonical|alternate)"[^>]*>\n?', '', head)
+if not FINAL: head = head.replace('<meta name="robots" content="max-image-preview:large">', '<meta name="robots" content="noindex, nofollow">')
+if not FINAL: head = re.sub(r'<title>[^<]*</title>', '<title>Önizleme · Yeni ana sayfa | Kültür Varlıkları</title>', head, count=1)
 css = open('.github/onizleme/yeni.css', encoding='utf-8').read()
 head = head.replace('</head>', '<style id="yeni-css">' + css + '</style>\n</head>', 1)
 
@@ -80,7 +83,7 @@ govde = f'''<body class="yeni">
   <div class="nhero-in">
     <div class="nhero-txt">
       <div class="neye">Türkiye kültür atlası</div>
-      <h1 id="nh1">Anadolu’nun binlerce yıllık mirası</h1>
+      <h1 id="nh1"><span class="sr">Türkiye'nin Müzeleri ve Antik Kentleri: </span>Anadolu’nun binlerce yıllık mirası</h1>
       <form class="nsearch" id="heroSearch" role="search"><label class="sr" for="heroQ">Ara</label>{ikon('ara')}<input id="heroQ" type="search" placeholder="Şehir, eser veya uygarlık ara" autocomplete="off"><button type="submit">Ara</button></form>
       <div class="nhero-links"><a href="harita.html">{ikon('harita')}Haritada keşfet</a><button type="button" id="heroNear">{ikon('konum')}Yakınımdakiler</button></div>
       <div class="stats" id="stats"></div>
@@ -191,5 +194,7 @@ out = head + govde
 # sayfaya özel betik (ana betiklerden sonra)
 js = open('.github/onizleme/yeni.js', encoding='utf-8').read()
 out = out.replace('</body>', '<script>' + js + '</script>\n</body>', 1)
-open('yeni-ana-sayfa.html', 'w', encoding='utf-8').write(out)
+if FINAL:
+    out = re.sub(r'<div class="onz-bant".*?</div>\n', '', out, count=1, flags=re.S)
+open('index.html' if FINAL else 'yeni-ana-sayfa.html', 'w', encoding='utf-8').write(out)
 print(len(out))

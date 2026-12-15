@@ -26,7 +26,9 @@ BANT = ('<section class="kesifband" data-kesif style="max-width:1440px;margin:14
 p = 'index.html'; s = oku(p)
 s = re.sub(r'<section class="kesifband" data-kesif.*?</section>', '', s, flags=re.S)
 i = s.find('<section class="ilimband"')
-if i >= 0:
+if '<body class="yeni"' in s:
+    print('ana sayfa: yeni tasarım; Taşın Dili ve Suyun İzinde kartları sayfada, bant eklenmedi')
+elif i >= 0:
     j = s.find('</section>', i) + len('</section>'); s = s[:j] + BANT + s[j:]; yaz(p, s); print('ana sayfa bandı: tamam')
 else:
     print('::warning::ana sayfada Benim ilim bandı bulunamadı; keşif bandı eklenmedi')
