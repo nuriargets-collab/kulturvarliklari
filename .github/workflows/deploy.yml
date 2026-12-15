@@ -30,11 +30,17 @@ jobs:
         with:
           fetch-depth: 10
       - name: Arama dizini ve dil metinleri (metinler.json'dan)
-        run: python3 .github/scripts/metin_bol.py || echo "::warning::metin_bol çalışmadı; depodaki ara.json/metin kullanılacak"
+        run: python3 .github/scripts/metin_bol.py
       - name: Ziyaret durumu uyarıları (durum.json'dan)
-        run: python3 .github/scripts/durum_uygula.py || echo "::warning::durum_uygula çalışmadı"
+        run: python3 .github/scripts/durum_uygula.py
       - name: Taşın Dili / Suyun İzinde bağlantıları
-        run: python3 .github/scripts/kesif_uygula.py || echo "::warning::kesif_uygula çalışmadı"
+        run: python3 .github/scripts/kesif_uygula.py
+      - name: SSS dönem cümleleri (8 dil)
+        run: python3 .github/scripts/sss_donem.py
+      - name: Okul gezisi planlayıcısı (data.json'dan)
+        run: python3 .github/scripts/planlayici_uret.py
+      - name: Yayın öncesi doğrulama (bir sorun varsa yükleme yapılmaz)
+        run: python3 .github/scripts/yayin_dogrula.py
       - name: Yükleme yolunu seç (R18)
         id: yol
         env:

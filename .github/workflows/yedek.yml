@@ -42,6 +42,11 @@ jobs:
           [ -s y/kv_config.php ] || { echo "::error::kv_config.php inmedi."; exit 1; }
           tar czf yedek.tar.gz y
           openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -in yedek.tar.gz -out yedek-$(date -u +%Y%m%d).tar.gz.enc -pass env:YS
+          # Geri açma denetimi: şifreli dosya aynı parolayla çözülüp arşiv listelenir; sayı ve özet kaydedilir (içerik yazdırılmaz).
+          ENC=$(ls yedek-*.tar.gz.enc)
+          M=$(openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in "$ENC" -pass env:YS | tar tzf - | grep -vc '/$')
+          [ "$M" = "$N" ] || { echo "::error::Geri açma denetimi: arşivde $M dosya, indirilen $N."; exit 1; }
+          echo "::notice::Geri açma denetimi tamam: $(date -u +%F) · $M dosya · $S · sha256 $(sha256sum "$ENC" | cut -c1-16)…"
           rm -rf y yedek.tar.gz
           ls -la *.enc
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
