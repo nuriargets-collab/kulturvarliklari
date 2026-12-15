@@ -481,7 +481,7 @@ class Site:
         tr = L == 'tr'
         zs = x.get('zs')
         if not zs:
-            return blok
+            return blok if k['sid'] == x['sid'] else ''  # başka yerin kalıbından gelen zaman kutusu taşınmaz
         tt, te, ft, fe, st, se = zs
         baslik, olgu, oyku = (tt, ft, st) if tr else (te, fe, se)
         h = (lambda z: esc(hecele(z))) if tr else esc
