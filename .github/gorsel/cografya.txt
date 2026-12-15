@@ -1570,3 +1570,7 @@ Y1643|41.00617|39.72784|5.0|Trabzonspor Şamil Ekinci Müzesi
 Y1644|40.03780|39.85342|5.0|Kenan Yavuz Etnografya Müzesi
 Y1645|40.09765|40.23343|5.0|Sırakayalar Şelalesi
 Y1646|41.47837|41.71035|5.0|Muratlı Camii
+Y1647|38.65600|37.30445|5.0|Gökpınar Gölü
+Y1648|39.72391|36.92633|5.0|Savaş Atları Müzesi
+Y1649|39.30550|35.94702|5.0|Sızır Şelalesi
+Y1650|40.09199|37.56671|5.0|Dipsizgöl Şelalesi Tabiat Parkı
