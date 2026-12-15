@@ -1629,3 +1629,9 @@ Y1702|40.17732|28.96985|5.0|Mysia (Nilüfer Belediyesi) Fotoğraf Müzesi
 Y1703|39.90642|41.27542|5.0|Caferiye Camii (Erzurum)
 Y1704|38.55609|37.42266|5.0|Günpınar Şelalesi ve Kanyonu
 Y1705|38.69779|37.96736|5.0|Girmana Kanyonu
+Y1706|37.50963|41.44489|5.0|Mor Aho Manastırı (Arıca)
+Y1707|40.14861|30.44083|5.0|Harmankaya Kanyonu Tabiat Parkı
+Y1708|38.19553|41.48953|5.0|Kozluk (Hezo) Kalesi
+Y1709|40.13785|29.98371|5.0|Bilecik Saat Kulesi
+Y1710|40.54956|34.95288|5.0|Veli Paşa Hanı (Anadolu Oteli)
+Y1711|40.27020|35.33400|5.0|İncesu (Kazankaya) Kanyonu
