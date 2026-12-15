@@ -1635,3 +1635,7 @@ Y1708|38.19553|41.48953|5.0|Kozluk (Hezo) Kalesi
 Y1709|40.13785|29.98371|5.0|Bilecik Saat Kulesi
 Y1710|40.54956|34.95288|5.0|Veli Paşa Hanı (Anadolu Oteli)
 Y1711|40.27020|35.33400|5.0|İncesu (Kazankaya) Kanyonu
+Y1712|38.70383|39.25442|5.0|Kahve Fincanı Müzesi (Harput)
+Y1713|38.32498|30.97745|5.0|Hoyran Kaya Mezarları
+Y1714|38.07087|30.47149|5.0|Cirimbolu Köprüsü ve Su Kemeri
+Y1715|37.64806|37.04168|5.0|Yedikuyular Kayak Merkezi
