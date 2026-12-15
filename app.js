@@ -963,6 +963,21 @@
     var ma = document.createElement('a'); ma.href = R + (L === 'tr' ? '' : L + '/') + 'acil.html'; ma.textContent = '🚑 ' + (MN[L] || MN.en);
     mi.insertBefore(ma, mi.firstChild);
   }
+  // Üst çubuk: 112 düğmesi ve telefonda ☰ menü (16 Ara 2026)
+  var top0 = document.querySelector('header.top');
+  if (top0 && !top0.querySelector('.n112')) {
+    var lg = top0.querySelector('.logo'), p112 = document.createElement('a');
+    p112.className = 'n112'; p112.href = R + (L === 'tr' ? '' : L + '/') + 'acil.html'; p112.title = '112';
+    p112.innerHTML = '<span aria-hidden="true">🚑</span> 112';
+    if (lg) lg.insertAdjacentElement('afterend', p112);
+  }
+  var mor = top0 && top0.querySelector('details.more'), mn = top0 && top0.querySelector('.mainnav');
+  if (mor && mn && !mor.querySelector('.mham')) {
+    var sm = mor.querySelector('summary'), mt = sm.textContent;
+    sm.innerHTML = '<span class="mtx"></span><span class="mham" aria-hidden="true">☰</span>'; sm.firstChild.textContent = mt; sm.setAttribute('aria-label', mt);
+    var mi2 = mor.querySelector('.more-in'), ilk = mi2.firstChild, al = mn.querySelectorAll('a');
+    Array.prototype.forEach.call(al, function (a, i) { var c = a.cloneNode(true); c.className = 'mob' + (i === al.length - 1 ? ' son' : ''); mi2.insertBefore(c, ilk); });
+  }
   // yer sayfaları: kenar sütunda kutu
   var sid = H.getAttribute('data-sid'), side = document.querySelector('.pside');
   if (!sid || !side) return;

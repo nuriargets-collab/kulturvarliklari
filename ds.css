@@ -113,3 +113,21 @@ section.hs,.home-sec,main .sec{padding-top:clamp(22px,3.5vw,40px)!important;padd
 .acilbox .acil-nums a{text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-weight:700}
 a[href^="mailto:"]{overflow-wrap:anywhere;hyphens:none;-webkit-hyphens:none}
 .acil-big{text-align:left!important}
+/* Yeni üst menü (16 Ara 2026): ana sayfa ile aynı petrol çubuk, 112 düğmesi, telefonda ☰ */
+.top{background:#0f3b3c!important}
+.top .logo img{filter:none}.top .logo small{color:#ffffffb0}
+.top .mainnav a.on{color:#dcb76d!important}
+.top .more-in,.top details.langs nav,.top .hlangs div{background:#0f3b3c!important}
+.n112{display:inline-flex;align-items:center;gap:4px;background:#b3261e;color:#fff!important;font-weight:800;font-size:14px;padding:6px 12px;border-radius:999px;text-decoration:none;flex:none;white-space:nowrap}.n112:hover{background:#8f1d17}
+.top .more .mham,.top .more-in .mob{display:none}
+@media(max-width:900px){
+ .top{flex-wrap:nowrap!important}
+ .top .mainnav{display:none!important}
+ .top .logo{margin-right:auto!important;min-width:0}.top .logo .lt small{display:none}
+ [dir=rtl] .top .logo{margin-right:0!important;margin-left:auto!important}
+ .top .more{order:3;margin-left:0}.top details.langs{order:2}.top .n112{order:1;padding:5px 10px;font-size:13px}
+ .top .more summary{border:0!important;padding:4px 8px}.top .more summary::after{display:none}
+ .top .more .mtx{display:none}.top .more .mham{display:inline;font-size:22px;line-height:1}
+ .top .more-in .mob{display:block}.top .more-in .mob.son{border-bottom:1px solid #ffffff2a;margin-bottom:4px;padding-bottom:12px}
+ .top .more-in{max-height:calc(100vh - 80px);overflow:auto}
+}
