@@ -29,5 +29,6 @@ function lic(l){const m=/CC (BY(?:-SA)?) ([\d.]+)/.exec(l);return m?'https://cre
 function source(v){const f=v.foto,u=lic(f.lisans);return '<p><a href="yer/'+v.slug+'.html">'+esc(v.ad)+'</a> · <a href="'+esc(f.kaynak)+'" target="_blank" rel="noopener">'+esc(f.yazar)+'</a> · '+(u?'<a href="'+u+'" target="_blank" rel="noopener">'+esc(f.lisans)+'</a>':esc(f.lisans))+'</p>'}
 $('zoom').onclick=()=>modal(D[now].ad,'<img alt="'+esc(D[now].ad)+'" class="big" src="'+img(D[now],true)+'">'+source(D[now]));
 $('credits').onclick=()=>modal('Fotoğraflar ve kaynaklar','<p>Metinler Kültür Varlıkları yer rehberlerinden uyarlandı. Fotoğraflar Wikimedia Commons’tan, yazar ve lisans bilgileriyle gösteriliyor. Kartlarda kadraj ekran boyutuna göre değişir.</p>'+D.map(source).join(''));
-show(0,false);
+const h=decodeURIComponent(location.hash.slice(1)),hi=D.findIndex(v=>v.sid===h);
+if(hi>0){trail=[hi];seen=new Set([hi]);show(hi,false)}else show(0,false);
 })();

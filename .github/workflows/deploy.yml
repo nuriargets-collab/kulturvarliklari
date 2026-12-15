@@ -35,6 +35,8 @@ jobs:
         run: python3 .github/scripts/metin_bol.py || echo "::warning::metin_bol çalışmadı; depodaki ara.json/metin kullanılacak"
       - name: Ziyaret durumu uyarıları (durum.json'dan)
         run: python3 .github/scripts/durum_uygula.py || echo "::warning::durum_uygula çalışmadı"
+      - name: Taşın Dili / Suyun İzinde bağlantıları
+        run: python3 .github/scripts/kesif_uygula.py || echo "::warning::kesif_uygula çalışmadı"
       - name: Ayarları kontrol et
         id: ayar
         env:

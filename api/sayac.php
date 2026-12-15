@@ -70,7 +70,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && !isset($_POST['rapor'])) {
     }
     if ($t === 'ev') {
         $e = $clean($in['e'] ?? '', 16, '/[^a-z]/');
-        if (!in_array($e, ['dinle', 'yol', 'liste', 'gezdim', 'konaklama', 'kart', 'harita', 'rehber', 'quiz', 'quiztam', 'foto', 'duzelt', 'sesliarama'], true)) { http_response_code(204); exit; }
+        if (!in_array($e, ['dinle', 'yol', 'liste', 'gezdim', 'konaklama', 'kart', 'harita', 'rehber', 'quiz', 'quiztam', 'foto', 'duzelt', 'sesliarama', 'subasla', 'subolum', 'suilk', 'sudonus', 'sutam', 'sutamilk', 'sukart', 'surehber', 'suoykitabe', 'suoykervan'], true)) { http_response_code(204); exit; }
         $rec['e'] = $e;
     }
     @file_put_contents($file, json_encode($rec, JSON_UNESCAPED_UNICODE) . "\n", FILE_APPEND | LOCK_EX);
@@ -167,7 +167,7 @@ foreach ($D as $o) foreach (($o['yer'] ?? []) as $sid => $y) {
     foreach (($y['e'] ?? []) as $a => $b) $YER[$sid]['e'][$a] = ($YER[$sid]['e'][$a] ?? 0) + $b;
 }
 uasort($YER, fn($a, $b) => ($b['g'] ?? 0) <=> ($a['g'] ?? 0));
-$OLAY = ['dinle' => 'Dinle', 'yol' => 'Yol tarifi', 'liste' => 'Listeme ekle', 'gezdim' => 'Gezdim', 'konaklama' => 'Yakında konaklama', 'kart' => 'Ana sayfada kart açma', 'harita' => 'Haritada aç', 'rehber' => 'Rehbere sor', 'quiz' => 'Quiz çözüldü', 'quiztam' => 'Quiz tam puan', 'foto' => 'Fotoğraf gönderildi', 'duzelt' => 'Düzeltme bildirildi', 'sesliarama' => 'Sesli arama'];
+$OLAY = ['dinle' => 'Dinle', 'yol' => 'Yol tarifi', 'liste' => 'Listeme ekle', 'gezdim' => 'Gezdim', 'konaklama' => 'Yakında konaklama', 'kart' => 'Ana sayfada kart açma', 'harita' => 'Haritada aç', 'rehber' => 'Rehbere sor', 'quiz' => 'Quiz çözüldü', 'quiztam' => 'Quiz tam puan', 'foto' => 'Fotoğraf gönderildi', 'duzelt' => 'Düzeltme bildirildi', 'sesliarama' => 'Sesli arama', 'subasla' => 'Suyun İzinde: 1. soruya başladı', 'subolum' => 'Suyun İzinde: bölüm damgası', 'suilk' => 'Suyun İzinde: 1. hafta damgası (ölçü tabanı)', 'sudonus' => 'Suyun İzinde: 2. haftada geri döndü (ana ölçü)', 'sutam' => 'Suyun İzinde: 4 damga', 'sutamilk' => 'Suyun İzinde: 1. haftadan başlayıp 4 damga', 'sukart' => 'Suyun İzinde: hatıra kartı', 'surehber' => 'Suyun İzinde: yer rehberine geçiş', 'suoykitabe' => 'Oy: Taşa Yazılanlar', 'suoykervan' => 'Oy: Kervansaraylar'];
 $DIL = ['tr' => 'Türkçe', 'en' => 'English', 'de' => 'Deutsch', 'zh' => '中文', 'hi' => 'हिन्दी', 'es' => 'Español', 'ar' => 'العربية'];
 $maxZ = max(1, max(array_map(fn($o) => $o['ziyaretci'], $D)));
 $q = '';
