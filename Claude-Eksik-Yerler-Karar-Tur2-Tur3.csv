@@ -8,7 +8,7 @@ T2-004,Emre Gölü,Afyonkarahisar,Göl,EKLE (sırayla doğrulanıp eklenecek),Si
 T2-007,Diyadin Kanyonu,Ağrı,Kanyon,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/agri/gezilecekyer/diyadin-kanyonu
 T2-006,Hamur Kümbeti,Ağrı,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/agri/gezilecekyer/hamur-kumbeti
 T2-008,Çanlı Kilise,Aksaray,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/aksaray/gezilecekyer/canli-kilise
-T2-009,Boraboy Gölü,Amasya,Göl,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/amasya/gezilecekyer/boraboy-golu
+T2-009,Boraboy Gölü,Amasya,Göl,EKLENDİ Y1640,"Tabiat parkı, tesisler",Amasya İKTM/Wikipedia
 T2-010,Ağaç Ayak Cami,Ankara,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/ankara/gezilecekyer/agac-ayak-camii-1
 T2-114,Ankara Vakıf Eserleri Müzesi,Ankara,Müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/ankara/gezilecekyer/ankara-vakif-eserler-muzes
 T2-115,Cin Ali Müzesi,Ankara,Müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/ankara/gezilecekyer/cin-ali-muzesi
@@ -20,7 +20,7 @@ T2-012,Sapadere Kanyonu,Antalya,Kanyon,EKLE (sırayla doğrulanıp eklenecek),Si
 T2-120,Theimiussa Antik Kenti,Antalya,Ören Yeri,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/antalya/gezilecekyer/theimiussa
 T2-011,Uçansu Şelalesi,Antalya,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/antalya/gezilecekyer/ucansu-selalesi
 T2-013,Ramazan Tabyası,Ardahan,Kale & Tarihi Yapı,BEKLET,Portal kaydında il karışıklığı; SERKA kaydıyla teyit edilmeli.,https://www.kulturportali.gov.tr/turkiye/ardahan/gezilecekyer/ramazan-tabyasi
-T2-121,Atabarı Kayak Merkezi ve Mersivan Yaylası,Artvin,Kayak Merkezi,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/artvin/gezilecekyer/atabari-kayak-merkezi-ve-mersivan-yaylasi
+T2-121,Atabarı Kayak Merkezi ve Mersivan Yaylası,Artvin,Kayak Merkezi,EKLENDİ Y1642,GSB işletir; sezon kar durumuna bağlı,AA/GoTürkiye
 T2-122,Kemalpaşa Plajı,Artvin,Koy & Plaj,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/artvin/gezilecekyer/kemalpasa--plaji-1
 T2-014,Muratlı Cami,Artvin,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/artvin/gezilecekyer/muratli-camii
 T2-016,Arapapıştı Kanyonu,Aydın,Kanyon,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/aydin/gezilecekyer/arapapisti-kanyonu
@@ -75,7 +75,7 @@ T2-042,Ömeriye Cami,Gaziantep,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek)
 T2-144,Çamoluk Yenice Şelaleleri,Giresun,Şelale,BEKLET,Yer/erişim bilgisi yetersiz,https://www.kulturportali.gov.tr/turkiye/giresun/gezilecekyer/camoluk-yenice-selaleleri
 T2-044,Mavi Göl,Giresun,Göl,EKLENDİ Y1632,"Kuzalan TP yanı, ziyarete açık",Giresun İKTM/CNN Türk
 T2-043,Paşaca Şelalesi,Giresun,Şelale,BEKLET,Güvenilir kaynak ve koordinat yetersiz,https://www.kulturportali.gov.tr/turkiye/giresun/gezilecekyer/gorele-pasaca-selalesi
-T2-045,İmera Manastırı,Gümüşhane,Dini Yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/gumushane/gezilecekyer/olucak--imera--koyu-imera-manastiri
+T2-045,İmera Manastırı,Gümüşhane,Dini Yapı,EKLENDİ Y1641,2020 kısmi restorasyon,AA/Kure
 T2-047,Ava Ore Şelalesi,Hakkari,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/hakkari/gezilecekyer/ava-ore-selalesi
 T2-046,Kaval Şelalesi,Hakkari,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/hakkari/gezilecekyer/kaval-selalesi
 T2-048,Hatay Şehir Müzesi,Hatay,Müze,BEKLET,Deprem sonrası kurum durumu belirsiz.,https://www.kulturportali.gov.tr/turkiye/hatay/gezilecekyer/hatay-sehir-muzesi
@@ -141,8 +141,8 @@ T2-153,Sivas Şehir Müzesi,Sivas,Müze,EKLE (sırayla doğrulanıp eklenecek),S
 T2-097,Sızır Şelalesi,Sivas,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/sivas/gezilecekyer/sizir-selales
 T2-099,Bahçeköy Papaz Deresi Şelaleleri,Tekirdağ,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/tekirdag/gezilecekyer/bahcekoy-papaz-deresi-selaleleri
 T2-100,Zinav Gölü,Tokat,Göl,EKLENDİ Y1631,"Tabiat parkı (2011), tesisler teyitli",Kure/İstiklal/GoTürkiye
-T2-101,Cevdet Sunay Müzesi,Trabzon,Müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/trabzon/gezilecekyer/cevdet-sunay-muzesi
-T2-102,Trabzonspor Müzesi,Trabzon,Müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/trabzon/gezilecekyer/trabzonspor-muzesi
+T2-101,Cevdet Sunay Müzesi,Trabzon,Müze,BEKLET,Güncel ziyaret bilgisi bulunamadı,https://www.kulturportali.gov.tr/turkiye/trabzon/gezilecekyer/cevdet-sunay-muzesi
+T2-102,Trabzonspor Müzesi,Trabzon,Müze,EKLENDİ Y1643,Şamil Ekinci Müzesi adıyla,Trabzonspor/DHA
 T2-103,Dereova Şelalesi,Tunceli,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/tunceli/gezilecekyer/dereova-selalesi-1
 T2-104,Kırk Merdiven Şelaleleri,Tunceli,Şelale,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/tunceli/gezilecekyer/kirk-merdiven-selaleleri
 T2-105,Taşyaran Vadisi,Uşak,Doğal Alan,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,https://www.kulturportali.gov.tr/turkiye/usak/gezilecekyer/tasyaran-vadisi
