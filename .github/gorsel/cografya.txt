@@ -1539,3 +1539,9 @@ Y1612|39.92656|28.52796|5.0|Kösehoroz Şelalesi
 Y1613|40.19969|29.05157|5.0|Merinos Tekstil Sanayi Müzesi
 Y1614|40.19990|29.03293|5.0|Bursa Ormancılık Müzesi
 Y1615|40.41600|29.18231|5.0|Celal Bayar Müzesi (Umurbey)
+Y1616|40.74401|31.10474|5.0|Aydınpınar Şelalesi Tabiat Parkı
+Y1617|40.94972|30.92620|5.0|Harmankaya Şelalesi (Cumayeri)
+Y1618|40.96066|31.47899|5.0|Saklıkent Şelalesi (Yığılca)
+Y1619|40.60000|30.37167|5.0|Doğançay Şelalesi
+Y1620|40.61083|30.17466|5.0|Soğucak Şelalesi (Sapanca)
+Y1621|40.83968|30.46597|5.0|Poyrazlar Gölü Tabiat Parkı
