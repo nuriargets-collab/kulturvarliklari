@@ -1525,3 +1525,11 @@ Y1598|36.69780|37.17690|5.0|Aidesim Ören Yeri (Mozaikli Bazilika)
 Y1599|37.76211|27.83420|5.0|Adnan Menderes Demokrasi Müzesi
 Y1600|39.14530|34.16250|5.0|Kırşehir Ahilik Müzesi
 Y1601|38.81541|35.71425|5.0|Mimar Sinan Evi Müzesi (Ağırnas)
+Y1602|40.20011|29.05136|5.0|Bursa Göç Tarihi Müzesi
+Y1603|40.18642|29.07516|5.0|Panorama 1326 Bursa Fetih Müzesi
+Y1604|40.15700|26.41241|5.0|Çanakkale Belediyesi Seramik Müzesi
+Y1605|39.76550|30.52250|5.0|İmren Erşen Oya Müzesi
+Y1606|37.05848|37.34206|5.0|Gaziantep Fıstık Müzesi
+Y1607|37.87616|32.49067|5.0|Velespit Müzesi
+Y1608|38.70999|34.83468|5.0|Güray Müze (Yeraltı Seramik Müzesi)
+Y1609|40.65156|29.26235|5.0|İbrahim Müteferrika Kâğıt Müzesi
