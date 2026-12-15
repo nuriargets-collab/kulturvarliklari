@@ -1563,3 +1563,7 @@ Y1636|40.31578|36.54493|5.0|Deveciler Hanı
 Y1637|41.28075|36.34977|5.0|Cerrahi Aletler ve Sağlık Müzesi
 Y1638|41.24450|32.69350|5.0|Türkiye Kahve Müzesi
 Y1639|40.91732|29.75939|5.0|Kutluca Taşköprü (Roma Köprüsü)
+Y1640|40.80374|36.15431|5.0|Boraboy Gölü Tabiat Parkı
+Y1641|40.53535|39.58683|5.0|İmera Manastırı
+Y1642|41.14055|41.76814|5.0|Atabarı Kayak Merkezi
+Y1643|41.00617|39.72784|5.0|Trabzonspor Şamil Ekinci Müzesi
