@@ -1502,3 +1502,11 @@ Y1575|41.50245|41.95817|5.0|Maral Şelalesi
 Y1576|41.25466|41.35199|5.0|Mençuna Şelalesi
 Y1577|41.65427|33.14150|5.0|Ilıca Şelalesi (Pınarbaşı)
 Y1578|40.63256|38.39129|5.0|Kuzalan Şelalesi Tabiat Parkı
+Y1579|41.67119|32.76315|5.0|Ulukaya Şelalesi
+Y1580|36.93331|34.89835|5.0|Tarsus Şelalesi
+Y1581|41.30814|42.48400|5.0|Karagöl (Şavşat)
+Y1582|41.19040|43.16541|5.0|Aktaş Gölü
+Y1583|37.82940|29.88380|5.0|Acıgöl
+Y1584|41.27384|32.68640|5.0|Tokatlı Kanyonu
+Y1585|41.65594|33.23554|5.0|Çatak Kanyonu
+Y1586|41.82332|27.95650|5.0|İğneada Longoz Ormanları Milli Parkı
