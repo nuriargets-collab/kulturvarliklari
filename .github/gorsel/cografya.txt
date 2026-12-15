@@ -1626,3 +1626,6 @@ Y1699|36.98846|35.33193|5.0|Adana Sinema Müzesi
 Y1700|38.11963|29.06103|5.0|Güney Şelalesi
 Y1701|38.02732|29.27190|5.0|Sakızcılar Asmaaltı Şelalesi (Ağlayan Kaya)
 Y1702|40.17732|28.96985|5.0|Mysia (Nilüfer Belediyesi) Fotoğraf Müzesi
+Y1703|39.90642|41.27542|5.0|Caferiye Camii (Erzurum)
+Y1704|38.55609|37.42266|5.0|Günpınar Şelalesi ve Kanyonu
+Y1705|38.69779|37.96736|5.0|Girmana Kanyonu
