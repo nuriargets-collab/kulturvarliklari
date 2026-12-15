@@ -1549,3 +1549,7 @@ Y1622|40.58474|29.02174|5.0|Erikli Çifte Şelale
 Y1623|40.65877|29.27008|5.0|Yalova Kent Müzesi
 Y1624|40.74450|29.51250|5.0|Dilburnu Deniz Feneri Müzesi
 Y1625|40.78430|29.61319|5.0|Hereke Kalesi
+Y1626|41.27380|32.62457|5.0|Bulak Mencilis Mağarası
+Y1627|41.19485|32.36218|5.0|Şeker Kanyonu
+Y1628|41.28300|31.41700|5.0|Gazi Alemdar Gemisi Müzesi
+Y1629|41.62841|32.36449|5.0|Balamba Tabiat Parkı
