@@ -1519,5 +1519,9 @@ Y1587|40.54429|39.40289|5.0|Karaca Mağarası
 Y1593|41.04944|28.99417|5.0|Teşvikiye Camii
 Y1594|38.41694|27.13250|5.0|Salepçioğlu Camii
 Y1595|37.88062|41.28170|5.0|Mor Kiryakus Manastırı
-Y1596|38.21401|39.72852|5.0|Hilar Mağaraları (Kaya Mezarları)
 Y1597|36.76861|35.77694|5.0|Süleyman Kulesi (Yumurtalık)
+Y1596|38.21401|39.72852|5.0|Hilar Mağaraları (Kaya Mezarları)
+Y1598|36.69780|37.17690|5.0|Aidesim Ören Yeri (Mozaikli Bazilika)
+Y1599|37.76211|27.83420|5.0|Adnan Menderes Demokrasi Müzesi
+Y1600|39.14530|34.16250|5.0|Kırşehir Ahilik Müzesi
+Y1601|38.81541|35.71425|5.0|Mimar Sinan Evi Müzesi (Ağırnas)
