@@ -14,13 +14,16 @@ RewriteRule ^(img/.+)\.jpg$ /$1.webp [T=image/webp,E=WEBP:1,L]
 Header append Vary Accept
 </FilesMatch>
 </IfModule>
-# Tarayıcı güvenlik başlıkları (15 Ara 2026). HSTS kısa süreyle başladı; sorun çıkmazsa süre artırılacak.
+# Tarayıcı güvenlik başlıkları (15 Ara 2026). HSTS: 15 Ara 1 gün → 15 Ara 7 gün; sorun çıkmazsa 1 ay, sonra 6 ay (alt alan adları dahil edilmedi).
 <IfModule mod_headers.c>
 Header always set X-Content-Type-Options "nosniff"
 Header always set Referrer-Policy "strict-origin-when-cross-origin"
 Header always set X-Frame-Options "SAMEORIGIN"
 Header always set Permissions-Policy "geolocation=(self), camera=(), microphone=(), payment=(), usb=()"
-Header always set Strict-Transport-Security "max-age=86400"
+Header always set Strict-Transport-Security "max-age=604800"
+# CSP yalnızca RAPOR modunda (15 Ara 2026): hiçbir şeyi engellemez; ihlaller /api/csp.php?rapor=… adresinde toplanır.
+# Birkaç hafta sonra rapora göre liste daraltılıp "Content-Security-Policy" (uygulayan) başlığına geçilecek.
+Header always set Content-Security-Policy-Report-Only "default-src 'self'; script-src 'self' 'unsafe-inline' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.gstatic.com https://*.doubleclick.net https://*.adtrafficquality.google https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' blob: data:; connect-src 'self' https://*.google.com https://*.googlesyndication.com https://*.doubleclick.net https://*.adtrafficquality.google https://cloudflareinsights.com https://api.met.no; frame-src 'self' https://sketchfab.com https://www.youtube.com https://www.youtube-nocookie.com https://open.spotify.com https://*.googlesyndication.com https://*.doubleclick.net https://www.google.com https://*.adtrafficquality.google; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; report-uri /api/csp.php"
 </IfModule>
 AddType image/svg+xml .svg
 AddType font/woff2 .woff2
