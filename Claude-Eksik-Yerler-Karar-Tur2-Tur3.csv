@@ -168,14 +168,14 @@ T3-010,Abidinpaşa Köşkü Milli Mücadele Müzesi,Ankara,Belediye bağlantıl�
 T3-011,Anne Müzesi,Ankara,Diğer özel müze,BEKLET,Doğrulandı ama koordinat bulunamadı,Bakanlık Özel Müzeler listesi
 T3-012,Gaz Lambası Müzesi,Ankara,Belediye bağlantılı,BEKLET,Beypazarı’nda; doğrulandı ama koordinat bulunamadı,Bakanlık Özel Müzeler listesi
 T3-013,Hacettepe Sanat Müzesi,Ankara,Diğer özel müze,EKLENDİ Y1687,Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
-T3-014,Hamiye Çolakoğlu Seramik Müzesi,Ankara,Diğer özel müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
-T3-015,Kelime Müzesi,Ankara,Diğer özel müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
-T3-016,Müze Kumbaram,Ankara,Diğer özel müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
-T3-017,Sebahattin Yıldız Müzesi,Ankara,Diğer özel müze,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
-T3-018,Telekomünikasyon Müzesi,Ankara,Diğer özel müze,EKLE (ziyaret düzeni teyitli),"Kurum müzesi; randevulu olabilir, ziyaret koşulu doğrulanıp eklenecek.",Bakanlık Özel Müzeler listesi
-T3-019,Toprak Mahsulleri Ofisi Müzesi,Ankara,Diğer özel müze,EKLE (ziyaret düzeni teyitli),"Kurum müzesi; randevulu olabilir, ziyaret koşulu doğrulanıp eklenecek.",Bakanlık Özel Müzeler listesi
-T3-020,TRT Yayıncılık Tarihi Müzesi,Ankara,Diğer özel müze,EKLE (ziyaret düzeni teyitli),"Kurum müzesi; randevulu olabilir, ziyaret koşulu doğrulanıp eklenecek.",Bakanlık Özel Müzeler listesi
-T3-021,Ziraat Bankası Müzesi,Ankara,Diğer özel müze,EKLE (ziyaret düzeni teyitli),"Kurum müzesi; randevulu olabilir, ziyaret koşulu doğrulanıp eklenecek.",Bakanlık Özel Müzeler listesi
+T3-014,Hamiye Çolakoğlu Seramik Müzesi,Ankara,Diğer özel müze,BEKLET,Koordinat bulunamadı; ziyaret düzeni doğrulanamadı,Bakanlık Özel Müzeler listesi
+T3-015,Kelime Müzesi,Ankara,Diğer özel müze,EKLENDİ Y1688,Sitede eş kayıt bulunmadı (ad/il taraması).,Bakanlık Özel Müzeler listesi
+T3-016,Müze Kumbaram,Ankara,Diğer özel müze,BEKLET,Koordinat bulunamadı; ziyaret düzeni doğrulanamadı,Bakanlık Özel Müzeler listesi
+T3-017,Sebahattin Yıldız Müzesi,Ankara,Diğer özel müze,BEKLET,Koordinat bulunamadı; ziyaret düzeni doğrulanamadı,Bakanlık Özel Müzeler listesi
+T3-018,Telekomünikasyon Müzesi,Ankara,Diğer özel müze,BEKLET,Kurum müzesi; Koordinat bulunamadı; ziyaret düzeni doğrulanamadı,Bakanlık Özel Müzeler listesi
+T3-019,Toprak Mahsulleri Ofisi Müzesi,Ankara,Diğer özel müze,BEKLET,Kurum müzesi; Koordinat bulunamadı; ziyaret düzeni doğrulanamadı,Bakanlık Özel Müzeler listesi
+T3-020,TRT Yayıncılık Tarihi Müzesi,Ankara,Diğer özel müze,BEKLET,Kurum müzesi; Koordinat bulunamadı; ziyaret düzeni doğrulanamadı,Bakanlık Özel Müzeler listesi
+T3-021,Ziraat Bankası Müzesi,Ankara,Diğer özel müze,BEKLET,Resmî sayfalar çelişkili (İngilizce sayfa geçici kapalı diyor); açıklık teyidi gerekli,Bakanlık Özel Müzeler listesi
 T3-022,Aralık Köyü Köprüsü,Artvin,Tarihî yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,
 T3-023,Meydancık Taş Kemer Köprüsü,Artvin,Tarihî yapı,EKLE (sırayla doğrulanıp eklenecek),Sitede eş kayıt bulunmadı (ad/il taraması).,
 T3-024,Kuşadası Belediyesi Ayla Adanalı Oyuncak Müzesi,Aydın,Belediye bağlantılı,EKLENDİ Y1667,Pzt hariç 10-18,Yeni Bakış
