@@ -73,6 +73,7 @@ jobs:
           HOST: ${{ steps.ayar.outputs.host }}
           FU: ${{ steps.ayar.outputs.user }}
           FP: ${{ steps.ayar.outputs.pass }}
+          KV_YAYIN_ANAHTARI: ${{ secrets.KV_YAYIN_ANAHTARI }}
         run: |
           # Son başarılı yayının sürümünü bul; değişen dosyaları ona göre hesapla.
           BASE=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/deploy.yml/runs?status=success&branch=main&per_page=1" -q '.workflow_runs[0].head_sha' 2>/dev/null || true)
@@ -84,7 +85,11 @@ jobs:
             git diff --no-renames --name-only --diff-filter=D "$BASE" "$GITHUB_SHA" | grep -Ev "$ex" > silinen.txt || true
             N=$(wc -l < degisen.txt); D=$(wc -l < silinen.txt)
             echo "Son başarılı yayından bu yana değişen: $N dosya, silinen: $D dosya."
-            nabiz=""; for d in 1 2 3 4; do nabiz=$(curl -4 -s --max-time 60 --user "$FU:$FP" "ftp://$HOST/kv_paket/nabiz.txt" || true); [[ "$nabiz" =~ ^[0-9]+$ ]] && break; sleep 20; done
+            # Önce HTTPS (imzalı, şifre taşımaz); anahtar yoksa ya da olmazsa düz FTP
+            nabiz=$(python3 .github/scripts/paket_gonder.py nabiz 2>/dev/null | tail -1 || true)
+            if [[ "$nabiz" =~ ^[0-9]+$ ]] && [ "$nabiz" -gt 0 ]; then echo "Nabız HTTPS ile okundu."; else
+              nabiz=""; for d in 1 2 3 4; do nabiz=$(curl -4 -s --max-time 60 --user "$FU:$FP" "ftp://$HOST/kv_paket/nabiz.txt" || true); [[ "$nabiz" =~ ^[0-9]+$ ]] && break; sleep 20; done
+            fi
             simdi=$(date +%s)
             if [[ "$nabiz" =~ ^[0-9]+$ ]] && [ $((simdi - nabiz)) -lt 2400 ]; then cron=evet; else cron=hayir; fi
             echo "Sunucu paket açıcısı çalışıyor mu: $cron"
@@ -101,6 +106,7 @@ jobs:
           HOST: ${{ steps.ayar.outputs.host }}
           FU: ${{ steps.ayar.outputs.user }}
           FP: ${{ steps.ayar.outputs.pass }}
+          KV_YAYIN_ANAHTARI: ${{ secrets.KV_YAYIN_ANAHTARI }}
         run: |
           ID=$(date +%Y%m%d%H%M%S)-${GITHUB_SHA::7}
           zip -q -X "paket-$ID.zip" -@ < degisen.txt
@@ -111,8 +117,14 @@ jobs:
           sil=[l.strip() for l in open("silinen.txt") if l.strip()]
           json.dump({"id":sys.argv[1],"boyut":int(sys.argv[2]),"sha":sys.argv[3],"sil":sil},open(f"paket-{sys.argv[1]}.json","w"))
           PY
-          curl -4 -sS --retry 5 --retry-delay 30 --max-time 3000 --ftp-create-dirs --user "$FU:$FP" -T "paket-$ID.zip" "ftp://$HOST/kv_paket/"
-          curl -4 -sS --retry 5 --retry-delay 10 --max-time 120 --user "$FU:$FP" -T "paket-$ID.json" "ftp://$HOST/kv_paket/"
+          # Önce HTTPS ile imzalı parçalar (api/paket_al.php); json en son gider ("hazır" işareti). Olmazsa düz FTP.
+          if timeout 2400 python3 .github/scripts/paket_gonder.py gonder "paket-$ID.zip" "paket-$ID.json"; then
+            echo "Paket HTTPS ile gönderildi (FTP kullanılmadı)."
+          else
+            echo "::warning::HTTPS gönderimi olmadı; düz FTP ile gönderiliyor."
+            curl -4 -sS --retry 5 --retry-delay 30 --max-time 3000 --ftp-create-dirs --user "$FU:$FP" -T "paket-$ID.zip" "ftp://$HOST/kv_paket/"
+            curl -4 -sS --retry 5 --retry-delay 10 --max-time 120 --user "$FU:$FP" -T "paket-$ID.json" "ftp://$HOST/kv_paket/"
+          fi
           echo "Paket yüklendi; sunucu birkaç dakika içinde açacak."
       - name: Hızlı yükleme — yalnız değişen dosyalar (R18)
         id: tek

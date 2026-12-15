@@ -33,10 +33,15 @@ jobs:
           FU: ${{ secrets.FTP_USERNAME || secrets.USERNAME || vars.FTP_USERNAME }}
           FP: ${{ secrets.FTP_PASSWORD || secrets.PASSWORD || vars.FTP_PASSWORD }}
           YS: ${{ secrets.YEDEK_SIFRE }}
+          KV_YAYIN_ANAHTARI: ${{ secrets.KV_YAYIN_ANAHTARI }}
         run: |
           [ -z "$YS" ] && { echo "::error::YEDEK_SIFRE gizli ayarı yok. GitHub > Settings > Secrets > Actions > New repository secret: YEDEK_SIFRE"; exit 1; }
           FU=$(printf '%s' "$FU" | sed -E 's/^[[:space:]]+//; s/[[:space:]]+$//'); FP=$(printf '%s' "$FP" | sed -E 's/^[[:space:]]+//; s/[[:space:]]+$//')
           echo "::add-mask::$FU"; echo "::add-mask::$FP"
+          # Önce HTTPS (api/yedek_ver.php, imzalı; kv_config.php ağda açık gitmez). Olmazsa eski düz FTP yolu.
+          rm -rf y; mkdir -p y
+          if timeout 9000 python3 .github/scripts/yedek_al.py y; then echo "Yedek HTTPS ile indirildi (FTP kullanılmadı)."; https_ok=1; else echo "::warning::HTTPS yedek olmadı; düz FTP ile indiriliyor."; https_ok=0; fi
+          if [ "$https_ok" = 0 ]; then
           HOST=$(getent ahostsv4 ftp.kulturvarliklari.com.tr | awk 'NR==1{print $1}'); [ -z "$HOST" ] && HOST=$(getent ahostsv4 kulturvarliklari.com.tr | awk 'NR==1{print $1}')
           echo "::add-mask::$HOST"
           sudo apt-get -qq install -y lftp >/dev/null 2>&1 || { sudo apt-get -qq update >/dev/null 2>&1; sudo apt-get -qq install -y lftp >/dev/null; }
@@ -54,6 +59,7 @@ jobs:
           done
           [ $ok = 1 ] || { rm -f j.lftp; exit 1; }
           rm -f j.lftp
+          fi
           N=$(find y -type f | wc -l); S=$(du -sh y | cut -f1)
           echo "İndirilen: $N dosya, $S"
           [ "$N" -lt 5 ] && { echo "::error::Çok az dosya indi, yedek şüpheli."; exit 1; }
