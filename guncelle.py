@@ -242,9 +242,9 @@ class Ekle:
                 # sayılar
                 s = re.sub(r'(<section class="box"><h2>[^<(]*\()(\d+)(\)</h2>)', lambda mm: mm.group(1) + str(int(mm.group(2)) + 1) + mm.group(3), s, count=1)
                 s = re.sub(r'("numberOfItems": )(\d+)', lambda mm: mm.group(1) + str(int(mm.group(2)) + 1), s, count=1)
-                s = re.sub(r'(<meta name="description" content="[^"\d]*?)(\d+)', lambda mm: mm.group(1) + str(int(mm.group(2)) + 1), s, count=1)
-                s = re.sub(r'(<meta property="og:description" content="[^"\d]*?)(\d+)', lambda mm: mm.group(1) + str(int(mm.group(2)) + 1), s, count=1)
-                s = re.sub(r'(<p class="story lead">[^<\d]*?)(\d+)', lambda mm: mm.group(1) + str(int(mm.group(2)) + 1), s, count=1)
+                s = re.sub(r'(<meta name="description" content="(?:[^"\d&]|&#x?\w+;)*?)(\d+)', lambda mm: mm.group(1) + str(int(mm.group(2)) + 1), s, count=1)
+                s = re.sub(r'(<meta property="og:description" content="(?:[^"\d&]|&#x?\w+;)*?)(\d+)', lambda mm: mm.group(1) + str(int(mm.group(2)) + 1), s, count=1)
+                s = re.sub(r'(<p class="story lead">(?:[^<\d&]|&#x?\w+;)*?)(\d+)', lambda mm: mm.group(1) + str(int(mm.group(2)) + 1), s, count=1)
                 # JSON-LD öğe listesi
                 m = re.search(r'("itemListElement": \[)(.*?)(\]\})', s, re.S)
                 if m:
