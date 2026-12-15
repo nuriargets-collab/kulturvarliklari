@@ -1,0 +1,35 @@
+# Salt okuma bağlantı denemesi: sunucu şifreli aktarımı (FTPS/SFTP) destekliyor mu?
+# Hiçbir dosya yüklemez veya silmez; yalnızca dizin listesini ister. Sonuç adım durumlarından okunur.
+name: FTPS denemesi
+on:
+  push:
+    branches: [main]
+    paths: ['.github/ftps-dene.txt']
+permissions:
+  contents: read
+jobs:
+  dene:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Sunucu
+        id: h
+        run: |
+          V4=$(getent ahostsv4 ftp.kulturvarliklari.com.tr | awk 'NR==1{print $1}'); echo "ip=$V4" >> "$GITHUB_OUTPUT"
+      - name: FTPS (explicit, gecerli sertifika, alan adi)
+        continue-on-error: true
+        env: { U: "${{ secrets.FTP_USERNAME || secrets.USERNAME }}", P: "${{ secrets.FTP_PASSWORD || secrets.PASSWORD }}" }
+        run: curl -4 -sS --max-time 60 --ssl-reqd --user "$U:$P" --list-only "ftp://ftp.kulturvarliklari.com.tr/" > /dev/null
+      - name: FTPS (explicit, sertifika dogrulamasiz)
+        continue-on-error: true
+        env: { U: "${{ secrets.FTP_USERNAME || secrets.USERNAME }}", P: "${{ secrets.FTP_PASSWORD || secrets.PASSWORD }}" }
+        run: curl -4 -sS --max-time 60 --ssl-reqd -k --user "$U:$P" --list-only "ftp://${{ steps.h.outputs.ip }}/" > /dev/null
+      - name: Sertifika bilgisi
+        continue-on-error: true
+        run: echo | timeout 30 openssl s_client -starttls ftp -connect ${{ steps.h.outputs.ip }}:21 -servername ftp.kulturvarliklari.com.tr 2>/dev/null | openssl x509 -noout -subject -issuer -enddate -ext subjectAltName || true
+      - name: SFTP portu 22 acik
+        continue-on-error: true
+        run: timeout 10 bash -c "</dev/tcp/${{ steps.h.outputs.ip }}/22"
+      - name: SFTP giris (sifre ile, salt listeleme)
+        continue-on-error: true
+        env: { U: "${{ secrets.FTP_USERNAME || secrets.USERNAME }}", P: "${{ secrets.FTP_PASSWORD || secrets.PASSWORD }}" }
+        run: curl -4 -sS --max-time 60 -k --user "$U:$P" --list-only "sftp://${{ steps.h.outputs.ip }}/" > /dev/null
