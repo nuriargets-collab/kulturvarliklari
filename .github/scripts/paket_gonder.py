@@ -1,18 +1,19 @@
-"""Yayın paketini HTTPS ile sunucuya gönderir (api/paket_al.php). Düz FTP'nin yerine geçer.
+"""Yayın paketini HTTPS ile (ECDSA imzalı) sunucuya gönderir (api/paket_al.php). Düz FTP'nin yerine geçer.
 Kullanım:
   KV_YAYIN_ANAHTARI=... python3 paket_gonder.py nabiz              → paket açıcısının son çalışma zamanını yazar (yoksa çıkış 2)
   KV_YAYIN_ANAHTARI=... python3 paket_gonder.py gonder DOSYA [...]  → dosyaları sırayla gönderir (json'u en sona koyun)
 Çıkış kodu 0 = başarılı; 3 = anahtar sunucuda tanımlı değil (iş akışı FTP'ye geçer); diğer = hata."""
 import hashlib, hmac, json, os, sys, time, urllib.request, urllib.parse, urllib.error
 URL = os.environ.get('KV_PAKET_URL', 'https://kulturvarliklari.com.tr/api/paket_al.php')
-KEY = os.environ.get('KV_YAYIN_ANAHTARI', '').strip().encode()
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import kv_imza
 PARCA = 4 * 1024 * 1024
-if len(KEY) < 32: print('Yayın anahtarı yok veya kısa'); sys.exit(3)
+if not kv_imza.hazir(): print('Yayın anahtarı yok'); sys.exit(3)
 
 def istek(islem, ad='', konum='', govde=b'', boyut='', sha=''):
     for deneme in range(6):
         z = str(int(time.time()))
-        imza = hmac.new(KEY, '\n'.join([z, islem, ad, konum, boyut, sha, hashlib.sha256(govde).hexdigest()]).encode(), hashlib.sha256).hexdigest()
+        imza = kv_imza.imzala('\n'.join([z, islem, ad, konum, boyut, sha, hashlib.sha256(govde).hexdigest()]).encode())
         q = {'islem': islem}
         for k, v in (('ad', ad), ('konum', konum), ('boyut', boyut), ('sha', sha)):
             if v != '': q[k] = v

@@ -5,7 +5,7 @@
  * GitHub "Gecelik yedek" iş akışı bu uçtan imzalı isteklerle dosya listesini ve dosyaları HTTPS ile alır,
  * kendi tarafında YEDEK_SIFRE ile şifreler. Sunucuda hiçbir şey değişmez; yalnızca okunur.
  *
- * Kimlik doğrulama: paket_al.php ile aynı (kv_config.php → YAYIN_ANAHTARI, HMAC-SHA256, ±300 sn).
+ * Kimlik doğrulama: paket_al.php ile aynı (ECDSA imza, açık anahtar api/yayin_anahtar.pub.pem, ±300 sn).
  *   İmza metni: zaman \n işlem \n kok \n yol \n \n \n sha256("")   (okuma; tekrar kaydı tutulmaz)
  * İşlemler (?islem=):
  *   liste → {kok: [[göreli_yol, boyut], …]}   kökler: kv_cache, ses (public_html/ses), config (kv_config.php)
@@ -27,14 +27,17 @@ $CONFIG = [];
 foreach ([$HOME . '/kv_config.php', __DIR__ . '/config.php'] as $f) {
     if (is_file($f)) { $c = include $f; if (is_array($c)) { $CONFIG = $c; break; } }
 }
-$ANAHTAR = (string)($CONFIG['YAYIN_ANAHTARI'] ?? '');
-if (strlen($ANAHTAR) < 32) cik(503, ['hata' => 'anahtar-tanimli-degil']);
+// Açık anahtar (gizli değil): imzayı yalnızca GitHub'daki özel anahtar (KV_YAYIN_ANAHTARI) üretebilir.
+$PUB = @file_get_contents(__DIR__ . '/yayin_anahtar.pub.pem') ?: '';
+if (strpos($PUB, 'PUBLIC KEY') === false) cik(503, ['hata' => 'anahtar-tanimli-degil']);
 
 $islem = (string)($_GET['islem'] ?? ''); $kok = (string)($_GET['kok'] ?? ''); $yol = (string)($_GET['yol'] ?? '');
-$zaman = (string)($_SERVER['HTTP_X_KV_ZAMAN'] ?? ''); $imza = strtolower((string)($_SERVER['HTTP_X_KV_IMZA'] ?? ''));
+$zaman = (string)($_SERVER['HTTP_X_KV_ZAMAN'] ?? '');
 if (!ctype_digit($zaman) || abs(time() - (int)$zaman) > 300) cik(401, ['hata' => 'zaman']);
-$beklenen = hash_hmac('sha256', $zaman . "\n" . $islem . "\n" . $kok . "\n" . $yol . "\n\n\n" . hash('sha256', ''), $ANAHTAR);
-if (!preg_match('/^[0-9a-f]{64}$/', $imza) || !hash_equals($beklenen, $imza)) { usleep(300000); cik(401, ['hata' => 'imza']); }
+$metin = $zaman . "\n" . $islem . "\n" . $kok . "\n" . $yol . "\n\n\n" . hash('sha256', '');
+$ham = base64_decode((string)($_SERVER['HTTP_X_KV_IMZA'] ?? ''), true);
+if ($ham === false || strlen($ham) < 8 || strlen($ham) > 200 || openssl_verify($metin, $ham, $PUB, OPENSSL_ALGO_SHA256) !== 1) { usleep(300000); cik(401, ['hata' => 'imza']); }
+$imza = hash('sha256', $metin);   // tekrar denetimi imzalanan metne göre (ECDSA imzası her seferinde farklıdır)
 
 // Okuma işlemi: tekrar kaydı tutulmaz (istek HTTPS içinde, imza 5 dakika geçerli).
 

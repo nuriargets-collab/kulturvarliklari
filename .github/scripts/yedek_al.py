@@ -3,13 +3,14 @@ Kullanım: KV_YAYIN_ANAHTARI=... python3 yedek_al.py HEDEF_KLASOR   → HEDEF/kv
 Çıkış: 0 tamam · 3 anahtar yok/sunucuda tanımlı değil (iş akışı FTP'ye geçer) · 1 hata"""
 import hashlib, hmac, json, os, sys, time, urllib.request, urllib.parse, urllib.error
 URL = os.environ.get('KV_YEDEK_URL', 'https://kulturvarliklari.com.tr/api/yedek_ver.php')
-KEY = os.environ.get('KV_YAYIN_ANAHTARI', '').strip().encode()
-if len(KEY) < 32: print('Yayın anahtarı yok'); sys.exit(3)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import kv_imza
+if not kv_imza.hazir(): print('Yayın anahtarı yok'); sys.exit(3)
 H = sys.argv[1]
 def istek(islem, kok='', yol=''):
     for d in range(6):
         z = str(int(time.time()))
-        imza = hmac.new(KEY, '\n'.join([z, islem, kok, yol, '', '', hashlib.sha256(b'').hexdigest()]).encode(), hashlib.sha256).hexdigest()
+        imza = kv_imza.imzala('\n'.join([z, islem, kok, yol, '', '', hashlib.sha256(b'').hexdigest()]).encode())
         q = {'islem': islem}
         if kok: q['kok'] = kok
         if yol: q['yol'] = yol

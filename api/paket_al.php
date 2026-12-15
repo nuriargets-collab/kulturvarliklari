@@ -5,9 +5,10 @@
  * Bu uç, GitHub'ın hazırladığı paketi HTTPS ile, imzalı parçalar hâlinde alır ve /home/kulturva/kv_paket/ içine yazar.
  * Paketi açan iş değişmedi: api/_paket_ac.php (cron) — bu dosya yalnızca teslim yolunu değiştirir.
  *
- * Kimlik doğrulama: kv_config.php içindeki YAYIN_ANAHTARI (en az 32 karakter) ile HMAC-SHA256.
+ * Kimlik doğrulama: ECDSA P-256 / SHA-256 imza. Özel anahtar yalnızca GitHub gizli ayarında (KV_YAYIN_ANAHTARI);
+ *   sunucuda yalnızca açık anahtar var: api/yayin_anahtar.pub.pem (gizli değil, depoda durur).
  *   İmza metni:  zaman \n işlem \n ad \n konum \n boyut \n sha \n sha256(gövde)
- *   Başlıklar:   X-KV-Zaman (unix saniye, ±300 sn), X-KV-Imza (hex)
+ *   Başlıklar:   X-KV-Zaman (unix saniye, ±300 sn), X-KV-Imza (base64, DER)
  *   Aynı imza ikinci kez kabul edilmez (tekrar saldırısı).
  * İşlemler (?islem=):
  *   nabiz  → paket açıcısının son çalışma zamanı (nabiz.txt)
@@ -28,8 +29,9 @@ $CONFIG = [];
 foreach ([dirname(__DIR__, 2) . '/kv_config.php', __DIR__ . '/config.php'] as $f) {
     if (is_file($f)) { $c = include $f; if (is_array($c)) { $CONFIG = $c; break; } }
 }
-$ANAHTAR = (string)($CONFIG['YAYIN_ANAHTARI'] ?? '');
-if (strlen($ANAHTAR) < 32) cik(503, ['hata' => 'anahtar-tanimli-degil']);
+// Açık anahtar (gizli değil): imzayı yalnızca GitHub'daki özel anahtar (KV_YAYIN_ANAHTARI) üretebilir.
+$PUB = @file_get_contents(__DIR__ . '/yayin_anahtar.pub.pem') ?: '';
+if (strpos($PUB, 'PUBLIC KEY') === false) cik(503, ['hata' => 'anahtar-tanimli-degil']);
 
 $DIR = dirname(__DIR__, 2) . '/kv_paket';
 if (!is_dir($DIR)) @mkdir($DIR, 0700, true);
@@ -38,15 +40,16 @@ $islem = (string)($_GET['islem'] ?? '');
 $ad    = (string)($_GET['ad'] ?? '');
 $konum = (string)($_GET['konum'] ?? '');
 $zaman = (string)($_SERVER['HTTP_X_KV_ZAMAN'] ?? '');
-$imza  = strtolower((string)($_SERVER['HTTP_X_KV_IMZA'] ?? ''));
 $govde = file_get_contents('php://input', false, null, 0, 8 * 1024 * 1024 + 1);
 if ($govde === false) $govde = '';
 if (strlen($govde) > 8 * 1024 * 1024) cik(413, ['hata' => 'parca-cok-buyuk']);
 
 if (!ctype_digit($zaman) || abs(time() - (int)$zaman) > 300) cik(401, ['hata' => 'zaman']);
 $q_boyut = (string)($_GET['boyut'] ?? ''); $q_sha = (string)($_GET['sha'] ?? '');
-$beklenen = hash_hmac('sha256', $zaman . "\n" . $islem . "\n" . $ad . "\n" . $konum . "\n" . $q_boyut . "\n" . $q_sha . "\n" . hash('sha256', $govde), $ANAHTAR);
-if (!preg_match('/^[0-9a-f]{64}$/', $imza) || !hash_equals($beklenen, $imza)) { usleep(300000); cik(401, ['hata' => 'imza']); }
+$metin = $zaman . "\n" . $islem . "\n" . $ad . "\n" . $konum . "\n" . $q_boyut . "\n" . $q_sha . "\n" . hash('sha256', $govde);
+$ham = base64_decode((string)($_SERVER['HTTP_X_KV_IMZA'] ?? ''), true);
+if ($ham === false || strlen($ham) < 8 || strlen($ham) > 200 || openssl_verify($metin, $ham, $PUB, OPENSSL_ALGO_SHA256) !== 1) { usleep(300000); cik(401, ['hata' => 'imza']); }
+$imza = hash('sha256', $metin);   // tekrar denetimi imzalanan metne göre (ECDSA imzası her seferinde farklıdır)
 
 // Tekrar kullanımı engelle: son 10 dakikadaki imzaları sakla
 $gor = "$DIR/.imzalar";
