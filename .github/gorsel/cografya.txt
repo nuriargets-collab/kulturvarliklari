@@ -1567,3 +1567,6 @@ Y1640|40.80374|36.15431|5.0|Boraboy Gölü Tabiat Parkı
 Y1641|40.53535|39.58683|5.0|İmera Manastırı
 Y1642|41.14055|41.76814|5.0|Atabarı Kayak Merkezi
 Y1643|41.00617|39.72784|5.0|Trabzonspor Şamil Ekinci Müzesi
+Y1644|40.03780|39.85342|5.0|Kenan Yavuz Etnografya Müzesi
+Y1645|40.09765|40.23343|5.0|Sırakayalar Şelalesi
+Y1646|41.47837|41.71035|5.0|Muratlı Camii
