@@ -15,6 +15,24 @@ e = lambda s: html.escape(s, quote=True)
 tr_index = open('index.html').read()
 ilsel = re.search(r'(<optgroup label="Türkiye">.*?</select>)', tr_index, re.S).group(1)
 
+
+TB = {'en': ('Tours and guides', 'Explore deeper with a guide', 'Tours by licensed agencies and guides, with a free enquiry form.', 'See tours →'),
+      'de': ('Touren und Reiseleiter', 'Mit Reiseleitung tiefer eintauchen', 'Touren lizenzierter Agenturen und Reiseleiter, kostenloses Anfrageformular.', 'Touren ansehen →'),
+      'es': ('Tours y guías', 'Profundice su viaje con un guía', 'Tours de agencias y guías con licencia y formulario de consulta gratuito.', 'Ver tours →'),
+      'ar': ('الجولات والمرشدون', 'تعمّق في رحلتك مع مرشد', 'جولات لوكالات ومرشدين مرخّصين مع نموذج استفسار مجاني.', 'عرض الجولات ←'),
+      'zh': ('旅游团与导游', '跟随导游深入游览', '持证旅行社和导游的线路，附免费咨询表。', '查看线路 →'),
+      'hi': ('टूर और गाइड', 'गाइड के साथ अपनी यात्रा को और गहराई दें', 'लाइसेंसधारी एजेंसियों और गाइडों के टूर, निःशुल्क पूछताछ फ़ॉर्म के साथ।', 'टूर देखें →'),
+      'ja': ('ツアーとガイド', 'ガイドと一緒にもっと深く', '認可旅行会社とガイドのツアー。無料の問い合わせフォーム付き。', 'ツアーを見る →')}
+AY = {'en': ('By season', 'Best places to visit in {m}', 'January February March April May June July August September October November December'),
+      'de': ('Nach Jahreszeit', 'Die besten Ziele im {m}', 'Januar Februar März April Mai Juni Juli August September Oktober November Dezember'),
+      'es': ('Según la estación', 'Los mejores lugares para visitar en {m}', 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'),
+      'ar': ('حسب الموسم', 'أفضل الأماكن للزيارة في {m}', 'يناير فبراير مارس أبريل مايو يونيو يوليو أغسطس سبتمبر أكتوبر نوفمبر ديسمبر'),
+      'zh': ('按季节', '{m}最适合游览的地方', '一月 二月 三月 四月 五月 六月 七月 八月 九月 十月 十一月 十二月'),
+      'hi': ('मौसम के अनुसार', '{m} में घूमने की सबसे अच्छी जगहें', 'जनवरी फ़रवरी मार्च अप्रैल मई जून जुलाई अगस्त सितंबर अक्टूबर नवंबर दिसंबर'),
+      'ja': ('季節で選ぶ', '{m}に訪れたい場所', '1月 2月 3月 4月 5月 6月 7月 8月 9月 10月 11月 12月')}
+_m = re.search(r'<script>\(function\(\)\{var D=(\[\[.*?\]\]),M=', tr_index, re.S)
+BUAY = json.loads(_m.group(1))
+
 def ilk(t, n=170):
     if re.search(r'[\u3040-\u30ff\u4e00-\u9fff]', t): n = 70
     m = re.match(r'(.+?(?:[。！？]|[.!?।؟](?=\s|$)))', t)
@@ -47,16 +65,32 @@ for L, s in S.items():
     stats = '<div class="stats">' + ''.join(f'<div><b>{n}</b><span>{e(lbl)}</span></div>' for n, lbl in zip(st, s['st'])) + '</div>'
     cards = ''.join(f'<button type="button" class="icard" data-q="{e(q)}"><img loading="lazy" src="../img/md/{sid}.jpg" alt="{e(nm(D[sid], L)) if sid in D else ""}"><span>{e(c)}</span></button>' for sid, c, q in zip(ICARD, s['cards'], s['q']))
     gband = f'<a class="gband" href="#rehber" data-ask-focus><span class="gi" aria-hidden="true">🤖</span><span><span class="eyebrow">{e(s["g_tag"])}</span><b>{e(s["g_b"])}</b><em>{e(s["g_em"])}</em></span><i>{e(s["g_i"])}</i></a>'
-    ilham = f'<section class="ilham" aria-labelledby="ilhamh">{stats}<div class="ihd"><span class="eyebrow">{e(s["insp"])}</span><h2 id="ilhamh">{e(s["insp_h"])}</h2></div><div class="igrid">{cards}</div>{gband}</section>'
+    rg = re.search(r'<div class="rgrid2 xreg">.*?</div>\n?', t, re.S)
+    rgh = rg.group(0).strip() if rg else ''
+    if rg: t = t[:rg.start()] + t[rg.end():]
+    rgh = re.sub(r'src="\.\./img/(\w+)\.jpg"', r'src="../img/md/\1.jpg"', rgh)
+    regs = f'<div class="ihd"><span class="eyebrow">{e(s["reg"])}</span><h2>{e(s["reg_h"])}</h2></div>{rgh}' if rgh else ''
+    ay = AY[L]
+    bd = [[r[0], nm(D[r[0]], L), ct(D[r[0]], L), '../' + r[3], r[4], r[5], r[6]] for r in BUAY if r[0] in D]
+    buay = (f'<div id="buay" hidden><div class="ihd"><span class="eyebrow">{e(ay[0])}</span><h2 id="buayh"></h2></div><div class="igrid" id="buayg"></div></div>'
+            '<script>(function(){var D=' + json.dumps(bd, ensure_ascii=False).replace('</', '<\\/') + ',M=' + json.dumps(ay[2].split(' '), ensure_ascii=False) + ',H=' + json.dumps(ay[1], ensure_ascii=False) +
+            ';var m=new Date().getMonth(),b=1<<m,L=D.filter(function(r){return r[5]&b;});if(L.length<6)return;var sh=function(x){for(var i=x.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=x[i];x[i]=x[j];x[j]=t;}return x;};'
+            'var a=sh(L.filter(function(r){return!r[6];})),n=sh(L.filter(function(r){return r[6];}));var pick=a.slice(0,4).concat(n.slice(0,2));if(pick.length<6)pick=sh(L).slice(0,6);'
+            'var e=function(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",\'"\':"&quot;"}[c];});};'
+            'document.getElementById("buayh").textContent=H.replace("{m}",M[m]);document.getElementById("buayg").innerHTML=pick.map(function(r){return\'<a class="icard" href="\'+r[4]+\'"><img loading="lazy" src="\'+r[3]+\'" alt=""><span>\'+e(r[1])+"<small>"+e(r[2])+"</small></span></a>";}).join("");document.getElementById("buay").hidden=false;})();</script>')
+    ilham = f'<section class="ilham" aria-labelledby="ilhamh">{stats}<div class="ihd"><span class="eyebrow">{e(s["insp"])}</span><h2 id="ilhamh">{e(s["insp_h"])}</h2></div><div class="igrid">{cards}</div>{regs}{buay}{gband}</section>'
+
     ust = f'<!--ana-->{slider}\n{ilim}\n{ilham}<!--/ana-->'
     # ---- sesli tur + rehber
-    feat = (f'<!--ana2--><section class="features" id="ozellikler"><div class="feat"><div class="ftag">{e(s["t_tag"])}</div><h4>{e(s["t_h"])}</h4><p>{e(s["t_p"])}</p><div class="frow"><button type="button" class="btn btn-terra" id="tourStart">{e(s["t_btn"])}</button></div></div>'
+    tb = TB[L]
+    tband = f'<div class="tbwrap"><a class="tband" href="turlar.html"><span><span class="eyebrow">{e(tb[0])}</span><b>{e(tb[1])}</b><em>{e(tb[2])}</em></span><i>{e(tb[3])}</i></a></div>'
+    feat = (f'<!--ana2-->{tband}<section class="features" id="ozellikler"><div class="feat"><div class="ftag">{e(s["t_tag"])}</div><h4>{e(s["t_h"])}</h4><p>{e(s["t_p"])}</p><div class="frow"><button type="button" class="btn btn-terra" id="tourStart">{e(s["t_btn"])}</button></div></div>'
             f'<div class="feat guide" id="rehber"><div class="ftag">{e(s["g_tag"])}</div><h4>{e(s["a_h"])}</h4><div class="chat" id="chat" aria-live="polite"></div><form class="askform" id="askForm"><input id="askIn" autocomplete="off" placeholder="{e(s["a_ph"])}" aria-label="{e(s["a_ph"])}"><button class="btn btn-terra" type="submit">{e(s["a_btn"])}</button></form>'
             f'<div class="fchips">' + ''.join(f'<button type="button" data-ask="{e(q)}">{e(q)}</button>' for q in s['a_chips']) + f'</div><div class="gnote">{e(s["a_note"])}</div></div></section><!--/ana2-->')
     tour = [[nm(D[sid], L), (TX.get(sid) or {}).get(L) or '', D[sid]['slug'], f'img/{sid}.jpg', sid] for sid in F]
     cfg = {'lang': L, 'rtl': rtl, 'voice': VOICE[L], 'tour': tour, 's': {k: s[k] for k in ('prev', 'next', 'tour', 't_unsup', 't_novoice', 'a_hi', 'a_err', 'a_busy')}}
     scr = f'<!--ana3--><script>window.KV_ANA={json.dumps(cfg, ensure_ascii=False).replace("</", "<\\/")};</script><script src="../ana.js?v={V}" defer></script><!--/ana3-->'
-    css = f'<!--ana4--><link rel="stylesheet" href="../ana.css?v={V}"><!--/ana4-->'
+    css = f'<!--ana4--><link rel="stylesheet" href="../ana.css?v={V}"><style>.tbwrap{{margin:44px 0 0}}.tband{{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:var(--ink);color:var(--sand);border-radius:22px;padding:26px 28px;text-decoration:none}}.tband b{{display:block;font-family:"Cormorant Garamond",serif;font-size:clamp(24px,3vw,32px);color:#fff;margin:4px 0}}.tband em{{font-style:normal;opacity:.8;font-size:14px}}.tband .eyebrow{{color:var(--gold)!important}}.tband i{{font-style:normal;background:var(--gold);color:var(--ink);font-weight:700;border-radius:999px;padding:11px 20px;white-space:nowrap}}.ilham .rgrid2{{margin-bottom:8px}}</style><!--/ana4-->'
     # ---- yerleştir
     for a, b in (('<!--ana-->', '<!--/ana-->'), ('<!--ana2-->', '<!--/ana2-->'), ('<!--ana3-->', '<!--/ana3-->'), ('<!--ana4-->', '<!--/ana4-->')):
         t = re.sub(re.escape(a) + '.*?' + re.escape(b) + r'\n?', '', t, flags=re.S)
