@@ -1587,3 +1587,7 @@ Y1660|37.06520|37.38280|5.0|Hışva Han (Lala Mustafa Paşa Hanı)
 Y1661|38.42110|27.14232|5.0|İzmir Kadın Müzesi
 Y1662|38.42090|27.14190|5.0|Radyo ve Demokrasi Müzesi
 Y1663|38.41347|27.12677|5.0|Ümran Baradan Oyun ve Oyuncak Müzesi
+Y1664|37.52356|28.57944|5.0|Arapapıştı (İnceğiz) Kanyonu
+Y1665|37.85321|27.83975|5.0|Cihanoğlu Camii ve Külliyesi
+Y1666|39.10855|30.43490|5.0|Emre Gölü
+Y1667|37.85498|27.25531|5.0|Ayla Adanalı Oyuncak Müzesi
