@@ -191,3 +191,4 @@ body.yeni>header.top details summary{color:#fff}
  .yeni .nbulten .nlform>label{grid-column:2;grid-row:2;margin:0;font-size:12px}
  .yeni .nbulten .nlform>output{grid-column:1/-1}
 }
+@media(max-width:900px){.yeni .nhero-sl .slide .txt{padding-bottom:88px!important}.yeni .nhero-sl .ctrl{bottom:18px!important;left:22px!important;right:22px!important;padding-top:12px;border-top:1px solid #ffffff33}}

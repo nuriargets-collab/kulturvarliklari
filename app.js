@@ -38,6 +38,8 @@
     mn.setAttribute('data-ic', '');
   }
 
+  /* sayfada karşılığı olmayan #rehber bağlantıları ana sayfadaki rehbere gitsin (ör. harita menüsü "Rehbere Sor") */
+  $$('a[href="#rehber"]').forEach(function (a) { if (!d.getElementById('rehber')) a.setAttribute('href', HOME + '#rehber'); });
   if (YENI) return;
 
   /* Mobil alt menü: Ara kısayolu (ana sayfadaki gibi 5 simge) */
@@ -1329,7 +1331,9 @@
     var sm = mor.querySelector('summary'), mt = sm.textContent;
     sm.innerHTML = '<span class="mtx"></span><span class="mham" aria-hidden="true">☰</span>'; sm.firstChild.textContent = mt; sm.setAttribute('aria-label', mt);
     var mi2 = mor.querySelector('.more-in'), ilk = mi2.firstChild, al = mn.querySelectorAll('a');
-    Array.prototype.forEach.call(al, function (a, i) { var c = a.cloneNode(true); c.className = 'mob' + (i === al.length - 1 ? ' son' : ''); mi2.insertBefore(c, ilk); });
+    var varHref = {}; Array.prototype.forEach.call(mi2.querySelectorAll('a'), function (x) { varHref[x.getAttribute('href')] = 1; });
+    var yeniler = Array.prototype.filter.call(al, function (a) { return !varHref[a.getAttribute('href')]; });
+    yeniler.forEach(function (a, i) { var c = a.cloneNode(true); c.className = 'mob' + (i === yeniler.length - 1 ? ' son' : ''); mi2.insertBefore(c, ilk); });
   }
   // yer sayfaları: kenar sütunda kutu
   var sid = H.getAttribute('data-sid'), side = document.querySelector('.pside');

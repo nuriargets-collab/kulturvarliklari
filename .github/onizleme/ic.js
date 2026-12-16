@@ -37,6 +37,8 @@
     mn.setAttribute('data-ic', '');
   }
 
+  /* sayfada karşılığı olmayan #rehber bağlantıları ana sayfadaki rehbere gitsin (ör. harita menüsü "Rehbere Sor") */
+  $$('a[href="#rehber"]').forEach(function (a) { if (!d.getElementById('rehber')) a.setAttribute('href', HOME + '#rehber'); });
   if (YENI) return;
 
   /* Mobil alt menü: Ara kısayolu (ana sayfadaki gibi 5 simge) */

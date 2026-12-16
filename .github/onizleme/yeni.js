@@ -36,3 +36,34 @@ try{
 
 /* rehber paneli: odaklanınca açılır (rehber.acik) */
 (function(){var r=document.getElementById('rehber');if(!r)return;function a(){r.classList.add('acik');}r.addEventListener('focusin',a);r.addEventListener('submit',a);})();
+
+/* İç sayfalardan "Ara" (/#ara): sayfa tam yüklendikten sonra ve adres #ara olunca arama alanını aç (16 Ara 2026) */
+(function(){function ac(){if(location.hash!=='#ara')return;if(window.kvOpenSearch){try{kvOpenSearch();return;}catch(e){}}var q=document.getElementById('heroQ');if(q){q.scrollIntoView({block:'center'});q.focus();}}
+if(document.readyState==='complete')setTimeout(ac,400);else addEventListener('load',function(){setTimeout(ac,400);});
+addEventListener('hashchange',ac);})();
+
+/* Başka sayfadan "Rehbere sor" (/#rehber): soru alanını görünür ve yazmaya hazır yap (16 Ara 2026) */
+(function(){function ac(){if(location.hash!=='#rehber')return;var r=document.getElementById('rehber'),i=document.getElementById('askIn');if(!r)return;r.scrollIntoView({block:'center'});if(i)setTimeout(function(){i.focus({preventScroll:true});},150);}
+if(document.readyState==='complete')setTimeout(ac,400);else addEventListener('load',function(){setTimeout(ac,400);});
+addEventListener('hashchange',ac);})();
+
+/* Liste filtreleri adreste (?q=&tur=&alt=&bolge=&il=&ses=1): geri dönüş, yenileme ve paylaşma aynı sonucu verir.
+   Açık liste uzunluğu ve kaydırma konumu tarayıcı geçmişinde tutulur (16 Ara 2026) */
+(function(){
+  if(typeof state==='undefined'||typeof render!=='function')return;
+  var K=[['q','q'],['tur','type'],['alt','sub'],['bolge','region'],['il','il']], VARS={type:'Tümü',region:'Tümü'};
+  function ui(){var q=document.getElementById('q');if(q)q.value=state.q||'';
+    [['typeFilter','type'],['regionFilter','region']].forEach(function(a){document.querySelectorAll('#'+a[0]+' .chip').forEach(function(c){c.classList.toggle('on',c.dataset.v===state[a[1]]);});});
+    try{setSubs();}catch(e){}var il=document.getElementById('ilSelect');if(il)il.value=state.il||'';
+    var ab=document.getElementById('audioOnly');if(ab)ab.classList.toggle('on',!!state.audio);}
+  function url(){var p=new URLSearchParams();K.forEach(function(k){var v=state[k[1]];if(v&&v!==(VARS[k[1]]||''))p.set(k[0],v);});if(state.audio)p.set('ses','1');
+    var s=p.toString();return location.pathname+(s?'?'+s:'')+location.hash;}
+  var P=new URLSearchParams(location.search),var1=false;
+  K.forEach(function(k){var v=P.get(k[0]);if(v!=null&&v!==''){state[k[1]]=v;var1=true;}});
+  if(P.get('ses')==='1'){state.audio=true;var1=true;}
+  var hs=history.state||{};
+  if(var1){if(hs.kvlim)state.limit=hs.kvlim;ui();var ic=document.getElementById('icerik');if(ic)ic.classList.add('acik');render();
+    if(hs.kvy!=null)setTimeout(function(){scrollTo(0,hs.kvy);},60);}
+  var _r=render;render=function(){var x=_r.apply(this,arguments);try{var u=url();if(u!==location.pathname+location.search+location.hash)history.replaceState(Object.assign({},history.state,{kvlim:state.limit}),'',u);}catch(e){}return x;};
+  addEventListener('pagehide',function(){try{history.replaceState(Object.assign({},history.state,{kvy:scrollY,kvlim:state.limit}),'');}catch(e){}});
+})();

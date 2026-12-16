@@ -448,7 +448,7 @@ Y526|Kurul Kalesi|Ordu
 Y527|Yason Burnu|Ordu
 Y528|Çankırı Kalesi (Gangra)|Çankırı
 Y529|Eski Malatya (Melitene) Surları|Malatya
-Y530|Palu Kalesi|Elâzığ
+Y530|Palu Kalesi|Elazığ
 Y531|Pasinler (Hasankale) Kalesi|Erzurum
 Y532|Malazgirt Kalesi|Muş
 Y533|Şeytan Kalesi|Ardahan
@@ -699,7 +699,7 @@ Y780|Kesik Minare (Korkut Camii)|Antalya
 Y781|Hıdırlık Kulesi|Antalya
 Y782|Köşk Medrese|Kayseri
 Y783|Erzurum Ulu Camii|Erzurum
-Y784|Harput Ulu Camii|Elâzığ
+Y784|Harput Ulu Camii|Elazığ
 Y785|Ağa Cafer Paşa Camii|Girne
 Y786|Samanbahçe Evleri|Lefkoşa
 Y787|Alanya Tersanesi|Antalya
@@ -919,7 +919,7 @@ Y1001|Dilkaya Höyüğü|Van
 Y1002|Sos Höyük|Erzurum
 Y1003|Kusura Höyüğü|Afyonkarahisar
 Y1004|Resuloğlu Höyüğü ve Mezarlığı|Çorum
-Y1005|Korucutepe|Elâzığ
+Y1005|Korucutepe|Elazığ
 Y1006|Panaztepe|İzmir
 Y1007|Bakla Tepe|İzmir
 Y1008|Yassıhöyük|Kırşehir
@@ -1244,7 +1244,7 @@ Y1334|Firdevs Bey Bedesteni (Isparta)|Isparta
 Y1335|Karaman Kalesi|Karaman
 Y1336|Tarsus Eski Cami (Kilise Camii)|Mersin
 Y1337|Ramazanoğlu Konağı (Adana)|Adana
-Y1338|Sarahatun Camii (Harput)|Elâzığ
+Y1338|Sarahatun Camii (Harput)|Elazığ
 Y1339|Behram Paşa Hanı (Sivas)|Sivas
 Y1340|Kapı Camii (Konya)|Konya
 Y1341|Şerafettin Camii (Konya)|Konya
@@ -1317,8 +1317,8 @@ Y1411|İskilip Kalesi ve Kaya Mezarları|Çorum
 Y1412|Ağırnas Yeraltı Şehri|Kayseri
 Y1413|Eski Gümüşhane (Süleymaniye Mahallesi)|Gümüşhane
 Y1414|Kıbrıs Türk Tarih, Kültür ve Millî Mücadele Müzesi|Lefkoşa
-Y1415|Arap Baba Mescidi ve Türbesi|Elâzığ
-Y1416|Harput Kurşunlu Camii|Elâzığ
+Y1415|Arap Baba Mescidi ve Türbesi|Elazığ
+Y1416|Harput Kurşunlu Camii|Elazığ
 Y1417|İzmit Saat Kulesi|Kocaeli
 Y1418|Iğdır Kervansarayı (Ejder / Harmandöven Hanı)|Iğdır
 Y1419|Iğdır (Korhan) Kalesi|Iğdır

@@ -23,3 +23,13 @@ var dar=matchMedia('(max-width:900px)');function alt(){document.querySelectorAll
 
 /* rehber paneli: odaklanınca açılır (rehber.acik) */
 (function(){var r=document.getElementById('rehber');if(!r)return;function a(){r.classList.add('acik');}r.addEventListener('focusin',a);r.addEventListener('submit',a);})();
+
+/* İç sayfalardan "Search" (/xx/#ara): arama kutusunu aç (16 Ara 2026) */
+(function(){function ac(){if(location.hash!=='#ara')return;var q=document.getElementById('heroQ')||document.getElementById('xq');if(q){q.scrollIntoView({block:'center'});q.focus();}}
+if(document.readyState==='complete')setTimeout(ac,400);else addEventListener('load',function(){setTimeout(ac,400);});
+addEventListener('hashchange',ac);})();
+
+/* Başka sayfadan "Rehbere sor" (/#rehber): soru alanını görünür ve yazmaya hazır yap (16 Ara 2026) */
+(function(){function ac(){if(location.hash!=='#rehber')return;var r=document.getElementById('rehber'),i=document.getElementById('askIn');if(!r)return;r.scrollIntoView({block:'center'});if(i)setTimeout(function(){i.focus({preventScroll:true});},150);}
+if(document.readyState==='complete')setTimeout(ac,400);else addEventListener('load',function(){setTimeout(ac,400);});
+addEventListener('hashchange',ac);})();
