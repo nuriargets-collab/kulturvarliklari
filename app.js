@@ -947,6 +947,8 @@
     var cards = $$('.xgrid .pcard'), sr = $('#xregion'), st = $('#xtype'), cnt = $('#xcount');
     var fold = function (s) { return (s || '').toLocaleLowerCase('tr').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ı/g, 'i'); };
     var xm = $('#xmore'), grid = $('.xgrid');
+    // Fotoğraflı kartlar önce (TR ana sayfa gibi); fotoğrafsızlar sıralarını koruyarak sona
+    if (grid) { var nf = cards.filter(function (c) { return c.querySelector('.noimg'); }); nf.forEach(function (c) { grid.appendChild(c); }); cards = $$('.xgrid .pcard'); }
     var page = function () { var k = grid ? getComputedStyle(grid).gridTemplateColumns.split(' ').length : 4; return Math.max(1, k) * 5; };
     var lim = 0;
     var run = function (more) {
