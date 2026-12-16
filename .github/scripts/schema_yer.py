@@ -5,11 +5,12 @@ WebPage nesnesi (her dilin kendi sayfası): @id = canonical + '#webpage', url = 
   mainEntity → yer kimliği; temporalCoverage yalnız belirli bir dönem yazıyorsa (Doğal Alan, Çok Dönemli gibi genel etiketler atlanır).
 publicAccess: durum.json'da kaydı olan (kapalı / kısmen / belirsiz) yerlerde kaldırılır (geçici kapanışa false yazılmaz); diğerlerinde true.
 BreadcrumbList ve FAQPage olduğu gibi kalır; yer nesnesi listenin ilk öğesi olarak kalır (diğer betikler buna dayanır).
-Kullanım: python3 .github/scripts/schema_yer.py"""
+Kullanım: python3 .github/scripts/schema_yer.py [dil ...]  (dil verilmezse 8 dil)"""
 import json, os, re, glob
 KOK = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..')); os.chdir(KOK)
 SITE = 'https://kulturvarliklari.com.tr/'
-LS = ['tr', 'en', 'de', 'es', 'ar', 'zh', 'hi', 'ja']
+import sys
+LS = sys.argv[1:] or ['tr', 'en', 'de', 'es', 'ar', 'zh', 'hi', 'ja']
 LD = re.compile(r'(<script type="application/ld\+json">)(.*?)(</script>)', re.S)
 GENEL = {'Doğal Alan', 'Çok Dönemli', 'Günümüz', 'Doğal', 'Doğa Tarihi', 'Doğal oluşum', 'Jeolojik Dönemler', 'Çağdaş', 'Çağdaş Sanat'}
 data = json.load(open('data.json', encoding='utf-8'))
