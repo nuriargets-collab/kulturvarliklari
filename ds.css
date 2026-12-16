@@ -328,6 +328,22 @@ body.ic .hero:not(:has(img))::after{display:none}
 @media(max-width:600px){.ic-filter{gap:8px}.ic-filter .ic-q{flex:1 1 100%;max-width:none}.ic-filter select{flex:1 1 calc(50% - 4px);min-width:0;font-size:14.5px}}
 
 .top .mainnav a.ic-ara{display:inline-flex;align-items:center;gap:6px}.top .mainnav a.ic-ara svg{color:#dcb76d}
+
+/* Alt bilgi bülten bandı (ana sayfadaki gibi) */
+.nbulten.kvb{background:linear-gradient(180deg,#efe3c8,#e8d9b6);border-top:1px solid #a9772f33;margin-top:26px}
+.nbulten.kvb .nbulten-in{max-width:1240px;margin:auto;padding:24px clamp(16px,4vw,48px)}
+.nbulten.kvb .nlform{background:none;border:0;padding:0;margin:0;color:#24302e;max-width:none;box-shadow:none}
+.nbulten.kvb .nlform>b{font:600 clamp(28px,3vw,38px)/1.15 'Cormorant Garamond',Georgia,serif;color:#0f3b3c;display:block;margin:0 0 4px}
+.nbulten.kvb .nlform>span{color:#4a4a42;font-size:14px;display:block}
+.nbulten.kvb .nlform>div{display:flex;gap:10px;margin:12px 0 6px}
+.nbulten.kvb .nlform input[type=email]{flex:1;min-width:0;height:46px;border:1px solid #0f3b3c55;border-radius:8px;background:#fff;color:#24302e;padding:0 12px;font:inherit}
+.nbulten.kvb .nlform button{background:#0f3b3c;color:#fff;border:0;border-radius:30px;padding:0 20px;height:46px;font:600 15px inherit;font-family:inherit;cursor:pointer;white-space:nowrap}
+.nbulten.kvb .nlform label{font-size:12px;color:#4a4a42;display:block}
+.nbulten.kvb .nlform label a{color:#0f3b3c}
+@media(min-width:900px){.nbulten.kvb .nlform{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);column-gap:48px;row-gap:6px;align-items:center}
+ .nbulten.kvb .nlform>b{grid-column:1;grid-row:1;margin:0}.nbulten.kvb .nlform>span{grid-column:1;grid-row:2;margin:0}
+ .nbulten.kvb .nlform>div{grid-column:2;grid-row:1;margin:0}.nbulten.kvb .nlform>label{grid-column:2;grid-row:2;margin:0}.nbulten.kvb .nlform>output{grid-column:1/-1}}
+footer .fside{align-self:start}
 /* yer sayfası düzeni kurulana dek kısa gizleme (JS yoksa 1,2 sn sonra görünür) */
 body.p-place:not(.ic) .pg{opacity:0;animation:icgor 0s 1.2s forwards}@keyframes icgor{to{opacity:1}}
 

@@ -51,6 +51,13 @@
     mn.setAttribute('data-ic', '');
   }
 
+  /* Alt bilgi: bülten formu ana sayfadaki gibi alt bilginin üstünde tam genişlik açık bantta (sol sütun kısalır, boşluk kalmaz) */
+  (function () {
+    var f = $('footer .fside .nlform'); if (!f || $('section.nbulten')) return;
+    var ft = f.closest('footer'), s = d.createElement('section'); s.className = 'nbulten kvb'; s.setAttribute('aria-label', (($('b', f) || {}).textContent || '').trim());
+    var w = d.createElement('div'); w.className = 'nbulten-in'; w.appendChild(f); s.appendChild(w); ft.parentNode.insertBefore(s, ft);
+  })();
+
   /* sayfada karşılığı olmayan #rehber bağlantıları ana sayfadaki rehbere gitsin (ör. harita menüsü "Rehbere Sor") */
   $$('a[href="#rehber"]').forEach(function (a) { if (!d.getElementById('rehber')) a.setAttribute('href', HOME + '#rehber'); });
   if (YENI) return;
