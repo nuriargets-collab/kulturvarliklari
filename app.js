@@ -1,4 +1,12 @@
 /* IC-BASLA (ic_birlestir.py yazar; elle değiştirmeyin) */
+/* Yan menü (menu.js + menu.css, 8 dil): bütün sayfalarda yüklenir */
+(function () {
+  var d = document; if (d.getElementById('kvm-css')) return;
+  var s = d.querySelector('script[src*="app.js"]'), R; try { R = new URL('.', s ? s.src : location.href).href; } catch (x) { R = '/'; }
+  var V = '20261216a', l = d.createElement('link'); l.id = 'kvm-css'; l.rel = 'stylesheet'; l.href = R + 'menu.css?v=' + V; d.head.appendChild(l);
+  var go = function () { var j = d.createElement('script'); j.src = R + 'menu.js?v=' + V; j.defer = true; d.body.appendChild(j); };
+  if (d.body) go(); else d.addEventListener('DOMContentLoaded', go);
+})();
 /* Kültür Varlıkları — iç sayfa tasarımı (16 Ara 2026)
    Sayfa HTML'ine dokunmadan yer sayfalarını sekmeli düzene, il ve rota sayfalarını yeni görünüme taşır.
    İçerik DOM'da kalır (gizli sekmeler yalnızca CSS ile gizlenir); JS yoksa sayfa eskisi gibi tek sütun okunur. */

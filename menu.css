@@ -1,0 +1,61 @@
+/* Kültür Varlıkları — yan menü (menu.js). Yalnız .kvm ve .kvm-open bileşenleriyle sınırlı. */
+header details.more.kvm-eski{display:none!important}
+.kvm-open{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 13px;margin-inline-start:6px;border:1px solid rgba(255,255,255,.35);border-radius:30px;background:transparent;color:inherit;font:600 14px/1 inherit;font-family:inherit;cursor:pointer;flex:none}
+.kvm-open:hover{border-color:#e7bf74;color:#e7bf74}
+.kvm-open svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round}
+@media(max-width:620px){.kvm-open .kvm-t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.kvm-open{padding:0 10px;min-width:42px;justify-content:center}}
+#kesfet,#tarih,#akademi,#rehber,#ara{scroll-margin-top:84px}
+html.kvm-on,html.kvm-on body{overflow:hidden}
+.kvm{padding:0;margin:0;margin-inline-start:auto;inset-block:0;border:0;width:min(430px,100vw);max-width:100vw;height:100dvh;max-height:100dvh;color:#123e39;background:#fbf9f2;box-shadow:0 0 60px rgba(0,39,33,.27);overflow:hidden;font:16px/1.4 Manrope,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;z-index:2147483000}
+.kvm:not([open]){display:none}
+.kvm::backdrop{background:rgba(6,41,37,.52);backdrop-filter:blur(2px)}
+.kvm *{box-sizing:border-box}
+.kvm a,.kvm button{color:inherit;text-decoration:none;font:inherit;cursor:pointer;touch-action:manipulation}
+.kvm button,.kvm input{border:0;background:none;color:inherit;font:inherit;padding:0}
+.kvm a:focus-visible,.kvm button:focus-visible,.kvm input:focus-visible{outline:3px solid #c17827;outline-offset:-3px}
+.kvm svg{height:22px;width:22px;flex:none;vertical-align:middle;stroke:currentColor;fill:none;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+[dir=rtl] .kvm .kvm-ar{transform:scaleX(-1)}
+.kvm-panel{height:100%;display:flex;flex-direction:column}
+.kvm-head{background:#0b3b37;color:#fff;padding:12px 20px 16px}
+.kvm-row,.kvm-foot{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.kvm .kvm-brand{display:flex;align-items:center;gap:10px;font:bold 20px Georgia,"Cormorant Garamond",serif;white-space:nowrap;color:#fff!important}
+.kvm-brand svg{color:#e7bf74;width:30px;height:30px}
+.kvm-close{display:grid;place-items:center;width:44px;height:44px;border:1px solid rgba(255,255,255,.32)!important;border-radius:50%;flex:none;color:#fff}
+.kvm-close:hover{border-color:#e7bf74!important;color:#e7bf74}
+.kvm-field{display:flex;align-items:center;gap:8px;background:#fffdf8;color:#21413c;padding:0 13px;border-radius:9px;margin-top:12px}
+.kvm-field input{min-width:0;width:100%;height:46px;outline:0}
+.kvm-scroll{overflow:auto;overscroll-behavior:contain;flex:1;min-height:0;padding:0 20px 18px}
+.kvm-quick{display:grid;grid-template-columns:repeat(3,1fr);background:#f1ebdf;margin:0 -20px 10px;padding:15px 4px}
+.kvm-quick a{display:grid;justify-items:center;text-align:center;padding:0 4px;gap:6px;font-size:14px;font-weight:600;overflow-wrap:anywhere}
+.kvm-quick a+a{border-inline-start:1px solid #d4c8b4}
+.kvm-quick svg{color:#90631d;width:25px;height:25px}
+.kvm-det{border-bottom:1px solid #dfd8c7}
+.kvm-det.open{padding-bottom:10px}
+.kvm-sum{display:flex;align-items:center;gap:14px;width:100%;min-height:56px;font:bold 21px Georgia,"Cormorant Garamond",serif!important;text-align:start}
+.kvm-sum svg:first-child{color:#936934}
+.kvm-sum .kvm-dn{margin-inline-start:auto;width:18px;transition:transform .15s}
+.kvm-det.open .kvm-dn{transform:rotate(180deg)}
+.kvm-grp a,.kvm-links a,.kvm-extra a,.kvm-results a,.kvm-langs a{display:flex;align-items:center;gap:10px;min-height:44px;justify-content:space-between;padding:6px 12px;border-radius:7px}
+.kvm-grp a:not(.kvm-feat):not(.kvm-cr){padding-inline-start:36px}
+.kvm-grp a svg,.kvm-extra a svg,.kvm-results a svg{width:15px;color:#866438}
+.kvm-grp a:hover,.kvm-sum:hover,.kvm-quick a:hover,.kvm-links a:hover,.kvm-extra a:hover,.kvm-results a:hover,.kvm-langs a:hover{background:#ece9dc}
+.kvm .kvm-feat{height:82px;padding:12px 16px;background-size:cover;background-position:center;color:#fff!important;font:bold 20px Georgia,"Cormorant Garamond",serif;margin-bottom:0}
+.kvm .kvm-feat:hover{background-color:transparent;filter:brightness(1.08)}
+.kvm .kvm-feat svg{color:#fff!important;width:18px}
+.kvm .kvm-cr{display:block;min-height:0;padding:2px 2px 6px;font-size:10.5px;color:#7a7466;text-align:end;border-radius:0}
+.kvm .kvm-cr:hover{background:none;text-decoration:underline}
+.kvm-links{padding-top:8px}
+.kvm-links a{justify-content:flex-start;padding-inline-start:0}
+.kvm-links a svg{width:22px;color:#90631d}
+.kvm-extra{border-top:1px solid #dfd8c7;margin-top:8px;padding-top:6px}
+.kvm-extra h2,.kvm-langs h2{font:normal 15px/1.3 inherit;font-family:inherit;color:#84632e;margin:8px 0 4px;letter-spacing:.02em}
+.kvm-langs h2{font:normal 28px Georgia,"Cormorant Garamond",serif;color:#123e39;margin:22px 0 12px}
+.kvm-langs a{justify-content:flex-start;min-height:54px;border-radius:0;border-bottom:1px solid #ddd6c6;gap:14px}
+.kvm-langs strong{color:#84632e;font-size:13px;min-width:24px}
+.kvm-langs a[aria-current]{font-weight:bold}
+.kvm-langs a svg{margin-inline-start:auto}
+.kvm-results p{color:#6b665a;padding:14px 4px}
+.kvm-foot{border-top:1px solid #d7d1c0;background:#f2ede2;padding:9px 17px max(9px,env(safe-area-inset-bottom));font-weight:600;font-size:14px}
+.kvm-sos{color:#983227!important;display:flex;align-items:center;gap:6px;min-height:44px}
+.kvm-tool{display:flex;align-items:center;gap:6px;min-height:44px;padding:0 12px!important;border:1px solid #b7b2a5!important;border-radius:30px;font-weight:600;font-size:14px}
+@media(max-width:620px){.kvm-head{padding:9px 16px 14px}.kvm-brand{font-size:17px;gap:6px}.kvm-brand svg{width:26px}.kvm-foot{padding-inline:12px}.kvm-foot .kvm-tool{max-width:50%}.kvm-sos{font-size:13px}.kvm-close{width:42px;height:42px}}
