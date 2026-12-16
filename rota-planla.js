@@ -44,10 +44,19 @@
   $('#rpkonum').addEventListener('click', function () {
     var b = this;
     if (!navigator.geolocation) { sonuc.innerHTML = '<p class="note">' + esc(T.konum_yok) + '</p>'; return; }
-    b.disabled = true;
-    navigator.geolocation.getCurrentPosition(function (pos) {
+    var BK = { tr: ['Konumunuz alınıyor…', 'Konum izni kapalı. Tarayıcının adres çubuğundaki konum simgesinden izin verin ya da bir yer adı yazın.'], en: ['Getting your location…', 'Location permission is off. Allow it from the location icon in your browser, or type a place name.'], de: ['Standort wird ermittelt…', 'Die Standortfreigabe ist aus. Erlauben Sie sie im Browser oder geben Sie einen Ort ein.'], es: ['Obteniendo tu ubicación…', 'El permiso de ubicación está desactivado. Actívalo en el navegador o escribe un lugar.'], ar: ['جارٍ تحديد موقعك…', 'إذن الموقع متوقف. اسمح به من المتصفح أو اكتب اسم مكان.'], zh: ['正在获取您的位置…', '位置权限已关闭。请在浏览器中允许，或输入地名。'], ja: ['現在地を取得しています…', '位置情報の許可がオフです。ブラウザで許可するか、地名を入力してください。'], hi: ['आपका स्थान लिया जा रहा है…', 'स्थान अनुमति बंद है। ब्राउज़र में अनुमति दें या किसी स्थान का नाम लिखें।'] }[LANG] || ['…', T.konum_yok];
+    b.disabled = true; oneri.innerHTML = '<p class="note">' + esc(BK[0]) + '</p>';
+    var ok = function (pos) {
       b.disabled = false; basSec({ ad: T.konumum, ll: [pos.coords.latitude, pos.coords.longitude] });
-    }, function () { b.disabled = false; sonuc.innerHTML = '<p class="note">' + esc(T.konum_yok) + '</p>'; }, { timeout: 15000, maximumAge: 600000 });
+      var go = function () { plan(); try { sonuc.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (x) {} };
+      if (D) go(); else veri().then(function (j) { D = j; go(); });
+    };
+    var hata = function (e) { b.disabled = false; oneri.innerHTML = '<p class="note">' + esc(e && e.code === 1 ? BK[1] : T.konum_yok) + '</p>'; };
+    navigator.geolocation.getCurrentPosition(ok, function (e) {
+      if (e && e.code === 1) return hata(e);
+      /* zaman aşımı ya da konum bulunamadı: düşük doğrulukla bir kez daha dene */
+      navigator.geolocation.getCurrentPosition(ok, hata, { enableHighAccuracy: false, timeout: 20000, maximumAge: Infinity });
+    }, { enableHighAccuracy: false, timeout: 12000, maximumAge: 600000 });
   });
 
   function plan() {
