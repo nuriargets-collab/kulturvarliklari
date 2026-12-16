@@ -273,14 +273,17 @@ jobs:
               json.dump(res, open("out/resmi.json", "w"), ensure_ascii=False, indent=1)
           else:
               sec = json.load(open(".github/gorsel/secim.json", encoding="utf-8"))
-              os.makedirs("out/full", exist_ok=True)
+              os.makedirs("out/full", exist_ok=True); meta = {}
               for sid, title in sec.items():
                   j = info({"action": "query", "titles": title, "w": 1920})
                   p = next(iter((j.get("query") or {}).get("pages", {}).values()), {})
-                  ii = (p.get("imageinfo") or [{}])[0]
+                  ii = (p.get("imageinfo") or [{}])[0]; m = ii.get("extmetadata") or {}
+                  meta[sid] = {"title": p.get("title"), "missing": "missing" in p, "w": ii.get("width"), "h": ii.get("height"), "page": ii.get("descriptionurl"),
+                               **{k: (m.get(k) or {}).get("value") for k in ("Artist", "Credit", "LicenseShortName", "LicenseUrl", "UsageTerms", "AttributionRequired", "Attribution", "Copyrighted", "Restrictions", "ImageDescription", "ObjectName", "GPSLatitude", "GPSLongitude", "DateTimeOriginal", "Categories")}}
                   b = get(ii.get("thumburl") or ii.get("url", ""))
                   if b: open(f"out/full/{sid}.jpg", "wb").write(b); print(sid, "ok")
                   time.sleep(0.5)
+              json.dump(meta, open("out/meta.json", "w"), ensure_ascii=False, indent=1)
           PY
       - name: Sonuçları gorsel-veri dalına yaz
         env:
