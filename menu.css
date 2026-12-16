@@ -59,3 +59,10 @@ html.kvm-on,html.kvm-on body{overflow:hidden}
 .kvm-sos{color:#983227!important;display:flex;align-items:center;gap:6px;min-height:44px}
 .kvm-tool{display:flex;align-items:center;gap:6px;min-height:44px;padding:0 12px!important;border:1px solid #b7b2a5!important;border-radius:30px;font-weight:600;font-size:14px}
 @media(max-width:620px){.kvm-head{padding:9px 16px 14px}.kvm-brand{font-size:17px;gap:6px}.kvm-brand svg{width:26px}.kvm-foot{padding-inline:12px}.kvm-foot .kvm-tool{max-width:50%}.kvm-sos{font-size:13px}.kvm-close{width:42px;height:42px}}
+/* dar telefonda (320–400 px) TR ana sayfa üst çubuğu tek satır */
+@media(max-width:400px){body.yeni>header{flex-wrap:nowrap!important;gap:6px!important;padding-inline:10px!important}
+ body.yeni>header .logo{font-size:16px!important;gap:6px!important;min-width:0;flex:0 1 auto;white-space:nowrap;overflow:hidden}
+ body.yeni>header .logo svg{width:26px;height:26px;flex:none}
+ body.yeni>header .n112{padding:0 8px!important;margin-inline-start:auto!important;flex:none}
+ body.yeni>header .kvm-open{margin-inline-start:0;min-width:38px;padding:0 8px;min-height:38px}
+ body.yeni>header details.hlangs{flex:none}}

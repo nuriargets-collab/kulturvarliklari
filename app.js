@@ -3,7 +3,7 @@
 (function () {
   var d = document; if (d.getElementById('kvm-css')) return;
   var s = d.querySelector('script[src*="app.js"]'), R; try { R = new URL('.', s ? s.src : location.href).href; } catch (x) { R = '/'; }
-  var V = '20261216a', l = d.createElement('link'); l.id = 'kvm-css'; l.rel = 'stylesheet'; l.href = R + 'menu.css?v=' + V; d.head.appendChild(l);
+  var V = '20261216b', l = d.createElement('link'); l.id = 'kvm-css'; l.rel = 'stylesheet'; l.href = R + 'menu.css?v=' + V; d.head.appendChild(l);
   var go = function () { var j = d.createElement('script'); j.src = R + 'menu.js?v=' + V; j.defer = true; d.body.appendChild(j); };
   if (d.body) go(); else d.addEventListener('DOMContentLoaded', go);
 })();
