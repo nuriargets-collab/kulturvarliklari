@@ -185,3 +185,8 @@ body.ic .hero:not(:has(img))::after{display:none}
  .nbulten.kvb .nlform>b{grid-column:1;grid-row:1;margin:0}.nbulten.kvb .nlform>span{grid-column:1;grid-row:2;margin:0}
  .nbulten.kvb .nlform>div{grid-column:2;grid-row:1;margin:0}.nbulten.kvb .nlform>label{grid-column:2;grid-row:2;margin:0}.nbulten.kvb .nlform>output{grid-column:1/-1}}
 footer .fside{align-self:start}
+/* Turlar ve rehberler kutusu: koyu zemin (açık renkli yazılarıyla uyumlu) */
+body.ic aside.pside .box.tourbox{background:#0f3b3c!important;border-color:#0f3b3c!important;color:#fff}
+body.ic aside.pside .box.tourbox b{color:#fff!important}
+body.ic aside.pside .box.tourbox>span:not(.eyebrow){color:#e6efe9!important}
+body.ic aside.pside .box.tourbox .eyebrow{color:#e7bf74!important}
