@@ -83,3 +83,5 @@ Eski sitegen/gen.py ortam sıfırlanınca kayboldu (GitHub'da hiç yoktu). Bu da
 - 16 Ara: eser95.py — E95 Sagalassos Poseidon (Burdur Müzesi), E96 Nakoleia Herakles (Eti Arkeoloji Müzesi). gorsel-aday.yml artık itmeyle de çalışır: aday.txt/secim.json itilince; commit mesajında [indir] varsa indir modu (tarayıcı gerekmez). Kahramanmaraş/Sinop/Kastamonu/Tokat için uygun Commons eser fotoğrafı bulunamadı.
 
 - 16 Ara: il sayfası rota bandı, dönem ve ilçe filtresi (ic.js). Yer ekleyince/dönem-konum değişince: python3 .github/scripts/donem_uret.py (donem.json + ilce.json). ds.css/app.js değişince Cloudflare purge.
+
+- 16 Ara: 3. tur uzatma (g/uzat3.py): Kyzikos, Selge, Nikomedia, Sillyon, Pompeiopolis. Pompeiopolis metni güncellendi: kazılar 2024ten beri Karabük Ün. (Geleceğe Miras); 2026 bazilika mozaiği. Sayaç raporu okunamadı (bilgisayar bağlı değildi); seçim en kısa metinli tanınmış antik kentlerden.
