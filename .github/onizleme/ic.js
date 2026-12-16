@@ -173,7 +173,8 @@
       var to = G;
       if (n.id === 'zaman') {
         /* hikâye kısmı genel bakışa, zaman çizelgesi tarihe */
-        var h3 = $('h3', n);
+        /* hikâye başlığı: ardından Dinle/hikâye gelen h3 (coğrafya haritası gibi başka h3'ler tarihte kalır) */
+        var h3s = $$(':scope > h3', n), h3 = h3s.filter(function (h) { var x = h.nextElementSibling; return x && x.matches('.zplay, .zstory, p.story'); }).pop() || (h3s.length === 1 ? h3s[0] : null);
         if (h3) {
           var feat = d.createElement('section'); feat.className = 'box zbox ic-feat';
           var cur = h3; var mv = [];
