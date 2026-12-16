@@ -276,18 +276,43 @@
     fb.innerHTML = '<label class="ic-q">' + svg('faq', 0).replace('width="0" height="0"', 'width="20" height="20"').replace(IK.faq, '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/>') + '<input type="search" placeholder="' + hero.querySelector('h1').textContent.replace(/'.*$|’.*$/, '') + ' · ' + T[13] + '" aria-label="' + T[13] + '"></label>' +
       (groups.length > 1 ? '<select aria-label="' + (TYP[lang] || TYP.en) + '"><option value="">' + (TYP[lang] || TYP.en) + '</option>' + opts + '</select>' : '') + '<output></output>';
     var first = $('.box', main); main.insertBefore(fb, first);
-    var q = $('input', fb), sel = $('select', fb), out = $('output', fb);
+    var q = $('input', fb), sel = $('select', fb), out = $('output', fb), dsel = null, DON = null;
+    /* dönem filtresi: donem.json (yer sayfalarındaki Dönem bilgisinden üretilir) */
+    var DK = ['pre', 'hitit', 'demir', 'klasik', 'roma', 'biz', 'selc', 'osm', 'cum'];
+    var DL = {
+      tr: ['Dönem', 'Tarih öncesi', 'Hitit', 'Demir Çağı (Urartu, Frig, Lidya…)', 'Antik Yunan ve Helenistik', 'Roma', 'Bizans ve Orta Çağ', 'Selçuklu ve beylikler', 'Osmanlı', 'Cumhuriyet ve günümüz'],
+      en: ['Period', 'Prehistory', 'Hittite', 'Iron Age (Urartu, Phrygia, Lydia…)', 'Greek and Hellenistic', 'Roman', 'Byzantine and medieval', 'Seljuk and beyliks', 'Ottoman', 'Republic and today'],
+      de: ['Epoche', 'Vorgeschichte', 'Hethiter', 'Eisenzeit (Urartu, Phrygien, Lydien…)', 'Griechisch und hellenistisch', 'Römisch', 'Byzantinisch und mittelalterlich', 'Seldschuken und Beyliks', 'Osmanisch', 'Republik und Gegenwart'],
+      es: ['Período', 'Prehistoria', 'Hitita', 'Edad del Hierro (Urartu, Frigia, Lidia…)', 'Griego y helenístico', 'Romano', 'Bizantino y medieval', 'Selyúcida y beylicatos', 'Otomano', 'República y actualidad'],
+      ar: ['الحقبة', 'ما قبل التاريخ', 'الحثيون', 'العصر الحديدي (أورارتو، فريجيا، ليديا…)', 'اليوناني والهلنستي', 'الروماني', 'البيزنطي والعصور الوسطى', 'السلاجقة والإمارات', 'العثماني', 'الجمهورية واليوم'],
+      zh: ['时期', '史前', '赫梯', '铁器时代（乌拉尔图、弗里吉亚、吕底亚…）', '希腊与希腊化', '罗马', '拜占庭与中世纪', '塞尔柱与诸侯国', '奥斯曼', '共和国与当代'],
+      ja: ['時代', '先史時代', 'ヒッタイト', '鉄器時代（ウラルトゥ、フリュギア、リュディア…）', 'ギリシア・ヘレニズム', 'ローマ', 'ビザンツ・中世', 'セルジューク・君侯国', 'オスマン', '共和国・現代'],
+      hi: ['काल', 'प्रागैतिहासिक', 'हित्ती', 'लौह युग (उरार्तु, फ़्रिगिया, लीडिया…)', 'यूनानी और हेलेनिस्टिक', 'रोमन', 'बीजान्टिन और मध्यकाल', 'सेल्जूक और बेयलिक', 'उस्मानी', 'गणराज्य और आज']
+    }[lang];
+    var slugOf = function (c) { var m = (c.getAttribute('href') || '').match(/yer\/([^\/]+)\.html/); return m ? m[1] : ''; };
+    var css = $('link[href*="site.css"]'), ROOT = css ? css.getAttribute('href').replace(/site\.css.*$/, '') : '../';
+    if (DL && window.fetch) fetch(ROOT + 'donem.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+      if (!j) return; DON = j;
+      var have = {}; cards.forEach(function (c) { (j[slugOf(c)] || []).forEach(function (k) { have[k] = (have[k] || 0) + 1; }); });
+      var ks = DK.filter(function (k) { return have[k]; }); if (ks.length < 2) return;
+      dsel = d.createElement('select'); dsel.setAttribute('aria-label', DL[0]);
+      dsel.innerHTML = '<option value="">' + DL[0] + '</option>' + ks.map(function (k) { return '<option value="' + k + '">' + DL[DK.indexOf(k) + 1] + ' (' + have[k] + ')</option>'; }).join('');
+      fb.insertBefore(dsel, out);
+      dsel.addEventListener('change', function () { run(); all.scrollIntoView({ behavior: 'smooth' }); });
+      try { var st = JSON.parse(sessionStorage.getItem('ic-f:' + location.pathname) || 'null'); if (st && st[2]) { dsel.value = st[2]; run(); } } catch (x) {}
+    }).catch(function () {});
     var norm = function (s) { return (s || '').toLocaleLowerCase(lang === 'tr' ? 'tr' : undefined).normalize('NFD').replace(/[\u0300-\u036f]/g, ''); };
     function run() {
-      var v = norm(q.value.trim()), g = sel ? sel.value : '', n = 0;
+      var v = norm(q.value.trim()), g = sel ? sel.value : '', dv = dsel ? dsel.value : '', n = 0;
+      var dok = function (c) { return !dv || (DON && (DON[slugOf(c)] || []).indexOf(dv) >= 0); };
       groups.forEach(function (h, i) {
         var grid = h.nextElementSibling, vis = 0;
-        $$('.pcard', grid).forEach(function (c) { var ok = (!v || norm(c.textContent).indexOf(v) >= 0) && (g === '' || +g === i); c.hidden = !ok; if (ok) vis++; });
+        $$('.pcard', grid).forEach(function (c) { var ok = (!v || norm(c.textContent).indexOf(v) >= 0) && (g === '' || +g === i) && dok(c); c.hidden = !ok; if (ok) vis++; });
         h.hidden = grid.hidden = !vis; n += vis;
       });
-      if (!groups.length) cards.forEach(function (c) { var ok = !v || norm(c.textContent).indexOf(v) >= 0; c.hidden = !ok; if (ok) n++; });
-      out.textContent = (v || g !== '') ? n + ' / ' + cards.length : '';
-      try { sessionStorage.setItem('ic-f:' + location.pathname, JSON.stringify([q.value, g])); } catch (x) {}
+      if (!groups.length) cards.forEach(function (c) { var ok = (!v || norm(c.textContent).indexOf(v) >= 0) && dok(c); c.hidden = !ok; if (ok) n++; });
+      out.textContent = (v || g !== '' || dv) ? n + ' / ' + cards.length : '';
+      try { sessionStorage.setItem('ic-f:' + location.pathname, JSON.stringify([q.value, g, dv])); } catch (x) {}
     }
     q.addEventListener('input', run); if (sel) sel.addEventListener('change', function () { run(); all.scrollIntoView({ behavior: 'smooth' }); });
     q.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); all.scrollIntoView({ behavior: 'smooth' }); } });

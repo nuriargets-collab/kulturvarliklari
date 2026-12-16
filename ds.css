@@ -325,6 +325,7 @@ body.ic .hero:not(:has(img))::after{display:none}
 [dir=rtl] .ic-rband{background:linear-gradient(270deg,#0a2c2d,#0f3b3c 55%)}[dir=rtl] .ic-rband .ic-rimg{-webkit-mask:linear-gradient(270deg,#0000,#000 35%);mask:linear-gradient(270deg,#0000,#000 35%)}[dir=rtl] .ic-rband i svg{transform:scaleX(-1)}
 @media(max-width:700px){.ic-rband{grid-template-columns:90px minmax(0,1fr);min-height:120px;padding:14px 14px 14px 0}.ic-rband .ic-rmap{width:90px;height:80px;margin-left:8px}.ic-rband .ic-rimg{position:absolute;inset:0 0 0 40%;opacity:.35}.ic-rband .ic-rt{position:relative}}
 @media(max-width:700px){[dir=rtl] .ic-rband{padding:14px 0 14px 14px}[dir=rtl] .ic-rband .ic-rimg{inset:0 40% 0 0}[dir=rtl] .ic-rband .ic-rmap{margin:0 8px 0 0}}
+@media(max-width:600px){.ic-filter{gap:8px}.ic-filter .ic-q{flex:1 1 100%;max-width:none}.ic-filter select{flex:1 1 calc(50% - 4px);min-width:0;font-size:14.5px}}
 /* yer sayfası düzeni kurulana dek kısa gizleme (JS yoksa 1,2 sn sonra görünür) */
 body.p-place:not(.ic) .pg{opacity:0;animation:icgor 0s 1.2s forwards}@keyframes icgor{to{opacity:1}}
 
