@@ -141,4 +141,18 @@ footer a.ytband,footer a.ytband *{text-decoration:none!important}
  footer .fgrid .flinks.fcols{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:28px 32px!important;padding-top:4px}
  footer .fnote{max-width:1240px;margin:8px auto 0}
 }
-@media(min-width:900px) and (max-width:1100px){footer .fgrid{grid-template-columns:1fr!important}footer .fside{grid-template-columns:1fr 1fr}}
+@media(min-width:900px) and (max-width:1100px){footer .fgrid .flinks.fcols{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(min-width:900px){
+ footer .fgrid{align-items:stretch!important}
+ footer .fside{border-right:1px solid #ffffff22;padding-right:40px;align-content:start}
+ [dir=rtl] footer .fside{border-right:0;border-left:1px solid #ffffff22;padding-right:0;padding-left:40px}
+ footer .fside .mkband span{font-size:12.5px}
+ footer .fside a.ytband{padding:10px 14px!important}
+}
+footer{background:#0f3b3c!important}
+footer a.ytband{display:flex!important;align-items:center;gap:10px;flex-wrap:nowrap}
+footer a.ytband b{white-space:nowrap;flex:1}footer a.ytband i{white-space:nowrap;font-size:12px!important;padding:4px 10px!important}
+footer .fside .nlform>div{display:flex;gap:8px}footer .fside .nlform>div input{flex:1;min-width:0}
+footer .fside .nlform button{flex:none}
+footer .fside .nlform label{font-size:12px;line-height:1.45}
+@media(min-width:900px){footer .fgrid{grid-template-columns:minmax(280px,350px) minmax(0,1fr)!important}}

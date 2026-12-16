@@ -158,3 +158,13 @@ body.yeni .bnav{background:var(--pet)!important}body.yeni .bnav a.on{color:var(-
 .yeni .tbwrap{margin:16px 0 0}.yeni .tband{padding:14px 22px!important;border-radius:10px!important}
 .yeni .tband b{font-size:21px!important;margin:2px 0!important}.yeni .tband em{font-size:13.5px}.yeni .tband i{padding:9px 18px!important;font-size:14.5px!important}
 @media(max-width:900px){.yeni .tband em{display:none}.yeni .ntour .nwave{display:none}}
+/* Bülten tek satır, altbilgiyle aynı genişlikte (16 Ara 2026) */
+.yeni .nbulten-in{padding:24px clamp(16px,4vw,48px)}
+@media(min-width:900px){
+ .yeni .nbulten .nlform{max-width:none;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);column-gap:48px;row-gap:6px;align-items:center}
+ .yeni .nbulten .nlform>b{grid-column:1;grid-row:1;margin:0}
+ .yeni .nbulten .nlform>span{grid-column:1;grid-row:2;margin:0}
+ .yeni .nbulten .nlform>div{grid-column:2;grid-row:1;margin:0}
+ .yeni .nbulten .nlform>label{grid-column:2;grid-row:2;margin:0;font-size:12px}
+ .yeni .nbulten .nlform>output{grid-column:1/-1}
+}
