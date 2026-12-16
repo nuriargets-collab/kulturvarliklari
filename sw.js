@@ -4,8 +4,8 @@
    kv-assets-…     görsel, yazı tipi, betik (önce önbellek, arkada yenile)
    kv-pages        ziyaretçinin "Çevrimdışı kaydet" ile BİLEREK kaydettiği sayfa/ses — otomatik temizlenmez
    kv-oto          gezinirken kendiliğinden saklanan sayfa ve JSON — en fazla OTO_ADET kayıt, OTO_GUN günden eski kayıt silinir */
-const V = 'kv-20261216e';
-const A = 'kv-assets-20261215b';
+const V = 'kv-20261216f';
+const A = 'kv-assets-20261216a';
 const P = 'kv-pages', O = 'kv-oto';
 const OTO_ADET = 60, OTO_GUN = 21, OTO_MAX_BAYT = 2 * 1024 * 1024;
 const CORE = ['./', 'index.html', 'site.css', 'app.js', 'data.json', 'fonts/fonts.css', 'favicon.svg', 'offline.html', 'acil.html', 'manifest.webmanifest'];
