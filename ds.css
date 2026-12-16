@@ -326,6 +326,8 @@ body.ic .hero:not(:has(img))::after{display:none}
 @media(max-width:700px){.ic-rband{grid-template-columns:90px minmax(0,1fr);min-height:120px;padding:14px 14px 14px 0}.ic-rband .ic-rmap{width:90px;height:80px;margin-left:8px}.ic-rband .ic-rimg{position:absolute;inset:0 0 0 40%;opacity:.35}.ic-rband .ic-rt{position:relative}}
 @media(max-width:700px){[dir=rtl] .ic-rband{padding:14px 0 14px 14px}[dir=rtl] .ic-rband .ic-rimg{inset:0 40% 0 0}[dir=rtl] .ic-rband .ic-rmap{margin:0 8px 0 0}}
 @media(max-width:600px){.ic-filter{gap:8px}.ic-filter .ic-q{flex:1 1 100%;max-width:none}.ic-filter select{flex:1 1 calc(50% - 4px);min-width:0;font-size:14.5px}}
+
+.top .mainnav a.ic-ara{display:inline-flex;align-items:center;gap:6px}.top .mainnav a.ic-ara svg{color:#dcb76d}
 /* yer sayfası düzeni kurulana dek kısa gizleme (JS yoksa 1,2 sn sonra görünür) */
 body.p-place:not(.ic) .pg{opacity:0;animation:icgor 0s 1.2s forwards}@keyframes icgor{to{opacity:1}}
 

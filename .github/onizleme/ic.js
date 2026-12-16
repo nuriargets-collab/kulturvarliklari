@@ -33,7 +33,12 @@
     var items = [[HOME, lab(ke, 'Keşfet')], [ha && ha.getAttribute('href'), lab(ha, 'Harita')], [HOME + '#tarih', T[1]], [ro && ro.getAttribute('href'), lab(ro, 'Rotalar')], [HOME + '#akademi', AK], [li && li.getAttribute('href'), lab(li, 'Listem')]].filter(function (x) { return x[0]; });
     var olds = $$('a', mn), first = mi.firstChild;
     olds.forEach(function (a) { if (!/harita\.html$|rotalar\/$|listem\.html$/.test(a.getAttribute('href')) && a.getAttribute('href') !== HOME && !$$('a', mi).some(function (x) { return x.getAttribute('href') === a.getAttribute('href'); })) mi.insertBefore(a, first); });
-    mn.innerHTML = ''; items.forEach(function (x) { var a = d.createElement('a'); a.href = x[0]; a.textContent = x[1]; if (location.pathname.slice(-x[0].length) === x[0] && x[0].length > 3) a.className = 'on'; mn.appendChild(a); });
+    mn.innerHTML = '';
+    /* masaüstünde de tek tıkla arama: ana sayfadaki gibi menünün başında "Ara" */
+    var sa = d.createElement('a'); sa.href = HOME + '#ara'; sa.className = 'ic-ara'; sa.setAttribute('data-ksrch', '');
+    sa.innerHTML = '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>' + T[13];
+    mn.appendChild(sa);
+    items.forEach(function (x) { var a = d.createElement('a'); a.href = x[0]; a.textContent = x[1]; if (location.pathname.slice(-x[0].length) === x[0] && x[0].length > 3) a.className = 'on'; mn.appendChild(a); });
     mn.setAttribute('data-ic', '');
   }
 
