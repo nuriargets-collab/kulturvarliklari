@@ -256,6 +256,18 @@
     var map = $('.minimap', main), all = null;
     $$('section.box', main).forEach(function (s) { if (!all && $$('.cards .pcard', s).length > 3) all = s; });
     if (map) { var hm = d.createElement('a'); hm.className = 'ic-photos ic-onmap'; hm.href = '#' + (map.closest('section').id || (map.closest('section').id = 'haritada')); hm.innerHTML = svg('pin', 18) + '<span>' + (MAPL[lang] || MAPL.en) + '</span>'; hero.appendChild(hm); }
+    /* rota bandı: "Bu ili içeren rotalar" listesindeki ilk rota */
+    var ra = $$('a[href*="rotalar/"]', main).filter(function (a) { return a.closest('.glinks'); })[0];
+    if (ra && !$('.ic-rband', main)) {
+      var RB = { tr: ['Rota', 'Rotayı incele'], en: ['Route', 'View the route'], de: ['Route', 'Route ansehen'], es: ['Ruta', 'Ver la ruta'], ar: ['مسار', 'اطّلع على المسار'], zh: ['路线', '查看路线'], ja: ['ルート', 'ルートを見る'], hi: ['मार्ग', 'मार्ग देखें'] }[lang] || ['Route', 'View the route'];
+      var rb = d.createElement('a'); rb.className = 'ic-rband'; rb.href = ra.getAttribute('href');
+      var hi = $('img', hero), sp = $('span', ra), bt = $('b', ra);
+      rb.innerHTML = '<svg class="ic-rmap" viewBox="0 0 160 120" aria-hidden="true"><path d="M14 96c18-6 22-30 44-34s30 18 50 8 22-40 40-46" fill="none" stroke="#dcb76d" stroke-width="2.5" stroke-dasharray="2 7" stroke-linecap="round"/><circle cx="14" cy="96" r="5" fill="#dcb76d"/><circle cx="58" cy="62" r="5" fill="#dcb76d"/><circle cx="108" cy="70" r="5" fill="#dcb76d"/><circle cx="148" cy="24" r="5" fill="#dcb76d"/></svg>' +
+        '<span class="ic-rt"><small>' + (sp ? sp.textContent + ' · ' : '') + RB[0] + '</small><b></b><i>' + RB[1] + ' ' + svg('ok', 18) + '</i></span>' + (hi ? '<span class="ic-rimg" style="background-image:url(&quot;' + (hi.currentSrc || hi.src) + '&quot;)"></span>' : '');
+      $('b', rb).textContent = bt ? bt.textContent : ra.textContent;
+      var hl = $$('section.box', main).filter(function (s) { return $('.stops', s); })[0];
+      if (hl) hl.parentNode.insertBefore(rb, hl.nextSibling); else main.insertBefore(rb, main.firstChild);
+    }
     if (!all) return;
     all.id = all.id || 'tum';
     var groups = $$('h3', all), cards = $$('.pcard', all);

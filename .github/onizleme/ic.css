@@ -154,3 +154,15 @@ body.ic .hero .in{z-index:2}
 /* fotoğrafsız başlıklar: kahverengi yerine petrol */
 body.ic .hero:not(:has(img)){background:linear-gradient(135deg,#0a2c2d,#0f3b3c 60%,#24534c)!important}
 body.ic .hero:not(:has(img))::after{display:none}
+
+/* il sayfası rota bandı */
+.ic-rband{display:grid;grid-template-columns:150px minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:0 22px;margin:24px 0 6px;background:linear-gradient(90deg,#0a2c2d,#0f3b3c 55%);border-radius:10px;overflow:hidden;color:#fff!important;text-decoration:none!important;min-height:150px;position:relative}
+.ic-rband .ic-rmap{width:150px;height:120px;margin-left:14px}
+.ic-rband small{display:block;color:#dcb76d;font-weight:800;letter-spacing:.18em;text-transform:uppercase;font-size:12.5px}
+.ic-rband b{display:block;font:600 clamp(24px,2.6vw,34px)/1.1 'Cormorant Garamond',Georgia,serif;color:#fff;margin:6px 0 10px}
+.ic-rband i{font-style:normal;font-weight:700;display:inline-flex;align-items:center;gap:6px;border-bottom:2px solid #dcb76d;padding-bottom:3px}
+.ic-rband .ic-rimg{align-self:stretch;background-size:cover;background-position:center;-webkit-mask:linear-gradient(90deg,#0000,#000 35%);mask:linear-gradient(90deg,#0000,#000 35%)}
+.ic-rband:hover i{color:#dcb76d}
+[dir=rtl] .ic-rband{background:linear-gradient(270deg,#0a2c2d,#0f3b3c 55%)}[dir=rtl] .ic-rband .ic-rimg{-webkit-mask:linear-gradient(270deg,#0000,#000 35%);mask:linear-gradient(270deg,#0000,#000 35%)}[dir=rtl] .ic-rband i svg{transform:scaleX(-1)}
+@media(max-width:700px){.ic-rband{grid-template-columns:90px minmax(0,1fr);min-height:120px;padding:14px 14px 14px 0}.ic-rband .ic-rmap{width:90px;height:80px;margin-left:8px}.ic-rband .ic-rimg{position:absolute;inset:0 0 0 40%;opacity:.35}.ic-rband .ic-rt{position:relative}}
+@media(max-width:700px){[dir=rtl] .ic-rband{padding:14px 0 14px 14px}[dir=rtl] .ic-rband .ic-rimg{inset:0 40% 0 0}[dir=rtl] .ic-rband .ic-rmap{margin:0 8px 0 0}}
