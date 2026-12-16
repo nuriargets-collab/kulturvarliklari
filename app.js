@@ -301,18 +301,33 @@
       dsel.addEventListener('change', function () { run(); all.scrollIntoView({ behavior: 'smooth' }); });
       try { var st = JSON.parse(sessionStorage.getItem('ic-f:' + location.pathname) || 'null'); if (st && st[2]) { dsel.value = st[2]; run(); } } catch (x) {}
     }).catch(function () {});
+    /* ilçe filtresi: ilce.json (yer sayfalarındaki Konum bilgisinden; '' = merkez) */
+    var isel = null, ILC = null, MRK = { tr: 'Merkez', en: 'Centre', de: 'Zentrum', es: 'Centro', ar: 'المركز', zh: '市中心', ja: '中心部', hi: 'केंद्र' }[lang] || 'Centre';
+    var ILL = { tr: 'İlçe', en: 'District', de: 'Bezirk', es: 'Distrito', ar: 'القضاء', zh: '区县', ja: '地区', hi: 'ज़िला' }[lang] || 'District';
+    if (window.fetch) fetch(ROOT + 'ilce.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+      if (!j) return; ILC = j;
+      var have = {}; cards.forEach(function (c) { var s = slugOf(c); if (s in j) have[j[s]] = (have[j[s]] || 0) + 1; });
+      var ks = Object.keys(have); if (ks.length < 2) return;
+      ks.sort(function (a, b) { return a === '' ? -1 : b === '' ? 1 : a.localeCompare(b, 'tr'); });
+      isel = d.createElement('select'); isel.setAttribute('aria-label', ILL);
+      isel.innerHTML = '<option value="*">' + ILL + '</option>' + ks.map(function (k) { return '<option value="' + k.replace(/"/g, '&quot;') + '">' + (k || MRK) + ' (' + have[k] + ')</option>'; }).join('');
+      fb.insertBefore(isel, sel ? sel : out);
+      isel.addEventListener('change', function () { run(); all.scrollIntoView({ behavior: 'smooth' }); });
+      try { var st = JSON.parse(sessionStorage.getItem('ic-f:' + location.pathname) || 'null'); if (st && st[3] != null && st[3] !== '*') { isel.value = st[3]; run(); } } catch (x) {}
+    }).catch(function () {});
     var norm = function (s) { return (s || '').toLocaleLowerCase(lang === 'tr' ? 'tr' : undefined).normalize('NFD').replace(/[\u0300-\u036f]/g, ''); };
     function run() {
       var v = norm(q.value.trim()), g = sel ? sel.value : '', dv = dsel ? dsel.value : '', n = 0;
-      var dok = function (c) { return !dv || (DON && (DON[slugOf(c)] || []).indexOf(dv) >= 0); };
+      var iv = isel ? isel.value : '*';
+      var dok = function (c) { return (!dv || (DON && (DON[slugOf(c)] || []).indexOf(dv) >= 0)) && (iv === '*' || (ILC && ILC[slugOf(c)] === iv)); };
       groups.forEach(function (h, i) {
         var grid = h.nextElementSibling, vis = 0;
         $$('.pcard', grid).forEach(function (c) { var ok = (!v || norm(c.textContent).indexOf(v) >= 0) && (g === '' || +g === i) && dok(c); c.hidden = !ok; if (ok) vis++; });
         h.hidden = grid.hidden = !vis; n += vis;
       });
       if (!groups.length) cards.forEach(function (c) { var ok = (!v || norm(c.textContent).indexOf(v) >= 0) && dok(c); c.hidden = !ok; if (ok) n++; });
-      out.textContent = (v || g !== '' || dv) ? n + ' / ' + cards.length : '';
-      try { sessionStorage.setItem('ic-f:' + location.pathname, JSON.stringify([q.value, g, dv])); } catch (x) {}
+      out.textContent = (v || g !== '' || dv || iv !== '*') ? n + ' / ' + cards.length : '';
+      try { sessionStorage.setItem('ic-f:' + location.pathname, JSON.stringify([q.value, g, dv, iv])); } catch (x) {}
     }
     q.addEventListener('input', run); if (sel) sel.addEventListener('change', function () { run(); all.scrollIntoView({ behavior: 'smooth' }); });
     q.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); all.scrollIntoView({ behavior: 'smooth' }); } });
