@@ -5,6 +5,10 @@ on:
       mod:
         description: "aday (küçük resimler) ya da indir (seçilenler)"
         default: "aday"
+  # Tarayıcı yokken: aday.txt itilince 'aday', secim.json itilince 'indir' çalışır (16 Ara 2026)
+  push:
+    branches: [main]
+    paths: ['.github/gorsel/aday.txt', '.github/gorsel/secim.json']
 permissions:
   contents: write
 jobs:
@@ -14,7 +18,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - name: Commons
         env:
-          MOD: ${{ github.event.inputs.mod }}
+          MOD: ${{ github.event.inputs.mod || (contains(github.event.head_commit.modified, '.github/gorsel/secim.json') && 'indir' || 'aday') }}
         run: |
           python3 - <<'PY'
           import json, os, re, time, urllib.request, urllib.parse
@@ -280,7 +284,7 @@ jobs:
           PY
       - name: Sonuçları gorsel-veri dalına yaz
         env:
-          MOD: ${{ github.event.inputs.mod }}
+          MOD: ${{ github.event.inputs.mod || (contains(github.event.head_commit.modified, '.github/gorsel/secim.json') && 'indir' || 'aday') }}
         run: |
           cd out
           git init -q -b gorsel-veri

@@ -1,3 +1,6 @@
-E92|Trabzon Museum Hermes|Hermes bronze Trabzon
-E93|Artemis Guzelyurt museum|Artemis Salamis Morphou museum
-E94|Teshub Amasya museum|Amasya museum storm god statuette
+E95|Burdur Museum Marcus Aurelius|Sagalassos Marcus Aurelius head Burdur
+E96|Kahramanmaras Archaeology Museum stele|Maras museum Neo-Hittite stele
+E97|Eskisehir Archaeology Museum Phrygian|Eti Archaeology Museum Eskisehir
+E98|Tokat Museum archaeology|Tokat Muzesi
+E99|Sinop Archaeology Museum|Sinop Museum mosaic
+E100|Kastamonu Archaeology Museum|Kastamonu Museum Pompeiopolis
