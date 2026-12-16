@@ -81,3 +81,5 @@ Eski sitegen/gen.py ortam sıfırlanınca kayboldu (GitHub'da hiç yoktu). Bu da
 - Yer sayfası sekmeleri yapıya göre (id/sınıf) dağıtılır: #zaman→Tarih (hikâye Genel bakışa kart), #kazi/.planbox→Tarih, eserler/ bağlantılı .glinks→Eserler, .whenbox/#erisim/sponsorlu tur→Ziyaret, öğretmen/#odev/.quiz→Eğitim, gerisi Genel bakış.
 
 - 16 Ara: eser95.py — E95 Sagalassos Poseidon (Burdur Müzesi), E96 Nakoleia Herakles (Eti Arkeoloji Müzesi). gorsel-aday.yml artık itmeyle de çalışır: aday.txt/secim.json itilince; commit mesajında [indir] varsa indir modu (tarayıcı gerekmez). Kahramanmaraş/Sinop/Kastamonu/Tokat için uygun Commons eser fotoğrafı bulunamadı.
+
+- 16 Ara: il sayfası rota bandı, dönem ve ilçe filtresi (ic.js). Yer ekleyince/dönem-konum değişince: python3 .github/scripts/donem_uret.py (donem.json + ilce.json). ds.css/app.js değişince Cloudflare purge.
