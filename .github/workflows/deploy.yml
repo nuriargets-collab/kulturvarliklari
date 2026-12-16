@@ -39,6 +39,8 @@ jobs:
         run: python3 .github/scripts/sss_donem.py
       - name: Okul gezisi planlayıcısı (data.json'dan)
         run: python3 .github/scripts/planlayici_uret.py
+      - name: Yer sayfaları JSON-LD (WebPage + yer kimliği)
+        run: python3 .github/scripts/schema_yer.py
       - name: Yayın öncesi doğrulama (bir sorun varsa yükleme yapılmaz)
         run: python3 .github/scripts/yayin_dogrula.py
       - name: Yükleme yolunu seç (R18)
