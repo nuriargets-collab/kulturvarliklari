@@ -79,3 +79,5 @@ Eski sitegen/gen.py ortam sıfırlanınca kayboldu (GitHub'da hiç yoktu). Bu da
 - Kaynak: kulturvarliklari/.github/onizleme/ic.css + ic.js → `python3 .github/onizleme/ic_birlestir.py` ds.css sonuna ve app.js başına (IC-BASLA/IC-BITIR) yazar. HTML'e dokunulmaz; yeni sayfalar da otomatik alır.
 - Cloudflare css/js'yi 7 gün saklıyor (?v= aynı kalınca). ds.css/app.js değişince Cloudflare > Caching > Custom Purge ile ds.css?v=20261215b ve app.js?v=20261215b temizlenmeli.
 - Yer sayfası sekmeleri yapıya göre (id/sınıf) dağıtılır: #zaman→Tarih (hikâye Genel bakışa kart), #kazi/.planbox→Tarih, eserler/ bağlantılı .glinks→Eserler, .whenbox/#erisim/sponsorlu tur→Ziyaret, öğretmen/#odev/.quiz→Eğitim, gerisi Genel bakış.
+
+- 16 Ara: eser95.py — E95 Sagalassos Poseidon (Burdur Müzesi), E96 Nakoleia Herakles (Eti Arkeoloji Müzesi). gorsel-aday.yml artık itmeyle de çalışır: aday.txt/secim.json itilince; commit mesajında [indir] varsa indir modu (tarayıcı gerekmez). Kahramanmaraş/Sinop/Kastamonu/Tokat için uygun Commons eser fotoğrafı bulunamadı.
