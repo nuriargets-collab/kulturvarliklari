@@ -1,6 +1,3 @@
-E95|Burdur Museum Marcus Aurelius|Sagalassos Marcus Aurelius head Burdur
-E96|Kahramanmaras Archaeology Museum stele|Maras museum Neo-Hittite stele
-E97|Eskisehir Archaeology Museum Phrygian|Eti Archaeology Museum Eskisehir
-E98|Tokat Museum archaeology|Tokat Muzesi
-E99|Sinop Archaeology Museum|Sinop Museum mosaic
-E100|Kastamonu Archaeology Museum|Kastamonu Museum Pompeiopolis
+E95|Burdur Museum Hadrian|Burdur Museum Sagalassos statue
+E96|Kahramanmaras Museum|Kahramanmaraş Museum
+E99|Sinop Archaeological Museum mosaic|Sinop museum Balatlar
