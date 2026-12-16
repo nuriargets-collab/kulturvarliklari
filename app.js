@@ -357,6 +357,27 @@
     try { var st = JSON.parse(sessionStorage.getItem('ic-f:' + location.pathname) || 'null'); if (st) { q.value = st[0]; if (sel) sel.value = st[1]; if (st[0] || st[1]) run(); } } catch (x) {}
   }
 
+  /* ---------- yer sayfası: yan sütun ana metinden çok uzunsa (kısa açıklamalı yerler) alttaki kutular ana sütunun altına iki sütun hâlinde iner; sol taraf boş kalmaz ---------- */
+  function denge() {
+    var a = $('aside.pside'), m = a && a.parentNode && $(':scope > main', a.parentNode); if (!a || !m) return;
+    var alt = $('.ic-alt', m);
+    if (!alt) { alt = d.createElement('div'); alt.className = 'ic-alt'; m.appendChild(alt); }
+    /* önce hepsini yerine geri koy (sekme değişince yükseklikler değişir) */
+    $$(':scope > .box', alt).forEach(function (b) { a.appendChild(b); });
+    var sira = ['tourbox', 'nlbox', 'dzbox', 'ftbox', 'rpbox'];
+    if (window.innerWidth >= 1000) {
+      for (var i = 0; i < sira.length && a.offsetHeight > m.offsetHeight + 120; i++) {
+        var b = $(':scope > .box.' + sira[i], a); if (b) alt.insertBefore(b, alt.firstChild);
+      }
+    }
+    alt.hidden = !alt.children.length;
+  }
+  if (B.classList.contains('p-place')) {
+    var dz; var dzr = function () { clearTimeout(dz); dz = setTimeout(denge, 120); };
+    if (d.readyState === 'complete') dzr(); else window.addEventListener('load', dzr);
+    window.addEventListener('resize', dzr);
+  }
+
   /* ---------- diğer iç sayfalar: kırıntı hero'nun üstüne ---------- */
   if (B.classList.contains('p-place')) yer();
   else if (B.classList.contains('p-routes')) rota();
