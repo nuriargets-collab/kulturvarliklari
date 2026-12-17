@@ -1664,3 +1664,9 @@ Y1737|37.04639|36.26968|5.0|Karaçay Şelalesi (Saklı Şelale)
 Y1738|37.31046|41.62017|5.0|Mor Dodo Kilisesi (Haberli)
 Y1739|38.62632|28.95063|5.0|Taşyaran Vadisi Tabiat Parkı
 Y1740|40.65111|35.83174|5.0|Amasya Bedesteni
+Y1741|39.23168|35.49551|5.0|Şah Sultan Hatun Türbesi (Çandır)
+Y1742|39.02541|29.21995|5.0|Kocaseyfullah Camii (Şaphane)
+Y1743|39.06207|38.47926|5.0|Arapgir Ulu Camii
+Y1744|41.16670|27.79545|5.0|Çorlu Kalesi
+Y1745|40.69116|37.58924|5.0|Gölköy Kalesi (Habsamana)
+Y1746|35.50504|34.16247|5.0|Ayia Fotu Kilisesi (Yeşilköy)
