@@ -1692,3 +1692,7 @@ Y1765|37.05683|32.35753|5.0|Astra Antik Kenti (Hadim)
 Y1766|37.60000|36.36700|5.0|Azgıt Kalesi (Andırın)
 Y1767|37.48252|33.63567|5.0|Ambar Höyüğü ve Sidamaria (Ayrancı)
 Y1768|39.48736|43.56568|5.0|Meya Mağaraları (Diyadin)
+Y1769|40.75970|29.38560|5.0|Darıca Kalesi
+Y1770|40.13000|38.54000|5.0|Bektaş Bey Camii (Çamoluk)
+Y1771|41.62806|27.51222|5.0|Hundi Hatun Camii (Pınarhisar)
+Y1772|39.74022|35.83614|5.0|Muşalikalesi (Behramşah Kalesi)
