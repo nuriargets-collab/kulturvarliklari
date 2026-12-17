@@ -9,7 +9,7 @@ declare(strict_types=1);
 require_once __DIR__ . '/_ip.php';
 header('X-Content-Type-Options: nosniff');
 header('X-Robots-Tag: noindex, nofollow');
-@set_time_limit(90);
+@set_time_limit(100);
 
 $CONFIG = [];
 foreach ([dirname(__DIR__, 2) . '/kv_config.php', __DIR__ . '/config.php'] as $f) {
@@ -43,23 +43,20 @@ function parcalar(string $t, int $max): array {
     foreach ($ps as $p) { if ($c !== '' && strlen($c) + 1 + strlen($p) > $max) { $o[] = $c; $c = $p; } else $c = $c === '' ? $p : "$c $p"; }
     if ($c !== '') $o[] = $c; return $o;
 }
-function sentez(string $text, string $lang, array $s): array {
+function sentez(string $c, string $lang, array $s): array {
     global $GKEY, $LC, $PROMPT;
-    [$tur, $ses, $hiz] = $s; $lc = $LC[$lang]; $mp3 = '';
-    foreach (parcalar($text, $tur === 'gemini' ? 3000 : 3800) as $c) {
-        $body = $tur === 'gemini'
-            ? ['input' => ['prompt' => $PROMPT[$lang], 'text' => $c], 'voice' => ['languageCode' => $lc, 'name' => $ses, 'modelName' => 'gemini-2.5-flash-tts'], 'audioConfig' => ['audioEncoding' => 'MP3']]
-            : ['input' => ['text' => $c], 'voice' => ['languageCode' => $lc, 'name' => "$lc-Chirp3-HD-$ses"], 'audioConfig' => ['audioEncoding' => 'MP3', 'speakingRate' => $hiz]];
-        $ch = curl_init('https://texttospeech.googleapis.com/v1/text:synthesize');
-        curl_setopt_array($ch, [CURLOPT_POST => true, CURLOPT_POSTFIELDS => json_encode($body, JSON_UNESCAPED_UNICODE),
-            CURLOPT_HTTPHEADER => ['Content-Type: application/json; charset=utf-8', 'X-Goog-Api-Key: ' . $GKEY],
-            CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 80, CURLOPT_CONNECTTIMEOUT => 10]);
-        $res = (string)curl_exec($ch); $code = (int)curl_getinfo($ch, CURLINFO_HTTP_CODE); curl_close($ch);
-        if ($code !== 200) { $j = json_decode($res, true); return [null, 'HTTP ' . $code . ': ' . substr((string)($j['error']['message'] ?? $res), 0, 200)]; }
-        $bin = base64_decode((string)(json_decode($res, true)['audioContent'] ?? ''), true);
-        if (!$bin) return [null, 'boş yanıt']; $mp3 .= $bin;
-    }
-    return [$mp3, ''];
+    [$tur, $ses, $hiz] = $s; $lc = $LC[$lang];
+    $body = $tur === 'gemini'
+        ? ['input' => ['prompt' => $PROMPT[$lang], 'text' => $c], 'voice' => ['languageCode' => $lc, 'name' => $ses, 'modelName' => 'gemini-2.5-flash-tts'], 'audioConfig' => ['audioEncoding' => 'MP3']]
+        : ['input' => ['text' => $c], 'voice' => ['languageCode' => $lc, 'name' => "$lc-Chirp3-HD-$ses"], 'audioConfig' => ['audioEncoding' => 'MP3', 'speakingRate' => $hiz]];
+    $ch = curl_init('https://texttospeech.googleapis.com/v1/text:synthesize');
+    curl_setopt_array($ch, [CURLOPT_POST => true, CURLOPT_POSTFIELDS => json_encode($body, JSON_UNESCAPED_UNICODE),
+        CURLOPT_HTTPHEADER => ['Content-Type: application/json; charset=utf-8', 'X-Goog-Api-Key: ' . $GKEY],
+        CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 85, CURLOPT_CONNECTTIMEOUT => 10]);
+    $res = (string)curl_exec($ch); $code = (int)curl_getinfo($ch, CURLINFO_HTTP_CODE); curl_close($ch);
+    if ($code !== 200) { $j = json_decode($res, true); return [null, 'HTTP ' . $code . ': ' . substr((string)($j['error']['message'] ?? $res), 0, 200)]; }
+    $bin = base64_decode((string)(json_decode($res, true)['audioContent'] ?? ''), true);
+    return $bin ? [$bin, ''] : [null, 'boş yanıt'];
 }
 function json_out(int $code, array $d): void { http_response_code($code); header('Content-Type: application/json; charset=utf-8'); header('Cache-Control: no-store'); echo json_encode($d, JSON_UNESCAPED_UNICODE); exit; }
 
@@ -74,10 +71,20 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $text = (string)($texts[$sid][$lang] ?? ''); if ($text === '') json_out(404, ['hata' => 'metin yok']);
     $name = "$sid-$lang-$v-" . substr(sha1($text), 0, 6) . '.mp3';
     if (!is_dir($dir)) @mkdir($dir, 0755, true);
+    /* her istekte tek parça üretilir (uzun Gemini sentezleri sunucu/Cloudflare süre sınırına takılmasın) */
     if (!is_file("$dir/$name")) {
-        [$mp3, $err] = sentez($text, $lang, $SESLER[$v]);
-        if (!$mp3) json_out(502, ['hata' => $err]);
-        file_put_contents("$dir/$name", $mp3);
+        $ps = parcalar($text, $SESLER[$v][0] === 'gemini' ? 1500 : 3800); $n = count($ps);
+        $i = max(0, min($n - 1, (int)($_POST['parca'] ?? 0)));
+        $part = "$dir/.$name.$i.part";
+        if (!is_file($part)) {
+            [$mp3, $err] = sentez($ps[$i], $lang, $SESLER[$v]);
+            if (!$mp3) json_out(502, ['hata' => $err]);
+            file_put_contents($part, $mp3);
+        }
+        for ($k = 0; $k < $n; $k++) if (!is_file("$dir/.$name.$k.part")) json_out(200, ['devam' => $k, 'toplam' => $n]);
+        $all = ''; for ($k = 0; $k < $n; $k++) $all .= (string)file_get_contents("$dir/.$name.$k.part");
+        file_put_contents("$dir/$name", $all);
+        for ($k = 0; $k < $n; $k++) @unlink("$dir/.$name.$k.part");
     }
     json_out(200, ['url' => '../ses/ornek/' . $name]);
 }
@@ -112,9 +119,14 @@ document.getElementById('f').addEventListener('submit', async function (e) {
   for (var r of rows) {
     if (r.querySelector('audio')) continue;
     st.textContent = 'Üretiliyor… ' + (++n);
-    var fd = new FormData(); fd.append('parola', p); fd.append('sid', r.dataset.sid); fd.append('lang', r.dataset.lang); fd.append('ses', r.dataset.ses);
     try {
-      var res = await fetch(location.pathname, { method: 'POST', body: fd }), j = await res.json();
+      var parca = 0, res, j;
+      for (var tur = 0; tur < 40; tur++) {
+        var fd = new FormData(); fd.append('parola', p); fd.append('sid', r.dataset.sid); fd.append('lang', r.dataset.lang); fd.append('ses', r.dataset.ses); fd.append('parca', parca);
+        res = await fetch(location.pathname, { method: 'POST', body: fd }); j = await res.json();
+        if (j.devam === undefined) break;
+        parca = j.devam; r.querySelector('.h').textContent = 'parça ' + (parca + 1) + '/' + j.toplam;
+      }
       if (j.url) { r.lastElementChild.innerHTML = '<audio controls preload="none" src="' + j.url + '"></audio>'; r.querySelector('.h').textContent = ''; }
       else { r.querySelector('.h').textContent = j.hata || 'hata'; if (res.status === 403) { st.textContent = j.hata || 'Parola yanlış'; return; } }
     } catch (x) { r.querySelector('.h').textContent = 'bağlantı hatası'; }
