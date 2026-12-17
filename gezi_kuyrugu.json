@@ -2,156 +2,6 @@
 "aciklama": "Okul gezisi kâğıdı kuyruğu (17 Ara 2026). Yöntem: GEZI.md",
 "kuyruk": [
 {
-"sid": "Y1699",
-"ad": "Adana Sinema Müzesi",
-"il": "Adana",
-"tur": "Müze"
-},
-{
-"sid": "ADK01",
-"ad": "Kuruköprü Anıt Müzesi ve Geleneksel Adana Evi",
-"il": "Adana",
-"tur": "Müze"
-},
-{
-"sid": "Y143",
-"ad": "İlter Uzel Tıp ve Diş Hekimliği Müzesi",
-"il": "Adana",
-"tur": "Müze"
-},
-{
-"sid": "Y1686",
-"ad": "Abidin Paşa Köşkü Milli Mücadele Müzesi",
-"il": "Ankara",
-"tur": "Müze"
-},
-{
-"sid": "Y369",
-"ad": "Ankara Oyuncak Müzesi",
-"il": "Ankara",
-"tur": "Müze"
-},
-{
-"sid": "Y1682",
-"ad": "Ankara Vakıf Eserleri Müzesi",
-"il": "Ankara",
-"tur": "Müze"
-},
-{
-"sid": "Y079",
-"ad": "CerModern",
-"il": "Ankara",
-"tur": "Müze"
-},
-{
-"sid": "Y1683",
-"ad": "Cin Ali Müzesi",
-"il": "Ankara",
-"tur": "Müze"
-},
-{
-"sid": "Y089",
-"ad": "Gökyay Vakfı Satranç Müzesi",
-"il": "Ankara",
-"tur": "Müze"
-},
-{
-"sid": "Y1687",
-"ad": "Hacettepe Sanat Müzesi",
-"il": "Ankara",
-"tur": "Müze"
-},
-{
-"sid": "Y1688",
-"ad": "Kelime Müzesi",
-"il": "Ankara",
-"tur": "Müze"
-},
-{
-"sid": "Y390",
-"ad": "Mke Sanayi ve Teknoloji Müzesi",
-"il": "Ankara",
-"tur": "Müze"
-},
-{
-"sid": "Y084",
-"ad": "Mta Şehvar Doğa Tarihi Müzesi",
-"il": "Ankara",
-"tur": "Müze"
-},
-{
-"sid": "Y1684",
-"ad": "Müze Evliyagil",
-"il": "Ankara",
-"tur": "Müze"
-},
-{
-"sid": "Y083",
-"ad": "Odtü Bilim ve Teknoloji Müzesi",
-"il": "Ankara",
-"tur": "Müze"
-},
-{
-"sid": "Y1685",
-"ad": "PTT Pul Müzesi",
-"il": "Ankara",
-"tur": "Müze"
-},
-{
-"sid": "ARE02",
-"ad": "Resim Heykel Müzesi",
-"il": "Ankara",
-"tur": "Müze"
-},
-{
-"sid": "Y080",
-"ad": "Tcdd Açık Hava Buharlı Lokomotif Müzesi",
-"il": "Ankara",
-"tur": "Müze"
-},
-{
-"sid": "Y389",
-"ad": "Tcdd Malıköy Tren İstasyonu Müzesi",
-"il": "Ankara",
-"tur": "Müze"
-},
-{
-"sid": "Y088",
-"ad": "Türk Hava Kurumu Müzesi",
-"il": "Ankara",
-"tur": "Müze"
-},
-{
-"sid": "Y078",
-"ad": "Ulucanlar Cezaevi Müzesi",
-"il": "Ankara",
-"tur": "Müze"
-},
-{
-"sid": "Y077",
-"ad": "Çengelhan Rahmi M. Koç Müzesi",
-"il": "Ankara",
-"tur": "Müze"
-},
-{
-"sid": "Y168",
-"ad": "Antalya Oyuncak Müzesi",
-"il": "Antalya",
-"tur": "Müze"
-},
-{
-"sid": "STN01",
-"ad": "Aziz (St.) Nikolaos Anıt Müzesi",
-"il": "Antalya",
-"tur": "Müze"
-},
-{
-"sid": "AME01",
-"ad": "Mevlevihane Müzesi",
-"il": "Antalya",
-"tur": "Müze"
-},
-{
 "sid": "Y1599",
 "ad": "Adnan Menderes Demokrasi Müzesi",
 "il": "Aydın",
@@ -9422,7 +9272,183 @@
 "tur": "Akarsu"
 }
 ],
-"isleniyor": [],
+"isleniyor": [
+{
+"sid": "Y1699",
+"ad": "Adana Sinema Müzesi",
+"il": "Adana",
+"tur": "Müze",
+"zaman": "2026-12-17T20:46:14Z"
+},
+{
+"sid": "ADK01",
+"ad": "Kuruköprü Anıt Müzesi ve Geleneksel Adana Evi",
+"il": "Adana",
+"tur": "Müze",
+"zaman": "2026-12-17T20:46:14Z"
+},
+{
+"sid": "Y143",
+"ad": "İlter Uzel Tıp ve Diş Hekimliği Müzesi",
+"il": "Adana",
+"tur": "Müze",
+"zaman": "2026-12-17T20:46:14Z"
+},
+{
+"sid": "Y1686",
+"ad": "Abidin Paşa Köşkü Milli Mücadele Müzesi",
+"il": "Ankara",
+"tur": "Müze",
+"zaman": "2026-12-17T20:46:14Z"
+},
+{
+"sid": "Y369",
+"ad": "Ankara Oyuncak Müzesi",
+"il": "Ankara",
+"tur": "Müze",
+"zaman": "2026-12-17T20:46:14Z"
+},
+{
+"sid": "Y1682",
+"ad": "Ankara Vakıf Eserleri Müzesi",
+"il": "Ankara",
+"tur": "Müze",
+"zaman": "2026-12-17T20:46:14Z"
+},
+{
+"sid": "Y079",
+"ad": "CerModern",
+"il": "Ankara",
+"tur": "Müze",
+"zaman": "2026-12-17T20:46:14Z"
+},
+{
+"sid": "Y1683",
+"ad": "Cin Ali Müzesi",
+"il": "Ankara",
+"tur": "Müze",
+"zaman": "2026-12-17T20:46:14Z"
+},
+{
+"sid": "Y089",
+"ad": "Gökyay Vakfı Satranç Müzesi",
+"il": "Ankara",
+"tur": "Müze",
+"zaman": "2026-12-17T20:46:14Z"
+},
+{
+"sid": "Y1687",
+"ad": "Hacettepe Sanat Müzesi",
+"il": "Ankara",
+"tur": "Müze",
+"zaman": "2026-12-17T20:46:14Z"
+},
+{
+"sid": "Y1688",
+"ad": "Kelime Müzesi",
+"il": "Ankara",
+"tur": "Müze",
+"zaman": "2026-12-17T20:46:14Z"
+},
+{
+"sid": "Y390",
+"ad": "Mke Sanayi ve Teknoloji Müzesi",
+"il": "Ankara",
+"tur": "Müze",
+"zaman": "2026-12-17T20:46:14Z"
+},
+{
+"sid": "Y084",
+"ad": "Mta Şehvar Doğa Tarihi Müzesi",
+"il": "Ankara",
+"tur": "Müze",
+"zaman": "2026-12-17T20:46:14Z"
+},
+{
+"sid": "Y1684",
+"ad": "Müze Evliyagil",
+"il": "Ankara",
+"tur": "Müze",
+"zaman": "2026-12-17T20:46:14Z"
+},
+{
+"sid": "Y083",
+"ad": "Odtü Bilim ve Teknoloji Müzesi",
+"il": "Ankara",
+"tur": "Müze",
+"zaman": "2026-12-17T20:46:14Z"
+},
+{
+"sid": "Y1685",
+"ad": "PTT Pul Müzesi",
+"il": "Ankara",
+"tur": "Müze",
+"zaman": "2026-12-17T20:46:14Z"
+},
+{
+"sid": "ARE02",
+"ad": "Resim Heykel Müzesi",
+"il": "Ankara",
+"tur": "Müze",
+"zaman": "2026-12-17T20:46:14Z"
+},
+{
+"sid": "Y080",
+"ad": "Tcdd Açık Hava Buharlı Lokomotif Müzesi",
+"il": "Ankara",
+"tur": "Müze",
+"zaman": "2026-12-17T20:46:14Z"
+},
+{
+"sid": "Y389",
+"ad": "Tcdd Malıköy Tren İstasyonu Müzesi",
+"il": "Ankara",
+"tur": "Müze",
+"zaman": "2026-12-17T20:46:14Z"
+},
+{
+"sid": "Y088",
+"ad": "Türk Hava Kurumu Müzesi",
+"il": "Ankara",
+"tur": "Müze",
+"zaman": "2026-12-17T20:46:14Z"
+},
+{
+"sid": "Y078",
+"ad": "Ulucanlar Cezaevi Müzesi",
+"il": "Ankara",
+"tur": "Müze",
+"zaman": "2026-12-17T20:46:14Z"
+},
+{
+"sid": "Y077",
+"ad": "Çengelhan Rahmi M. Koç Müzesi",
+"il": "Ankara",
+"tur": "Müze",
+"zaman": "2026-12-17T20:46:14Z"
+},
+{
+"sid": "Y168",
+"ad": "Antalya Oyuncak Müzesi",
+"il": "Antalya",
+"tur": "Müze",
+"zaman": "2026-12-17T20:46:14Z"
+},
+{
+"sid": "STN01",
+"ad": "Aziz (St.) Nikolaos Anıt Müzesi",
+"il": "Antalya",
+"tur": "Müze",
+"zaman": "2026-12-17T20:46:14Z"
+},
+{
+"sid": "AME01",
+"ad": "Mevlevihane Müzesi",
+"il": "Antalya",
+"tur": "Müze",
+"zaman": "2026-12-17T20:46:14Z"
+}
+],
 "tamamlanan": [
 {
 "sid": "Y1452",
