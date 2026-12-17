@@ -1680,3 +1680,7 @@ Y1753|40.93943|38.69233|5.0|Andoz Kalesi (Espiye)
 Y1754|41.89181|26.73327|5.0|Lalapaşa Dolmenleri
 Y1755|38.09118|42.79656|5.0|Kırmızı Köprü (Bahçesaray)
 Y1756|35.28518|33.53335|5.0|Alevkayası Herbaryumu
+Y1757|40.79086|32.40639|5.0|Asar Kalesi (Gerede)
+Y1758|39.84850|42.82047|5.0|Toprakkale Camii (Eleşkirt)
+Y1759|39.15083|40.01882|5.0|Kalkanlı Köyü Mağaraları (Yayladere)
+Y1760|35.27806|33.38347|5.0|Taşkent Doğa Parkı
