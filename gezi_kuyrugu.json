@@ -9272,222 +9272,279 @@
 "tur": "Akarsu"
 }
 ],
-"isleniyor": [
+"isleniyor": [],
+"tamamlanan": [
+{
+"sid": "Y1452",
+"tarih": "2026-12-17"
+},
 {
 "sid": "Y1699",
 "ad": "Adana Sinema Müzesi",
 "il": "Adana",
 "tur": "Müze",
-"zaman": "2026-12-17T20:46:14Z"
+"zaman": "2026-12-17T20:46:14Z",
+"bitti": "2026-12-17T20:55:19Z",
+"dosya": "gz002"
 },
 {
 "sid": "ADK01",
 "ad": "Kuruköprü Anıt Müzesi ve Geleneksel Adana Evi",
 "il": "Adana",
 "tur": "Müze",
-"zaman": "2026-12-17T20:46:14Z"
+"zaman": "2026-12-17T20:46:14Z",
+"bitti": "2026-12-17T20:55:19Z",
+"dosya": "gz002"
 },
 {
 "sid": "Y143",
 "ad": "İlter Uzel Tıp ve Diş Hekimliği Müzesi",
 "il": "Adana",
 "tur": "Müze",
-"zaman": "2026-12-17T20:46:14Z"
+"zaman": "2026-12-17T20:46:14Z",
+"bitti": "2026-12-17T20:55:19Z",
+"dosya": "gz002"
 },
 {
 "sid": "Y1686",
 "ad": "Abidin Paşa Köşkü Milli Mücadele Müzesi",
 "il": "Ankara",
 "tur": "Müze",
-"zaman": "2026-12-17T20:46:14Z"
+"zaman": "2026-12-17T20:46:14Z",
+"bitti": "2026-12-17T20:55:19Z",
+"dosya": "gz002"
 },
 {
 "sid": "Y369",
 "ad": "Ankara Oyuncak Müzesi",
 "il": "Ankara",
 "tur": "Müze",
-"zaman": "2026-12-17T20:46:14Z"
+"zaman": "2026-12-17T20:46:14Z",
+"bitti": "2026-12-17T20:55:19Z",
+"dosya": "gz002"
 },
 {
 "sid": "Y1682",
 "ad": "Ankara Vakıf Eserleri Müzesi",
 "il": "Ankara",
 "tur": "Müze",
-"zaman": "2026-12-17T20:46:14Z"
+"zaman": "2026-12-17T20:46:14Z",
+"bitti": "2026-12-17T20:55:19Z",
+"dosya": "gz002"
 },
 {
 "sid": "Y079",
 "ad": "CerModern",
 "il": "Ankara",
 "tur": "Müze",
-"zaman": "2026-12-17T20:46:14Z"
+"zaman": "2026-12-17T20:46:14Z",
+"bitti": "2026-12-17T20:55:19Z",
+"dosya": "gz002"
 },
 {
 "sid": "Y1683",
 "ad": "Cin Ali Müzesi",
 "il": "Ankara",
 "tur": "Müze",
-"zaman": "2026-12-17T20:46:14Z"
+"zaman": "2026-12-17T20:46:14Z",
+"bitti": "2026-12-17T20:55:19Z",
+"dosya": "gz002"
 },
 {
 "sid": "Y089",
 "ad": "Gökyay Vakfı Satranç Müzesi",
 "il": "Ankara",
 "tur": "Müze",
-"zaman": "2026-12-17T20:46:14Z"
+"zaman": "2026-12-17T20:46:14Z",
+"bitti": "2026-12-17T20:55:19Z",
+"dosya": "gz002"
 },
 {
 "sid": "Y1687",
 "ad": "Hacettepe Sanat Müzesi",
 "il": "Ankara",
 "tur": "Müze",
-"zaman": "2026-12-17T20:46:14Z"
+"zaman": "2026-12-17T20:46:14Z",
+"bitti": "2026-12-17T20:55:19Z",
+"dosya": "gz002"
 },
 {
 "sid": "Y1688",
 "ad": "Kelime Müzesi",
 "il": "Ankara",
 "tur": "Müze",
-"zaman": "2026-12-17T20:46:14Z"
+"zaman": "2026-12-17T20:46:14Z",
+"bitti": "2026-12-17T20:55:19Z",
+"dosya": "gz002"
 },
 {
 "sid": "Y390",
 "ad": "Mke Sanayi ve Teknoloji Müzesi",
 "il": "Ankara",
 "tur": "Müze",
-"zaman": "2026-12-17T20:46:14Z"
+"zaman": "2026-12-17T20:46:14Z",
+"bitti": "2026-12-17T20:55:19Z",
+"dosya": "gz002"
 },
 {
 "sid": "Y084",
 "ad": "Mta Şehvar Doğa Tarihi Müzesi",
 "il": "Ankara",
 "tur": "Müze",
-"zaman": "2026-12-17T20:46:14Z"
+"zaman": "2026-12-17T20:46:14Z",
+"bitti": "2026-12-17T20:55:19Z",
+"dosya": "gz002"
 },
 {
 "sid": "Y1684",
 "ad": "Müze Evliyagil",
 "il": "Ankara",
 "tur": "Müze",
-"zaman": "2026-12-17T20:46:14Z"
+"zaman": "2026-12-17T20:46:14Z",
+"bitti": "2026-12-17T20:55:19Z",
+"dosya": "gz002"
 },
 {
 "sid": "Y083",
 "ad": "Odtü Bilim ve Teknoloji Müzesi",
 "il": "Ankara",
 "tur": "Müze",
-"zaman": "2026-12-17T20:46:14Z"
+"zaman": "2026-12-17T20:46:14Z",
+"bitti": "2026-12-17T20:55:19Z",
+"dosya": "gz002"
 },
 {
 "sid": "Y1685",
 "ad": "PTT Pul Müzesi",
 "il": "Ankara",
 "tur": "Müze",
-"zaman": "2026-12-17T20:46:14Z"
+"zaman": "2026-12-17T20:46:14Z",
+"bitti": "2026-12-17T20:55:19Z",
+"dosya": "gz002"
 },
 {
 "sid": "ARE02",
 "ad": "Resim Heykel Müzesi",
 "il": "Ankara",
 "tur": "Müze",
-"zaman": "2026-12-17T20:46:14Z"
+"zaman": "2026-12-17T20:46:14Z",
+"bitti": "2026-12-17T20:55:19Z",
+"dosya": "gz002"
 },
 {
 "sid": "Y080",
 "ad": "Tcdd Açık Hava Buharlı Lokomotif Müzesi",
 "il": "Ankara",
 "tur": "Müze",
-"zaman": "2026-12-17T20:46:14Z"
+"zaman": "2026-12-17T20:46:14Z",
+"bitti": "2026-12-17T20:55:19Z",
+"dosya": "gz002"
 },
 {
 "sid": "Y389",
 "ad": "Tcdd Malıköy Tren İstasyonu Müzesi",
 "il": "Ankara",
 "tur": "Müze",
-"zaman": "2026-12-17T20:46:14Z"
+"zaman": "2026-12-17T20:46:14Z",
+"bitti": "2026-12-17T20:55:19Z",
+"dosya": "gz002"
 },
 {
 "sid": "Y088",
 "ad": "Türk Hava Kurumu Müzesi",
 "il": "Ankara",
 "tur": "Müze",
-"zaman": "2026-12-17T20:46:14Z"
+"zaman": "2026-12-17T20:46:14Z",
+"bitti": "2026-12-17T20:55:19Z",
+"dosya": "gz002"
 },
 {
 "sid": "Y078",
 "ad": "Ulucanlar Cezaevi Müzesi",
 "il": "Ankara",
 "tur": "Müze",
-"zaman": "2026-12-17T20:46:14Z"
+"zaman": "2026-12-17T20:46:14Z",
+"bitti": "2026-12-17T20:55:19Z",
+"dosya": "gz002"
 },
 {
 "sid": "Y077",
 "ad": "Çengelhan Rahmi M. Koç Müzesi",
 "il": "Ankara",
 "tur": "Müze",
-"zaman": "2026-12-17T20:46:14Z"
+"zaman": "2026-12-17T20:46:14Z",
+"bitti": "2026-12-17T20:55:19Z",
+"dosya": "gz002"
 },
 {
 "sid": "Y168",
 "ad": "Antalya Oyuncak Müzesi",
 "il": "Antalya",
 "tur": "Müze",
-"zaman": "2026-12-17T20:46:14Z"
+"zaman": "2026-12-17T20:46:14Z",
+"bitti": "2026-12-17T20:55:19Z",
+"dosya": "gz002"
 },
 {
 "sid": "STN01",
 "ad": "Aziz (St.) Nikolaos Anıt Müzesi",
 "il": "Antalya",
 "tur": "Müze",
-"zaman": "2026-12-17T20:46:14Z"
+"zaman": "2026-12-17T20:46:14Z",
+"bitti": "2026-12-17T20:55:19Z",
+"dosya": "gz002"
 },
 {
 "sid": "AME01",
 "ad": "Mevlevihane Müzesi",
 "il": "Antalya",
 "tur": "Müze",
-"zaman": "2026-12-17T20:46:14Z"
+"zaman": "2026-12-17T20:46:14Z",
+"bitti": "2026-12-17T20:55:19Z",
+"dosya": "gz002"
 }
 ],
-"tamamlanan": [
-{
-"sid": "Y1452",
-"tarih": "2026-12-17"
-}
-],
-"zaman_kagidi_kuyruk": [
+"zaman_kagidi_kuyruk": [],
+"zaman_kagidi_tamamlanan": [
 {
 "sid": "Y1587",
-"ad": "Karaca Mağarası"
+"ad": "Karaca Mağarası",
+"dosya": "ws77"
 },
 {
 "sid": "Y1592",
-"ad": "Solaklar Kaya Evleri"
+"ad": "Solaklar Kaya Evleri",
+"dosya": "ws77"
 },
 {
 "sid": "Y1593",
-"ad": "Teşvikiye Camii"
+"ad": "Teşvikiye Camii",
+"dosya": "ws77"
 },
 {
 "sid": "Y1594",
-"ad": "Salepçioğlu Camii"
+"ad": "Salepçioğlu Camii",
+"dosya": "ws77"
 },
 {
 "sid": "Y1595",
-"ad": "Mor Kiryakus Manastırı"
+"ad": "Mor Kiryakus Manastırı",
+"dosya": "ws77"
 },
 {
 "sid": "Y1596",
-"ad": "Hilar Mağaraları (Kaya Mezarları)"
+"ad": "Hilar Mağaraları (Kaya Mezarları)",
+"dosya": "ws77"
 },
 {
 "sid": "Y1597",
-"ad": "Süleyman Kulesi (Yumurtalık)"
+"ad": "Süleyman Kulesi (Yumurtalık)",
+"dosya": "ws77"
 },
 {
 "sid": "Y1598",
-"ad": "Aidesim Ören Yeri (Mozaikli Bazilika)"
+"ad": "Aidesim Ören Yeri (Mozaikli Bazilika)",
+"dosya": "ws77"
 }
-],
-"zaman_kagidi_tamamlanan": []
+]
 }
