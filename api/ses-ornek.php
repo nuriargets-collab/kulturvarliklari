@@ -25,7 +25,7 @@ $dir = dirname(__DIR__) . '/ses/ornek';
 $HIKAYELER = ['ZTRV01' => 'Troya’da bir gün', 'ZEFS01' => 'Efes’te bir gün'];
 $PROMPT = [
     'tr' => 'Sıcak, sakin ve güven veren bir belgesel anlatıcısı gibi oku. Cümlelerin arasında doğal duraklar ver, tarih ve yer adlarını özenle vurgula, acele etme.',
-    'en' => 'Read like a warm, calm documentary narrator. Leave natural pauses between sentences, give place names and dates gentle emphasis, never rush.',
+    'en' => 'Read like a warm, calm documentary narrator at a slow, relaxed pace. Leave natural pauses between sentences, give place names and dates gentle emphasis, never rush.',
 ];
 /* ad => [tür, ses, hız, açıklama] */
 $SESLER = [
@@ -36,6 +36,7 @@ $SESLER = [
     'gemini-sulafat'=> ['gemini', 'Sulafat', 1.0, 'Gemini TTS · Sulafat + "belgesel anlatıcısı" yönergesi (kadın)'],
 ];
 $LC = ['tr' => 'tr-TR', 'en' => 'en-US'];
+$DIL_HIZ = ['tr' => 1.0, 'en' => 0.88];   // İngilizce daha yavaş okunsun
 
 function parcalar(string $t, int $max): array {
     $ps = preg_split('/(?<=[.!?;])\s*/u', trim($t), -1, PREG_SPLIT_NO_EMPTY) ?: [$t];
@@ -44,8 +45,8 @@ function parcalar(string $t, int $max): array {
     if ($c !== '') $o[] = $c; return $o;
 }
 function sentez(string $c, string $lang, array $s): array {
-    global $GKEY, $LC, $PROMPT;
-    [$tur, $ses, $hiz] = $s; $lc = $LC[$lang];
+    global $GKEY, $LC, $PROMPT, $DIL_HIZ;
+    [$tur, $ses, $hiz] = $s; $lc = $LC[$lang]; $hiz = round($hiz * ($DIL_HIZ[$lang] ?? 1.0), 2);
     $body = $tur === 'gemini'
         ? ['input' => ['prompt' => $PROMPT[$lang], 'text' => $c], 'voice' => ['languageCode' => $lc, 'name' => $ses, 'modelName' => 'gemini-2.5-flash-tts'], 'audioConfig' => ['audioEncoding' => 'MP3']]
         : ['input' => ['text' => $c], 'voice' => ['languageCode' => $lc, 'name' => "$lc-Chirp3-HD-$ses"], 'audioConfig' => ['audioEncoding' => 'MP3', 'speakingRate' => $hiz]];
@@ -69,7 +70,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $sid = (string)($_POST['sid'] ?? ''); $lang = (string)($_POST['lang'] ?? ''); $v = (string)($_POST['ses'] ?? '');
     if (!isset($HIKAYELER[$sid], $LC[$lang], $SESLER[$v])) json_out(400, ['hata' => 'param']);
     $text = (string)($texts[$sid][$lang] ?? ''); if ($text === '') json_out(404, ['hata' => 'metin yok']);
-    $name = "$sid-$lang-$v-" . substr(sha1($text), 0, 6) . '.mp3';
+    $name = "$sid-$lang-$v-" . substr(sha1($text . ($lang === 'tr' ? '' : '|' . $DIL_HIZ[$lang])), 0, 6) . '.mp3';
     if (!is_dir($dir)) @mkdir($dir, 0755, true);
     /* her istekte tek parça üretilir (uzun Gemini sentezleri sunucu/Cloudflare süre sınırına takılmasın) */
     if (!is_file("$dir/$name")) {
@@ -92,7 +93,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 /* ---------- sayfa ---------- */
 header('Content-Type: text/html; charset=utf-8'); header('Cache-Control: no-store');
 $var = [];
-foreach (glob($dir . '/*.mp3') ?: [] as $f) { $b = basename($f); if (preg_match('/^(Z\w+)-(tr|en)-([a-z-]+)-\w+\.mp3$/', $b, $m)) $var[$m[1]][$m[2]][$m[3]] = '../ses/ornek/' . $b; }
+foreach (glob($dir . '/*.mp3') ?: [] as $f) { $b = basename($f);
+    if (!preg_match('/^(Z\w+)-(tr|en)-([a-z-]+)-(\w+)\.mp3$/', $b, $m)) continue;
+    $tx = (string)($texts[$m[1]][$m[2]] ?? '');   // yalnız güncel ayarla (hız dahil) üretilmiş dosyayı göster
+    if ($tx === '' || $m[4] !== substr(sha1($tx . ($m[2] === 'tr' ? '' : '|' . $DIL_HIZ[$m[2]])), 0, 6)) continue;
+    $var[$m[1]][$m[2]][$m[3]] = '../ses/ornek/' . $b; }
 ?><!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
 <title>Hikâye seslendirmesi — ses örnekleri</title>
 <style>body{font:16px/1.5 system-ui,sans-serif;max-width:860px;margin:30px auto;padding:0 16px;color:#1f2b29;background:#f7f2e8}h1{font:600 30px Georgia,serif;color:#0f3b3c}
