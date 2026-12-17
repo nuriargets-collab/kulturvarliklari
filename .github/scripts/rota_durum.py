@@ -20,7 +20,7 @@ UY = {'tr': 'Bu rotadaki şu durak şu anda ziyarete kapalı: {}. Sayfasından t
       'zh': '本路线中的以下站点目前暂停开放：{}。您仍可在其页面了解相关内容；导航路线中已将其排除。请按其他站点安排行程。',
       'hi': 'इस मार्ग का यह पड़ाव अभी आगंतुकों के लिए बंद है: {}। इसके पेज पर जानकारी पढ़ सकते हैं; इसे दिशा-निर्देशों में शामिल नहीं किया गया है। बाकी पड़ावों के अनुसार योजना बनाएँ।',
       'ja': 'このコースの次の立ち寄り先は現在見学できません：{}。ページで解説は読めますが、経路案内からは除外しています。ほかの立ち寄り先で計画してください。'}
-YAKIN = {'km': '<1 km', 'كم': '<1 كم', 'किमी': '<1 किमी', '公里': '<1 公里'}
+YAKIN = {'km': '&lt;1 km', 'كم': '&lt;1 كم', 'किमी': '&lt;1 किमी', '公里': '&lt;1 公里'}
 KUTU = re.compile(r'\n?<div class="kapali durum-rota"[^>]*>.*?</div>', re.S)
 STOP = re.compile(r'<a class="stop( durak-kapali)?"(?: style="opacity:\.72")? href="([^"]*?)([a-z0-9-]+)\.html">(.*?)</a>', re.S)
 ROZ = re.compile(r'<em class="durak-rozet"[^>]*>[^<]*</em>')
@@ -58,6 +58,6 @@ for p in sorted(glob.glob('rotalar/*.html') + glob.glob('*/rotalar/*.html')):
     if kapananlar:
         s = re.sub(r'(<main id="icerik"><div class="crumb">.*?</div>)',
                    lambda m: m.group(1) + f'\n<div class="kapali durum-rota" role="note">⚠️ {html.escape(UY[L].format(", ".join(html.unescape(k) for k in kapananlar)))}</div>', s, count=1, flags=re.S)
-    s = re.sub(r'(<div class="leg">↓ )~0 (km|كم|किमी|公里)', lambda m: m.group(1) + YAKIN[m.group(2)], s)
+    s = re.sub(r'(<div class="leg">↓ )(?:~0|<1|&lt;1) (km|كم|किमी|公里)', lambda m: m.group(1) + YAKIN[m.group(2)], s)
     if s != s0: open(p, 'w', encoding='utf-8').write(s); degisen += 1
 print('rota_durum:', len(KAPALI), 'kapalı yer ·', degisen, 'rota sayfası güncellendi')

@@ -10,6 +10,33 @@ ESKI = re.compile(r'\n?<!--ek:([\w-]+)-->.*?<!--/ek:\1-->', re.S)
 YER = {'rota-story': (re.compile(r'(<p class="story">.*?</p>)', re.S), 'sonra'),
        'il-lead': (re.compile(r'(<p class="story lead">.*?</p>)', re.S), 'sonra'),
        'yer-sss': (re.compile(r'(<section class="box faq" id="sss">)'), 'once')}
+# il sayfaları: o ilden durak geçen hazır rotaların bağlantıları (otomatik)
+BAS = {'tr': 'Bu ilden geçen hazır rotalar:', 'en': 'Ready-made routes through this province:', 'de': 'Fertige Routen durch diese Provinz:',
+       'es': 'Rutas listas que pasan por esta provincia:', 'ar': 'مسارات جاهزة تمر بهذه الولاية:', 'zh': '途经本省的现成路线：',
+       'hi': 'इस प्रांत से गुज़रने वाले तैयार मार्ग:', 'ja': 'この県を通るおすすめコース：'}
+_data = {x['slug']: x for x in json.load(open('data.json', encoding='utf-8'))}
+_il_dosya = {}
+for f in glob.glob('gezilecek/*.html'):
+    m = re.search(r'<div class="crumb">.*?›[^›]*›\s*([^<]+)</div>', open(f, encoding='utf-8').read())
+    if m: _il_dosya[m.group(1).strip()] = os.path.basename(f)
+_il_rota = {}
+for f in sorted(glob.glob('rotalar/*.html')):
+    ad = os.path.basename(f)
+    if ad in ('index.html', 'planla.html'): continue
+    sl = re.findall(r'<a class="stop[^"]*"[^>]*href="\.\./yer/([a-z0-9-]+)\.html"', open(f, encoding='utf-8').read())
+    for il in {_data[s]['city'] for s in sl if s in _data}:
+        if il in _il_dosya: _il_rota.setdefault(_il_dosya[il], []).append(ad)
+for il_f, rotalar in _il_rota.items():
+    b = {'sayfa': f'gezilecek/{il_f}', 'yer': 'il-lead'}
+    for L in DIL:
+        linkler = []
+        for r in rotalar:
+            rp = f'rotalar/{r}' if L == 'tr' else f'{L}/rotalar/{r}'
+            if not os.path.exists(rp): continue
+            h = re.search(r'<h1>(.*?)</h1>', open(rp, encoding='utf-8').read(), re.S)
+            if h: linkler.append(f'<a href="../rotalar/{r}">{h.group(1).strip()}</a>')
+        if linkler: b[L] = f'<p style="margin:0"><b>{BAS[L]}</b> ' + ' · '.join(linkler) + '</p>'
+    B['il-rotalar-' + il_f[:-5]] = b
 sayfalar = {}
 for k, b in B.items():
     for L in DIL:
