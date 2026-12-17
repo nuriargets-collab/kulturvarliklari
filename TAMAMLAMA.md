@@ -14,7 +14,10 @@ Deploy çalışıyorsa (aşağıdaki komut `in_progress`/`queued` derse) itmeden
 `curl -s "https://api.github.com/repos/nuriargets-collab/kulturvarliklari/actions/workflows/deploy.yml/runs?per_page=1"`
 
 ## 1. Parti
-Kuyruğun başından **15 yer** al (`kuyruk` listesindeki ilk 15). Her yer için:
+Kuyruğun başından **22 yer** al. Turlar saatte bir başlar ve üst üste binebilir; bu yüzden ÖNCE ayır:
+- `tamamlama_kuyrugu.json`'da ilk 22 kaydı `kuyruk`tan çıkarıp `isleniyor` listesine (sid, tarih-saat UTC) taşı; commit ("rezerve tamNNN") ve `git push origin kaynak`. Push reddedilirse `git fetch && git reset --hard origin/kaynak` yapıp sıradaki 22 ile yeniden dene.
+- `isleniyor`da 3 saatten eski kayıt varsa (yarıda kalmış tur) onları da bu turda işle.
+Her yer için:
 - Mevcut Türkçe metni oku: `api/texts.json[sid]['tr']`; sayfa: `yer/<slug>.html` (slug `data.json`'da).
 - **Web araması ile doğrula** (WebSearch). Resmî/akademik kaynakları tercih et (kulturportali.gov.tr, belediye/valilik, üniversite, TTK, UNESCO, Wikipedia yalnız yardımcı).
   YASAK: cavac.at hiç kullanılmaz; muze.gov.tr metni ve fotoğrafı kopyalanmaz; ücret, saat, gün yazılmaz; doğrulanamayan bilgi yazılmaz.
@@ -35,9 +38,10 @@ Sonra: `cd /home/claude/kaynak && python3 metin_guncelle.py tamNNN`
 Kontrol: her yer için 8 dilde `n>=3` raporu; `python3 -c` ile TR ≤200 kelime.
 
 ## 3. Kayıt ve yayın
-- `tamamlama_kuyrugu.json`: işlenen sid'leri `kuyruk`tan çıkar, `tamamlanan`a ekle (sid, tarih).
+- `tamamlama_kuyrugu.json`: işlenen sid'leri `isleniyor`dan çıkar, `tamamlanan`a ekle (sid, tarih).
 - `uzatilan.json`'a `tamNNN_<tarih>` anahtarıyla sid listesi ekle.
 - kaynak: `git add -A && git -c user.name=kv -c user.email=kv@local commit -qm "tamNNN" && git pull -q --rebase && git push -q origin kaynak`
+- site: `api/texts.json` ve `metinler.json` tek satırdır; başka turla çakışırsa rebase'i elle çözme: `git rebase --abort; git fetch; git reset --hard origin/main`, sonra `python3 metin_guncelle.py tamNNN` komutunu yeniden çalıştırıp tekrar commit/push et.
 - site: `git add -A && git -c user.name=kv -c user.email=kv@local commit -qm "Açıklama tamamlama tamNNN: <yer adları> (8 dil)" && git pull -q --rebase && timeout 300 git push -q origin HEAD:main`
 
 ## 4. Sınırlar
