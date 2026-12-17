@@ -27,11 +27,12 @@ def sayfa(sid, slug, L, eski, yeni):
     m = re.search(r'<meta name="description" content="([^"]*)"', s)
     kd_esc = m.group(1) if m else esc(kisalt(eski))
     kd = html.unescape(kd_esc)
-    for a in ('<meta name="description" content="', '<meta property="og:description" content="'):
+    SEO_KORU = True   # 17 Ara 2026: mevcut sayfaların meta/og/JSON-LD açıklamasına dokunulmaz (SEO)
+    for a in (() if SEO_KORU else ('<meta name="description" content="', '<meta property="og:description" content="')):
         if a + kd_esc + '"' in s:
             s = s.replace(a + kd_esc + '"', a + esc(yd) + '"', 1); n += 1
     jd = lambda t: json.dumps(t, ensure_ascii=False)
-    if '"description": ' + jd(kd) in s:
+    if not SEO_KORU and '"description": ' + jd(kd) in s:
         s = s.replace('"description": ' + jd(kd), '"description": ' + jd(yd)); n += 1
     s, k = re.subn(r'(<p class="story" id="story" lang="[^"]*">)(.*?)(</p>)',
                    lambda m: m.group(1) + (esc(hecele(yeni)) if L == 'tr' else esc(yeni)) + m.group(3), s, count=1, flags=re.S); n += k
@@ -66,7 +67,7 @@ def main(modul):
             cat = cat[:satir.start()] + ' | '.join(parca) + cat[satir.end():]
         # index.html TEXTS
         m = re.search(r'"' + re.escape(sid) + r'":\{"d":(".*?"),"p":(".*?"),"s":(".*?")\}', idx)
-        if m and ilk_cumle(M['tr'].strip()) != ilk_cumle(texts_eski_tr):
+        if False and m and ilk_cumle(M['tr'].strip()) != ilk_cumle(texts_eski_tr):   # ana sayfa kartı korunur (SEO)
             yeni_s = json.dumps(ilk_cumle(M['tr'].strip()), ensure_ascii=False)
             idx = idx[:m.start(3)] + yeni_s + idx[m.end(3):]
         print(sid, x['name'], ' '.join(rapor), f"(tr {len(M['tr'])} karakter)")
