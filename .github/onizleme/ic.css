@@ -192,7 +192,9 @@ body.ic aside.pside .box.tourbox>span:not(.eyebrow){color:#e6efe9!important}
 body.ic aside.pside .box.tourbox .eyebrow{color:#e7bf74!important}
 
 /* kısa yer sayfaları: yan kutular ana sütunun altında iki sütun */
-.ic-alt{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin-top:22px;align-items:start}
+.ic-alt{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin-top:22px;align-items:stretch}
+.ic-alt>.box{display:flex;flex-direction:column;justify-content:center}
 .ic-alt>.box{margin:0!important}
 .ic-alt>.box.tourbox{background:#0f3b3c!important;border-color:#0f3b3c!important;color:#fff}
 .ic-alt>.box.tourbox b{color:#fff!important}.ic-alt>.box.tourbox>span:not(.eyebrow){color:#e6efe9!important}.ic-alt>.box.tourbox .eyebrow{color:#e7bf74!important}
+.ic-alt>.box>a,.ic-alt>.box>.btn{align-self:flex-start}
