@@ -21,8 +21,8 @@ BANT = ('<section class="kesifband" data-kesif style="max-width:1440px;margin:14
         '<b style="font-family:Cormorant Garamond,Georgia,serif;font-size:28px;line-height:1.1;display:block;margin-top:4px">Bir ayrıntı seç, taşın izini sür</b>'
         '<span style="opacity:.85;font-size:14.5px">Bir fotoğraftaki ayrıntıdan başlayıp on tarihî yapı arasında görsel bir keşfe çıkın. '
         'Dört haftalık <b>Suyun İzinde</b> serisinin ilk bölümü 21 Aralık pazartesi açılıyor.</span></div>'
-        '<a href="tasin-dili.html" style="background:#ac4823;color:#fff;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none">Keşfe başla →</a>'
-        '<a href="suyun-izinde.html" style="color:#f0b58f;font-weight:700">Suyun İzinde ▸</a></div></section>')
+        '<a href="../tasin-dili.html" style="background:#ac4823;color:#fff;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none">Keşfe başla →</a>'
+        '<a href="../suyun-izinde.html" style="color:#f0b58f;font-weight:700">Suyun İzinde ▸</a></div></section>')
 p = 'index.html'; s = oku(p)
 s = re.sub(r'<section class="kesifband" data-kesif.*?</section>', '', s, flags=re.S)
 i = s.find('<section class="ilimband"')
@@ -43,10 +43,10 @@ for k, v in enumerate(T):
     ek = ''
     if v['sid'] in su:
         b, x = su[v['sid']]
-        ek = (f'<p style="margin:8px 0 0">Bu yapı dört haftalık <a href="suyun-izinde.html#b{b+1}"><b>Suyun İzinde</b></a> serisinin '
+        ek = (f'<p style="margin:8px 0 0">Bu yapı dört haftalık <a href="../suyun-izinde.html#b{b+1}"><b>Suyun İzinde</b></a> serisinin '
               f'{b+1}. bölümü ({e(x["etiket"])}). Her pazartesi yeni bir soru açılır.</p>')
     kutu = (f'<section class="box kesif" data-kesif><h2>Taşın Dili</h2><p style="margin:0">{e(v["ad"])}, fotoğraftaki ayrıntılardan yola çıkan '
-            f'görsel keşfimizin bir durağı: <i>{e(v["soru"])}</i> &nbsp;<a href="tasin-dili.html#{v["sid"]}"><b>Keşfe buradan başla →</b></a></p>{ek}</section>')
+            f'görsel keşfimizin bir durağı: <i>{e(v["soru"])}</i> &nbsp;<a href="../tasin-dili.html#{v["sid"]}"><b>Keşfe buradan başla →</b></a></p>{ek}</section>')
     m = s.find('<section class="box faq"')
     if m < 0: m = s.find('<section class="rel">')
     if m < 0: print('::warning::yer bulunamadı', p); continue
