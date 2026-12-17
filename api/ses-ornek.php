@@ -20,6 +20,8 @@ $GKEY = (string)(getenv('GOOGLE_TTS_KEY') ?: ($CONFIG['GOOGLE_TTS_KEY'] ?? ''));
 $PAROLALAR = array_values(array_filter(array_map('strval', [$CONFIG['TTS_TOPLU_PAROLA'] ?? '', $CONFIG['YONETIM_PAROLA'] ?? '',
     $CONFIG['NOTLAR_ANAHTARI'] ?? '', $CONFIG['SAYAC_RAPOR_ANAHTARI'] ?? ''])));
 $texts = json_decode((string)@file_get_contents(__DIR__ . '/texts.json'), true) ?: [];
+/* uzatılmış örnek metinler (onaydan sonra texts.json'a geçer) */
+foreach ((json_decode((string)@file_get_contents(__DIR__ . '/ornek-metin.json'), true) ?: []) as $k => $v) foreach ($v as $l => $t) $texts[$k][$l] = $t;
 $dir = dirname(__DIR__) . '/ses/ornek';
 
 $HIKAYELER = ['ZTRV01' => 'Troya’da bir gün', 'ZEFS01' => 'Efes’te bir gün'];
@@ -112,7 +114,7 @@ input{height:40px;border:1px solid #bbb;border-radius:8px;padding:0 10px}button{
 <p class="d">Parola yalnız sunucuda kontrol edilir. Üretilen örnekler kaydedilir; sonra parolasız dinlenebilir. Toplam ~10 örnek, maliyeti birkaç kuruş.</p></div>
 <?php foreach ($HIKAYELER as $sid => $ad) foreach (['tr', 'en'] as $l): ?>
 <div class="k"><h2><?= htmlspecialchars($ad) ?> · <?= strtoupper($l) ?></h2>
-<?php foreach ($SESLER as $v => $s): if ($l === 'en' && $sid !== 'ZTRV01') continue; ?>
+<?php foreach ($SESLER as $v => $s): ?>
 <div class="s" data-sid="<?= $sid ?>" data-lang="<?= $l ?>" data-ses="<?= $v ?>"><div><b><?= htmlspecialchars($s[3]) ?></b><div class="h"></div></div>
 <div><?php if (!empty($var[$sid][$l][$v])): ?><audio controls preload="none" src="<?= htmlspecialchars($var[$sid][$l][$v]) ?>"></audio><?php else: ?><span class="d">henüz üretilmedi</span><?php endif; ?></div></div>
 <?php endforeach; ?></div>
