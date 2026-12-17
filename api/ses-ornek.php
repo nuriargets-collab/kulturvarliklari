@@ -20,8 +20,6 @@ $GKEY = (string)(getenv('GOOGLE_TTS_KEY') ?: ($CONFIG['GOOGLE_TTS_KEY'] ?? ''));
 $PAROLALAR = array_values(array_filter(array_map('strval', [$CONFIG['TTS_TOPLU_PAROLA'] ?? '', $CONFIG['YONETIM_PAROLA'] ?? '',
     $CONFIG['NOTLAR_ANAHTARI'] ?? '', $CONFIG['SAYAC_RAPOR_ANAHTARI'] ?? ''])));
 $texts = json_decode((string)@file_get_contents(__DIR__ . '/texts.json'), true) ?: [];
-/* uzatılmış örnek metinler (onaydan sonra texts.json'a geçer) */
-foreach ((json_decode((string)@file_get_contents(__DIR__ . '/ornek-metin.json'), true) ?: []) as $k => $v) foreach ($v as $l => $t) $texts[$k][$l] = $t;
 $dir = dirname(__DIR__) . '/ses/ornek';
 
 $HIKAYELER = ['ZTRV01' => 'Troya’da bir gün', 'ZEFS01' => 'Efes’te bir gün'];
