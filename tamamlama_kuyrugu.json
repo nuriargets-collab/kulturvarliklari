@@ -2,182 +2,6 @@
 "aciklama": "Açıklama tamamlama kuyruğu (17 Ara 2026). Sırayla işlenir; bitenler tamamlanan listesine eklenir.",
 "kuyruk": [
 {
-"sid": "Y664",
-"ad": "Kilise Tepe Höyüğü",
-"il": "Mersin",
-"tur": "Ören Yeri",
-"kelime": 38,
-"is": "genislet"
-},
-{
-"sid": "Y688",
-"ad": "Şavşat Kalesi",
-"il": "Artvin",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 38,
-"is": "genislet"
-},
-{
-"sid": "Y689",
-"ad": "Peterek Kalesi",
-"il": "Artvin",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 38,
-"is": "genislet"
-},
-{
-"sid": "Y691",
-"ad": "Panagia Kanakaria Kilisesi",
-"il": "İskele",
-"tur": "Dini Yapı",
-"kelime": 38,
-"is": "genislet"
-},
-{
-"sid": "Y692",
-"ad": "Kumarcılar Hanı",
-"il": "Lefkoşa",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 38,
-"is": "genislet"
-},
-{
-"sid": "Y717",
-"ad": "Büyük Hamam",
-"il": "Lefkoşa",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 38,
-"is": "genislet"
-},
-{
-"sid": "Y767",
-"ad": "Venedik Sütunu",
-"il": "Lefkoşa",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 38,
-"is": "genislet"
-},
-{
-"sid": "Y772",
-"ad": "Buruciye Medresesi",
-"il": "Sivas",
-"tur": "Dini Yapı",
-"kelime": 38,
-"is": "genislet"
-},
-{
-"sid": "Y779",
-"ad": "Kaleiçi (Antalya)",
-"il": "Antalya",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 38,
-"is": "genislet"
-},
-{
-"sid": "Y796",
-"ad": "Meryem Ana Süryani Kilisesi (Diyarbakır)",
-"il": "Diyarbakır",
-"tur": "Dini Yapı",
-"kelime": 38,
-"is": "genislet"
-},
-{
-"sid": "Y802",
-"ad": "Yağ Camii (Adana)",
-"il": "Adana",
-"tur": "Dini Yapı",
-"kelime": 38,
-"is": "genislet"
-},
-{
-"sid": "Y814",
-"ad": "Firuz Bey Camii",
-"il": "Muğla",
-"tur": "Dini Yapı",
-"kelime": 38,
-"is": "genislet"
-},
-{
-"sid": "Y824",
-"ad": "Sultanhanı Kervansarayı (Kayseri)",
-"il": "Kayseri",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 38,
-"is": "genislet"
-},
-{
-"sid": "Y839",
-"ad": "Altınapa Hanı",
-"il": "Konya",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 38,
-"is": "genislet"
-},
-{
-"sid": "Y860",
-"ad": "Şerefiye Külliyesi",
-"il": "Bitlis",
-"tur": "Dini Yapı",
-"kelime": 38,
-"is": "genislet"
-},
-{
-"sid": "Y948",
-"ad": "Kromna Antik Kenti",
-"il": "Bartın",
-"tur": "Ören Yeri",
-"kelime": 38,
-"is": "genislet"
-},
-{
-"sid": "NMU01",
-"ad": "Muradiye Şelalesi",
-"il": "Van",
-"tur": "Şelale",
-"kelime": 39,
-"is": "genislet"
-},
-{
-"sid": "Y021",
-"ad": "Arkas Sanat Merkezi",
-"il": "İzmir",
-"tur": "Müze",
-"kelime": 39,
-"is": "genislet"
-},
-{
-"sid": "Y023",
-"ad": "Bostanlı Açık Hava Arkeoloji Müzesi",
-"il": "İzmir",
-"tur": "Müze",
-"kelime": 39,
-"is": "genislet"
-},
-{
-"sid": "Y054",
-"ad": "Rezan Has Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"kelime": 39,
-"is": "genislet"
-},
-{
-"sid": "Y063",
-"ad": "Türk Vakıf Hat Sanatları Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"kelime": 39,
-"is": "genislet"
-},
-{
-"sid": "Y105",
-"ad": "Konya Panorama Müzesi",
-"il": "Konya",
-"tur": "Müze",
-"kelime": 39,
-"is": "genislet"
-},
-{
 "sid": "Y168",
 "ad": "Antalya Oyuncak Müzesi",
 "il": "Antalya",
@@ -7950,6 +7774,204 @@
 "kelime": 38,
 "is": "genislet",
 "tarih": "2026-12-17T21:19:46Z"
+},
+{
+"sid": "Y664",
+"ad": "Kilise Tepe Höyüğü",
+"il": "Mersin",
+"tur": "Ören Yeri",
+"kelime": 38,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:48Z"
+},
+{
+"sid": "Y688",
+"ad": "Şavşat Kalesi",
+"il": "Artvin",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 38,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:48Z"
+},
+{
+"sid": "Y689",
+"ad": "Peterek Kalesi",
+"il": "Artvin",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 38,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:48Z"
+},
+{
+"sid": "Y691",
+"ad": "Panagia Kanakaria Kilisesi",
+"il": "İskele",
+"tur": "Dini Yapı",
+"kelime": 38,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:48Z"
+},
+{
+"sid": "Y692",
+"ad": "Kumarcılar Hanı",
+"il": "Lefkoşa",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 38,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:48Z"
+},
+{
+"sid": "Y717",
+"ad": "Büyük Hamam",
+"il": "Lefkoşa",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 38,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:48Z"
+},
+{
+"sid": "Y767",
+"ad": "Venedik Sütunu",
+"il": "Lefkoşa",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 38,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:48Z"
+},
+{
+"sid": "Y772",
+"ad": "Buruciye Medresesi",
+"il": "Sivas",
+"tur": "Dini Yapı",
+"kelime": 38,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:48Z"
+},
+{
+"sid": "Y779",
+"ad": "Kaleiçi (Antalya)",
+"il": "Antalya",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 38,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:48Z"
+},
+{
+"sid": "Y796",
+"ad": "Meryem Ana Süryani Kilisesi (Diyarbakır)",
+"il": "Diyarbakır",
+"tur": "Dini Yapı",
+"kelime": 38,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:48Z"
+},
+{
+"sid": "Y802",
+"ad": "Yağ Camii (Adana)",
+"il": "Adana",
+"tur": "Dini Yapı",
+"kelime": 38,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:48Z"
+},
+{
+"sid": "Y814",
+"ad": "Firuz Bey Camii",
+"il": "Muğla",
+"tur": "Dini Yapı",
+"kelime": 38,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:48Z"
+},
+{
+"sid": "Y824",
+"ad": "Sultanhanı Kervansarayı (Kayseri)",
+"il": "Kayseri",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 38,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:48Z"
+},
+{
+"sid": "Y839",
+"ad": "Altınapa Hanı",
+"il": "Konya",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 38,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:48Z"
+},
+{
+"sid": "Y860",
+"ad": "Şerefiye Külliyesi",
+"il": "Bitlis",
+"tur": "Dini Yapı",
+"kelime": 38,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:48Z"
+},
+{
+"sid": "Y948",
+"ad": "Kromna Antik Kenti",
+"il": "Bartın",
+"tur": "Ören Yeri",
+"kelime": 38,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:48Z"
+},
+{
+"sid": "NMU01",
+"ad": "Muradiye Şelalesi",
+"il": "Van",
+"tur": "Şelale",
+"kelime": 39,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:48Z"
+},
+{
+"sid": "Y021",
+"ad": "Arkas Sanat Merkezi",
+"il": "İzmir",
+"tur": "Müze",
+"kelime": 39,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:48Z"
+},
+{
+"sid": "Y023",
+"ad": "Bostanlı Açık Hava Arkeoloji Müzesi",
+"il": "İzmir",
+"tur": "Müze",
+"kelime": 39,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:48Z"
+},
+{
+"sid": "Y054",
+"ad": "Rezan Has Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"kelime": 39,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:48Z"
+},
+{
+"sid": "Y063",
+"ad": "Türk Vakıf Hat Sanatları Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"kelime": 39,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:48Z"
+},
+{
+"sid": "Y105",
+"ad": "Konya Panorama Müzesi",
+"il": "Konya",
+"tur": "Müze",
+"kelime": 39,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:48Z"
 }
 ]
 }
