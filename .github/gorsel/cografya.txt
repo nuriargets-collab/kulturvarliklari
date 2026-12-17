@@ -1670,3 +1670,13 @@ Y1743|39.06207|38.47926|5.0|Arapgir Ulu Camii
 Y1744|41.16670|27.79545|5.0|Çorlu Kalesi
 Y1745|40.69116|37.58924|5.0|Gölköy Kalesi (Habsamana)
 Y1746|35.50504|34.16247|5.0|Ayia Fotu Kilisesi (Yeşilköy)
+Y1747|39.35875|41.69540|5.0|Hınıs Ulu Camii (Dere Camii)
+Y1748|41.80609|33.71239|5.0|Akşemsettin Camii (Küre)
+Y1749|37.19352|40.58104|5.0|Kızıltepe Ulu Camii
+Y1750|39.74995|29.50011|5.0|Hayme Ana Türbesi
+Y1751|41.01938|37.09069|5.0|Çayır Camii (Çaybaşı)
+Y1752|37.20394|36.58245|5.0|Ağcabey Camisi (Bahçe)
+Y1753|40.93943|38.69233|5.0|Andoz Kalesi (Espiye)
+Y1754|41.89181|26.73327|5.0|Lalapaşa Dolmenleri
+Y1755|38.09118|42.79656|5.0|Kırmızı Köprü (Bahçesaray)
+Y1756|35.28518|33.53335|5.0|Alevkayası Herbaryumu
