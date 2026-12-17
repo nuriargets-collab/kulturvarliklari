@@ -1,1 +1,757 @@
-{"aciklama": "GPT teslimi 18 Ara 2026 — yeni yer adayları. Yöntem: YENI_YER.md", "kuyruk": [{"kod": "ICR-011", "ad": "Darıca Kalesi (Darıca, Kocaeli)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Kale. Tararion adıyla anılan Bizans savunma yapısı. Mevcut kalıntılarla tarihî görünümü ayırın. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://kocaeli.gov.tr/darica"}, {"kod": "ICR-012", "ad": "Sazak Köyü Kentsel Sit Alanı (Karaburun, İzmir)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Tarihî yerleşim. Koruma planında kentsel sit olarak geçen köy dokusu. Güvenli ziyaret ve erişim ayrıca doğrulanmalı. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://webdosya.csb.gov.tr/db/izmir/icerikler/karaburun-ockb-nip-arastirma-ve-aciklama-raporu-20241122095729.pdf#page=118"}, {"kod": "ICR-025", "ad": "Kamışlı Köyü Kilisesi (Alucra, Giresun)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Kilise. 1969’da tescil edilmiş, 2017’de I. grup olarak belirlenmiş kilise. Bu tarihler yapım tarihi değildir. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://korumakurullari.ktb.gov.tr/Eklenti/133483%2Cgiresun-ili-alucra-ilcesi-kamisli-koyu-101-ada-3-parsel-.pdf?0=#page=1"}, {"kod": "ICR-026", "ad": "Bektaş Bey Camii (Çamoluk, Giresun)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Cami. İç mekândaki kalem işleriyle öne çıkıyor. İl müdürlüğü 1816 tarihini yayınlara dayandırıyor. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://giresun.ktb.gov.tr/TR-396368/bektas-bey-camii.html"}, {"kod": "ICR-027", "ad": "Kırkharman Kilisesi (Yağlıdere, Giresun)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Kilise. Kırkharman Yaylası’ndaki Rum kilisesi. Yapım yılını eklemeden önce envanterle doğrulayın. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://webdosya.csb.gov.tr/db/giresun/icerikler/2022-cevre-durum-raporu-20230906120519.pdf#page=16"}, {"kod": "ICR-028", "ad": "Akarca Köprüsü (Pehlivanköy, Kırklareli)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Köprü. Koruma alanı kaydı bulunan köprü. Koruma kararı tarihi yapı yaşı olarak kullanılmamalı. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260703.pdf#page=195"}, {"kod": "ICR-029", "ad": "Hundi Hatun Camii (Pınarhisar, Kırklareli)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Cami. 15. yüzyıldan kesme taş yapı. Cami-i Kebir adıyla da arayın. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://bolge1.tarimorman.gov.tr/BelgelerArsiv/menu-dosyalar/Do%C4%9Fa%20Turizmi%20Master%20Planlar%C4%B1/KIRKLAREL%C4%B0%20TTMP.pdf#page=89"}, {"kod": "ICR-032", "ad": "Hisarbey Kaya Mezarı (Çamaş, Ordu)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Kaya mezarı. Girişindeki üçgen alınlık kabartmasıyla tanımlanıyor. Tarihlendirme için arkeolojik envanter gerekli. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://www.camas.gov.tr/camas-kaya-mezarlar"}, {"kod": "ICR-034", "ad": "Meletios Kalesi (Mesudiye, Ordu)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Kale. Yeşilçit’teki tarihî kale. Yastura adıyla da mükerrer kontrolü yapın. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://ordu.meb.gov.tr/meb_iys_dosyalar/2019_08/22120450_OKULUM_ORDU_-_YLKOKUL.pdf#page=197"}, {"kod": "ICR-036", "ad": "Muşalikalesi (Akdağmadeni, Yozgat)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Arkeolojik alan. Çalışkan Köyü’ndeki I. derece arkeolojik sit. Ziyarete açık olduğunu varsaymayın. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://korumakurullari.ktb.gov.tr/Eklenti/35737%2C2014-kasim-ayi-kararlar.pdf?0=#page=36"}, {"kod": "ICR-038", "ad": "Çerkez Bey Türbesi (Çayıralan, Yozgat)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Türbe. 16. yüzyılda Bozok ve Kırşehir’de görev alan Çerkez Bey’le ilişkili anıt. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://cayiralan.meb.gov.tr/www/ilcemiz-tarihi-yerler/icerik/417"}, {"kod": "ICR-039", "ad": "Koşa Köprüsü (Şefaatli, Yozgat)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Köprü. KOP raporunda 36 metre uzunluğundaki tarihî köprünün 2017’de restore edildiği belirtiliyor. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://www.kop.gov.tr/storage/attachments/JYOMROQ1Uxkuwuhp8v6Ejve2fnkEyEkBq2OkATry.pdf#page=80"}, {"kod": "ICR-042", "ad": "Haliliye Medresesi (Amasya)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Medrese. 1415. Gümüş’te Halil Paşa’nın eğitim yapısı. Taş beden duvarları korunmuş, avlu kubbesi kaybolmuş ve çatı sonradan eklenmiş. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://www.kulturportali.gov.tr/turkiye/amasya/gezilecekyer/hallye-medreses"}, {"kod": "ICR-043", "ad": "Ahmed Paşa Medresesi (Bursa)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Medrese. 15. yüzyıl. Şair Ahmed Paşa ile ilişkili Geyikli Medrese. Taş ve tuğla örgüsüyle erken Osmanlı eğitim mimarisini yansıtıyor. 1967’de onarılmış. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://www.kulturportali.gov.tr/turkiye/bursa/gezilecekyer/ahmed-pasa-medresesi"}, {"kod": "ICR-044", "ad": "İne Bey Medresesi (Bursa)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Medrese. Yıldırım Bayezid dönemi. Üst kattaki kütüphane ve dershane, medrese ile kitap kültürünün ilişkisini gösteriyor. 1678’de onarım kaydı var. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://www.kulturportali.gov.tr/turkiye/bursa/gezilecekyer/nebey-medresesi"}, {"kod": "ICR-045", "ad": "Çivitcioğlu Medresesi (Çankırı)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Medrese. 17. yüzyıl. Hücrelerin önünde iki kat boyunca devam eden ahşap revaklar, Çankırı’daki eğitim yapılarının yerel bir örneği. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://www.kulturportali.gov.tr/turkiye/cankiri/gezilecekyer/civitcioglu-medresesi"}, {"kod": "ICR-046", "ad": "Ahmediye Medresesi (Erzurum)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Medrese. 1314. İlhanlı dönemi eğitim yapısı. Kapalı avlu düzeni ve dikdörtgen planı ayırt edici. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://www.kulturportali.gov.tr/turkiye/erzurum/gezilecekyer/ahmediye-medresesi"}, {"kod": "ICR-047", "ad": "Cimcime Hatun Kümbeti (Erzurum)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Kümbet. 1304, kitabe. Erzurum kent içindeki kitabeli mezar anıtı. Kimin gömülü olduğu tartışmalı, halk arasındaki adı kesin kişi bilgisi saymayın. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://www.kulturportali.gov.tr/turkiye/erzurum/gezilecekyer/cimcime-sultan-kumbeti"}, {"kod": "ICR-048", "ad": "Alemşah Kümbeti (Eskişehir)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Kümbet. 1328. Sivrihisar’da Sultan Şah anısına yaptırılan iki katlı, kare planlı kesme taş anıt. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://www.kulturportali.gov.tr/turkiye/eskisehir/gezilecekyer/alemsah-kumbeti-sivrihisar"}, {"kod": "ICR-049", "ad": "Doğan Aslan Mescidi (Eskişehir)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Mescit. 1247. Sivrihisar’daki yapıda sekiz dilimli kubbe ve son cemaat bölümü ayırt edici. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://www.kulturportali.gov.tr/turkiye/eskisehir/gezilecekyer/dogan-aslan-mescidi"}, {"kod": "ICR-050", "ad": "Aya Stefanos (Yeşilada) Kilisesi (Isparta)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Kilise. 19. yüzyılın ikinci yarısı. Eğirdir Yeşilada’daki üç nefli kilise, taş duvarları ve ahşap taşıyıcılarıyla adanın Rum geçmişini yansıtıyor. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://www.kulturportali.gov.tr/turkiye/isparta/gezilecekyer/aya-stefanos-yesilada-kilisesi"}, {"kod": "ICR-052", "ad": "Yaman Dede Camii / Panaya Kilisesi (Kayseri)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Kilise ve cami. 1886. Talas’taki Panaya Kilisesi’nin kesme taş gövdesi korunmuş. 1925’te eklenen mihrap ve minber kullanım değişimini gösteriyor. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://www.kulturportali.gov.tr/turkiye/kayseri/gezilecekyer/yaman-dede-camii-panaya-kilisesi"}, {"kod": "ICR-053", "ad": "Fatma Hatun Kümbeti (Kırşehir)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Kümbet. 1266. Kare kaide üzerinde sekizgen gövde, içte kubbe ve dışta külah ile Orta Anadolu mezar mimarisini örnekliyor. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://www.kulturportali.gov.tr/turkiye/kirsehir/gezilecekyer/fatma-hatun-kumbet"}, {"kod": "ICR-054", "ad": "Hatuniye Medresesi (Mardin)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Medrese. 12. yüzyılın son çeyreği. Mardin’de Sitti Radviyye adıyla da bilinen yapının iki eyvanı ve revaklı avlusu medrese planının gelişimini gösteriyor. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://www.kulturportali.gov.tr/turkiye/mardin/gezilecekyer/hatuniye-medresesi670935"}, {"kod": "ICR-057", "ad": "Konaklı Rum Kilisesi (Niğde)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Kilise. 1844, kitabe. Niğde’de üç nefli bazilikanın bazalt örgüsü, giriş kitabeleri ve dışa taşan apsisleri korunmuş. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://www.kulturportali.gov.tr/turkiye/nigde/gezilecekyer/konakli-kasabasi-rum-kilisesi"}, {"kod": "ICR-059", "ad": "Yeni Cami (Sinagog) (Tekirdağ)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Sinagog ve cami. 1905. Çorlu’da havra olarak yapılan iki katlı kâgir bina 1970’te camiye dönüştü. Tavan bezemeleri ve sonradan eklenen ibadet öğeleri farklı dönemleri yansıtıyor. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://www.kulturportali.gov.tr/turkiye/tekirdag/gezilecekyer/yeni-cami--sinagog-"}, {"kod": "ICR-061", "ad": "Sittişah Sultan Camii (Edirne)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Cami. 1482. Edirne’de Sitti Hatun’un saray alanında yaptırdığı yapı, kadın banilerin kentteki rolünü ve vakıf tarihini belgeliyor. Geç dönem onarımları var. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://www.kulturportali.gov.tr/turkiye/edirne/gezilecekyer/sittisah-sultan-camii"}, {"kod": "ICR-062", "ad": "Murat Paşa Camisi (Erzurum)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Cami. 1573. Erzurum’daki kubbeli cami, hamam ve çevresindeki daha erken tarihli medrese ile kentin farklı mimari dönemlerini bir araya getiriyor. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://www.kulturportali.gov.tr/turkiye/erzurum/gezilecekyer/murat-pasa-camisi"}, {"kod": "ICR-063", "ad": "İmaret Camii (Karaman)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Cami ve imaret. 1433. Karaman’da II. İbrahim Bey’in vakıf yapısı. Kesme taş duvarlar ve kubbeli kapalı avlu eğitim ve hayır işlevlerini yansıtıyor. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://www.kulturportali.gov.tr/turkiye/karaman/gezilecekyer/maret-camii"}, {"kod": "ICR-YENI-1", "ad": "Çankırı Buğday Pazarı Medresesi", "durum": "Yeni tarihî yer adayı • Ayrı başlık yok.", "not": "18. yüzyıl, cami avlusundaki iki katlı ahşap medrese.", "kaynak": "https://www.kulturportali.gov.tr/turkiye/cankiri/gezilecekyer/bugday-pazari-medresesi"}, {"kod": "ICR-YENI-2", "ad": "Kırşehir Lala Camii", "durum": "Yeni tarihî yer adayı • Ayrı başlık yok.", "not": "Lale Camii adıyla da bilinir. 13. yüzyıl tarihlemesi tahminî, darphane işlevi kesin değil.", "kaynak": "https://www.kulturportali.gov.tr/turkiye/kirsehir/gezilecekyer/lala-cam-lale"}, {"kod": "ICR-YENI-3", "ad": "Bayburt Şehit Osman Türbeleri", "durum": "Yeni tarihî yer adayı • Ayrı başlık yok.", "not": "Şehitlikteki iki taş kümbeti birlikte inceleyin. Banisi ve tarihini ek kaynakla doğrulayın.", "kaynak": "https://www.kulturportali.gov.tr/turkiye/bayburt/gezilecekyer/sehit-osman-turbeleri"}, {"kod": "ICR-YENI-4", "ad": "Niğde Rahmaniye Camii", "durum": "Yeni tarihî yer adayı • Ayrı başlık yok.", "not": "1747 yılında Abdurrahman Paşa tarafından yaptırılan düz damlı cami.", "kaynak": "https://kulturportali.gov.tr/turkiye/nigde/gezilecekyer/rahmani-ye-cami"}, {"kod": "ICR-YENI-5", "ad": "Tokat Takyeciler Camii", "durum": "Başka metinde anılıyor, ayrı başlık yok.", "not": "Deveciler Hanı açıklamasında geçiyor. Sulu Sokak’ta bedesten yanındaki cami. İnşa yılı ve yaptıran kesin değil.", "kaynak": "https://www.kulturportali.gov.tr/turkiye/tokat/gezilecekyer/takyecler-cam"}, {"kod": "ICR-YENI-6", "ad": "Niğde Eskiciler Mescidi", "durum": "Yeni tarihî yer adayı • Ayrı başlık yok.", "not": "Burhan Mahallesi. Kitabeye göre Hacı Mahmut, 1413–1414. Güncel işlevini doğrulayın.", "kaynak": "https://beta.kulturportali.gov.tr/turkiye/nigde/gezilecekyer/eskcler-mescd"}, {"kod": "ICR-YENI-7", "ad": "Tokat Sümbül Baba Zaviyesi", "durum": "Yeni tarihî yer adayı • Ayrı başlık yok.", "not": "Kitabeye göre 1291–1292. Darü’s-Süleha ve Sünbül Baba adlarını aynı kayıtta tutun.", "kaynak": "https://kulturportali.gov.tr/turkiye/tokat/kulturenvanteri/sumbul-baba-zaviyesi"}, {"kod": "ICR-YENI-8", "ad": "Kırşehir Kalender Baba Kümbeti", "durum": "Yeni tarihî yer adayı • Ayrı başlık yok.", "not": "Karalar köyündeki kesme taş kümbet. Tarihi ve banisini ikinci kaynak olmadan kesinleştirmeyin.", "kaynak": "https://www.kulturportali.gov.tr/turkiye/kirsehir/gezilecekyer/kalender-baba-kumbet"}, {"kod": "ICR-YENI-9", "ad": "Sadağı Kanyonu ve Kaya Hamamı (Bursa, Orhaneli)", "durum": "Yeni tarihî veya kültürel yer adayı • Ayrı başlık yok.", "not": "Kanyon • Kaya hamamını anlatın. Roma dönemiyle ilgili yerel anlatıları kaynak göstererek ayırın.", "kaynak": "https://www.orhaneli.gov.tr/sadagi-kanyonu"}, {"kod": "ICR-YENI-10", "ad": "Sütüven Şelalesi ve Hasanboğuldu Göleti (Balıkesir, Edremit)", "durum": "Yeni tarihî veya kültürel yer adayı • Ayrı başlık yok.", "not": "Şelale • Sabahattin Ali’nin öyküsüne konu olan anlatıyı efsane olarak sunun.", "kaynak": "https://kulturportali.gov.tr/turkiye/balikesir/gezilecekyer/kaz-dagi-da-dagi | https://turktarim.gov.tr/Haber/1146/binlerce-yillik-hikayelerin-ve-buyuleyici-guzellikte-doganin-adi-kazdagi-milli-parki"}, {"kod": "ICR-YENI-11", "ad": "Hünkâr Köşkü Müzesi (Bursa)", "durum": "Yeni tarihî veya kültürel yer adayı • Ayrı başlık yok.", "not": "Müze • 1844’te Sultan Abdülmecid’in ziyareti için yaptırılan tarihî köşk.", "kaynak": "https://www.bursa.bel.tr/etkinlik/hunkar-koskunde-zamanin-taniklari-2"}, {"kod": "ICR-YENI-12", "ad": "İnkaya Tarihî Çınarı (Bursa)", "durum": "Yeni tarihî veya kültürel yer adayı • Ayrı başlık yok.", "not": "Doğal Alan • Anıt ağaç ve Bursa kültürel peyzajı. Kesin yaş için ölçüm kaydı arayın.", "kaynak": "https://okuldisiogrenme.eba.gov.tr/mekan-detay/inkaya-tarihi-cinar-547"}, {"kod": "ICR-YENI-13", "ad": "Dikilitaş (Beştaş, Obelisk) (Bursa, İznik)", "durum": "Yeni tarihî veya kültürel yer adayı • Ayrı başlık yok.", "not": "Kale & Tarihi Yapı • L. Cassius Philiscus anısına dikilen Roma dönemi mezar anıtı.", "kaynak": "https://kulturportali.gov.tr/turkiye/bursa/kulturenvanteri/dikilitas-bestas-obelisk"}, {"kod": "ICR-YENI-14", "ad": "Osman Gazi ve Orhan Gazi Türbeleri (Bursa, Tophane)", "durum": "Yeni tarihî veya kültürel yer adayı • Ayrı başlık yok.", "not": "Dini Yapı • Tophane Saat Kulesi ile ilişkilendirin. Bugünkü yapıların tarihi ile ilk definleri ayırın.", "kaynak": "https://www.kulturportali.gov.tr/turkiye/bursa/kulturenvanteri/osman-gazi-turbesi"}, {"kod": "ICR-EDR-00", "ad": "Sveti Georgi Bulgar Kilisesi (Edirne)", "durum": "Tarihî yer adayı • Katalogda bağımsız başlık yok.", "not": "Kıyık semtindeki 1880 tarihli kilise. Y1210 metninde anılıyor. Konstantin ve Elena Kilisesi ile karıştırmayın.", "kaynak": "https://kulturportali.gov.tr/turkiye/edirne/gezilecekyer/sweti-george-bulgar-kilisesi"}, {"kod": "ICR-EDR-01", "ad": "Darülhadis Camii (Edirne)", "durum": "Tarihî yer adayı • Katalogda bağımsız başlık yok.", "not": "II. Murad döneminden, Tunca kıyısındaki yapı. Selimiye külliyesindeki darülhadisten farklı.", "kaynak": "https://okuldisiogrenme-cdn-large.eba.gov.tr/mekan-detay/dar-ul-hadis-camii-978"}, {"kod": "ICR-EDR-02", "ad": "Fatih Köprüsü (Edirne)", "durum": "Tarihî yer adayı • Katalogda bağımsız başlık yok.", "not": "Saraçhane Köprüsü açıklamasında geçiyor. 1452 tarihi tahmin olarak verilmeli.", "kaynak": "https://kulturportali.gov.tr/turkiye/edirne/gezilecekyer/fatih-koprusu"}, {"kod": "ICR-EDR-03", "ad": "Kanuni Köprüsü (Saray Köprüsü) (Edirne)", "durum": "Tarihî yer adayı • Katalogda bağımsız başlık yok.", "not": "Saraçhane açıklamasında geçiyor. Sarayiçi bağlantısı ve Mimar Sinan ilişkisini anlatın.", "kaynak": "https://www.kulturportali.gov.tr/turkiye/edirne/gezilecekyer/saray-kanuni-koprusu"}, {"kod": "ICR-EDR-04", "ad": "Adalet Kasrı (Edirne)", "durum": "İlişkili yapıda içerik önerisi", "not": "Y267 ve Y1452 metinlerinde anılıyor. Edirne Sarayı için alt başlık veya bağlantılı kayıt önerilir.", "kaynak": "https://kulturportali.gov.tr/turkiye/edirne/kulturenvanteri/adalet-kasri"}, {"kod": "ICR-EDR-05", "ad": "Ekmekçizade Ahmet Paşa Köprüsü (Tunca Köprüsü) (Edirne)", "durum": "Tarihî yer adayı • Katalogda bağımsız başlık yok.", "not": "17. yüzyıl başındaki yapı. Kaynaklarda bitiş yılı farklı. İki ismi aynı kayıtta birleştirin.", "kaynak": "https://kulturportali.gov.tr/turkiye/edirne/gezilecekyer/ekmekcizade-ahmet-pasa-tunca-koprusu"}, {"kod": "ICR-EDR-06", "ad": "Taşhan (Edirne)", "durum": "İlişkili yapıda içerik önerisi", "not": "Y1469 Sokullu Mehmed Paşa Hamamı ile ortak envanter kaydı var. Önce mevcut sayfada alt başlık olarak değerlendirin.", "kaynak": "https://www.kulturportali.gov.tr/turkiye/edirne/kulturenvanteri/sokullu-mehmet-pasa-hamami-ve-tashan"}, {"kod": "ICR-EDR-08", "ad": "Peykler Medresesi (Edirne)", "durum": "Tarihî yer adayı • Katalogda bağımsız başlık yok.", "not": "Fatih döneminde kurulan medrese. Özgün kısımlar ile restorasyonu ayırın.", "kaynak": "https://kulturportali.gov.tr/turkiye/edirne/kulturenvanteri/peykler-medresesi"}, {"kod": "ICR-EDR-09", "ad": "Hacı Adil Bey Çeşmesi (Edirne)", "durum": "Tarihî yer adayı • Katalogda bağımsız başlık yok.", "not": "1904’te Hacı Adil Bey’in oğlu anısına yaptırdığı çeşme.", "kaynak": "https://kulturportali.gov.tr/turkiye/edirne/gezilecekyer/haci-adil-bey-cesmesi"}, {"kod": "ICR-BIL-01", "ad": "Rüstem Paşa Camii (Osmaneli, Bilecik)", "durum": "Ayrı başlık yok • Dini Yapı", "not": "Ulu Cami adıyla da biliniyor. Tekirdağ ve İstanbul’daki adaşlarından ayırın.", "kaynak": "https://bilecik.ktb.gov.tr/TR-69103/rustem-pasa-camii.html"}, {"kod": "ICR-BIL-02", "ad": "Hamidiye Camii (Söğüt, Bilecik)", "durum": "Ayrı başlık yok • Dini Yapı", "not": "1903–1905 tarihli Çifte Minareli Cami. Çelebi Sultan Mehmed Camii ile birleştirmeyin.", "kaynak": "https://kulturportali.gov.tr/turkiye/bilecik/gezilecekyer/hamdye-cam"}, {"kod": "ICR-IZM-OYKAM", "ad": "Yıldız Oteli (Keçecizade Hanı, Ödemiş, İzmir)", "durum": "Ayrı başlık yok • Tarihî yapı ve müze", "not": "Tarihî otel bugün Ödemiş Yıldız Kent Arşivi ve Müzesi. ODM02 Ödemiş Müzesi farklı kurumdur.", "kaynak": "https://www.odemis.bel.tr/upload/raporlardosyalar/odZAqYJxEXRjx9c.pdf#page=147 | https://commons.wikimedia.org/wiki/Category:Ödemiş_Yıldız_Kent_Arşivi_ve_Müzesi"}, {"kod": "ICR-KLS-01", "ad": "Ulu Cami (Cami-i Kebir, Kilis)", "durum": "Tarihî ibadet yapısı • Ayrı başlık yok.", "not": "Hacı Gümüş Mahallesi. Cami-i Kebir adını aynı kayıtta tutun.", "kaynak": "https://kilis.ktb.gov.tr/TR-61694/ulu-cami-cami-i-kebir.html"}, {"kod": "ICR-KLS-02", "ad": "Paşa Hamamı (Kilis)", "durum": "Tarihî hamam • Ayrı başlık yok.", "not": "Tekke Mahallesi. Giriş kitabesinde Canbolad Bey anılır. Tekke Camii ile ayrı yapılardır.", "kaynak": "https://kilis.ktb.gov.tr/TR-61672/pasa-hamami.html"}, {"kod": "ICR-USK-01", "ad": "Uşak Ulu Camii (Merkez, Uşak)", "durum": "Tarihî yapı • Katalogda bağımsız başlık yok.", "not": "Germiyan Beyi II. Yakub dönemi. 1419 tarihinin avludaki çeşme kitabesine ait olduğunu belirtin.", "kaynak": "https://usak.ktb.gov.tr/TR-295201/ulu-cami-grand-mosque.html"}, {"kod": "ICR-USK-02", "ad": "Burma Camii (Merkez, Uşak)", "durum": "Tarihî yapı • Bağımsız başlık yok.", "not": "Helezonik tuğla minareyi vurgulayın. 1769 onarım tarihidir.", "kaynak": "https://usak.ktb.gov.tr/TR-295200/burma-cami-burma-mosque.html"}, {"kod": "ICR-CAN-01", "ad": "Saat Kulesi (Çanakkale, Merkez)", "durum": "Tarihî yapı • Bağımsız başlık yok.", "not": "1897 tarihli kent anıtı. Vitalis bağlantısını ve kent merkezindeki konumunu açıklayın.", "kaynak": "https://www.kulturportali.gov.tr/portal/tarihin-taniklari--saat-kuleleri"}, {"kod": "ICR-CAN-02", "ad": "Aynalı Çarşı (Çanakkale, Merkez)", "durum": "Tarihî çarşı • Bağımsız başlık yok.", "not": "Halyo Çarşısı ile tek kayıt. 1890 yapımını ve 1967 yenilemesini ayırın.", "kaynak": "https://kulturportali.gov.tr/turkiye/canakkale/gezilecekyer/aynali-carsi"}, {"kod": "ICR-KRK-01", "ad": "Babaeski Köprüsü (Kırklareli)", "durum": "Ayrı başlık yok • Tarihî köprü", "not": "1633 tarihli altı kemerli köprü. Y1552 metniyle ilişkilendirin. Alpullu Köprüsü ayrı yapıdır.", "kaynak": "https://www.babaeski.gov.tr/babaeski-koprusu"}, {"kod": "ICR-KRK-02", "ad": "Vize Antik Tiyatrosu (Kırklareli)", "durum": "İlgili kayıtlar Y205 ve Y1390 • Ayrı başlık yok.", "not": "Evren Mahallesi’ndeki Roma dönemi tiyatrosu. Envanter numarası 39-08-495. Kale ve Ayasofya ile ilişkilendirin.", "kaynak": "https://kirklarelienvanteri.gov.tr/vize-antik-tiyatro-148"}, {"kod": "ICR-ADI-01", "ad": "Ulu Camii (Adıyaman, Merkez)", "durum": "Ayrı başlık yok.", "not": "Dulkadiroğulları kökeni, 1863 yapım kitabesi ve 1902 onarımı ayrı verilmeli. Güncel fiziksel durumu doğrulayın.", "kaynak": "https://adiyaman.ktb.gov.tr/TR-61375/camiler-ve-kilise.html"}, {"kod": "ICR-ADI-02", "ad": "Çarşı Camii (Adıyaman, Merkez)", "durum": "Ayrı başlık yok.", "not": "Vakfiyeye göre 1550 yılında Hacı Abdulgani yaptırdı. Güncel fiziksel durumu doğrulayın.", "kaynak": "https://adiyaman.ktb.gov.tr/TR-61375/camiler-ve-kilise.html"}, {"kod": "ICR-ADI-03", "ad": "Eskisaray Camii (Adıyaman, Merkez)", "durum": "Ayrı başlık yok.", "not": "Hicri 1148, İbrahim Paşa. Eski Saray da deniyor. Güncel fiziksel durumu doğrulayın.", "kaynak": "https://adiyaman.ktb.gov.tr/TR-61375/camiler-ve-kilise.html"}, {"kod": "ICR-ADI-04", "ad": "Kab Camii (Adıyaman, Merkez)", "durum": "Ayrı başlık yok.", "not": "1768 ilk yapım, 1923 yeniden inşa. Güncel fiziksel durumu doğrulayın.", "kaynak": "https://adiyaman.ktb.gov.tr/TR-61375/camiler-ve-kilise.html"}, {"kod": "ICR-ESK-01", "ad": "Surp Yerrortutyun Ermeni Kilisesi (Sivrihisar, Eskişehir)", "durum": "Ayrı başlık yok • Tarihî kilise", "not": "1881 tarihli yapıyı Surp Yerortutyun yazımıyla aynı kayda bağlayın.", "kaynak": "https://eskisehir.ktb.gov.tr/TR-347285/surp-yerrortutyun-ermeni-kilisesi-sivrihisar.html"}, {"kod": "ICR-YAL-01", "ad": "Kara Kilise (Çiftlikköy, Yalova)", "durum": "Bağımsız başlık yok • Tarihî yapı", "not": "Bizans dönemindeki işlev değişimlerini anlatın. Roma su yapısı evresini araştırmaya dayalı yorum olarak belirtin.", "kaynak": "https://yalova.bel.tr/tarihi-merkez/kara-kilise/18"}, {"kod": "ICR-YAL-02", "ad": "Taşköprü (Çiftlikköy, Yalova)", "durum": "Bağımsız başlık yok • Tarihî köprü", "not": "Taşköprü beldesine adını veren yapının kesin tarihini kanıt olmadan vermeyin. Kastamonu Taşköprü ile karıştırmayın.", "kaynak": "https://kulturportali.gov.tr/turkiye/yalova/kulturenvanteri/taskopru | https://yalova.meb.gov.tr/meb_iys_dosyalar/2021_06/14141517_Sehrimiz_Yalova.pdf#page=123"}, {"kod": "ICR-AFY-01", "ad": "Mısri Sultan Camii (Afyonkarahisar)", "durum": "Ayrı başlık yok • Dini yapı", "not": "Kasımpaşa adıyla aynı kayıtta tutun. Yanındaki Abdurrahim Mısri Türbesi ile ilişkilendirin.", "kaynak": "https://www.afyondayiz.gov.tr/sayfa-misri-sultan-kasimpasa-cami/"}, {"kod": "ICR-AFY-02", "ad": "Taşhan Çarşısı (Afyonkarahisar)", "durum": "Ayrı başlık yok • Tarihî han", "not": "Hoca Üveys Hanı adıyla birleştirin. Yemeniciler Çarşısı’ndaki iki katlı hanın mimarisini ve esnafın katkısını anlatın.", "kaynak": "https://www.afyondayiz.gov.tr/sayfa-tashan-carsisi/"}, {"kod": "ICR-AFY-03", "ad": "Kırkgöz Köprüsü (Bolvadin, Afyonkarahisar)", "durum": "Ayrı başlık yok • Tarihî köprü", "not": "Akarçay üzerindeki köprünün Bizans ve Osmanlı evrelerini ayırın. Limyra Köprüsü ile karıştırmayın.", "kaynak": "https://www.kulturportali.gov.tr/turkiye/afyonkarahisar/gezilecekyer/kirk-goz-koprusu"}, {"kod": "ICR-OSM-01", "ad": "Çardak Kalesi (Osmaniye)", "durum": "Ayrı başlık yok • Tarihî kale", "not": "Çardak köyünün yakınındaki kervan yolunu koruyan askerî yapı.", "kaynak": "https://osmaniye.ktb.gov.tr/TR-60829/kaleler.html"}, {"kod": "ICR-OSM-02", "ad": "Karafenk Kalesi (Osmaniye)", "durum": "Ayrı başlık yok • Tarihî kale", "not": "Hasanbeyli’deki dört köşe kuleli kale. Kara Frenk adıyla aynı kayıtta değerlendirin.", "kaynak": "https://osmaniye.ktb.gov.tr/TR-60829/kaleler.html"}, {"kod": "ICR-OSM-03", "ad": "Babaoğlan Kalesi (Osmaniye)", "durum": "Ayrı başlık yok • Tarihî kale", "not": "Süvari kabartmasını açıklayın. Tarkondimotos ile ilişkiyi kesin bilgi olarak vermeyin.", "kaynak": "https://osmaniye.ktb.gov.tr/TR-60829/kaleler.html"}, {"kod": "ICR-BIT-01", "ad": "Emir Bayındır Köprüsü (Ahlat, Bitlis)", "durum": "Ayrı başlık yok • Tarihî köprü", "not": "Harabeşehir ile Meydanlık Mezarlığı arasındaki dereyi geçen yapıyı aynı adlı kümbetten ayrı değerlendirin.", "kaynak": "https://www.kulturportali.gov.tr/turkiye/bitlis/kulturenvanteri/emr-bayindir-koprusu"}, {"kod": "ICR-BIT-02", "ad": "İskender Paşa Camii (Ahlat, Bitlis)", "durum": "Ayrı başlık yok • Dini yapı", "not": "Sahil Kalesi içindeki caminin kitabesi 1564–65 tarihini veriyor. Hamamla birlikte anlatın.", "kaynak": "https://kulturportali.gov.tr/turkiye/bitlis/gezilecekyer/skender-pasa-camii--ahlat"}, {"kod": "ICR-BAY-01", "ad": "Bayburt Saat Kulesi (Merkez, Bayburt)", "durum": "Ayrı başlık yok • Tarihî yapı", "not": "Yapımına 1923’te başlanan kulenin 29 Ekim 1924’te tamamlandığını belirtin.", "kaynak": "https://karadeniz.gov.tr/saat-kulesi/"}, {"kod": "ICR-BAY-02", "ad": "Korgan Köprüsü (Akşar, Bayburt)", "durum": "Ayrı başlık yok • Tarihî köprü", "not": "Meliğin Köprüsü adıyla aynı kayıtta tutun. Tarihî İpek Yolu bağlantısını anlatın.", "kaynak": "https://kulturportali.gov.tr/turkiye/bayburt/gezilecekyer/korgan-koprusu"}, {"kod": "ICR-BAY-03", "ad": "Ferahşat Bey Camii (Demirözü, Bayburt)", "durum": "Ayrı başlık yok • Dini yapı", "not": "1517 tarihli cami. Pulur ve Gökçedere yer adlarını aynı kayıtta kullanın.", "kaynak": "https://www.bayburt.gov.tr/bayburt-camileri"}, {"kod": "ICR-BAR-01", "ad": "Kuş Kayası Yol Anıtı (Amasra, Bartın)", "durum": "Y889’da anılıyor, ayrı başlık yok.", "not": "Claudius döneminin yol anıtını Kemerdere Köprüsü ile ilişkilendirin. Kuşkayası alternatif yazımıdır.", "kaynak": "https://www.bartin.gov.tr/kus-kayasi-yol-aniti"}, {"kod": "ICR-BAR-02", "ad": "Taşhan (Bartın)", "durum": "Tarihî yapı • Ayrı başlık yok.", "not": "1832–1835 yıllarına tarihlenen iki katlı taş ve tuğla han. Afyonkarahisar’daki adaşından ayrı tutun.", "kaynak": "https://bartinarge.meb.gov.tr/meb_iys_dosyalar/2021_08/20162816_Yehrimiz_BartYn.pdf#page=83"}, {"kod": "ICR-BAR-03", "ad": "Küçük Kilise (Amasra, Bartın)", "durum": "Amasra Kalesi alt yapı adayı.", "not": "Şapeli kale içinde alt başlık olarak ele alın. Fatih Camii ile karıştırmayın.", "kaynak": "https://kulturportali.gov.tr/turkiye/bartin/gezilecekyer/kucuk-klse"}, {"kod": "ICR-KRM-01", "ad": "Tartan Konağı (Karaman, Merkez)", "durum": "Ayrı başlık yok • Tarihî konak", "not": "1810 yılında Hacı Ahmet Efendi’nin yaptırdığı konak. Tartan ailesi ve konut mimarisini birlikte anlatın.", "kaynak": "https://karaman.ktb.gov.tr/TR-364449/tartan-konagi.html"}, {"kod": "ICR-KRM-02", "ad": "Tol Medrese (Karaman, Ermenek)", "durum": "Ayrı başlık yok • Tarihî medrese", "not": "Çınarlı Mahallesi, 1339. Karamanoğlu Emir Musa Bey’in yaptırdığı medreseyi Tolmedrese yazımıyla tek kayıtta tutun.", "kaynak": "https://www.ermenek.gov.tr/tolmedrese"}, {"kod": "ICR-KRM-03", "ad": "Gödet Saklı Cennet Kanyonu ve Kaya Kilise Mağaraları (Karaman)", "durum": "Ayrı başlık yok • Kanyon ve kaya kiliseleri", "not": "Güldere köyündeki tarihî kalıntıları kanyonla ilişkilendirin. Taşkale’deki Manazan ile karıştırmayın.", "kaynak": "https://karaman.ktb.gov.tr/TR-364482/godet-sakli-cennet-kanyonu-ve-kaya-kilise-magaralari.html"}, {"kod": "ICR-COR-01", "ad": "Hıdırlık Camii ve Türbesi (Çorum)", "durum": "Ayrı başlık yok • Dini yapı", "not": "Cami ve türbeleri tek başlıkta değerlendirin. Ziyaret geleneklerini tarihsel iddialardan ayırın.", "kaynak": "https://www.kulturportali.gov.tr/turkiye/corum/gezilecekyer/hidirlik"}, {"kod": "ICR-COR-02", "ad": "Şeyh Muhiddin Yavsi Camii (İskilip, Çorum)", "durum": "Ayrı başlık yok • Dini yapı", "not": "İskilip tarihî merkezinde değerlendirin. Şeyh Yavsi Hamamı ile karıştırmayın.", "kaynak": "https://corum.ktb.gov.tr/Eklenti/7232%2Cgezirehberi.pdf?0=#page=31"}, {"kod": "ICR-COR-03", "ad": "Kandiber Kalesi (Osmancık, Çorum)", "durum": "Ayrı başlık yok • Tarihî kale", "not": "Kızılırmak’ın kuzey kıyısındaki kayalık üzerinde. Koyunbaba Köprüsü ile ilişkilendirin.", "kaynak": "https://www.kulturportali.gov.tr/turkiye/corum/gezilecekyer/osmancik-kandiber-kalesi"}, {"kod": "ICR-NEV-01", "ad": "Eleni Kilisesi (Mustafapaşa, Nevşehir)", "durum": "Y118 köy kaydıyla ilişkili alt yapı.", "not": "Konstantin ve Eleni adlarıyla tek kayıt. Mermer üzerindeki sekiz satırlık Yunanca yazıtı anlatın.", "kaynak": "https://kapadokyaalan.ktb.gov.tr/cappadokia/visit-points/detail/Mstafapasa"}, {"kod": "ICR-NEV-02", "ad": "Alaaddin Camii (Avanos, Nevşehir)", "durum": "Tarihî cami • Ayrı başlık yok.", "not": "Kayıp kitabedeki 1202 tarihini takvim ve yapım evresi doğrulanmadan miladi inşa yılı olarak sunmayın.", "kaynak": "https://kulturportali.gov.tr/turkiye/nevsehir/kulturenvanteri/alaaddn-cam"}, {"kod": "ICR-NEV-03", "ad": "Bektaş Efendi Türbesi (Hacıbektaş, Nevşehir)", "durum": "Tarihî yapı • Ayrı başlık yok.", "not": "Envanterde 1603 tarihli türbe. Hacı Bektaş Veli Türbesi ile karıştırmayın.", "kaynak": "https://kulturportali.gov.tr/turkiye/nevsehir/kulturenvanteri/bektas-efend-turbes"}, {"kod": "ICR-AMA-11", "ad": "Çelebi Mehmet Medresesi ve Saat Kulesi (Merzifon, Amasya)", "durum": "Ayrı başlık yok • Medrese", "not": "Çelebi Mehmed adıyla da indeksleyin. Kapı üzerine 1865’te eklenen kuleyi medreseden ayrı tarihleyin.", "kaynak": "https://www.amasya.gov.tr/medreseler"}, {"kod": "ICR-AMA-12", "ad": "Taş Han (Merzifon, Amasya)", "durum": "Ayrı başlık yok • Han", "not": "Merzifon Bedesteni karşısındaki şehir hanı. 17. yüzyıl üslubu kesin inşa tarihi sayılmamalı.", "kaynak": "https://www.amasya.gov.tr/hanlar"}, {"kod": "ICR-AMA-13", "ad": "Yörgüç Rüstem Paşa Camii Haziresi ve Şadırvanı (Gümüşhacıköy, Amasya)", "durum": "Ayrı başlık yok • Gümüş beldesi", "not": "Günümüze ulaşan hazire ve şadırvanı birlikte tanıtın. Merkezdeki Y1290 ile karıştırmayın.", "kaynak": "https://amasya.ktb.gov.tr/TR-283702/yorguc-rustem-pasa-camii.html | https://www.kulturportali.gov.tr/turkiye/amasya/kulturenvanteri/yorguc-rustem-pasa-camii-haziresi"}, {"kod": "ICR-MAR-11", "ad": "Bab Es Sur Camii (Artuklu, Mardin)", "durum": "Ayrı başlık yok • Cami", "not": "Melik Mahmud ve Melik Mahmut adlarını aynı kayda bağlayın. Kitabeye göre yaklaşık 1364–1365 tarihli.", "kaynak": "https://mardin.ktb.gov.tr/TR-312308/bab-es-sur-melik-mahmud-cami.html"}, {"kod": "ICR-MAR-12", "ad": "Revaklı Çarşı (Artuklu, Mardin)", "durum": "Ayrı başlık yok • Tarihî çarşı", "not": "17. yüzyıla tarihlenen yapıyı Sipahiler ve Tellallar adlarıyla da indeksleyin.", "kaynak": "https://mardin.ktb.gov.tr/TR-312163/revakli-carsi--sipahiler-carsisi.html"}, {"kod": "ICR-MAR-13", "ad": "Harzem Tacettin Mesud Medresesi (Kızıltepe, Mardin)", "durum": "Ayrı başlık yok • Medrese", "not": "Ziyaret köyündeki medreseyi Kızıltepe Ulu Camii’nden ayrı kaydedin.", "kaynak": "https://www.kiziltepe.gov.tr/tarihcesi-30-12-2009"}], "isleniyor": [{"kod": "ICR-001", "saat": "2026-12-17 22:32", "aday": {"kod": "ICR-001", "ad": "Hagios Georgios Rum Kilisesi (Osmaneli, Bilecik)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Kilise. Aya Yorgi adıyla da bilinir. Cami-i Kebir Mahallesi’nin Rum mimari mirasını temsil eder. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://www.osmaneli.gov.tr/hagios-georgios-aya-yorgi-rum-kilisesi"}}, {"kod": "ICR-002", "saat": "2026-12-17 22:32", "aday": {"kod": "ICR-002", "ad": "İnönü Mağaraları (Güdül, Ankara)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Kaya yerleşimi. Kirmir Çayı kıyısında katları merdivenlerle bağlanan oyma mekânlar. Bizans tarihlemesi tahmindir. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://www.gudul.gov.tr/inonu-magaralari"}}, {"kod": "ICR-003", "saat": "2026-12-17 22:32", "aday": {"kod": "ICR-003", "ad": "Elvan Çelebi Camii ve Türbesi (Mecitözü, Çorum)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Dinî yapı. Elvançelebi köyündeki bitişik yapıları tek kompleks olarak değerlendirin. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://www.mecitozu.gov.tr/elvancelebi-turbesi"}}, {"kod": "ICR-004", "saat": "2026-12-17 22:32", "aday": {"kod": "ICR-004", "ad": "Şemdinli Taş Köprüsü (Şemdinli, Hakkari)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Köprü. Nehri köyü yakınında Şemdinli Deresi üzerindeki tarihî geçiş. Kitabesi kayıp, yapım yılını kesin vermeyin. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://okuldisiogrenme-cdn-large.eba.gov.tr/mekan-detay/semdinli-tas-kopru-9808"}}, {"kod": "ICR-005", "saat": "2026-12-17 22:32", "aday": {"kod": "ICR-005", "ad": "Memiş Ağa Konağı (Sürmene, Trabzon)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Konak. Döner Tavanlı Konak, Yakupoğlu Konağı ve Kastel Şatosu aynı yapı için kullanılıyor. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://karadeniz.gov.tr/konut-1-balikli-mahallesi/"}}, {"kod": "ICR-006", "saat": "2026-12-17 22:32", "aday": {"kod": "ICR-006", "ad": "Astra Antik Kenti (Hadim, Konya)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Antik kent. Bolat yakınındaki Temaşalık veya İstanbul Tepesi’nde bulunan antik yerleşim. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://cdniys.tarimorman.gov.tr/api/File/GetFile/425/Sayfa/767/1115/DosyaGaleri/tarihi_kulturel_ve_cevre_degerleri_ile_konya_kapali_havzasina_su_aktaran_konyacumra_2._ve_3._merhale_adim_sulama_projesi.pdf#page=150"}}, {"kod": "ICR-007", "saat": "2026-12-17 22:32", "aday": {"kod": "ICR-007", "ad": "Azgıt Kalesi (Andırın, Kahramanmaraş)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Kale. Yeni Köy sınırlarındaki tarihî kale. Köyün eski adı Azgıt. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://www.andirin.gov.tr/andirin-azgit-kalesi"}}, {"kod": "ICR-008", "saat": "2026-12-17 22:32", "aday": {"kod": "ICR-008", "ad": "Pileki Mağarası (İyidere, Rize)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Üretim mirası. Çiftlik köyünde geleneksel pişirme kaplarının taşının çıkarıldığı alan. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://www.iyidere.gov.tr/iyidere-pileki-magarasi"}}, {"kod": "ICR-009", "saat": "2026-12-17 22:32", "aday": {"kod": "ICR-009", "ad": "Ambar Höyüğü (Ayrancı, Karaman)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Höyük. Sidamara lahdının bulunduğu köydeki arkeolojik yerleşim. Lahdin bugün höyükte sergilendiğini yazmayın. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://karaman.gov.tr/ayranci"}}, {"kod": "ICR-010", "saat": "2026-12-17 22:32", "aday": {"kod": "ICR-010", "ad": "Meya Mağaraları (Diyadin, Ağrı)", "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.", "not": "Kategori önerisi Kaya yerleşimi. Günbuldu köyünde kayaya oyulmuş barınma ve ibadet mekânları. Alternatif ad ve koordinatla teyit edin.", "kaynak": "https://diyadin.gov.tr/meya-magaralari"}}], "tamamlanan": [], "atlanan": []}
+{
+"aciklama": "GPT teslimi 18 Ara 2026 — yeni yer adayları. Yöntem: YENI_YER.md",
+"kuyruk": [
+{
+"kod": "ICR-011",
+"ad": "Darıca Kalesi (Darıca, Kocaeli)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Kale. Tararion adıyla anılan Bizans savunma yapısı. Mevcut kalıntılarla tarihî görünümü ayırın. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://kocaeli.gov.tr/darica"
+},
+{
+"kod": "ICR-012",
+"ad": "Sazak Köyü Kentsel Sit Alanı (Karaburun, İzmir)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Tarihî yerleşim. Koruma planında kentsel sit olarak geçen köy dokusu. Güvenli ziyaret ve erişim ayrıca doğrulanmalı. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://webdosya.csb.gov.tr/db/izmir/icerikler/karaburun-ockb-nip-arastirma-ve-aciklama-raporu-20241122095729.pdf#page=118"
+},
+{
+"kod": "ICR-025",
+"ad": "Kamışlı Köyü Kilisesi (Alucra, Giresun)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Kilise. 1969’da tescil edilmiş, 2017’de I. grup olarak belirlenmiş kilise. Bu tarihler yapım tarihi değildir. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://korumakurullari.ktb.gov.tr/Eklenti/133483%2Cgiresun-ili-alucra-ilcesi-kamisli-koyu-101-ada-3-parsel-.pdf?0=#page=1"
+},
+{
+"kod": "ICR-026",
+"ad": "Bektaş Bey Camii (Çamoluk, Giresun)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Cami. İç mekândaki kalem işleriyle öne çıkıyor. İl müdürlüğü 1816 tarihini yayınlara dayandırıyor. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://giresun.ktb.gov.tr/TR-396368/bektas-bey-camii.html"
+},
+{
+"kod": "ICR-027",
+"ad": "Kırkharman Kilisesi (Yağlıdere, Giresun)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Kilise. Kırkharman Yaylası’ndaki Rum kilisesi. Yapım yılını eklemeden önce envanterle doğrulayın. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://webdosya.csb.gov.tr/db/giresun/icerikler/2022-cevre-durum-raporu-20230906120519.pdf#page=16"
+},
+{
+"kod": "ICR-028",
+"ad": "Akarca Köprüsü (Pehlivanköy, Kırklareli)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Köprü. Koruma alanı kaydı bulunan köprü. Koruma kararı tarihi yapı yaşı olarak kullanılmamalı. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260703.pdf#page=195"
+},
+{
+"kod": "ICR-029",
+"ad": "Hundi Hatun Camii (Pınarhisar, Kırklareli)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Cami. 15. yüzyıldan kesme taş yapı. Cami-i Kebir adıyla da arayın. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://bolge1.tarimorman.gov.tr/BelgelerArsiv/menu-dosyalar/Do%C4%9Fa%20Turizmi%20Master%20Planlar%C4%B1/KIRKLAREL%C4%B0%20TTMP.pdf#page=89"
+},
+{
+"kod": "ICR-032",
+"ad": "Hisarbey Kaya Mezarı (Çamaş, Ordu)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Kaya mezarı. Girişindeki üçgen alınlık kabartmasıyla tanımlanıyor. Tarihlendirme için arkeolojik envanter gerekli. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://www.camas.gov.tr/camas-kaya-mezarlar"
+},
+{
+"kod": "ICR-034",
+"ad": "Meletios Kalesi (Mesudiye, Ordu)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Kale. Yeşilçit’teki tarihî kale. Yastura adıyla da mükerrer kontrolü yapın. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://ordu.meb.gov.tr/meb_iys_dosyalar/2019_08/22120450_OKULUM_ORDU_-_YLKOKUL.pdf#page=197"
+},
+{
+"kod": "ICR-036",
+"ad": "Muşalikalesi (Akdağmadeni, Yozgat)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Arkeolojik alan. Çalışkan Köyü’ndeki I. derece arkeolojik sit. Ziyarete açık olduğunu varsaymayın. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://korumakurullari.ktb.gov.tr/Eklenti/35737%2C2014-kasim-ayi-kararlar.pdf?0=#page=36"
+},
+{
+"kod": "ICR-038",
+"ad": "Çerkez Bey Türbesi (Çayıralan, Yozgat)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Türbe. 16. yüzyılda Bozok ve Kırşehir’de görev alan Çerkez Bey’le ilişkili anıt. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://cayiralan.meb.gov.tr/www/ilcemiz-tarihi-yerler/icerik/417"
+},
+{
+"kod": "ICR-039",
+"ad": "Koşa Köprüsü (Şefaatli, Yozgat)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Köprü. KOP raporunda 36 metre uzunluğundaki tarihî köprünün 2017’de restore edildiği belirtiliyor. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://www.kop.gov.tr/storage/attachments/JYOMROQ1Uxkuwuhp8v6Ejve2fnkEyEkBq2OkATry.pdf#page=80"
+},
+{
+"kod": "ICR-042",
+"ad": "Haliliye Medresesi (Amasya)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Medrese. 1415. Gümüş’te Halil Paşa’nın eğitim yapısı. Taş beden duvarları korunmuş, avlu kubbesi kaybolmuş ve çatı sonradan eklenmiş. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/amasya/gezilecekyer/hallye-medreses"
+},
+{
+"kod": "ICR-043",
+"ad": "Ahmed Paşa Medresesi (Bursa)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Medrese. 15. yüzyıl. Şair Ahmed Paşa ile ilişkili Geyikli Medrese. Taş ve tuğla örgüsüyle erken Osmanlı eğitim mimarisini yansıtıyor. 1967’de onarılmış. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/bursa/gezilecekyer/ahmed-pasa-medresesi"
+},
+{
+"kod": "ICR-044",
+"ad": "İne Bey Medresesi (Bursa)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Medrese. Yıldırım Bayezid dönemi. Üst kattaki kütüphane ve dershane, medrese ile kitap kültürünün ilişkisini gösteriyor. 1678’de onarım kaydı var. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/bursa/gezilecekyer/nebey-medresesi"
+},
+{
+"kod": "ICR-045",
+"ad": "Çivitcioğlu Medresesi (Çankırı)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Medrese. 17. yüzyıl. Hücrelerin önünde iki kat boyunca devam eden ahşap revaklar, Çankırı’daki eğitim yapılarının yerel bir örneği. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/cankiri/gezilecekyer/civitcioglu-medresesi"
+},
+{
+"kod": "ICR-046",
+"ad": "Ahmediye Medresesi (Erzurum)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Medrese. 1314. İlhanlı dönemi eğitim yapısı. Kapalı avlu düzeni ve dikdörtgen planı ayırt edici. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/erzurum/gezilecekyer/ahmediye-medresesi"
+},
+{
+"kod": "ICR-047",
+"ad": "Cimcime Hatun Kümbeti (Erzurum)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Kümbet. 1304, kitabe. Erzurum kent içindeki kitabeli mezar anıtı. Kimin gömülü olduğu tartışmalı, halk arasındaki adı kesin kişi bilgisi saymayın. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/erzurum/gezilecekyer/cimcime-sultan-kumbeti"
+},
+{
+"kod": "ICR-048",
+"ad": "Alemşah Kümbeti (Eskişehir)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Kümbet. 1328. Sivrihisar’da Sultan Şah anısına yaptırılan iki katlı, kare planlı kesme taş anıt. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/eskisehir/gezilecekyer/alemsah-kumbeti-sivrihisar"
+},
+{
+"kod": "ICR-049",
+"ad": "Doğan Aslan Mescidi (Eskişehir)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Mescit. 1247. Sivrihisar’daki yapıda sekiz dilimli kubbe ve son cemaat bölümü ayırt edici. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/eskisehir/gezilecekyer/dogan-aslan-mescidi"
+},
+{
+"kod": "ICR-050",
+"ad": "Aya Stefanos (Yeşilada) Kilisesi (Isparta)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Kilise. 19. yüzyılın ikinci yarısı. Eğirdir Yeşilada’daki üç nefli kilise, taş duvarları ve ahşap taşıyıcılarıyla adanın Rum geçmişini yansıtıyor. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/isparta/gezilecekyer/aya-stefanos-yesilada-kilisesi"
+},
+{
+"kod": "ICR-052",
+"ad": "Yaman Dede Camii / Panaya Kilisesi (Kayseri)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Kilise ve cami. 1886. Talas’taki Panaya Kilisesi’nin kesme taş gövdesi korunmuş. 1925’te eklenen mihrap ve minber kullanım değişimini gösteriyor. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/kayseri/gezilecekyer/yaman-dede-camii-panaya-kilisesi"
+},
+{
+"kod": "ICR-053",
+"ad": "Fatma Hatun Kümbeti (Kırşehir)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Kümbet. 1266. Kare kaide üzerinde sekizgen gövde, içte kubbe ve dışta külah ile Orta Anadolu mezar mimarisini örnekliyor. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/kirsehir/gezilecekyer/fatma-hatun-kumbet"
+},
+{
+"kod": "ICR-054",
+"ad": "Hatuniye Medresesi (Mardin)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Medrese. 12. yüzyılın son çeyreği. Mardin’de Sitti Radviyye adıyla da bilinen yapının iki eyvanı ve revaklı avlusu medrese planının gelişimini gösteriyor. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/mardin/gezilecekyer/hatuniye-medresesi670935"
+},
+{
+"kod": "ICR-057",
+"ad": "Konaklı Rum Kilisesi (Niğde)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Kilise. 1844, kitabe. Niğde’de üç nefli bazilikanın bazalt örgüsü, giriş kitabeleri ve dışa taşan apsisleri korunmuş. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/nigde/gezilecekyer/konakli-kasabasi-rum-kilisesi"
+},
+{
+"kod": "ICR-059",
+"ad": "Yeni Cami (Sinagog) (Tekirdağ)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Sinagog ve cami. 1905. Çorlu’da havra olarak yapılan iki katlı kâgir bina 1970’te camiye dönüştü. Tavan bezemeleri ve sonradan eklenen ibadet öğeleri farklı dönemleri yansıtıyor. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/tekirdag/gezilecekyer/yeni-cami--sinagog-"
+},
+{
+"kod": "ICR-061",
+"ad": "Sittişah Sultan Camii (Edirne)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Cami. 1482. Edirne’de Sitti Hatun’un saray alanında yaptırdığı yapı, kadın banilerin kentteki rolünü ve vakıf tarihini belgeliyor. Geç dönem onarımları var. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/edirne/gezilecekyer/sittisah-sultan-camii"
+},
+{
+"kod": "ICR-062",
+"ad": "Murat Paşa Camisi (Erzurum)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Cami. 1573. Erzurum’daki kubbeli cami, hamam ve çevresindeki daha erken tarihli medrese ile kentin farklı mimari dönemlerini bir araya getiriyor. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/erzurum/gezilecekyer/murat-pasa-camisi"
+},
+{
+"kod": "ICR-063",
+"ad": "İmaret Camii (Karaman)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Cami ve imaret. 1433. Karaman’da II. İbrahim Bey’in vakıf yapısı. Kesme taş duvarlar ve kubbeli kapalı avlu eğitim ve hayır işlevlerini yansıtıyor. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/karaman/gezilecekyer/maret-camii"
+},
+{
+"kod": "ICR-YENI-1",
+"ad": "Çankırı Buğday Pazarı Medresesi",
+"durum": "Yeni tarihî yer adayı • Ayrı başlık yok.",
+"not": "18. yüzyıl, cami avlusundaki iki katlı ahşap medrese.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/cankiri/gezilecekyer/bugday-pazari-medresesi"
+},
+{
+"kod": "ICR-YENI-2",
+"ad": "Kırşehir Lala Camii",
+"durum": "Yeni tarihî yer adayı • Ayrı başlık yok.",
+"not": "Lale Camii adıyla da bilinir. 13. yüzyıl tarihlemesi tahminî, darphane işlevi kesin değil.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/kirsehir/gezilecekyer/lala-cam-lale"
+},
+{
+"kod": "ICR-YENI-3",
+"ad": "Bayburt Şehit Osman Türbeleri",
+"durum": "Yeni tarihî yer adayı • Ayrı başlık yok.",
+"not": "Şehitlikteki iki taş kümbeti birlikte inceleyin. Banisi ve tarihini ek kaynakla doğrulayın.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/bayburt/gezilecekyer/sehit-osman-turbeleri"
+},
+{
+"kod": "ICR-YENI-4",
+"ad": "Niğde Rahmaniye Camii",
+"durum": "Yeni tarihî yer adayı • Ayrı başlık yok.",
+"not": "1747 yılında Abdurrahman Paşa tarafından yaptırılan düz damlı cami.",
+"kaynak": "https://kulturportali.gov.tr/turkiye/nigde/gezilecekyer/rahmani-ye-cami"
+},
+{
+"kod": "ICR-YENI-5",
+"ad": "Tokat Takyeciler Camii",
+"durum": "Başka metinde anılıyor, ayrı başlık yok.",
+"not": "Deveciler Hanı açıklamasında geçiyor. Sulu Sokak’ta bedesten yanındaki cami. İnşa yılı ve yaptıran kesin değil.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/tokat/gezilecekyer/takyecler-cam"
+},
+{
+"kod": "ICR-YENI-6",
+"ad": "Niğde Eskiciler Mescidi",
+"durum": "Yeni tarihî yer adayı • Ayrı başlık yok.",
+"not": "Burhan Mahallesi. Kitabeye göre Hacı Mahmut, 1413–1414. Güncel işlevini doğrulayın.",
+"kaynak": "https://beta.kulturportali.gov.tr/turkiye/nigde/gezilecekyer/eskcler-mescd"
+},
+{
+"kod": "ICR-YENI-7",
+"ad": "Tokat Sümbül Baba Zaviyesi",
+"durum": "Yeni tarihî yer adayı • Ayrı başlık yok.",
+"not": "Kitabeye göre 1291–1292. Darü’s-Süleha ve Sünbül Baba adlarını aynı kayıtta tutun.",
+"kaynak": "https://kulturportali.gov.tr/turkiye/tokat/kulturenvanteri/sumbul-baba-zaviyesi"
+},
+{
+"kod": "ICR-YENI-8",
+"ad": "Kırşehir Kalender Baba Kümbeti",
+"durum": "Yeni tarihî yer adayı • Ayrı başlık yok.",
+"not": "Karalar köyündeki kesme taş kümbet. Tarihi ve banisini ikinci kaynak olmadan kesinleştirmeyin.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/kirsehir/gezilecekyer/kalender-baba-kumbet"
+},
+{
+"kod": "ICR-YENI-9",
+"ad": "Sadağı Kanyonu ve Kaya Hamamı (Bursa, Orhaneli)",
+"durum": "Yeni tarihî veya kültürel yer adayı • Ayrı başlık yok.",
+"not": "Kanyon • Kaya hamamını anlatın. Roma dönemiyle ilgili yerel anlatıları kaynak göstererek ayırın.",
+"kaynak": "https://www.orhaneli.gov.tr/sadagi-kanyonu"
+},
+{
+"kod": "ICR-YENI-10",
+"ad": "Sütüven Şelalesi ve Hasanboğuldu Göleti (Balıkesir, Edremit)",
+"durum": "Yeni tarihî veya kültürel yer adayı • Ayrı başlık yok.",
+"not": "Şelale • Sabahattin Ali’nin öyküsüne konu olan anlatıyı efsane olarak sunun.",
+"kaynak": "https://kulturportali.gov.tr/turkiye/balikesir/gezilecekyer/kaz-dagi-da-dagi | https://turktarim.gov.tr/Haber/1146/binlerce-yillik-hikayelerin-ve-buyuleyici-guzellikte-doganin-adi-kazdagi-milli-parki"
+},
+{
+"kod": "ICR-YENI-11",
+"ad": "Hünkâr Köşkü Müzesi (Bursa)",
+"durum": "Yeni tarihî veya kültürel yer adayı • Ayrı başlık yok.",
+"not": "Müze • 1844’te Sultan Abdülmecid’in ziyareti için yaptırılan tarihî köşk.",
+"kaynak": "https://www.bursa.bel.tr/etkinlik/hunkar-koskunde-zamanin-taniklari-2"
+},
+{
+"kod": "ICR-YENI-12",
+"ad": "İnkaya Tarihî Çınarı (Bursa)",
+"durum": "Yeni tarihî veya kültürel yer adayı • Ayrı başlık yok.",
+"not": "Doğal Alan • Anıt ağaç ve Bursa kültürel peyzajı. Kesin yaş için ölçüm kaydı arayın.",
+"kaynak": "https://okuldisiogrenme.eba.gov.tr/mekan-detay/inkaya-tarihi-cinar-547"
+},
+{
+"kod": "ICR-YENI-13",
+"ad": "Dikilitaş (Beştaş, Obelisk) (Bursa, İznik)",
+"durum": "Yeni tarihî veya kültürel yer adayı • Ayrı başlık yok.",
+"not": "Kale & Tarihi Yapı • L. Cassius Philiscus anısına dikilen Roma dönemi mezar anıtı.",
+"kaynak": "https://kulturportali.gov.tr/turkiye/bursa/kulturenvanteri/dikilitas-bestas-obelisk"
+},
+{
+"kod": "ICR-YENI-14",
+"ad": "Osman Gazi ve Orhan Gazi Türbeleri (Bursa, Tophane)",
+"durum": "Yeni tarihî veya kültürel yer adayı • Ayrı başlık yok.",
+"not": "Dini Yapı • Tophane Saat Kulesi ile ilişkilendirin. Bugünkü yapıların tarihi ile ilk definleri ayırın.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/bursa/kulturenvanteri/osman-gazi-turbesi"
+},
+{
+"kod": "ICR-EDR-00",
+"ad": "Sveti Georgi Bulgar Kilisesi (Edirne)",
+"durum": "Tarihî yer adayı • Katalogda bağımsız başlık yok.",
+"not": "Kıyık semtindeki 1880 tarihli kilise. Y1210 metninde anılıyor. Konstantin ve Elena Kilisesi ile karıştırmayın.",
+"kaynak": "https://kulturportali.gov.tr/turkiye/edirne/gezilecekyer/sweti-george-bulgar-kilisesi"
+},
+{
+"kod": "ICR-EDR-01",
+"ad": "Darülhadis Camii (Edirne)",
+"durum": "Tarihî yer adayı • Katalogda bağımsız başlık yok.",
+"not": "II. Murad döneminden, Tunca kıyısındaki yapı. Selimiye külliyesindeki darülhadisten farklı.",
+"kaynak": "https://okuldisiogrenme-cdn-large.eba.gov.tr/mekan-detay/dar-ul-hadis-camii-978"
+},
+{
+"kod": "ICR-EDR-02",
+"ad": "Fatih Köprüsü (Edirne)",
+"durum": "Tarihî yer adayı • Katalogda bağımsız başlık yok.",
+"not": "Saraçhane Köprüsü açıklamasında geçiyor. 1452 tarihi tahmin olarak verilmeli.",
+"kaynak": "https://kulturportali.gov.tr/turkiye/edirne/gezilecekyer/fatih-koprusu"
+},
+{
+"kod": "ICR-EDR-03",
+"ad": "Kanuni Köprüsü (Saray Köprüsü) (Edirne)",
+"durum": "Tarihî yer adayı • Katalogda bağımsız başlık yok.",
+"not": "Saraçhane açıklamasında geçiyor. Sarayiçi bağlantısı ve Mimar Sinan ilişkisini anlatın.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/edirne/gezilecekyer/saray-kanuni-koprusu"
+},
+{
+"kod": "ICR-EDR-04",
+"ad": "Adalet Kasrı (Edirne)",
+"durum": "İlişkili yapıda içerik önerisi",
+"not": "Y267 ve Y1452 metinlerinde anılıyor. Edirne Sarayı için alt başlık veya bağlantılı kayıt önerilir.",
+"kaynak": "https://kulturportali.gov.tr/turkiye/edirne/kulturenvanteri/adalet-kasri"
+},
+{
+"kod": "ICR-EDR-05",
+"ad": "Ekmekçizade Ahmet Paşa Köprüsü (Tunca Köprüsü) (Edirne)",
+"durum": "Tarihî yer adayı • Katalogda bağımsız başlık yok.",
+"not": "17. yüzyıl başındaki yapı. Kaynaklarda bitiş yılı farklı. İki ismi aynı kayıtta birleştirin.",
+"kaynak": "https://kulturportali.gov.tr/turkiye/edirne/gezilecekyer/ekmekcizade-ahmet-pasa-tunca-koprusu"
+},
+{
+"kod": "ICR-EDR-06",
+"ad": "Taşhan (Edirne)",
+"durum": "İlişkili yapıda içerik önerisi",
+"not": "Y1469 Sokullu Mehmed Paşa Hamamı ile ortak envanter kaydı var. Önce mevcut sayfada alt başlık olarak değerlendirin.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/edirne/kulturenvanteri/sokullu-mehmet-pasa-hamami-ve-tashan"
+},
+{
+"kod": "ICR-EDR-08",
+"ad": "Peykler Medresesi (Edirne)",
+"durum": "Tarihî yer adayı • Katalogda bağımsız başlık yok.",
+"not": "Fatih döneminde kurulan medrese. Özgün kısımlar ile restorasyonu ayırın.",
+"kaynak": "https://kulturportali.gov.tr/turkiye/edirne/kulturenvanteri/peykler-medresesi"
+},
+{
+"kod": "ICR-EDR-09",
+"ad": "Hacı Adil Bey Çeşmesi (Edirne)",
+"durum": "Tarihî yer adayı • Katalogda bağımsız başlık yok.",
+"not": "1904’te Hacı Adil Bey’in oğlu anısına yaptırdığı çeşme.",
+"kaynak": "https://kulturportali.gov.tr/turkiye/edirne/gezilecekyer/haci-adil-bey-cesmesi"
+},
+{
+"kod": "ICR-BIL-01",
+"ad": "Rüstem Paşa Camii (Osmaneli, Bilecik)",
+"durum": "Ayrı başlık yok • Dini Yapı",
+"not": "Ulu Cami adıyla da biliniyor. Tekirdağ ve İstanbul’daki adaşlarından ayırın.",
+"kaynak": "https://bilecik.ktb.gov.tr/TR-69103/rustem-pasa-camii.html"
+},
+{
+"kod": "ICR-BIL-02",
+"ad": "Hamidiye Camii (Söğüt, Bilecik)",
+"durum": "Ayrı başlık yok • Dini Yapı",
+"not": "1903–1905 tarihli Çifte Minareli Cami. Çelebi Sultan Mehmed Camii ile birleştirmeyin.",
+"kaynak": "https://kulturportali.gov.tr/turkiye/bilecik/gezilecekyer/hamdye-cam"
+},
+{
+"kod": "ICR-IZM-OYKAM",
+"ad": "Yıldız Oteli (Keçecizade Hanı, Ödemiş, İzmir)",
+"durum": "Ayrı başlık yok • Tarihî yapı ve müze",
+"not": "Tarihî otel bugün Ödemiş Yıldız Kent Arşivi ve Müzesi. ODM02 Ödemiş Müzesi farklı kurumdur.",
+"kaynak": "https://www.odemis.bel.tr/upload/raporlardosyalar/odZAqYJxEXRjx9c.pdf#page=147 | https://commons.wikimedia.org/wiki/Category:Ödemiş_Yıldız_Kent_Arşivi_ve_Müzesi"
+},
+{
+"kod": "ICR-KLS-01",
+"ad": "Ulu Cami (Cami-i Kebir, Kilis)",
+"durum": "Tarihî ibadet yapısı • Ayrı başlık yok.",
+"not": "Hacı Gümüş Mahallesi. Cami-i Kebir adını aynı kayıtta tutun.",
+"kaynak": "https://kilis.ktb.gov.tr/TR-61694/ulu-cami-cami-i-kebir.html"
+},
+{
+"kod": "ICR-KLS-02",
+"ad": "Paşa Hamamı (Kilis)",
+"durum": "Tarihî hamam • Ayrı başlık yok.",
+"not": "Tekke Mahallesi. Giriş kitabesinde Canbolad Bey anılır. Tekke Camii ile ayrı yapılardır.",
+"kaynak": "https://kilis.ktb.gov.tr/TR-61672/pasa-hamami.html"
+},
+{
+"kod": "ICR-USK-01",
+"ad": "Uşak Ulu Camii (Merkez, Uşak)",
+"durum": "Tarihî yapı • Katalogda bağımsız başlık yok.",
+"not": "Germiyan Beyi II. Yakub dönemi. 1419 tarihinin avludaki çeşme kitabesine ait olduğunu belirtin.",
+"kaynak": "https://usak.ktb.gov.tr/TR-295201/ulu-cami-grand-mosque.html"
+},
+{
+"kod": "ICR-USK-02",
+"ad": "Burma Camii (Merkez, Uşak)",
+"durum": "Tarihî yapı • Bağımsız başlık yok.",
+"not": "Helezonik tuğla minareyi vurgulayın. 1769 onarım tarihidir.",
+"kaynak": "https://usak.ktb.gov.tr/TR-295200/burma-cami-burma-mosque.html"
+},
+{
+"kod": "ICR-CAN-01",
+"ad": "Saat Kulesi (Çanakkale, Merkez)",
+"durum": "Tarihî yapı • Bağımsız başlık yok.",
+"not": "1897 tarihli kent anıtı. Vitalis bağlantısını ve kent merkezindeki konumunu açıklayın.",
+"kaynak": "https://www.kulturportali.gov.tr/portal/tarihin-taniklari--saat-kuleleri"
+},
+{
+"kod": "ICR-CAN-02",
+"ad": "Aynalı Çarşı (Çanakkale, Merkez)",
+"durum": "Tarihî çarşı • Bağımsız başlık yok.",
+"not": "Halyo Çarşısı ile tek kayıt. 1890 yapımını ve 1967 yenilemesini ayırın.",
+"kaynak": "https://kulturportali.gov.tr/turkiye/canakkale/gezilecekyer/aynali-carsi"
+},
+{
+"kod": "ICR-KRK-01",
+"ad": "Babaeski Köprüsü (Kırklareli)",
+"durum": "Ayrı başlık yok • Tarihî köprü",
+"not": "1633 tarihli altı kemerli köprü. Y1552 metniyle ilişkilendirin. Alpullu Köprüsü ayrı yapıdır.",
+"kaynak": "https://www.babaeski.gov.tr/babaeski-koprusu"
+},
+{
+"kod": "ICR-KRK-02",
+"ad": "Vize Antik Tiyatrosu (Kırklareli)",
+"durum": "İlgili kayıtlar Y205 ve Y1390 • Ayrı başlık yok.",
+"not": "Evren Mahallesi’ndeki Roma dönemi tiyatrosu. Envanter numarası 39-08-495. Kale ve Ayasofya ile ilişkilendirin.",
+"kaynak": "https://kirklarelienvanteri.gov.tr/vize-antik-tiyatro-148"
+},
+{
+"kod": "ICR-ADI-01",
+"ad": "Ulu Camii (Adıyaman, Merkez)",
+"durum": "Ayrı başlık yok.",
+"not": "Dulkadiroğulları kökeni, 1863 yapım kitabesi ve 1902 onarımı ayrı verilmeli. Güncel fiziksel durumu doğrulayın.",
+"kaynak": "https://adiyaman.ktb.gov.tr/TR-61375/camiler-ve-kilise.html"
+},
+{
+"kod": "ICR-ADI-02",
+"ad": "Çarşı Camii (Adıyaman, Merkez)",
+"durum": "Ayrı başlık yok.",
+"not": "Vakfiyeye göre 1550 yılında Hacı Abdulgani yaptırdı. Güncel fiziksel durumu doğrulayın.",
+"kaynak": "https://adiyaman.ktb.gov.tr/TR-61375/camiler-ve-kilise.html"
+},
+{
+"kod": "ICR-ADI-03",
+"ad": "Eskisaray Camii (Adıyaman, Merkez)",
+"durum": "Ayrı başlık yok.",
+"not": "Hicri 1148, İbrahim Paşa. Eski Saray da deniyor. Güncel fiziksel durumu doğrulayın.",
+"kaynak": "https://adiyaman.ktb.gov.tr/TR-61375/camiler-ve-kilise.html"
+},
+{
+"kod": "ICR-ADI-04",
+"ad": "Kab Camii (Adıyaman, Merkez)",
+"durum": "Ayrı başlık yok.",
+"not": "1768 ilk yapım, 1923 yeniden inşa. Güncel fiziksel durumu doğrulayın.",
+"kaynak": "https://adiyaman.ktb.gov.tr/TR-61375/camiler-ve-kilise.html"
+},
+{
+"kod": "ICR-ESK-01",
+"ad": "Surp Yerrortutyun Ermeni Kilisesi (Sivrihisar, Eskişehir)",
+"durum": "Ayrı başlık yok • Tarihî kilise",
+"not": "1881 tarihli yapıyı Surp Yerortutyun yazımıyla aynı kayda bağlayın.",
+"kaynak": "https://eskisehir.ktb.gov.tr/TR-347285/surp-yerrortutyun-ermeni-kilisesi-sivrihisar.html"
+},
+{
+"kod": "ICR-YAL-01",
+"ad": "Kara Kilise (Çiftlikköy, Yalova)",
+"durum": "Bağımsız başlık yok • Tarihî yapı",
+"not": "Bizans dönemindeki işlev değişimlerini anlatın. Roma su yapısı evresini araştırmaya dayalı yorum olarak belirtin.",
+"kaynak": "https://yalova.bel.tr/tarihi-merkez/kara-kilise/18"
+},
+{
+"kod": "ICR-YAL-02",
+"ad": "Taşköprü (Çiftlikköy, Yalova)",
+"durum": "Bağımsız başlık yok • Tarihî köprü",
+"not": "Taşköprü beldesine adını veren yapının kesin tarihini kanıt olmadan vermeyin. Kastamonu Taşköprü ile karıştırmayın.",
+"kaynak": "https://kulturportali.gov.tr/turkiye/yalova/kulturenvanteri/taskopru | https://yalova.meb.gov.tr/meb_iys_dosyalar/2021_06/14141517_Sehrimiz_Yalova.pdf#page=123"
+},
+{
+"kod": "ICR-AFY-01",
+"ad": "Mısri Sultan Camii (Afyonkarahisar)",
+"durum": "Ayrı başlık yok • Dini yapı",
+"not": "Kasımpaşa adıyla aynı kayıtta tutun. Yanındaki Abdurrahim Mısri Türbesi ile ilişkilendirin.",
+"kaynak": "https://www.afyondayiz.gov.tr/sayfa-misri-sultan-kasimpasa-cami/"
+},
+{
+"kod": "ICR-AFY-02",
+"ad": "Taşhan Çarşısı (Afyonkarahisar)",
+"durum": "Ayrı başlık yok • Tarihî han",
+"not": "Hoca Üveys Hanı adıyla birleştirin. Yemeniciler Çarşısı’ndaki iki katlı hanın mimarisini ve esnafın katkısını anlatın.",
+"kaynak": "https://www.afyondayiz.gov.tr/sayfa-tashan-carsisi/"
+},
+{
+"kod": "ICR-AFY-03",
+"ad": "Kırkgöz Köprüsü (Bolvadin, Afyonkarahisar)",
+"durum": "Ayrı başlık yok • Tarihî köprü",
+"not": "Akarçay üzerindeki köprünün Bizans ve Osmanlı evrelerini ayırın. Limyra Köprüsü ile karıştırmayın.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/afyonkarahisar/gezilecekyer/kirk-goz-koprusu"
+},
+{
+"kod": "ICR-OSM-01",
+"ad": "Çardak Kalesi (Osmaniye)",
+"durum": "Ayrı başlık yok • Tarihî kale",
+"not": "Çardak köyünün yakınındaki kervan yolunu koruyan askerî yapı.",
+"kaynak": "https://osmaniye.ktb.gov.tr/TR-60829/kaleler.html"
+},
+{
+"kod": "ICR-OSM-02",
+"ad": "Karafenk Kalesi (Osmaniye)",
+"durum": "Ayrı başlık yok • Tarihî kale",
+"not": "Hasanbeyli’deki dört köşe kuleli kale. Kara Frenk adıyla aynı kayıtta değerlendirin.",
+"kaynak": "https://osmaniye.ktb.gov.tr/TR-60829/kaleler.html"
+},
+{
+"kod": "ICR-OSM-03",
+"ad": "Babaoğlan Kalesi (Osmaniye)",
+"durum": "Ayrı başlık yok • Tarihî kale",
+"not": "Süvari kabartmasını açıklayın. Tarkondimotos ile ilişkiyi kesin bilgi olarak vermeyin.",
+"kaynak": "https://osmaniye.ktb.gov.tr/TR-60829/kaleler.html"
+},
+{
+"kod": "ICR-BIT-01",
+"ad": "Emir Bayındır Köprüsü (Ahlat, Bitlis)",
+"durum": "Ayrı başlık yok • Tarihî köprü",
+"not": "Harabeşehir ile Meydanlık Mezarlığı arasındaki dereyi geçen yapıyı aynı adlı kümbetten ayrı değerlendirin.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/bitlis/kulturenvanteri/emr-bayindir-koprusu"
+},
+{
+"kod": "ICR-BIT-02",
+"ad": "İskender Paşa Camii (Ahlat, Bitlis)",
+"durum": "Ayrı başlık yok • Dini yapı",
+"not": "Sahil Kalesi içindeki caminin kitabesi 1564–65 tarihini veriyor. Hamamla birlikte anlatın.",
+"kaynak": "https://kulturportali.gov.tr/turkiye/bitlis/gezilecekyer/skender-pasa-camii--ahlat"
+},
+{
+"kod": "ICR-BAY-01",
+"ad": "Bayburt Saat Kulesi (Merkez, Bayburt)",
+"durum": "Ayrı başlık yok • Tarihî yapı",
+"not": "Yapımına 1923’te başlanan kulenin 29 Ekim 1924’te tamamlandığını belirtin.",
+"kaynak": "https://karadeniz.gov.tr/saat-kulesi/"
+},
+{
+"kod": "ICR-BAY-02",
+"ad": "Korgan Köprüsü (Akşar, Bayburt)",
+"durum": "Ayrı başlık yok • Tarihî köprü",
+"not": "Meliğin Köprüsü adıyla aynı kayıtta tutun. Tarihî İpek Yolu bağlantısını anlatın.",
+"kaynak": "https://kulturportali.gov.tr/turkiye/bayburt/gezilecekyer/korgan-koprusu"
+},
+{
+"kod": "ICR-BAY-03",
+"ad": "Ferahşat Bey Camii (Demirözü, Bayburt)",
+"durum": "Ayrı başlık yok • Dini yapı",
+"not": "1517 tarihli cami. Pulur ve Gökçedere yer adlarını aynı kayıtta kullanın.",
+"kaynak": "https://www.bayburt.gov.tr/bayburt-camileri"
+},
+{
+"kod": "ICR-BAR-01",
+"ad": "Kuş Kayası Yol Anıtı (Amasra, Bartın)",
+"durum": "Y889’da anılıyor, ayrı başlık yok.",
+"not": "Claudius döneminin yol anıtını Kemerdere Köprüsü ile ilişkilendirin. Kuşkayası alternatif yazımıdır.",
+"kaynak": "https://www.bartin.gov.tr/kus-kayasi-yol-aniti"
+},
+{
+"kod": "ICR-BAR-02",
+"ad": "Taşhan (Bartın)",
+"durum": "Tarihî yapı • Ayrı başlık yok.",
+"not": "1832–1835 yıllarına tarihlenen iki katlı taş ve tuğla han. Afyonkarahisar’daki adaşından ayrı tutun.",
+"kaynak": "https://bartinarge.meb.gov.tr/meb_iys_dosyalar/2021_08/20162816_Yehrimiz_BartYn.pdf#page=83"
+},
+{
+"kod": "ICR-BAR-03",
+"ad": "Küçük Kilise (Amasra, Bartın)",
+"durum": "Amasra Kalesi alt yapı adayı.",
+"not": "Şapeli kale içinde alt başlık olarak ele alın. Fatih Camii ile karıştırmayın.",
+"kaynak": "https://kulturportali.gov.tr/turkiye/bartin/gezilecekyer/kucuk-klse"
+},
+{
+"kod": "ICR-KRM-01",
+"ad": "Tartan Konağı (Karaman, Merkez)",
+"durum": "Ayrı başlık yok • Tarihî konak",
+"not": "1810 yılında Hacı Ahmet Efendi’nin yaptırdığı konak. Tartan ailesi ve konut mimarisini birlikte anlatın.",
+"kaynak": "https://karaman.ktb.gov.tr/TR-364449/tartan-konagi.html"
+},
+{
+"kod": "ICR-KRM-02",
+"ad": "Tol Medrese (Karaman, Ermenek)",
+"durum": "Ayrı başlık yok • Tarihî medrese",
+"not": "Çınarlı Mahallesi, 1339. Karamanoğlu Emir Musa Bey’in yaptırdığı medreseyi Tolmedrese yazımıyla tek kayıtta tutun.",
+"kaynak": "https://www.ermenek.gov.tr/tolmedrese"
+},
+{
+"kod": "ICR-KRM-03",
+"ad": "Gödet Saklı Cennet Kanyonu ve Kaya Kilise Mağaraları (Karaman)",
+"durum": "Ayrı başlık yok • Kanyon ve kaya kiliseleri",
+"not": "Güldere köyündeki tarihî kalıntıları kanyonla ilişkilendirin. Taşkale’deki Manazan ile karıştırmayın.",
+"kaynak": "https://karaman.ktb.gov.tr/TR-364482/godet-sakli-cennet-kanyonu-ve-kaya-kilise-magaralari.html"
+},
+{
+"kod": "ICR-COR-01",
+"ad": "Hıdırlık Camii ve Türbesi (Çorum)",
+"durum": "Ayrı başlık yok • Dini yapı",
+"not": "Cami ve türbeleri tek başlıkta değerlendirin. Ziyaret geleneklerini tarihsel iddialardan ayırın.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/corum/gezilecekyer/hidirlik"
+},
+{
+"kod": "ICR-COR-02",
+"ad": "Şeyh Muhiddin Yavsi Camii (İskilip, Çorum)",
+"durum": "Ayrı başlık yok • Dini yapı",
+"not": "İskilip tarihî merkezinde değerlendirin. Şeyh Yavsi Hamamı ile karıştırmayın.",
+"kaynak": "https://corum.ktb.gov.tr/Eklenti/7232%2Cgezirehberi.pdf?0=#page=31"
+},
+{
+"kod": "ICR-COR-03",
+"ad": "Kandiber Kalesi (Osmancık, Çorum)",
+"durum": "Ayrı başlık yok • Tarihî kale",
+"not": "Kızılırmak’ın kuzey kıyısındaki kayalık üzerinde. Koyunbaba Köprüsü ile ilişkilendirin.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/corum/gezilecekyer/osmancik-kandiber-kalesi"
+},
+{
+"kod": "ICR-NEV-01",
+"ad": "Eleni Kilisesi (Mustafapaşa, Nevşehir)",
+"durum": "Y118 köy kaydıyla ilişkili alt yapı.",
+"not": "Konstantin ve Eleni adlarıyla tek kayıt. Mermer üzerindeki sekiz satırlık Yunanca yazıtı anlatın.",
+"kaynak": "https://kapadokyaalan.ktb.gov.tr/cappadokia/visit-points/detail/Mstafapasa"
+},
+{
+"kod": "ICR-NEV-02",
+"ad": "Alaaddin Camii (Avanos, Nevşehir)",
+"durum": "Tarihî cami • Ayrı başlık yok.",
+"not": "Kayıp kitabedeki 1202 tarihini takvim ve yapım evresi doğrulanmadan miladi inşa yılı olarak sunmayın.",
+"kaynak": "https://kulturportali.gov.tr/turkiye/nevsehir/kulturenvanteri/alaaddn-cam"
+},
+{
+"kod": "ICR-NEV-03",
+"ad": "Bektaş Efendi Türbesi (Hacıbektaş, Nevşehir)",
+"durum": "Tarihî yapı • Ayrı başlık yok.",
+"not": "Envanterde 1603 tarihli türbe. Hacı Bektaş Veli Türbesi ile karıştırmayın.",
+"kaynak": "https://kulturportali.gov.tr/turkiye/nevsehir/kulturenvanteri/bektas-efend-turbes"
+},
+{
+"kod": "ICR-AMA-11",
+"ad": "Çelebi Mehmet Medresesi ve Saat Kulesi (Merzifon, Amasya)",
+"durum": "Ayrı başlık yok • Medrese",
+"not": "Çelebi Mehmed adıyla da indeksleyin. Kapı üzerine 1865’te eklenen kuleyi medreseden ayrı tarihleyin.",
+"kaynak": "https://www.amasya.gov.tr/medreseler"
+},
+{
+"kod": "ICR-AMA-12",
+"ad": "Taş Han (Merzifon, Amasya)",
+"durum": "Ayrı başlık yok • Han",
+"not": "Merzifon Bedesteni karşısındaki şehir hanı. 17. yüzyıl üslubu kesin inşa tarihi sayılmamalı.",
+"kaynak": "https://www.amasya.gov.tr/hanlar"
+},
+{
+"kod": "ICR-AMA-13",
+"ad": "Yörgüç Rüstem Paşa Camii Haziresi ve Şadırvanı (Gümüşhacıköy, Amasya)",
+"durum": "Ayrı başlık yok • Gümüş beldesi",
+"not": "Günümüze ulaşan hazire ve şadırvanı birlikte tanıtın. Merkezdeki Y1290 ile karıştırmayın.",
+"kaynak": "https://amasya.ktb.gov.tr/TR-283702/yorguc-rustem-pasa-camii.html | https://www.kulturportali.gov.tr/turkiye/amasya/kulturenvanteri/yorguc-rustem-pasa-camii-haziresi"
+},
+{
+"kod": "ICR-MAR-11",
+"ad": "Bab Es Sur Camii (Artuklu, Mardin)",
+"durum": "Ayrı başlık yok • Cami",
+"not": "Melik Mahmud ve Melik Mahmut adlarını aynı kayda bağlayın. Kitabeye göre yaklaşık 1364–1365 tarihli.",
+"kaynak": "https://mardin.ktb.gov.tr/TR-312308/bab-es-sur-melik-mahmud-cami.html"
+},
+{
+"kod": "ICR-MAR-12",
+"ad": "Revaklı Çarşı (Artuklu, Mardin)",
+"durum": "Ayrı başlık yok • Tarihî çarşı",
+"not": "17. yüzyıla tarihlenen yapıyı Sipahiler ve Tellallar adlarıyla da indeksleyin.",
+"kaynak": "https://mardin.ktb.gov.tr/TR-312163/revakli-carsi--sipahiler-carsisi.html"
+},
+{
+"kod": "ICR-MAR-13",
+"ad": "Harzem Tacettin Mesud Medresesi (Kızıltepe, Mardin)",
+"durum": "Ayrı başlık yok • Medrese",
+"not": "Ziyaret köyündeki medreseyi Kızıltepe Ulu Camii’nden ayrı kaydedin.",
+"kaynak": "https://www.kiziltepe.gov.tr/tarihcesi-30-12-2009"
+}
+],
+"isleniyor": [],
+"tamamlanan": [
+{
+"kod": "ICR-001",
+"sid": "Y1761"
+},
+{
+"kod": "ICR-002",
+"sid": "Y1762"
+},
+{
+"kod": "ICR-003",
+"sid": "Y1763"
+},
+{
+"kod": "ICR-004",
+"sid": "Y1764"
+},
+{
+"kod": "ICR-006",
+"sid": "Y1765"
+},
+{
+"kod": "ICR-007",
+"sid": "Y1766"
+},
+{
+"kod": "ICR-009",
+"sid": "Y1767"
+},
+{
+"kod": "ICR-010",
+"sid": "Y1768"
+}
+],
+"atlanan": [
+{
+"kod": "ICR-005",
+"sebep": "Kimlik ve tarih çelişkili: Memişağa ve Hacıyakupoğlu konakları kaynaklarda bazen aynı bazen ayrı yapı; yapım tarihi 18. yy sonu / 1856 / ~1810 arasında değişiyor; bugün özel işletme (restoran/otel). Resmî kaynak (karadeniz.gov.tr) erişilemedi.",
+"aday": {
+"kod": "ICR-005",
+"ad": "Memiş Ağa Konağı (Sürmene, Trabzon)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Konak. Döner Tavanlı Konak, Yakupoğlu Konağı ve Kastel Şatosu aynı yapı için kullanılıyor. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://karadeniz.gov.tr/konut-1-balikli-mahallesi/"
+}
+},
+{
+"kod": "ICR-008",
+"sebep": "Köy ve konum doğrulanamadı (Çiftlik mi Köşklü mü; resmî iyidere.gov.tr sayfası erişilemedi, koordinat bulunamadı); özel işletmeli, tarihçe bilgileri çelişkili.",
+"aday": {
+"kod": "ICR-008",
+"ad": "Pileki Mağarası (İyidere, Rize)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Üretim mirası. Çiftlik köyünde geleneksel pişirme kaplarının taşının çıkarıldığı alan. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://www.iyidere.gov.tr/iyidere-pileki-magarasi"
+}
+}
+]
+}
