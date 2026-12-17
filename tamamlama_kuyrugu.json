@@ -2,182 +2,6 @@
 "aciklama": "Açıklama tamamlama kuyruğu (17 Ara 2026). Sırayla işlenir; bitenler tamamlanan listesine eklenir.",
 "kuyruk": [
 {
-"sid": "Y791",
-"ad": "Niksar Ulu Camii",
-"il": "Tokat",
-"tur": "Dini Yapı",
-"kelime": 33,
-"is": "genislet"
-},
-{
-"sid": "Y792",
-"ad": "Yağıbasan Medresesi",
-"il": "Tokat",
-"tur": "Dini Yapı",
-"kelime": 33,
-"is": "genislet"
-},
-{
-"sid": "Y815",
-"ad": "Sinop Alaaddin Camii",
-"il": "Sinop",
-"tur": "Dini Yapı",
-"kelime": 33,
-"is": "genislet"
-},
-{
-"sid": "Y504",
-"ad": "Kolossai Höyüğü",
-"il": "Denizli",
-"tur": "Ören Yeri",
-"kelime": 34,
-"is": "genislet"
-},
-{
-"sid": "Y505",
-"ad": "Tabae Antik Kenti",
-"il": "Denizli",
-"tur": "Ören Yeri",
-"kelime": 34,
-"is": "genislet"
-},
-{
-"sid": "Y507",
-"ad": "Trapezopolis Antik Kenti",
-"il": "Denizli",
-"tur": "Ören Yeri",
-"kelime": 34,
-"is": "genislet"
-},
-{
-"sid": "Y524",
-"ad": "Balatlar Kilisesi ve Roma Hamamı",
-"il": "Sinop",
-"tur": "Ören Yeri",
-"kelime": 34,
-"is": "genislet"
-},
-{
-"sid": "Y536",
-"ad": "Bayburt Kalesi",
-"il": "Bayburt",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 34,
-"is": "genislet"
-},
-{
-"sid": "Y559",
-"ad": "Germia Antik Kenti",
-"il": "Eskişehir",
-"tur": "Ören Yeri",
-"kelime": 34,
-"is": "genislet"
-},
-{
-"sid": "Y596",
-"ad": "Turhal Kalesi (Gaziura)",
-"il": "Tokat",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 34,
-"is": "genislet"
-},
-{
-"sid": "Y611",
-"ad": "Çadır Höyük",
-"il": "Yozgat",
-"tur": "Ören Yeri",
-"kelime": 34,
-"is": "genislet"
-},
-{
-"sid": "Y618",
-"ad": "Dokimeion Antik Kenti ve Mermer Ocakları",
-"il": "Afyonkarahisar",
-"tur": "Ören Yeri",
-"kelime": 34,
-"is": "genislet"
-},
-{
-"sid": "Y648",
-"ad": "Mokissos (Viranşehir) Antik Kenti",
-"il": "Aksaray",
-"tur": "Ören Yeri",
-"kelime": 34,
-"is": "genislet"
-},
-{
-"sid": "Y657",
-"ad": "Kuştul Manastırı",
-"il": "Trabzon",
-"tur": "Dini Yapı",
-"kelime": 34,
-"is": "genislet"
-},
-{
-"sid": "Y774",
-"ad": "Sungurbey Camii",
-"il": "Niğde",
-"tur": "Dini Yapı",
-"kelime": 34,
-"is": "genislet"
-},
-{
-"sid": "Y841",
-"ad": "Hekimhan Taşhan",
-"il": "Malatya",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 34,
-"is": "genislet"
-},
-{
-"sid": "NGU01",
-"ad": "Girlevik Şelalesi",
-"il": "Erzincan",
-"tur": "Şelale",
-"kelime": 35,
-"is": "genislet"
-},
-{
-"sid": "Y069",
-"ad": "İsmet İnönü Evi Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"kelime": 35,
-"is": "genislet"
-},
-{
-"sid": "Y083",
-"ad": "Odtü Bilim ve Teknoloji Müzesi",
-"il": "Ankara",
-"tur": "Müze",
-"kelime": 35,
-"is": "genislet"
-},
-{
-"sid": "Y511",
-"ad": "Çandarlı Kalesi ve Pitane",
-"il": "İzmir",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 35,
-"is": "genislet"
-},
-{
-"sid": "Y531",
-"ad": "Pasinler (Hasankale) Kalesi",
-"il": "Erzurum",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 35,
-"is": "genislet"
-},
-{
-"sid": "Y537",
-"ad": "Pertek Kalesi",
-"il": "Tunceli",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 35,
-"is": "genislet"
-},
-{
 "sid": "Y544",
 "ad": "Sebaste Antik Kenti",
 "il": "Uşak",
@@ -8346,6 +8170,204 @@
 "kelime": 33,
 "is": "genislet",
 "tarih": "2026-12-17T20:42:58Z"
+},
+{
+"sid": "Y791",
+"ad": "Niksar Ulu Camii",
+"il": "Tokat",
+"tur": "Dini Yapı",
+"kelime": 33,
+"is": "genislet",
+"tarih": "2026-12-17T20:46:32Z"
+},
+{
+"sid": "Y792",
+"ad": "Yağıbasan Medresesi",
+"il": "Tokat",
+"tur": "Dini Yapı",
+"kelime": 33,
+"is": "genislet",
+"tarih": "2026-12-17T20:46:32Z"
+},
+{
+"sid": "Y815",
+"ad": "Sinop Alaaddin Camii",
+"il": "Sinop",
+"tur": "Dini Yapı",
+"kelime": 33,
+"is": "genislet",
+"tarih": "2026-12-17T20:46:32Z"
+},
+{
+"sid": "Y504",
+"ad": "Kolossai Höyüğü",
+"il": "Denizli",
+"tur": "Ören Yeri",
+"kelime": 34,
+"is": "genislet",
+"tarih": "2026-12-17T20:46:32Z"
+},
+{
+"sid": "Y505",
+"ad": "Tabae Antik Kenti",
+"il": "Denizli",
+"tur": "Ören Yeri",
+"kelime": 34,
+"is": "genislet",
+"tarih": "2026-12-17T20:46:32Z"
+},
+{
+"sid": "Y507",
+"ad": "Trapezopolis Antik Kenti",
+"il": "Denizli",
+"tur": "Ören Yeri",
+"kelime": 34,
+"is": "genislet",
+"tarih": "2026-12-17T20:46:32Z"
+},
+{
+"sid": "Y524",
+"ad": "Balatlar Kilisesi ve Roma Hamamı",
+"il": "Sinop",
+"tur": "Ören Yeri",
+"kelime": 34,
+"is": "genislet",
+"tarih": "2026-12-17T20:46:32Z"
+},
+{
+"sid": "Y536",
+"ad": "Bayburt Kalesi",
+"il": "Bayburt",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 34,
+"is": "genislet",
+"tarih": "2026-12-17T20:46:32Z"
+},
+{
+"sid": "Y559",
+"ad": "Germia Antik Kenti",
+"il": "Eskişehir",
+"tur": "Ören Yeri",
+"kelime": 34,
+"is": "genislet",
+"tarih": "2026-12-17T20:46:32Z"
+},
+{
+"sid": "Y596",
+"ad": "Turhal Kalesi (Gaziura)",
+"il": "Tokat",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 34,
+"is": "genislet",
+"tarih": "2026-12-17T20:46:32Z"
+},
+{
+"sid": "Y611",
+"ad": "Çadır Höyük",
+"il": "Yozgat",
+"tur": "Ören Yeri",
+"kelime": 34,
+"is": "genislet",
+"tarih": "2026-12-17T20:46:32Z"
+},
+{
+"sid": "Y618",
+"ad": "Dokimeion Antik Kenti ve Mermer Ocakları",
+"il": "Afyonkarahisar",
+"tur": "Ören Yeri",
+"kelime": 34,
+"is": "genislet",
+"tarih": "2026-12-17T20:46:32Z"
+},
+{
+"sid": "Y648",
+"ad": "Mokissos (Viranşehir) Antik Kenti",
+"il": "Aksaray",
+"tur": "Ören Yeri",
+"kelime": 34,
+"is": "genislet",
+"tarih": "2026-12-17T20:46:32Z"
+},
+{
+"sid": "Y657",
+"ad": "Kuştul Manastırı",
+"il": "Trabzon",
+"tur": "Dini Yapı",
+"kelime": 34,
+"is": "genislet",
+"tarih": "2026-12-17T20:46:32Z"
+},
+{
+"sid": "Y774",
+"ad": "Sungurbey Camii",
+"il": "Niğde",
+"tur": "Dini Yapı",
+"kelime": 34,
+"is": "genislet",
+"tarih": "2026-12-17T20:46:32Z"
+},
+{
+"sid": "Y841",
+"ad": "Hekimhan Taşhan",
+"il": "Malatya",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 34,
+"is": "genislet",
+"tarih": "2026-12-17T20:46:32Z"
+},
+{
+"sid": "NGU01",
+"ad": "Girlevik Şelalesi",
+"il": "Erzincan",
+"tur": "Şelale",
+"kelime": 35,
+"is": "genislet",
+"tarih": "2026-12-17T20:46:32Z"
+},
+{
+"sid": "Y069",
+"ad": "İsmet İnönü Evi Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"kelime": 35,
+"is": "genislet",
+"tarih": "2026-12-17T20:46:32Z"
+},
+{
+"sid": "Y083",
+"ad": "Odtü Bilim ve Teknoloji Müzesi",
+"il": "Ankara",
+"tur": "Müze",
+"kelime": 35,
+"is": "genislet",
+"tarih": "2026-12-17T20:46:32Z"
+},
+{
+"sid": "Y511",
+"ad": "Çandarlı Kalesi ve Pitane",
+"il": "İzmir",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 35,
+"is": "genislet",
+"tarih": "2026-12-17T20:46:32Z"
+},
+{
+"sid": "Y531",
+"ad": "Pasinler (Hasankale) Kalesi",
+"il": "Erzurum",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 35,
+"is": "genislet",
+"tarih": "2026-12-17T20:46:32Z"
+},
+{
+"sid": "Y537",
+"ad": "Pertek Kalesi",
+"il": "Tunceli",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 35,
+"is": "genislet",
+"tarih": "2026-12-17T20:46:32Z"
 }
 ]
 }
