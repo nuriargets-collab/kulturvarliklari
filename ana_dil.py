@@ -61,7 +61,7 @@ for L, s in S.items():
             f'<select id="ilimSel" aria-label="{e(s["il_sel"])}" style="font:inherit;font-size:16px;padding:10px 12px;border-radius:10px;min-height:46px;max-width:100%" onchange="if(this.value)location.href=\'ilim/\'+this.value+\'.html\'"><option value="">{e(s["il_sel"])}</option>{ilsel}<a href="ilim/" style="color:#e0b95a;font-weight:700">{e(s["il_all"])}</a></div></section>')
     # ---- istatistik + ilham + rehber bandı
     vals = list(D.values())
-    st = [len(vals), sum(1 for x in vals if x['type'] == 'Müze'), sum(1 for x in vals if x['type'] == 'Ören Yeri'), len({x['city'] for x in vals})]
+    st = [len(vals), sum(1 for x in vals if x['type'] == 'Müze'), sum(1 for x in vals if x['type'] == 'Ören Yeri'), 81]  # 81 il + KKTC (KKTC'nin 6 ilçesi il sayılmaz)
     stats = '<div class="stats">' + ''.join(f'<div><b>{n}</b><span>{e(lbl)}</span></div>' for n, lbl in zip(st, s['st'])) + '</div>'
     cards = ''.join(f'<button type="button" class="icard" data-q="{e(q)}"><img loading="lazy" src="../img/md/{sid}.jpg" alt="{e(nm(D[sid], L)) if sid in D else ""}"><span>{e(c)}</span></button>' for sid, c, q in zip(ICARD, s['cards'], s['q']))
     gband = f'<a class="gband" href="#rehber" data-ask-focus><span class="gi" aria-hidden="true">🤖</span><span><span class="eyebrow">{e(s["g_tag"])}</span><b>{e(s["g_b"])}</b><em>{e(s["g_em"])}</em></span><i>{e(s["g_i"])}</i></a>'
