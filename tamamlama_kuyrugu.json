@@ -8272,144 +8272,6 @@
 "tur": "Kale & Tarihi Yapı",
 "kelime": 79,
 "is": "genislet"
-}
-],
-"tamamlanan": [],
-"isleniyor": [
-{
-"sid": "Y521",
-"ad": "Tavium Antik Kenti",
-"il": "Yozgat",
-"tur": "Ören Yeri",
-"kelime": 240,
-"is": "kisalt",
-"tarih": "2026-12-17T20:17:41Z"
-},
-{
-"sid": "Y501",
-"ad": "İznik (Nikaia) Surları ve Roma Tiyatrosu",
-"il": "Bursa",
-"tur": "Ören Yeri",
-"kelime": 232,
-"is": "kisalt",
-"tarih": "2026-12-17T20:17:41Z"
-},
-{
-"sid": "Y218",
-"ad": "Pompeiopolis Antik Kenti",
-"il": "Kastamonu",
-"tur": "Ören Yeri",
-"kelime": 225,
-"is": "kisalt",
-"tarih": "2026-12-17T20:17:41Z"
-},
-{
-"sid": "Y503",
-"ad": "Lystra Antik Kenti",
-"il": "Konya",
-"tur": "Ören Yeri",
-"kelime": 224,
-"is": "kisalt",
-"tarih": "2026-12-17T20:17:41Z"
-},
-{
-"sid": "MLG01",
-"ad": "Lagina Örenyeri",
-"il": "Muğla",
-"tur": "Ören Yeri",
-"kelime": 223,
-"is": "kisalt",
-"tarih": "2026-12-17T20:17:41Z"
-},
-{
-"sid": "Y070",
-"ad": "Beykoz Cam ve Billur Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"kelime": 223,
-"is": "kisalt",
-"tarih": "2026-12-17T20:17:41Z"
-},
-{
-"sid": "ISY01",
-"ad": "Yalvaç Müzesi",
-"il": "Isparta",
-"tur": "Müze",
-"kelime": 219,
-"is": "kisalt",
-"tarih": "2026-12-17T20:17:41Z"
-},
-{
-"sid": "SAE02",
-"ad": "Samsun Müzesi",
-"il": "Samsun",
-"tur": "Müze",
-"kelime": 218,
-"is": "kisalt",
-"tarih": "2026-12-17T20:17:41Z"
-},
-{
-"sid": "KAU02",
-"ad": "Kaunos Örenyeri",
-"il": "Muğla",
-"tur": "Ören Yeri",
-"kelime": 216,
-"is": "kisalt",
-"tarih": "2026-12-17T20:17:41Z"
-},
-{
-"sid": "MUM01",
-"ad": "Muğla Müzesi",
-"il": "Muğla",
-"tur": "Müze",
-"kelime": 214,
-"is": "kisalt",
-"tarih": "2026-12-17T20:17:41Z"
-},
-{
-"sid": "MMO01",
-"ad": "Iassos Örenyeri",
-"il": "Muğla",
-"tur": "Ören Yeri",
-"kelime": 209,
-"is": "kisalt",
-"tarih": "2026-12-17T20:17:41Z"
-},
-{
-"sid": "Y011",
-"ad": "Kyzikos Antik Kenti",
-"il": "Balıkesir",
-"tur": "Ören Yeri",
-"kelime": 208,
-"is": "kisalt",
-"tarih": "2026-12-17T20:17:41Z"
-},
-{
-"sid": "Y152",
-"ad": "Sillyon Antik Kenti",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"kelime": 208,
-"is": "kisalt",
-"tarih": "2026-12-17T20:17:41Z"
-},
-{
-"sid": "Y150",
-"ad": "Selge Antik Kenti",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"kelime": 203,
-"is": "kisalt",
-"tarih": "2026-12-17T20:17:41Z"
-},
-{
-"sid": "Y572",
-"ad": "Komama Antik Kenti",
-"il": "Burdur",
-"tur": "Ören Yeri",
-"kelime": 28,
-"is": "genislet",
-"tarih": "2026-12-17T20:17:41Z"
 },
 {
 "sid": "Y627",
@@ -8418,61 +8280,115 @@
 "tur": "Ören Yeri",
 "kelime": 29,
 "is": "genislet",
-"tarih": "2026-12-17T20:17:41Z"
+"not": "Mevcut metindeki 'kazılarda tiyatro, hamam, kilise ve konut ortaya çıkarıldı' bilgisi doğrulanamadı; 2026 basın haberleri kazının yeni başladığını ve alanın daha önce kazılmadığını söylüyor. Elle kontrol gerekli."
+}
+],
+"tamamlanan": [
+{
+"sid": "Y521",
+"ad": "Tavium Antik Kenti",
+"tarih": "2026-12-17T20:29:44Z"
+},
+{
+"sid": "Y501",
+"ad": "İznik (Nikaia) Surları ve Roma Tiyatrosu",
+"tarih": "2026-12-17T20:29:44Z"
+},
+{
+"sid": "Y218",
+"ad": "Pompeiopolis Antik Kenti",
+"tarih": "2026-12-17T20:29:44Z"
+},
+{
+"sid": "Y503",
+"ad": "Lystra Antik Kenti",
+"tarih": "2026-12-17T20:29:44Z"
+},
+{
+"sid": "MLG01",
+"ad": "Lagina Örenyeri",
+"tarih": "2026-12-17T20:29:44Z"
+},
+{
+"sid": "Y070",
+"ad": "Beykoz Cam ve Billur Müzesi",
+"tarih": "2026-12-17T20:29:44Z"
+},
+{
+"sid": "ISY01",
+"ad": "Yalvaç Müzesi",
+"tarih": "2026-12-17T20:29:44Z"
+},
+{
+"sid": "SAE02",
+"ad": "Samsun Müzesi",
+"tarih": "2026-12-17T20:29:44Z"
+},
+{
+"sid": "KAU02",
+"ad": "Kaunos Örenyeri",
+"tarih": "2026-12-17T20:29:44Z"
+},
+{
+"sid": "MUM01",
+"ad": "Muğla Müzesi",
+"tarih": "2026-12-17T20:29:44Z"
+},
+{
+"sid": "MMO01",
+"ad": "Iassos Örenyeri",
+"tarih": "2026-12-17T20:29:44Z"
+},
+{
+"sid": "Y011",
+"ad": "Kyzikos Antik Kenti",
+"tarih": "2026-12-17T20:29:44Z"
+},
+{
+"sid": "Y152",
+"ad": "Sillyon Antik Kenti",
+"tarih": "2026-12-17T20:29:44Z"
+},
+{
+"sid": "Y150",
+"ad": "Selge Antik Kenti",
+"tarih": "2026-12-17T20:29:44Z"
+},
+{
+"sid": "Y572",
+"ad": "Komama Antik Kenti",
+"tarih": "2026-12-17T20:29:44Z"
 },
 {
 "sid": "Y778",
 "ad": "Burmalı Minare Camii",
-"il": "Amasya",
-"tur": "Dini Yapı",
-"kelime": 29,
-"is": "genislet",
-"tarih": "2026-12-17T20:17:41Z"
+"tarih": "2026-12-17T20:29:44Z"
 },
 {
 "sid": "Y806",
 "ad": "Latifiye Camii",
-"il": "Mardin",
-"tur": "Dini Yapı",
-"kelime": 29,
-"is": "genislet",
-"tarih": "2026-12-17T20:17:41Z"
+"tarih": "2026-12-17T20:29:44Z"
 },
 {
 "sid": "Y836",
 "ad": "Çardak Han",
-"il": "Denizli",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 29,
-"is": "genislet",
-"tarih": "2026-12-17T20:17:41Z"
+"tarih": "2026-12-17T20:29:44Z"
 },
 {
 "sid": "Y837",
 "ad": "Kadın Han",
-"il": "Konya",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 29,
-"is": "genislet",
-"tarih": "2026-12-17T20:17:41Z"
+"tarih": "2026-12-17T20:29:44Z"
 },
 {
 "sid": "Y512",
 "ad": "Myrina Antik Kenti",
-"il": "İzmir",
-"tur": "Ören Yeri",
-"kelime": 30,
-"is": "genislet",
-"tarih": "2026-12-17T20:17:41Z"
+"tarih": "2026-12-17T20:29:44Z"
 },
 {
 "sid": "Y513",
 "ad": "Gryneion Antik Kenti",
-"il": "İzmir",
-"tur": "Ören Yeri",
-"kelime": 30,
-"is": "genislet",
-"tarih": "2026-12-17T20:17:41Z"
+"tarih": "2026-12-17T20:29:44Z"
 }
-]
+],
+"isleniyor": []
 }
