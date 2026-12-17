@@ -4,6 +4,15 @@ Disallow: /qr/
 Disallow: /api/
 Disallow: /yonetim/
 
+# Meta'nın yapay zekâ tarayıcısı (17 Ara 2026: saniyede ~100 istekle 503'e yol açtı). Yavaşlatılır.
+# Bağlantı önizlemesi (facebookexternalhit) etkilenmez.
+User-agent: meta-externalagent
+Crawl-delay: 10
+Disallow: /qr/
+Disallow: /api/
+Disallow: /yonetim/
+Disallow: /ses/
+
 Sitemap: https://kulturvarliklari.com.tr/sitemap.xml
 Sitemap: https://kulturvarliklari.com.tr/sitemap-iller.xml
 Sitemap: https://kulturvarliklari.com.tr/sitemap-gorsel.xml
