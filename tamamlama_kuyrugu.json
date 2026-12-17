@@ -2,182 +2,6 @@
 "aciklama": "Açıklama tamamlama kuyruğu (17 Ara 2026). Sırayla işlenir; bitenler tamamlanan listesine eklenir.",
 "kuyruk": [
 {
-"sid": "Y168",
-"ad": "Antalya Oyuncak Müzesi",
-"il": "Antalya",
-"tur": "Müze",
-"kelime": 39,
-"is": "genislet"
-},
-{
-"sid": "Y201",
-"ad": "Adatepe Zeytinyağı Müzesi",
-"il": "Çanakkale",
-"tur": "Müze",
-"kelime": 39,
-"is": "genislet"
-},
-{
-"sid": "Y216",
-"ad": "Alaçam Mübadele Müzesi",
-"il": "Samsun",
-"tur": "Müze",
-"kelime": 39,
-"is": "genislet"
-},
-{
-"sid": "Y517",
-"ad": "Elaious Antik Kenti",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"kelime": 39,
-"is": "genislet"
-},
-{
-"sid": "Y523",
-"ad": "İkiztepe Höyüğü",
-"il": "Samsun",
-"tur": "Ören Yeri",
-"kelime": 39,
-"is": "genislet"
-},
-{
-"sid": "Y540",
-"ad": "Aslantaş ve Yılantaş Frig Anıtları",
-"il": "Afyonkarahisar",
-"tur": "Ören Yeri",
-"kelime": 39,
-"is": "genislet"
-},
-{
-"sid": "Y563",
-"ad": "Toprakkale (Rusahinili)",
-"il": "Van",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 39,
-"is": "genislet"
-},
-{
-"sid": "Y564",
-"ad": "Anzaf Kaleleri",
-"il": "Van",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 39,
-"is": "genislet"
-},
-{
-"sid": "Y569",
-"ad": "Hamaxia Antik Kenti",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"kelime": 39,
-"is": "genislet"
-},
-{
-"sid": "Y578",
-"ad": "Gavurkalesi Hitit Anıtı",
-"il": "Ankara",
-"tur": "Ören Yeri",
-"kelime": 39,
-"is": "genislet"
-},
-{
-"sid": "Y598",
-"ad": "Meydancık Kalesi (Kirşu)",
-"il": "Mersin",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 39,
-"is": "genislet"
-},
-{
-"sid": "Y624",
-"ad": "Porsuk (Zeyve Höyük)",
-"il": "Niğde",
-"tur": "Ören Yeri",
-"kelime": 39,
-"is": "genislet"
-},
-{
-"sid": "Y647",
-"ad": "Kayalıpınar (Şamuha)",
-"il": "Sivas",
-"tur": "Ören Yeri",
-"kelime": 39,
-"is": "genislet"
-},
-{
-"sid": "Y663",
-"ad": "Vrysi (Ayios Epiktitos) Neolitik Yerleşimi",
-"il": "Girne",
-"tur": "Ören Yeri",
-"kelime": 39,
-"is": "genislet"
-},
-{
-"sid": "Y726",
-"ad": "Mardin Ulu Camii",
-"il": "Mardin",
-"tur": "Dini Yapı",
-"kelime": 39,
-"is": "genislet"
-},
-{
-"sid": "Y732",
-"ad": "Şifaiye Medresesi",
-"il": "Sivas",
-"tur": "Dini Yapı",
-"kelime": 39,
-"is": "genislet"
-},
-{
-"sid": "Y760",
-"ad": "Yıldırım Bayezid Külliyesi",
-"il": "Bursa",
-"tur": "Dini Yapı",
-"kelime": 39,
-"is": "genislet"
-},
-{
-"sid": "Y800",
-"ad": "Eshab-ı Kehf Mağarası (Tarsus)",
-"il": "Mersin",
-"tur": "Dini Yapı",
-"kelime": 39,
-"is": "genislet"
-},
-{
-"sid": "Y801",
-"ad": "Adana Ulu Camii",
-"il": "Adana",
-"tur": "Dini Yapı",
-"kelime": 39,
-"is": "genislet"
-},
-{
-"sid": "Y813",
-"ad": "Birgi Ulu Camii",
-"il": "İzmir",
-"tur": "Dini Yapı",
-"kelime": 39,
-"is": "genislet"
-},
-{
-"sid": "Y833",
-"ad": "Kesikköprü Hanı",
-"il": "Kırşehir",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 39,
-"is": "genislet"
-},
-{
-"sid": "Y850",
-"ad": "Gebze Çoban Mustafa Paşa Külliyesi",
-"il": "Kocaeli",
-"tur": "Dini Yapı",
-"kelime": 39,
-"is": "genislet"
-},
-{
 "sid": "GKA01",
 "ad": "Karagöl (Borçka)",
 "il": "Artvin",
@@ -7972,6 +7796,204 @@
 "kelime": 39,
 "is": "genislet",
 "tarih": "2026-12-17T21:19:48Z"
+},
+{
+"sid": "Y168",
+"ad": "Antalya Oyuncak Müzesi",
+"il": "Antalya",
+"tur": "Müze",
+"kelime": 39,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:50Z"
+},
+{
+"sid": "Y201",
+"ad": "Adatepe Zeytinyağı Müzesi",
+"il": "Çanakkale",
+"tur": "Müze",
+"kelime": 39,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:50Z"
+},
+{
+"sid": "Y216",
+"ad": "Alaçam Mübadele Müzesi",
+"il": "Samsun",
+"tur": "Müze",
+"kelime": 39,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:50Z"
+},
+{
+"sid": "Y517",
+"ad": "Elaious Antik Kenti",
+"il": "Çanakkale",
+"tur": "Ören Yeri",
+"kelime": 39,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:50Z"
+},
+{
+"sid": "Y523",
+"ad": "İkiztepe Höyüğü",
+"il": "Samsun",
+"tur": "Ören Yeri",
+"kelime": 39,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:50Z"
+},
+{
+"sid": "Y540",
+"ad": "Aslantaş ve Yılantaş Frig Anıtları",
+"il": "Afyonkarahisar",
+"tur": "Ören Yeri",
+"kelime": 39,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:50Z"
+},
+{
+"sid": "Y563",
+"ad": "Toprakkale (Rusahinili)",
+"il": "Van",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 39,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:50Z"
+},
+{
+"sid": "Y564",
+"ad": "Anzaf Kaleleri",
+"il": "Van",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 39,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:50Z"
+},
+{
+"sid": "Y569",
+"ad": "Hamaxia Antik Kenti",
+"il": "Antalya",
+"tur": "Ören Yeri",
+"kelime": 39,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:50Z"
+},
+{
+"sid": "Y578",
+"ad": "Gavurkalesi Hitit Anıtı",
+"il": "Ankara",
+"tur": "Ören Yeri",
+"kelime": 39,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:50Z"
+},
+{
+"sid": "Y598",
+"ad": "Meydancık Kalesi (Kirşu)",
+"il": "Mersin",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 39,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:50Z"
+},
+{
+"sid": "Y624",
+"ad": "Porsuk (Zeyve Höyük)",
+"il": "Niğde",
+"tur": "Ören Yeri",
+"kelime": 39,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:50Z"
+},
+{
+"sid": "Y647",
+"ad": "Kayalıpınar (Şamuha)",
+"il": "Sivas",
+"tur": "Ören Yeri",
+"kelime": 39,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:50Z"
+},
+{
+"sid": "Y663",
+"ad": "Vrysi (Ayios Epiktitos) Neolitik Yerleşimi",
+"il": "Girne",
+"tur": "Ören Yeri",
+"kelime": 39,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:50Z"
+},
+{
+"sid": "Y726",
+"ad": "Mardin Ulu Camii",
+"il": "Mardin",
+"tur": "Dini Yapı",
+"kelime": 39,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:50Z"
+},
+{
+"sid": "Y732",
+"ad": "Şifaiye Medresesi",
+"il": "Sivas",
+"tur": "Dini Yapı",
+"kelime": 39,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:50Z"
+},
+{
+"sid": "Y760",
+"ad": "Yıldırım Bayezid Külliyesi",
+"il": "Bursa",
+"tur": "Dini Yapı",
+"kelime": 39,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:50Z"
+},
+{
+"sid": "Y800",
+"ad": "Eshab-ı Kehf Mağarası (Tarsus)",
+"il": "Mersin",
+"tur": "Dini Yapı",
+"kelime": 39,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:50Z"
+},
+{
+"sid": "Y801",
+"ad": "Adana Ulu Camii",
+"il": "Adana",
+"tur": "Dini Yapı",
+"kelime": 39,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:50Z"
+},
+{
+"sid": "Y813",
+"ad": "Birgi Ulu Camii",
+"il": "İzmir",
+"tur": "Dini Yapı",
+"kelime": 39,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:50Z"
+},
+{
+"sid": "Y833",
+"ad": "Kesikköprü Hanı",
+"il": "Kırşehir",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 39,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:50Z"
+},
+{
+"sid": "Y850",
+"ad": "Gebze Çoban Mustafa Paşa Külliyesi",
+"il": "Kocaeli",
+"tur": "Dini Yapı",
+"kelime": 39,
+"is": "genislet",
+"tarih": "2026-12-17T21:19:50Z"
 }
 ]
 }
