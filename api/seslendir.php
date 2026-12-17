@@ -107,6 +107,7 @@ function synth(string $text, string $lang): ?string {
         return $mp3;
     }
     $lc = $LANGS[$lang];
+    if ($lang === 'tr') { require_once __DIR__ . '/_okunus.php'; $text = tr_okunus($text); }   // okunuş metni: sayılar, MÖ/MS, UNESCO
     foreach (chunks($text, $lang === 'hi' || $lang === 'zh' ? 1500 : 3800) as $c) {
         [$code, $res] = http_post(
             'https://texttospeech.googleapis.com/v1/text:synthesize',
