@@ -2,182 +2,6 @@
 "aciklama": "Açıklama tamamlama kuyruğu (17 Ara 2026). Sırayla işlenir; bitenler tamamlanan listesine eklenir.",
 "kuyruk": [
 {
-"sid": "Y590",
-"ad": "Helenopolis Antik Kenti",
-"il": "Yalova",
-"tur": "Ören Yeri",
-"kelime": 37,
-"is": "genislet"
-},
-{
-"sid": "Y594",
-"ad": "Bathonea Antik Yerleşimi",
-"il": "İstanbul",
-"tur": "Ören Yeri",
-"kelime": 37,
-"is": "genislet"
-},
-{
-"sid": "Y612",
-"ad": "Sayburç",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri",
-"kelime": 37,
-"is": "genislet"
-},
-{
-"sid": "Y617",
-"ad": "Synnada Antik Kenti",
-"il": "Afyonkarahisar",
-"tur": "Ören Yeri",
-"kelime": 37,
-"is": "genislet"
-},
-{
-"sid": "Y676",
-"ad": "Lidar Höyük",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri",
-"kelime": 37,
-"is": "genislet"
-},
-{
-"sid": "Y684",
-"ad": "Pygela Antik Kenti",
-"il": "Aydın",
-"tur": "Ören Yeri",
-"kelime": 37,
-"is": "genislet"
-},
-{
-"sid": "Y753",
-"ad": "Beyazıt Camii",
-"il": "İstanbul",
-"tur": "Dini Yapı",
-"kelime": 37,
-"is": "genislet"
-},
-{
-"sid": "Y754",
-"ad": "Nuruosmaniye Camii",
-"il": "İstanbul",
-"tur": "Dini Yapı",
-"kelime": 37,
-"is": "genislet"
-},
-{
-"sid": "Y795",
-"ad": "Behram Paşa Camii",
-"il": "Diyarbakır",
-"tur": "Dini Yapı",
-"kelime": 37,
-"is": "genislet"
-},
-{
-"sid": "Y799",
-"ad": "Kemah Kalesi",
-"il": "Erzincan",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 37,
-"is": "genislet"
-},
-{
-"sid": "Y809",
-"ad": "Martinengo Burcu",
-"il": "Gazimağusa",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 37,
-"is": "genislet"
-},
-{
-"sid": "Y812",
-"ad": "Manisa Ulu Camii",
-"il": "Manisa",
-"tur": "Dini Yapı",
-"kelime": 37,
-"is": "genislet"
-},
-{
-"sid": "Y819",
-"ad": "Lüleburgaz Sokullu Mehmet Paşa Külliyesi",
-"il": "Kırklareli",
-"tur": "Dini Yapı",
-"kelime": 37,
-"is": "genislet"
-},
-{
-"sid": "Y828",
-"ad": "Kırkgöz Han",
-"il": "Antalya",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 37,
-"is": "genislet"
-},
-{
-"sid": "Y862",
-"ad": "El Aman Hanı",
-"il": "Bitlis",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 37,
-"is": "genislet"
-},
-{
-"sid": "Y892",
-"ad": "Yelmaniye Camii",
-"il": "Tunceli",
-"tur": "Dini Yapı",
-"kelime": 37,
-"is": "genislet"
-},
-{
-"sid": "Y079",
-"ad": "CerModern",
-"il": "Ankara",
-"tur": "Müze",
-"kelime": 38,
-"is": "genislet"
-},
-{
-"sid": "Y082",
-"ad": "Hava Kuvvetleri Müzesi",
-"il": "Ankara",
-"tur": "Müze",
-"kelime": 38,
-"is": "genislet"
-},
-{
-"sid": "Y090",
-"ad": "Beypazarı Yaşayan Müze",
-"il": "Ankara",
-"tur": "Müze",
-"kelime": 38,
-"is": "genislet"
-},
-{
-"sid": "Y091",
-"ad": "Tofaş Anadolu Arabaları Müzesi",
-"il": "Bursa",
-"tur": "Müze",
-"kelime": 38,
-"is": "genislet"
-},
-{
-"sid": "Y098",
-"ad": "Çağdaş Cam Sanatları Müzesi",
-"il": "Eskişehir",
-"tur": "Müze",
-"kelime": 38,
-"is": "genislet"
-},
-{
-"sid": "Y100",
-"ad": "Yılmaz Büyükerşen Balmumu Heykeller Müzesi",
-"il": "Eskişehir",
-"tur": "Müze",
-"kelime": 38,
-"is": "genislet"
-},
-{
 "sid": "Y103",
 "ad": "İnönü Savaşları Karargâh Müzesi",
 "il": "Eskişehir",
@@ -8170,6 +7994,204 @@
 "kelime": 37,
 "is": "genislet",
 "tarih": "2026-12-17T21:00:04Z"
+},
+{
+"sid": "Y590",
+"ad": "Helenopolis Antik Kenti",
+"il": "Yalova",
+"tur": "Ören Yeri",
+"kelime": 37,
+"is": "genislet",
+"tarih": "2026-12-17T21:00:06Z"
+},
+{
+"sid": "Y594",
+"ad": "Bathonea Antik Yerleşimi",
+"il": "İstanbul",
+"tur": "Ören Yeri",
+"kelime": 37,
+"is": "genislet",
+"tarih": "2026-12-17T21:00:06Z"
+},
+{
+"sid": "Y612",
+"ad": "Sayburç",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"kelime": 37,
+"is": "genislet",
+"tarih": "2026-12-17T21:00:06Z"
+},
+{
+"sid": "Y617",
+"ad": "Synnada Antik Kenti",
+"il": "Afyonkarahisar",
+"tur": "Ören Yeri",
+"kelime": 37,
+"is": "genislet",
+"tarih": "2026-12-17T21:00:06Z"
+},
+{
+"sid": "Y676",
+"ad": "Lidar Höyük",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"kelime": 37,
+"is": "genislet",
+"tarih": "2026-12-17T21:00:06Z"
+},
+{
+"sid": "Y684",
+"ad": "Pygela Antik Kenti",
+"il": "Aydın",
+"tur": "Ören Yeri",
+"kelime": 37,
+"is": "genislet",
+"tarih": "2026-12-17T21:00:06Z"
+},
+{
+"sid": "Y753",
+"ad": "Beyazıt Camii",
+"il": "İstanbul",
+"tur": "Dini Yapı",
+"kelime": 37,
+"is": "genislet",
+"tarih": "2026-12-17T21:00:06Z"
+},
+{
+"sid": "Y754",
+"ad": "Nuruosmaniye Camii",
+"il": "İstanbul",
+"tur": "Dini Yapı",
+"kelime": 37,
+"is": "genislet",
+"tarih": "2026-12-17T21:00:06Z"
+},
+{
+"sid": "Y795",
+"ad": "Behram Paşa Camii",
+"il": "Diyarbakır",
+"tur": "Dini Yapı",
+"kelime": 37,
+"is": "genislet",
+"tarih": "2026-12-17T21:00:06Z"
+},
+{
+"sid": "Y799",
+"ad": "Kemah Kalesi",
+"il": "Erzincan",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 37,
+"is": "genislet",
+"tarih": "2026-12-17T21:00:06Z"
+},
+{
+"sid": "Y809",
+"ad": "Martinengo Burcu",
+"il": "Gazimağusa",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 37,
+"is": "genislet",
+"tarih": "2026-12-17T21:00:06Z"
+},
+{
+"sid": "Y812",
+"ad": "Manisa Ulu Camii",
+"il": "Manisa",
+"tur": "Dini Yapı",
+"kelime": 37,
+"is": "genislet",
+"tarih": "2026-12-17T21:00:06Z"
+},
+{
+"sid": "Y819",
+"ad": "Lüleburgaz Sokullu Mehmet Paşa Külliyesi",
+"il": "Kırklareli",
+"tur": "Dini Yapı",
+"kelime": 37,
+"is": "genislet",
+"tarih": "2026-12-17T21:00:06Z"
+},
+{
+"sid": "Y828",
+"ad": "Kırkgöz Han",
+"il": "Antalya",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 37,
+"is": "genislet",
+"tarih": "2026-12-17T21:00:06Z"
+},
+{
+"sid": "Y862",
+"ad": "El Aman Hanı",
+"il": "Bitlis",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 37,
+"is": "genislet",
+"tarih": "2026-12-17T21:00:06Z"
+},
+{
+"sid": "Y892",
+"ad": "Yelmaniye Camii",
+"il": "Tunceli",
+"tur": "Dini Yapı",
+"kelime": 37,
+"is": "genislet",
+"tarih": "2026-12-17T21:00:06Z"
+},
+{
+"sid": "Y079",
+"ad": "CerModern",
+"il": "Ankara",
+"tur": "Müze",
+"kelime": 38,
+"is": "genislet",
+"tarih": "2026-12-17T21:00:06Z"
+},
+{
+"sid": "Y082",
+"ad": "Hava Kuvvetleri Müzesi",
+"il": "Ankara",
+"tur": "Müze",
+"kelime": 38,
+"is": "genislet",
+"tarih": "2026-12-17T21:00:06Z"
+},
+{
+"sid": "Y090",
+"ad": "Beypazarı Yaşayan Müze",
+"il": "Ankara",
+"tur": "Müze",
+"kelime": 38,
+"is": "genislet",
+"tarih": "2026-12-17T21:00:06Z"
+},
+{
+"sid": "Y091",
+"ad": "Tofaş Anadolu Arabaları Müzesi",
+"il": "Bursa",
+"tur": "Müze",
+"kelime": 38,
+"is": "genislet",
+"tarih": "2026-12-17T21:00:06Z"
+},
+{
+"sid": "Y098",
+"ad": "Çağdaş Cam Sanatları Müzesi",
+"il": "Eskişehir",
+"tur": "Müze",
+"kelime": 38,
+"is": "genislet",
+"tarih": "2026-12-17T21:00:06Z"
+},
+{
+"sid": "Y100",
+"ad": "Yılmaz Büyükerşen Balmumu Heykeller Müzesi",
+"il": "Eskişehir",
+"tur": "Müze",
+"kelime": 38,
+"is": "genislet",
+"tarih": "2026-12-17T21:00:06Z"
 }
 ]
 }
