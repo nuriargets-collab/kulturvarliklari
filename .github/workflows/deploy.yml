@@ -35,6 +35,8 @@ jobs:
         run: python3 .github/scripts/durum_uygula.py
       - name: Rota sayfalarında kapalı duraklar (durum.json)
         run: python3 .github/scripts/rota_durum.py
+      - name: Kısa karar blokları (.github/ek_bloklar.json)
+        run: python3 .github/scripts/ek_bloklar.py
       - name: Taşın Dili / Suyun İzinde bağlantıları
         run: python3 .github/scripts/kesif_uygula.py
       - name: SSS dönem cümleleri (8 dil)
