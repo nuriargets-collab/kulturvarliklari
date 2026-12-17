@@ -2,182 +2,6 @@
 "aciklama": "Açıklama tamamlama kuyruğu (17 Ara 2026). Sırayla işlenir; bitenler tamamlanan listesine eklenir.",
 "kuyruk": [
 {
-"sid": "Y516",
-"ad": "Gargara Antik Kenti",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"kelime": 30,
-"is": "genislet"
-},
-{
-"sid": "Y568",
-"ad": "Nagidos Antik Kenti",
-"il": "Mersin",
-"tur": "Ören Yeri",
-"kelime": 30,
-"is": "genislet"
-},
-{
-"sid": "Y589",
-"ad": "Skepsis Antik Kenti",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"kelime": 30,
-"is": "genislet"
-},
-{
-"sid": "Y619",
-"ad": "Prymnessos Antik Kenti",
-"il": "Afyonkarahisar",
-"tur": "Ören Yeri",
-"kelime": 30,
-"is": "genislet"
-},
-{
-"sid": "Y629",
-"ad": "Polemonion Antik Kenti",
-"il": "Ordu",
-"tur": "Ören Yeri",
-"kelime": 30,
-"is": "genislet"
-},
-{
-"sid": "Y660",
-"ad": "Haho Manastırı",
-"il": "Erzurum",
-"tur": "Dini Yapı",
-"kelime": 30,
-"is": "genislet"
-},
-{
-"sid": "Y668",
-"ad": "Yarımburgaz Mağarası",
-"il": "İstanbul",
-"tur": "Ören Yeri",
-"kelime": 30,
-"is": "genislet"
-},
-{
-"sid": "Y820",
-"ad": "Emir Bayındır Kümbeti",
-"il": "Bitlis",
-"tur": "Dini Yapı",
-"kelime": 30,
-"is": "genislet"
-},
-{
-"sid": "Y514",
-"ad": "Elaia Antik Kenti",
-"il": "İzmir",
-"tur": "Ören Yeri",
-"kelime": 31,
-"is": "genislet"
-},
-{
-"sid": "Y518",
-"ad": "Epiphaneia Antik Kenti",
-"il": "Hatay",
-"tur": "Ören Yeri",
-"kelime": 31,
-"is": "genislet"
-},
-{
-"sid": "Y538",
-"ad": "Finik Kalesi ve Kaya Kabartmaları",
-"il": "Şırnak",
-"tur": "Ören Yeri",
-"kelime": 31,
-"is": "genislet"
-},
-{
-"sid": "Y551",
-"ad": "Laertes Antik Kenti",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"kelime": 31,
-"is": "genislet"
-},
-{
-"sid": "Y557",
-"ad": "Priapos Antik Kenti",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"kelime": 31,
-"is": "genislet"
-},
-{
-"sid": "Y571",
-"ad": "Pogla Antik Kenti",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"kelime": 31,
-"is": "genislet"
-},
-{
-"sid": "Y591",
-"ad": "Kios Antik Kenti",
-"il": "Bursa",
-"tur": "Ören Yeri",
-"kelime": 31,
-"is": "genislet"
-},
-{
-"sid": "Y817",
-"ad": "Nasrullah Camii",
-"il": "Kastamonu",
-"tur": "Dini Yapı",
-"kelime": 31,
-"is": "genislet"
-},
-{
-"sid": "Y602",
-"ad": "Ziyaret Tepe (Tuşhan)",
-"il": "Diyarbakır",
-"tur": "Ören Yeri",
-"kelime": 32,
-"is": "genislet"
-},
-{
-"sid": "Y608",
-"ad": "Podalia Antik Kenti",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"kelime": 32,
-"is": "genislet"
-},
-{
-"sid": "Y616",
-"ad": "Kolybrassos Antik Kenti",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"kelime": 32,
-"is": "genislet"
-},
-{
-"sid": "Y625",
-"ad": "Aphrodision Antik Kenti",
-"il": "Gazimağusa",
-"tur": "Ören Yeri",
-"kelime": 32,
-"is": "genislet"
-},
-{
-"sid": "Y626",
-"ad": "Niksar Kalesi (Kabeira-Neokaisareia)",
-"il": "Tokat",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 32,
-"is": "genislet"
-},
-{
-"sid": "Y634",
-"ad": "Aphrodisias (Kilikya) Antik Kenti",
-"il": "Mersin",
-"tur": "Ören Yeri",
-"kelime": 32,
-"is": "genislet"
-},
-{
 "sid": "Y635",
 "ad": "Seleukeia Sidera Antik Kenti",
 "il": "Isparta",
@@ -8390,5 +8214,204 @@
 "tarih": "2026-12-17T20:29:44Z"
 }
 ],
-"isleniyor": []
+"isleniyor": [
+{
+"sid": "Y516",
+"ad": "Gargara Antik Kenti",
+"il": "Çanakkale",
+"tur": "Ören Yeri",
+"kelime": 30,
+"is": "genislet",
+"tarih": "2026-12-17T20:31:39Z"
+},
+{
+"sid": "Y568",
+"ad": "Nagidos Antik Kenti",
+"il": "Mersin",
+"tur": "Ören Yeri",
+"kelime": 30,
+"is": "genislet",
+"tarih": "2026-12-17T20:31:39Z"
+},
+{
+"sid": "Y589",
+"ad": "Skepsis Antik Kenti",
+"il": "Çanakkale",
+"tur": "Ören Yeri",
+"kelime": 30,
+"is": "genislet",
+"tarih": "2026-12-17T20:31:39Z"
+},
+{
+"sid": "Y619",
+"ad": "Prymnessos Antik Kenti",
+"il": "Afyonkarahisar",
+"tur": "Ören Yeri",
+"kelime": 30,
+"is": "genislet",
+"tarih": "2026-12-17T20:31:39Z"
+},
+{
+"sid": "Y629",
+"ad": "Polemonion Antik Kenti",
+"il": "Ordu",
+"tur": "Ören Yeri",
+"kelime": 30,
+"is": "genislet",
+"tarih": "2026-12-17T20:31:39Z"
+},
+{
+"sid": "Y660",
+"ad": "Haho Manastırı",
+"il": "Erzurum",
+"tur": "Dini Yapı",
+"kelime": 30,
+"is": "genislet",
+"tarih": "2026-12-17T20:31:39Z"
+},
+{
+"sid": "Y668",
+"ad": "Yarımburgaz Mağarası",
+"il": "İstanbul",
+"tur": "Ören Yeri",
+"kelime": 30,
+"is": "genislet",
+"tarih": "2026-12-17T20:31:39Z"
+},
+{
+"sid": "Y820",
+"ad": "Emir Bayındır Kümbeti",
+"il": "Bitlis",
+"tur": "Dini Yapı",
+"kelime": 30,
+"is": "genislet",
+"tarih": "2026-12-17T20:31:39Z"
+},
+{
+"sid": "Y514",
+"ad": "Elaia Antik Kenti",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"kelime": 31,
+"is": "genislet",
+"tarih": "2026-12-17T20:31:39Z"
+},
+{
+"sid": "Y518",
+"ad": "Epiphaneia Antik Kenti",
+"il": "Hatay",
+"tur": "Ören Yeri",
+"kelime": 31,
+"is": "genislet",
+"tarih": "2026-12-17T20:31:39Z"
+},
+{
+"sid": "Y538",
+"ad": "Finik Kalesi ve Kaya Kabartmaları",
+"il": "Şırnak",
+"tur": "Ören Yeri",
+"kelime": 31,
+"is": "genislet",
+"tarih": "2026-12-17T20:31:39Z"
+},
+{
+"sid": "Y551",
+"ad": "Laertes Antik Kenti",
+"il": "Antalya",
+"tur": "Ören Yeri",
+"kelime": 31,
+"is": "genislet",
+"tarih": "2026-12-17T20:31:39Z"
+},
+{
+"sid": "Y557",
+"ad": "Priapos Antik Kenti",
+"il": "Çanakkale",
+"tur": "Ören Yeri",
+"kelime": 31,
+"is": "genislet",
+"tarih": "2026-12-17T20:31:39Z"
+},
+{
+"sid": "Y571",
+"ad": "Pogla Antik Kenti",
+"il": "Antalya",
+"tur": "Ören Yeri",
+"kelime": 31,
+"is": "genislet",
+"tarih": "2026-12-17T20:31:39Z"
+},
+{
+"sid": "Y591",
+"ad": "Kios Antik Kenti",
+"il": "Bursa",
+"tur": "Ören Yeri",
+"kelime": 31,
+"is": "genislet",
+"tarih": "2026-12-17T20:31:39Z"
+},
+{
+"sid": "Y817",
+"ad": "Nasrullah Camii",
+"il": "Kastamonu",
+"tur": "Dini Yapı",
+"kelime": 31,
+"is": "genislet",
+"tarih": "2026-12-17T20:31:39Z"
+},
+{
+"sid": "Y602",
+"ad": "Ziyaret Tepe (Tuşhan)",
+"il": "Diyarbakır",
+"tur": "Ören Yeri",
+"kelime": 32,
+"is": "genislet",
+"tarih": "2026-12-17T20:31:39Z"
+},
+{
+"sid": "Y608",
+"ad": "Podalia Antik Kenti",
+"il": "Antalya",
+"tur": "Ören Yeri",
+"kelime": 32,
+"is": "genislet",
+"tarih": "2026-12-17T20:31:39Z"
+},
+{
+"sid": "Y616",
+"ad": "Kolybrassos Antik Kenti",
+"il": "Antalya",
+"tur": "Ören Yeri",
+"kelime": 32,
+"is": "genislet",
+"tarih": "2026-12-17T20:31:39Z"
+},
+{
+"sid": "Y625",
+"ad": "Aphrodision Antik Kenti",
+"il": "Gazimağusa",
+"tur": "Ören Yeri",
+"kelime": 32,
+"is": "genislet",
+"tarih": "2026-12-17T20:31:39Z"
+},
+{
+"sid": "Y626",
+"ad": "Niksar Kalesi (Kabeira-Neokaisareia)",
+"il": "Tokat",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 32,
+"is": "genislet",
+"tarih": "2026-12-17T20:31:39Z"
+},
+{
+"sid": "Y634",
+"ad": "Aphrodisias (Kilikya) Antik Kenti",
+"il": "Mersin",
+"tur": "Ören Yeri",
+"kelime": 32,
+"is": "genislet",
+"tarih": "2026-12-17T20:31:39Z"
+}
+]
 }
