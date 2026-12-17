@@ -9122,183 +9122,7 @@
 "tur": "Akarsu"
 }
 ],
-"isleniyor": [
-{
-"sid": "Y1599",
-"ad": "Adnan Menderes Demokrasi Müzesi",
-"il": "Aydın",
-"tur": "Müze",
-"zaman": "2026-12-17T22:33"
-},
-{
-"sid": "Y1667",
-"ad": "Ayla Adanalı Oyuncak Müzesi",
-"il": "Aydın",
-"tur": "Müze",
-"zaman": "2026-12-17T22:33"
-},
-{
-"sid": "TAM02",
-"ad": "Taksiyarhis Anıt Müzesi",
-"il": "Balıkesir",
-"tur": "Müze",
-"zaman": "2026-12-17T22:33"
-},
-{
-"sid": "BAM01",
-"ad": "Bayburt Baksı Müzesi",
-"il": "Bayburt",
-"tur": "Müze",
-"zaman": "2026-12-17T22:33"
-},
-{
-"sid": "Y1644",
-"ad": "Kenan Yavuz Etnografya Müzesi",
-"il": "Bayburt",
-"tur": "Müze",
-"zaman": "2026-12-17T22:33"
-},
-{
-"sid": "DTM02",
-"ad": "Doğa Tarihi Müzesi",
-"il": "Burdur",
-"tur": "Müze",
-"zaman": "2026-12-17T22:33"
-},
-{
-"sid": "Y1671",
-"ad": "Taşoda Konağı (Yaşayan Miras Müzesi)",
-"il": "Burdur",
-"tur": "Müze",
-"zaman": "2026-12-17T22:33"
-},
-{
-"sid": "Y1602",
-"ad": "Bursa Göç Tarihi Müzesi",
-"il": "Bursa",
-"tur": "Müze",
-"zaman": "2026-12-17T22:33"
-},
-{
-"sid": "Y1614",
-"ad": "Bursa Ormancılık Müzesi",
-"il": "Bursa",
-"tur": "Müze",
-"zaman": "2026-12-17T22:33"
-},
-{
-"sid": "BTI02",
-"ad": "Bursa Türk İslam Eserleri Müzesi",
-"il": "Bursa",
-"tur": "Müze",
-"zaman": "2026-12-17T22:33"
-},
-{
-"sid": "Y1615",
-"ad": "Celal Bayar Müzesi (Umurbey)",
-"il": "Bursa",
-"tur": "Müze",
-"zaman": "2026-12-17T22:33"
-},
-{
-"sid": "Y1487",
-"ad": "Hüsnü Züber Evi",
-"il": "Bursa",
-"tur": "Müze",
-"zaman": "2026-12-17T22:33"
-},
-{
-"sid": "Y1491",
-"ad": "Karagöz Müzesi (Bursa)",
-"il": "Bursa",
-"tur": "Müze",
-"zaman": "2026-12-17T22:33"
-},
-{
-"sid": "Y1613",
-"ad": "Merinos Tekstil Sanayi Müzesi",
-"il": "Bursa",
-"tur": "Müze",
-"zaman": "2026-12-17T22:33"
-},
-{
-"sid": "Y1702",
-"ad": "Mysia (Nilüfer Belediyesi) Fotoğraf Müzesi",
-"il": "Bursa",
-"tur": "Müze",
-"zaman": "2026-12-17T22:33"
-},
-{
-"sid": "INH02",
-"ad": "Nilüfer Hatun İmareti Türk İslam Eserleri Müzesi",
-"il": "Bursa",
-"tur": "Müze",
-"zaman": "2026-12-17T22:33"
-},
-{
-"sid": "Y1603",
-"ad": "Panorama 1326 Bursa Fetih Müzesi",
-"il": "Bursa",
-"tur": "Müze",
-"zaman": "2026-12-17T22:33"
-},
-{
-"sid": "Y091",
-"ad": "Tofaş Anadolu Arabaları Müzesi",
-"il": "Bursa",
-"tur": "Müze",
-"zaman": "2026-12-17T22:33"
-},
-{
-"sid": "Y1490",
-"ad": "Uluumay Osmanlı Halk Kıyafetleri ve Takıları Müzesi",
-"il": "Bursa",
-"tur": "Müze",
-"zaman": "2026-12-17T22:33"
-},
-{
-"sid": "Y1656",
-"ad": "Keşan Kent Müzesi",
-"il": "Edirne",
-"tur": "Müze",
-"zaman": "2026-12-17T22:33"
-},
-{
-"sid": "Y203",
-"ad": "Sultan II. Bayezid Külliyesi Sağlık Müzesi",
-"il": "Edirne",
-"tur": "Müze",
-"zaman": "2026-12-17T22:33"
-},
-{
-"sid": "EIE02",
-"ad": "Türk İslam Eserleri Müzesi",
-"il": "Edirne",
-"tur": "Müze",
-"zaman": "2026-12-17T22:33"
-},
-{
-"sid": "Y408",
-"ad": "İlhan Koman Heykel ve Resim Müzesi",
-"il": "Edirne",
-"tur": "Müze",
-"zaman": "2026-12-17T22:33"
-},
-{
-"sid": "Y1712",
-"ad": "Kahve Fincanı Müzesi (Harput)",
-"il": "Elazığ",
-"tur": "Müze",
-"zaman": "2026-12-17T22:33"
-},
-{
-"sid": "Y373",
-"ad": "Ali Demirsoy Doğal Tarih Müzesi",
-"il": "Erzincan",
-"tur": "Müze",
-"zaman": "2026-12-17T22:33"
-}
-],
+"isleniyor": [],
 "tamamlanan": [
 {
 "sid": "Y1452",
@@ -9528,6 +9352,231 @@
 "zaman": "2026-12-17T20:46:14Z",
 "bitti": "2026-12-17T20:55:19Z",
 "dosya": "gz002"
+},
+{
+"sid": "Y1599",
+"ad": "Adnan Menderes Demokrasi Müzesi",
+"il": "Aydın",
+"tur": "Müze",
+"zaman": "2026-12-17T22:33",
+"bitti": "2026-12-17T22:44:15Z",
+"dosya": "gz003"
+},
+{
+"sid": "Y1667",
+"ad": "Ayla Adanalı Oyuncak Müzesi",
+"il": "Aydın",
+"tur": "Müze",
+"zaman": "2026-12-17T22:33",
+"bitti": "2026-12-17T22:44:15Z",
+"dosya": "gz003"
+},
+{
+"sid": "TAM02",
+"ad": "Taksiyarhis Anıt Müzesi",
+"il": "Balıkesir",
+"tur": "Müze",
+"zaman": "2026-12-17T22:33",
+"bitti": "2026-12-17T22:44:15Z",
+"dosya": "gz003"
+},
+{
+"sid": "BAM01",
+"ad": "Bayburt Baksı Müzesi",
+"il": "Bayburt",
+"tur": "Müze",
+"zaman": "2026-12-17T22:33",
+"bitti": "2026-12-17T22:44:15Z",
+"dosya": "gz003"
+},
+{
+"sid": "Y1644",
+"ad": "Kenan Yavuz Etnografya Müzesi",
+"il": "Bayburt",
+"tur": "Müze",
+"zaman": "2026-12-17T22:33",
+"bitti": "2026-12-17T22:44:15Z",
+"dosya": "gz003"
+},
+{
+"sid": "DTM02",
+"ad": "Doğa Tarihi Müzesi",
+"il": "Burdur",
+"tur": "Müze",
+"zaman": "2026-12-17T22:33",
+"bitti": "2026-12-17T22:44:15Z",
+"dosya": "gz003"
+},
+{
+"sid": "Y1671",
+"ad": "Taşoda Konağı (Yaşayan Miras Müzesi)",
+"il": "Burdur",
+"tur": "Müze",
+"zaman": "2026-12-17T22:33",
+"bitti": "2026-12-17T22:44:15Z",
+"dosya": "gz003"
+},
+{
+"sid": "Y1602",
+"ad": "Bursa Göç Tarihi Müzesi",
+"il": "Bursa",
+"tur": "Müze",
+"zaman": "2026-12-17T22:33",
+"bitti": "2026-12-17T22:44:15Z",
+"dosya": "gz003"
+},
+{
+"sid": "Y1614",
+"ad": "Bursa Ormancılık Müzesi",
+"il": "Bursa",
+"tur": "Müze",
+"zaman": "2026-12-17T22:33",
+"bitti": "2026-12-17T22:44:15Z",
+"dosya": "gz003"
+},
+{
+"sid": "BTI02",
+"ad": "Bursa Türk İslam Eserleri Müzesi",
+"il": "Bursa",
+"tur": "Müze",
+"zaman": "2026-12-17T22:33",
+"bitti": "2026-12-17T22:44:15Z",
+"dosya": "gz003"
+},
+{
+"sid": "Y1615",
+"ad": "Celal Bayar Müzesi (Umurbey)",
+"il": "Bursa",
+"tur": "Müze",
+"zaman": "2026-12-17T22:33",
+"bitti": "2026-12-17T22:44:15Z",
+"dosya": "gz003"
+},
+{
+"sid": "Y1487",
+"ad": "Hüsnü Züber Evi",
+"il": "Bursa",
+"tur": "Müze",
+"zaman": "2026-12-17T22:33",
+"bitti": "2026-12-17T22:44:15Z",
+"dosya": "gz003"
+},
+{
+"sid": "Y1491",
+"ad": "Karagöz Müzesi (Bursa)",
+"il": "Bursa",
+"tur": "Müze",
+"zaman": "2026-12-17T22:33",
+"bitti": "2026-12-17T22:44:15Z",
+"dosya": "gz003"
+},
+{
+"sid": "Y1613",
+"ad": "Merinos Tekstil Sanayi Müzesi",
+"il": "Bursa",
+"tur": "Müze",
+"zaman": "2026-12-17T22:33",
+"bitti": "2026-12-17T22:44:15Z",
+"dosya": "gz003"
+},
+{
+"sid": "Y1702",
+"ad": "Mysia (Nilüfer Belediyesi) Fotoğraf Müzesi",
+"il": "Bursa",
+"tur": "Müze",
+"zaman": "2026-12-17T22:33",
+"bitti": "2026-12-17T22:44:15Z",
+"dosya": "gz003"
+},
+{
+"sid": "INH02",
+"ad": "Nilüfer Hatun İmareti Türk İslam Eserleri Müzesi",
+"il": "Bursa",
+"tur": "Müze",
+"zaman": "2026-12-17T22:33",
+"bitti": "2026-12-17T22:44:15Z",
+"dosya": "gz003"
+},
+{
+"sid": "Y1603",
+"ad": "Panorama 1326 Bursa Fetih Müzesi",
+"il": "Bursa",
+"tur": "Müze",
+"zaman": "2026-12-17T22:33",
+"bitti": "2026-12-17T22:44:15Z",
+"dosya": "gz003"
+},
+{
+"sid": "Y091",
+"ad": "Tofaş Anadolu Arabaları Müzesi",
+"il": "Bursa",
+"tur": "Müze",
+"zaman": "2026-12-17T22:33",
+"bitti": "2026-12-17T22:44:15Z",
+"dosya": "gz003"
+},
+{
+"sid": "Y1490",
+"ad": "Uluumay Osmanlı Halk Kıyafetleri ve Takıları Müzesi",
+"il": "Bursa",
+"tur": "Müze",
+"zaman": "2026-12-17T22:33",
+"bitti": "2026-12-17T22:44:15Z",
+"dosya": "gz003"
+},
+{
+"sid": "Y1656",
+"ad": "Keşan Kent Müzesi",
+"il": "Edirne",
+"tur": "Müze",
+"zaman": "2026-12-17T22:33",
+"bitti": "2026-12-17T22:44:15Z",
+"dosya": "gz003"
+},
+{
+"sid": "Y203",
+"ad": "Sultan II. Bayezid Külliyesi Sağlık Müzesi",
+"il": "Edirne",
+"tur": "Müze",
+"zaman": "2026-12-17T22:33",
+"bitti": "2026-12-17T22:44:15Z",
+"dosya": "gz003"
+},
+{
+"sid": "EIE02",
+"ad": "Türk İslam Eserleri Müzesi",
+"il": "Edirne",
+"tur": "Müze",
+"zaman": "2026-12-17T22:33",
+"bitti": "2026-12-17T22:44:15Z",
+"dosya": "gz003"
+},
+{
+"sid": "Y408",
+"ad": "İlhan Koman Heykel ve Resim Müzesi",
+"il": "Edirne",
+"tur": "Müze",
+"zaman": "2026-12-17T22:33",
+"bitti": "2026-12-17T22:44:15Z",
+"dosya": "gz003"
+},
+{
+"sid": "Y1712",
+"ad": "Kahve Fincanı Müzesi (Harput)",
+"il": "Elazığ",
+"tur": "Müze",
+"zaman": "2026-12-17T22:33",
+"bitti": "2026-12-17T22:44:15Z",
+"dosya": "gz003"
+},
+{
+"sid": "Y373",
+"ad": "Ali Demirsoy Doğal Tarih Müzesi",
+"il": "Erzincan",
+"tur": "Müze",
+"zaman": "2026-12-17T22:33",
+"bitti": "2026-12-17T22:44:15Z",
+"dosya": "gz003"
 }
 ],
 "zaman_kagidi_kuyruk": [],
