@@ -85,3 +85,10 @@ Eski sitegen/gen.py ortam sıfırlanınca kayboldu (GitHub'da hiç yoktu). Bu da
 - 16 Ara: il sayfası rota bandı, dönem ve ilçe filtresi (ic.js). Yer ekleyince/dönem-konum değişince: python3 .github/scripts/donem_uret.py (donem.json + ilce.json). ds.css/app.js değişince Cloudflare purge.
 
 - 16 Ara: 3. tur uzatma (g/uzat3.py): Kyzikos, Selge, Nikomedia, Sillyon, Pompeiopolis. Pompeiopolis metni güncellendi: kazılar 2024ten beri Karabük Ün. (Geleceğe Miras); 2026 bazilika mozaiği. Sayaç raporu okunamadı (bilgisayar bağlı değildi); seçim en kısa metinli tanınmış antik kentlerden.
+
+## Kalıcı metin kuralları (17 Ara 2026, kullanıcı kararı)
+- Geriye dönük toplu değişiklik yok: mevcutlar BİR KEZ düzeltiliyor (tamamlama_kuyrugu.json, hikaye_kuyrugu.json; saatlik görevler), kurala uyanlara dokunulmuyor.
+- Yeni yer: açıklama 60–200 kelime (hedef 100–160), 8 dil. ekle76.py kural dışı kaydı reddeder.
+- Zamanda yolculuk hikâyesi: 50–200 kelime, yerin önemine göre (HIKAYE.md).
+- Mevcut sayfaların başlık/meta/JSON-LD/URL'si değiştirilmez (SEO).
+- Türkçe seste sayılar/MÖ/MS/UNESCO api/_okunus.php ile okunur (yalnız yeni üretilen sesler).
