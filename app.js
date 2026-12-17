@@ -586,7 +586,7 @@
           playUrl(ROOT + MP3[lang], my, function () {
             if (ttsOff()) { speak(); return; }
             note.textContent = I.loading;          // kayıt henüz yoksa sunucuda üretilmesini bekle, sonra çal
-            askServer(lang, function (url) { if (my !== tok) return; if (url) playUrl(url + (url.indexOf('?') < 0 ? '?v=1' : ''), my, speak); else speak(); });
+            askServer(lang, function (url) { if (my !== tok) return; if (url) playUrl(url + (url.indexOf('?') < 0 ? '?g=' + Date.now() : ''), my, speak); else speak(); });
           });
           return;
         }
