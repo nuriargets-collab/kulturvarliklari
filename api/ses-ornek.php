@@ -16,7 +16,9 @@ foreach ([dirname(__DIR__, 2) . '/kv_config.php', __DIR__ . '/config.php'] as $f
     if (is_file($f)) { $c = include $f; if (is_array($c)) { $CONFIG = $c; break; } }
 }
 $GKEY = (string)(getenv('GOOGLE_TTS_KEY') ?: ($CONFIG['GOOGLE_TTS_KEY'] ?? ''));
-$ADMIN = (string)($CONFIG['TTS_TOPLU_PAROLA'] ?? '');
+/* kabul edilen parolalar: toplu seslendirme parolası ve yönetim paneli parolası (hangisi tanımlıysa) */
+$PAROLALAR = array_values(array_filter(array_map('strval', [$CONFIG['TTS_TOPLU_PAROLA'] ?? '', $CONFIG['YONETIM_PAROLA'] ?? '',
+    $CONFIG['NOTLAR_ANAHTARI'] ?? '', $CONFIG['SAYAC_RAPOR_ANAHTARI'] ?? ''])));
 $texts = json_decode((string)@file_get_contents(__DIR__ . '/texts.json'), true) ?: [];
 $dir = dirname(__DIR__) . '/ses/ornek';
 
@@ -63,7 +65,9 @@ function json_out(int $code, array $d): void { http_response_code($code); header
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $p = (string)($_POST['parola'] ?? '');
-    if ($ADMIN === '' || !hash_equals($ADMIN, $p)) { usleep(700000); json_out(403, ['hata' => 'Parola yanlış']); }
+    $ok = false; foreach ($PAROLALAR as $pp) if ($p !== '' && hash_equals($pp, $p)) $ok = true;
+    if (!$PAROLALAR) json_out(403, ['hata' => 'Sunucuda parola tanımlı değil (kv_config.php)']);
+    if (!$ok) { usleep(700000); json_out(403, ['hata' => 'Parola yanlış']); }
     if ($GKEY === '') json_out(503, ['hata' => 'Google anahtarı yok']);
     $sid = (string)($_POST['sid'] ?? ''); $lang = (string)($_POST['lang'] ?? ''); $v = (string)($_POST['ses'] ?? '');
     if (!isset($HIKAYELER[$sid], $LC[$lang], $SESLER[$v])) json_out(400, ['hata' => 'param']);
@@ -92,7 +96,7 @@ input{height:40px;border:1px solid #bbb;border-radius:8px;padding:0 10px}button{
 @media(max-width:640px){.s{grid-template-columns:1fr}audio{width:100%}}</style>
 <h1>Hikâye seslendirmesi — ses örnekleri</h1>
 <p>Aynı hikâye farklı seslerle. Dinleyip beğendiğinizi söyleyin; seçilen sesle yalnız “Bir gün” hikâyeleri yeniden kaydedilir. Mevcut seslere dokunulmaz.</p>
-<div class="k"><form id="f"><input type="password" id="p" placeholder="Seslendirme parolası (yönetim)" autocomplete="current-password" required><button>Örnekleri üret</button><span id="st" class="d"></span></form>
+<div class="k"><form id="f"><input type="password" id="p" placeholder="Yönetim paneli parolası" autocomplete="current-password" required><button>Örnekleri üret</button><span id="st" class="d"></span></form>
 <p class="d">Parola yalnız sunucuda kontrol edilir. Üretilen örnekler kaydedilir; sonra parolasız dinlenebilir. Toplam ~10 örnek, maliyeti birkaç kuruş.</p></div>
 <?php foreach ($HIKAYELER as $sid => $ad) foreach (['tr', 'en'] as $l): ?>
 <div class="k"><h2><?= htmlspecialchars($ad) ?> · <?= strtoupper($l) ?></h2>
@@ -112,7 +116,7 @@ document.getElementById('f').addEventListener('submit', async function (e) {
     try {
       var res = await fetch(location.pathname, { method: 'POST', body: fd }), j = await res.json();
       if (j.url) { r.lastElementChild.innerHTML = '<audio controls preload="none" src="' + j.url + '"></audio>'; r.querySelector('.h').textContent = ''; }
-      else { r.querySelector('.h').textContent = j.hata || 'hata'; if (res.status === 403) { st.textContent = 'Parola yanlış'; return; } }
+      else { r.querySelector('.h').textContent = j.hata || 'hata'; if (res.status === 403) { st.textContent = j.hata || 'Parola yanlış'; return; } }
     } catch (x) { r.querySelector('.h').textContent = 'bağlantı hatası'; }
   }
   st.textContent = 'Bitti.';
