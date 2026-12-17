@@ -56,3 +56,15 @@ for p, liste in sayfalar.items():
         if not c: print('  yer bulunamadı:', p, k)
     if s != s0: open(p, 'w', encoding='utf-8').write(s); n += 1
 print('ek_bloklar:', len(B), 'blok ·', n, 'sayfa güncellendi')
+
+# yabancı dil yer sayfalarında İngilizce kalmış "Excavations and research" etiketini yerelleştir
+KAZI = {'de': 'Ausgrabungen und Forschung', 'es': 'Excavaciones e investigación', 'ar': 'الحفريات والأبحاث',
+        'zh': '发掘与研究', 'hi': 'उत्खनन और शोध', 'ja': '発掘と研究'}
+k_n = 0
+for L, ad in KAZI.items():
+    for p in glob.glob(f'{L}/yer/*.html'):
+        s = open(p, encoding='utf-8').read()
+        if 'Excavations and research' not in s: continue
+        s2 = s.replace('href="#kazi">Excavations and research', f'href="#kazi">{ad}').replace('id="kazi"><h2>Excavations and research', f'id="kazi"><h2>{ad}')
+        if s2 != s: open(p, 'w', encoding='utf-8').write(s2); k_n += 1
+print('kazı etiketi yerelleştirildi:', k_n, 'sayfa')
