@@ -58,5 +58,20 @@
    "hi": "जीर्णोद्धार अगस्त 2025 में पूरा हुआ, पर नियमित समय नहीं है और भीतर प्रवेश हमेशा संभव नहीं हो सकता।",
    "ja": "修復は2025年8月に完了しましたが、定まった開館時間はなく、内部に入れない場合があります。"
   }
+ },
+ "MOZ01": {
+  "d": "kapali",
+  "t": "2026-12-17",
+  "k": "https://istanbul.com/tr/great-palace-mosaics-museum",
+  "not": {
+   "tr": "Müze restorasyon nedeniyle ziyarete kapalıdır; yeniden açılış tarihi açıklanmadı. Gitmeden önce resmî duyuruları kontrol edin.",
+   "en": "the museum is closed for restoration and no reopening date has been announced. Check official announcements before you go.",
+   "de": "Das Museum ist wegen Restaurierung geschlossen; ein Termin für die Wiedereröffnung wurde nicht bekanntgegeben. Prüfen Sie vor dem Besuch die offiziellen Mitteilungen.",
+   "es": "el museo está cerrado por restauración y no se ha anunciado fecha de reapertura. Consulte los avisos oficiales antes de ir.",
+   "ar": "المتحف مغلق للترميم ولم يُعلن موعد لإعادة افتتاحه. راجع الإعلانات الرسمية قبل الذهاب.",
+   "zh": "博物馆因修复工程暂停开放，尚未公布重新开放日期。出发前请查看官方公告。",
+   "hi": "संग्रहालय जीर्णोद्धार के कारण बंद है और फिर से खुलने की तारीख घोषित नहीं हुई है। जाने से पहले आधिकारिक घोषणाएँ देखें।",
+   "ja": "博物館は修復のため休館中で、再開日は発表されていません。訪問前に公式発表をご確認ください。"
+  }
  }
 }

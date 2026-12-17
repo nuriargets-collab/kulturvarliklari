@@ -33,6 +33,8 @@ jobs:
         run: python3 .github/scripts/metin_bol.py
       - name: Ziyaret durumu uyarıları (durum.json'dan)
         run: python3 .github/scripts/durum_uygula.py
+      - name: Rota sayfalarında kapalı duraklar (durum.json)
+        run: python3 .github/scripts/rota_durum.py
       - name: Taşın Dili / Suyun İzinde bağlantıları
         run: python3 .github/scripts/kesif_uygula.py
       - name: SSS dönem cümleleri (8 dil)

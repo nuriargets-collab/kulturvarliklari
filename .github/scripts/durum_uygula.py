@@ -66,6 +66,9 @@ for sid, x in data.items():
         if not os.path.exists(p): continue
         s = open(p, encoding='utf-8').read(); s0 = s
         s = KUTU.sub('', s)
+        s = s.replace('<a class="mksale" hidden data-durum-gizli ', '<a class="mksale" ')
+        if e and e['d'] == 'kapali':
+            s = s.replace('<a class="mksale" ', '<a class="mksale" hidden data-durum-gizli ')
         if e:
             s = CRUMB.sub(lambda m: m.group(1) + '\n' + kutu(sid, e, L), s, count=1)
             s = sss_cikar(s, idx, N)
