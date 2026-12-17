@@ -23,6 +23,7 @@ Her yer için:
   YASAK: cavac.at hiç kullanılmaz; muze.gov.tr metni ve fotoğrafı kopyalanmaz; ücret, saat, gün yazılmaz; doğrulanamayan bilgi yazılmaz.
 - **Türkçe metin**: en çok 200 kelime. Hedef: kaynağı yeterli yerde 100–160 kelime; az belgelenmiş yerde 60–100 kelime yeterli. Sırf sayıya ulaşmak için dolgu yazma.
   - `kisalt` işi: 200'ün altına indir (150–190), ana bilgiler kalsın; ayrıntıyı at.
+  - `duzelt` işi: kayıttaki `not` alanındaki hatayı kaynağıyla doğrulayıp metinde düzelt (uzunluk kuralı yine geçerli: 60–200). Sayfa başlığı/yer adı değiştirilmez.
   - `genislet` işi: konum, dönem ve yaptıran/kuran, yerinde görülebilen başlıca kalıntılar/öğeler, önemi, ziyaret ipucu (ücretsiz/kapalı gibi bilgiler mevcut metinde varsa koru). Mevcut metindeki doğru bilgileri koru, onlarla çelişme.
   - Akıcı, sesli okunacak düz yazı; madde işareti, parantez yığını, kaynak adı yok. Sayılar rakamla yazılabilir (ses kuralı onları okur).
 - **Çeviriler** Türkçe metinden: en, de, es, ar, zh, hi, ja. Anlam aynı; İngilizce de en çok 200 kelime. Yer adları o dilde yerleşik biçimiyle.

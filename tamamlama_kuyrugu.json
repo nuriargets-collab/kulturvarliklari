@@ -2,6 +2,42 @@
 "aciklama": "Açıklama tamamlama kuyruğu (17 Ara 2026). Sırayla işlenir; bitenler tamamlanan listesine eklenir.",
 "kuyruk": [
 {
+"sid": "Y084",
+"ad": "Mta Şehvar Doğa Tarihi Müzesi",
+"il": "Ankara",
+"tur": "Müze",
+"kelime": 0,
+"is": "duzelt",
+"not": "Mevcut Y084 kaydının başlığı ve girişinde Şehvar yazıyor. Yeni kayıt açmadan kurumun resmî adını kullanın. Çeviri ve sesli anlatımı da kontrol edin. Kaynak: https://www.mta.gov.tr/tabiat-tarihi-muzesi/iletisim (Başlık/ad değiştirilmez; yalnız metin.)"
+},
+{
+"sid": "Y271",
+"ad": "Hisart Canlı Tarih ve Diorama Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"kelime": 0,
+"is": "duzelt",
+"not": "Y271 metninde Eyüpsultan yazıyor. Müze resmî adresini Çağlayan, Kağıthane olarak veriyor. Hürriyet Mahallesi Dr. Cemil Bengü Caddesi 21. Harita işaretini ve çevirileri kontrol edin. Kaynak: https://www.hisartmuseum.com/tr/iletisim (Başlık/ad değiştirilmez; yalnız metin.)"
+},
+{
+"sid": "Y538",
+"ad": "Finik Kalesi ve Kaya Kabartmaları",
+"il": "Şırnak",
+"tur": "Ören Yeri",
+"kelime": 0,
+"is": "duzelt",
+"not": "Cizre yakınında deniyor. Güçlükonak ilçesi Damlarca köyü idari bilgisini ekleyin. Kaynak: https://sirnak.ktb.gov.tr/TR-372521/finik-kalesi.html (Başlık/ad değiştirilmez; yalnız metin.)"
+},
+{
+"sid": "Y545",
+"ad": "Kalekapı Kaya Mezarı",
+"il": "Kastamonu",
+"tur": "Ören Yeri",
+"kelime": 0,
+"is": "duzelt",
+"not": "Y545 açıklamasındaki Kastamonu’nun güneyi ifadesi koordinatla uyuşmuyor. Taşköprü ilçesi Donalar köyü ifadesini kullanın. İl müdürlüğü Taşköprü’ye 17 km mesafe veriyor. Kaynak: https://kastamonu.ktb.gov.tr/TR-63825/taskopru.html (Başlık/ad değiştirilmez; yalnız metin.)"
+},
+{
 "sid": "GKA01",
 "ad": "Karagöl (Borçka)",
 "il": "Artvin",
@@ -37,14 +73,6 @@
 "sid": "Y247",
 "ad": "Iğdır Soykırım Anıtı ve Müzesi",
 "il": "Iğdır",
-"tur": "Müze",
-"kelime": 40,
-"is": "genislet"
-},
-{
-"sid": "Y271",
-"ad": "Hisart Canlı Tarih ve Diorama Müzesi",
-"il": "İstanbul",
 "tur": "Müze",
 "kelime": 40,
 "is": "genislet"
@@ -492,14 +520,6 @@
 {
 "sid": "Y081",
 "ad": "Atatürk Konutu ve Demiryolları Müzesi",
-"il": "Ankara",
-"tur": "Müze",
-"kelime": 42,
-"is": "genislet"
-},
-{
-"sid": "Y084",
-"ad": "Mta Şehvar Doğa Tarihi Müzesi",
 "il": "Ankara",
 "tur": "Müze",
 "kelime": 42,
