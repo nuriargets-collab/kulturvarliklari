@@ -5,7 +5,7 @@ import re, json, os, sys
 KOK = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 os.chdir(KOK)
 D = json.load(open('data.json', encoding='utf-8')); N = len(D)
-ST = [N, sum(1 for x in D if x['type'] == 'Müze'), sum(1 for x in D if x['type'] == 'Ören Yeri'), len({x['city'] for x in D})]
+ST = [N, sum(1 for x in D if x['type'] == 'Müze'), sum(1 for x in D if x['type'] == 'Ören Yeri'), len({x['city'] for x in D if x.get('region') != 'KKTC'})]
 def fmt(n, L):
     if L in ('tr', 'de'): return f'{n:,}'.replace(',', '.')
     if L == 'es' and n < 10000: return str(n)

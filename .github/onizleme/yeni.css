@@ -123,7 +123,7 @@ body.yeni .bnav{background:var(--pet)!important}body.yeni .bnav a.on{color:var(-
  .nhero-img:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0a2c2df2 0%,#0a2c2db0 55%,#0a2c2d40 100%),linear-gradient(0deg,#0a2c2de6 0%,transparent 45%)}
  .nhero-img figcaption{z-index:2;top:8px;bottom:auto;font-size:11px}.nhero-img figcaption small{font-size:9.5px}
  .nhero-txt{padding:26px 16px 22px;gap:14px}
- .yeni .nhero-sl .slide .shade{background:linear-gradient(0deg,#0a0806e0,#0000 60%)}.nhero h1{font-size:40px}
+ .yeni .nhero-sl .slide .shade{background:linear-gradient(0deg,#0a0806f2 0%,#0a0806c7 42%,#0a080666 68%,#0000 88%)}.yeni .nhero-sl .slide .txt h2,.yeni .nhero-sl .slide .txt p,.yeni .nhero-sl .slide .txt .kicker{text-shadow:0 1px 3px #000c}.nhero h1{font-size:40px}
  .nsearch{max-width:none}
  .yeni .nhero .stats{gap:16px}.yeni .nhero .stats b{font-size:22px}
  .ncat{grid-template-columns:repeat(3,1fr);padding:8px 10px}.ncat>*{border-bottom:1px solid #a9772f33;padding:12px 4px;font-size:16px}.ncat>*:nth-child(3n){border-right:0}.ncat>*:nth-child(n+4){border-bottom:0}
