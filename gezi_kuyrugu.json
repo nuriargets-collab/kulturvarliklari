@@ -9044,183 +9044,7 @@
 "tur": "Kale & Tarihi Yapı"
 }
 ],
-"isleniyor": [
-{
-"sid": "ERE01",
-"ad": "Erzurum Resim Heykel Müzesi",
-"il": "Erzurum",
-"tur": "Müze",
-"zaman": "2026-12-17T23:27"
-},
-{
-"sid": "YAK02",
-"ad": "Türk İslam Eserleri ve Etnografya Müzesi",
-"il": "Erzurum",
-"tur": "Müze",
-"zaman": "2026-12-17T23:27"
-},
-{
-"sid": "Y1488",
-"ad": "Yakutiye Medresesi",
-"il": "Erzurum",
-"tur": "Müze",
-"zaman": "2026-12-17T23:27"
-},
-{
-"sid": "Y331",
-"ad": "Ahşap Eserler Müzesi",
-"il": "Eskişehir",
-"tur": "Müze",
-"zaman": "2026-12-17T23:27"
-},
-{
-"sid": "Y102",
-"ad": "Devrim Arabaları Müzesi",
-"il": "Eskişehir",
-"tur": "Müze",
-"zaman": "2026-12-17T23:27"
-},
-{
-"sid": "Y1659",
-"ad": "Eskişehir Ticaret ve Sanayi Müzesi (ETO Müze)",
-"il": "Eskişehir",
-"tur": "Müze",
-"zaman": "2026-12-17T23:27"
-},
-{
-"sid": "Y332",
-"ad": "Eğitim Karikatürleri Müzesi",
-"il": "Eskişehir",
-"tur": "Müze",
-"zaman": "2026-12-17T23:27"
-},
-{
-"sid": "Y099",
-"ad": "Lületaşı Müzesi",
-"il": "Eskişehir",
-"tur": "Müze",
-"zaman": "2026-12-17T23:27"
-},
-{
-"sid": "Y1658",
-"ad": "M.S.Ö. Hava ve Uzay Müzesi",
-"il": "Eskişehir",
-"tur": "Müze",
-"zaman": "2026-12-17T23:27"
-},
-{
-"sid": "Y097",
-"ad": "Odunpazarı Modern Müze",
-"il": "Eskişehir",
-"tur": "Müze",
-"zaman": "2026-12-17T23:27"
-},
-{
-"sid": "Y370",
-"ad": "Tayfun Talipoğlu Daktilo Müzesi",
-"il": "Eskişehir",
-"tur": "Müze",
-"zaman": "2026-12-17T23:27"
-},
-{
-"sid": "Y100",
-"ad": "Yılmaz Büyükerşen Balmumu Heykeller Müzesi",
-"il": "Eskişehir",
-"tur": "Müze",
-"zaman": "2026-12-17T23:27"
-},
-{
-"sid": "Y098",
-"ad": "Çağdaş Cam Sanatları Müzesi",
-"il": "Eskişehir",
-"tur": "Müze",
-"zaman": "2026-12-17T23:27"
-},
-{
-"sid": "Y1605",
-"ad": "İmren Erşen Oya Müzesi",
-"il": "Eskişehir",
-"tur": "Müze",
-"zaman": "2026-12-17T23:27"
-},
-{
-"sid": "Y1653",
-"ad": "Baklava Müzesi (Millet Hanı)",
-"il": "Gaziantep",
-"tur": "Müze",
-"zaman": "2026-12-17T23:27"
-},
-{
-"sid": "Y1376",
-"ad": "Bayazhan (Gaziantep Kent Müzesi)",
-"il": "Gaziantep",
-"tur": "Müze",
-"zaman": "2026-12-17T23:27"
-},
-{
-"sid": "Y010",
-"ad": "Emine Göğüş Mutfak Müzesi",
-"il": "Gaziantep",
-"tur": "Müze",
-"zaman": "2026-12-17T23:27"
-},
-{
-"sid": "Y1606",
-"ad": "Gaziantep Fıstık Müzesi",
-"il": "Gaziantep",
-"tur": "Müze",
-"zaman": "2026-12-17T23:27"
-},
-{
-"sid": "Y1467",
-"ad": "Gaziantep Hamam Müzesi (Lala Mustafa Paşa Hamamı)",
-"il": "Gaziantep",
-"tur": "Müze",
-"zaman": "2026-12-17T23:27"
-},
-{
-"sid": "Y1651",
-"ad": "Gaziantep Oyun ve Oyuncak Müzesi",
-"il": "Gaziantep",
-"tur": "Müze",
-"zaman": "2026-12-17T23:27"
-},
-{
-"sid": "QNK01",
-"ad": "Namık Kemal Zindanı ve Müzesi",
-"il": "Gazimağusa",
-"tur": "Müze",
-"zaman": "2026-12-17T23:27"
-},
-{
-"sid": "Y1756",
-"ad": "Alevkayası Herbaryumu",
-"il": "Girne",
-"tur": "Müze",
-"zaman": "2026-12-17T23:27"
-},
-{
-"sid": "Y1568",
-"ad": "Barış ve Özgürlük Müzesi",
-"il": "Girne",
-"tur": "Müze",
-"zaman": "2026-12-17T23:27"
-},
-{
-"sid": "Y1484",
-"ad": "Girne Güzel Sanatlar Müzesi",
-"il": "Girne",
-"tur": "Müze",
-"zaman": "2026-12-17T23:27"
-},
-{
-"sid": "Y1422",
-"ad": "Girne Halk Sanatları Müzesi",
-"il": "Girne",
-"tur": "Müze",
-"zaman": "2026-12-17T23:27"
-}
-],
+"isleniyor": [],
 "tamamlanan": [
 {
 "sid": "Y1452",
@@ -9675,6 +9499,231 @@
 "zaman": "2026-12-17T22:33",
 "bitti": "2026-12-17T22:44:15Z",
 "dosya": "gz003"
+},
+{
+"sid": "ERE01",
+"ad": "Erzurum Resim Heykel Müzesi",
+"il": "Erzurum",
+"tur": "Müze",
+"zaman": "2026-12-17T23:27",
+"bitti": "2026-12-17T23:39:42Z",
+"dosya": "gz004"
+},
+{
+"sid": "YAK02",
+"ad": "Türk İslam Eserleri ve Etnografya Müzesi",
+"il": "Erzurum",
+"tur": "Müze",
+"zaman": "2026-12-17T23:27",
+"bitti": "2026-12-17T23:39:42Z",
+"dosya": "gz004"
+},
+{
+"sid": "Y1488",
+"ad": "Yakutiye Medresesi",
+"il": "Erzurum",
+"tur": "Müze",
+"zaman": "2026-12-17T23:27",
+"bitti": "2026-12-17T23:39:42Z",
+"dosya": "gz004"
+},
+{
+"sid": "Y331",
+"ad": "Ahşap Eserler Müzesi",
+"il": "Eskişehir",
+"tur": "Müze",
+"zaman": "2026-12-17T23:27",
+"bitti": "2026-12-17T23:39:42Z",
+"dosya": "gz004"
+},
+{
+"sid": "Y102",
+"ad": "Devrim Arabaları Müzesi",
+"il": "Eskişehir",
+"tur": "Müze",
+"zaman": "2026-12-17T23:27",
+"bitti": "2026-12-17T23:39:42Z",
+"dosya": "gz004"
+},
+{
+"sid": "Y1659",
+"ad": "Eskişehir Ticaret ve Sanayi Müzesi (ETO Müze)",
+"il": "Eskişehir",
+"tur": "Müze",
+"zaman": "2026-12-17T23:27",
+"bitti": "2026-12-17T23:39:42Z",
+"dosya": "gz004"
+},
+{
+"sid": "Y332",
+"ad": "Eğitim Karikatürleri Müzesi",
+"il": "Eskişehir",
+"tur": "Müze",
+"zaman": "2026-12-17T23:27",
+"bitti": "2026-12-17T23:39:42Z",
+"dosya": "gz004"
+},
+{
+"sid": "Y099",
+"ad": "Lületaşı Müzesi",
+"il": "Eskişehir",
+"tur": "Müze",
+"zaman": "2026-12-17T23:27",
+"bitti": "2026-12-17T23:39:42Z",
+"dosya": "gz004"
+},
+{
+"sid": "Y1658",
+"ad": "M.S.Ö. Hava ve Uzay Müzesi",
+"il": "Eskişehir",
+"tur": "Müze",
+"zaman": "2026-12-17T23:27",
+"bitti": "2026-12-17T23:39:42Z",
+"dosya": "gz004"
+},
+{
+"sid": "Y097",
+"ad": "Odunpazarı Modern Müze",
+"il": "Eskişehir",
+"tur": "Müze",
+"zaman": "2026-12-17T23:27",
+"bitti": "2026-12-17T23:39:42Z",
+"dosya": "gz004"
+},
+{
+"sid": "Y370",
+"ad": "Tayfun Talipoğlu Daktilo Müzesi",
+"il": "Eskişehir",
+"tur": "Müze",
+"zaman": "2026-12-17T23:27",
+"bitti": "2026-12-17T23:39:42Z",
+"dosya": "gz004"
+},
+{
+"sid": "Y100",
+"ad": "Yılmaz Büyükerşen Balmumu Heykeller Müzesi",
+"il": "Eskişehir",
+"tur": "Müze",
+"zaman": "2026-12-17T23:27",
+"bitti": "2026-12-17T23:39:42Z",
+"dosya": "gz004"
+},
+{
+"sid": "Y098",
+"ad": "Çağdaş Cam Sanatları Müzesi",
+"il": "Eskişehir",
+"tur": "Müze",
+"zaman": "2026-12-17T23:27",
+"bitti": "2026-12-17T23:39:42Z",
+"dosya": "gz004"
+},
+{
+"sid": "Y1605",
+"ad": "İmren Erşen Oya Müzesi",
+"il": "Eskişehir",
+"tur": "Müze",
+"zaman": "2026-12-17T23:27",
+"bitti": "2026-12-17T23:39:42Z",
+"dosya": "gz004"
+},
+{
+"sid": "Y1653",
+"ad": "Baklava Müzesi (Millet Hanı)",
+"il": "Gaziantep",
+"tur": "Müze",
+"zaman": "2026-12-17T23:27",
+"bitti": "2026-12-17T23:39:42Z",
+"dosya": "gz004"
+},
+{
+"sid": "Y1376",
+"ad": "Bayazhan (Gaziantep Kent Müzesi)",
+"il": "Gaziantep",
+"tur": "Müze",
+"zaman": "2026-12-17T23:27",
+"bitti": "2026-12-17T23:39:42Z",
+"dosya": "gz004"
+},
+{
+"sid": "Y010",
+"ad": "Emine Göğüş Mutfak Müzesi",
+"il": "Gaziantep",
+"tur": "Müze",
+"zaman": "2026-12-17T23:27",
+"bitti": "2026-12-17T23:39:42Z",
+"dosya": "gz004"
+},
+{
+"sid": "Y1606",
+"ad": "Gaziantep Fıstık Müzesi",
+"il": "Gaziantep",
+"tur": "Müze",
+"zaman": "2026-12-17T23:27",
+"bitti": "2026-12-17T23:39:42Z",
+"dosya": "gz004"
+},
+{
+"sid": "Y1467",
+"ad": "Gaziantep Hamam Müzesi (Lala Mustafa Paşa Hamamı)",
+"il": "Gaziantep",
+"tur": "Müze",
+"zaman": "2026-12-17T23:27",
+"bitti": "2026-12-17T23:39:42Z",
+"dosya": "gz004"
+},
+{
+"sid": "Y1651",
+"ad": "Gaziantep Oyun ve Oyuncak Müzesi",
+"il": "Gaziantep",
+"tur": "Müze",
+"zaman": "2026-12-17T23:27",
+"bitti": "2026-12-17T23:39:42Z",
+"dosya": "gz004"
+},
+{
+"sid": "QNK01",
+"ad": "Namık Kemal Zindanı ve Müzesi",
+"il": "Gazimağusa",
+"tur": "Müze",
+"zaman": "2026-12-17T23:27",
+"bitti": "2026-12-17T23:39:42Z",
+"dosya": "gz004"
+},
+{
+"sid": "Y1756",
+"ad": "Alevkayası Herbaryumu",
+"il": "Girne",
+"tur": "Müze",
+"zaman": "2026-12-17T23:27",
+"bitti": "2026-12-17T23:39:42Z",
+"dosya": "gz004"
+},
+{
+"sid": "Y1568",
+"ad": "Barış ve Özgürlük Müzesi",
+"il": "Girne",
+"tur": "Müze",
+"zaman": "2026-12-17T23:27",
+"bitti": "2026-12-17T23:39:42Z",
+"dosya": "gz004"
+},
+{
+"sid": "Y1484",
+"ad": "Girne Güzel Sanatlar Müzesi",
+"il": "Girne",
+"tur": "Müze",
+"zaman": "2026-12-17T23:27",
+"bitti": "2026-12-17T23:39:42Z",
+"dosya": "gz004"
+},
+{
+"sid": "Y1422",
+"ad": "Girne Halk Sanatları Müzesi",
+"il": "Girne",
+"tur": "Müze",
+"zaman": "2026-12-17T23:27",
+"bitti": "2026-12-17T23:39:42Z",
+"dosya": "gz004"
 }
 ],
 "zaman_kagidi_kuyruk": [],
