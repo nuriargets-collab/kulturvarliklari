@@ -1053,6 +1053,10 @@
       else if (a.getAttribute('data-k') === 'kv_vis') e = 'gezdim';
       else if (/#yakinda$/.test(h)) e = 'konaklama';
       else if (a.classList.contains('ask-btn')) e = 'rehber';
+      else if (a.hasAttribute('data-offline')) e = 'cevrim';
+      else if (a.closest('.ek-blok')) e = 'ekblok';
+      else if (/(^|\/)rotalar\/(?!index|planla)[a-z0-9-]+\.html/.test(h)) e = 'rota';
+      else if (a.classList.contains('zplay')) e = 'hikaye';
       if (e) KV.track(e, a.getAttribute('data-sid') || (window._kvCur && window._kvCur.sid) || sid);
     }, true);
   })();
