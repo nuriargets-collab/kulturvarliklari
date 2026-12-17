@@ -4951,808 +4951,7 @@
 "kelime": 49
 }
 ],
-"isleniyor": [
-{
-"zid": "ZY1376",
-"ad": "Bayazhan (Gaziantep Kent Müzesi)",
-"il": "Gaziantep",
-"tur": "Müze",
-"kelime": 29,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1379",
-"ad": "Seyyid Burhaneddin Türbesi",
-"il": "Kayseri",
-"tur": "Dini Yapı",
-"kelime": 29,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1381",
-"ad": "Firuz Ağa Camii",
-"il": "İstanbul",
-"tur": "Dini Yapı",
-"kelime": 29,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1394",
-"ad": "Mut Kalesi",
-"il": "Mersin",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 29,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1400",
-"ad": "Akşehir Taş Medrese (Taş Eserler Müzesi)",
-"il": "Konya",
-"tur": "Müze",
-"kelime": 29,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1404",
-"ad": "Kahramanmaraş Kalesi",
-"il": "Kahramanmaraş",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 29,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1406",
-"ad": "Melik Gazi Kümbeti",
-"il": "Kırşehir",
-"tur": "Dini Yapı",
-"kelime": 29,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1409",
-"ad": "Vezirhan Köprülü Mehmed Paşa Külliyesi",
-"il": "Bilecik",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 29,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1417",
-"ad": "İzmit Saat Kulesi",
-"il": "Kocaeli",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 29,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1423",
-"ad": "Yozgat Saat Kulesi",
-"il": "Yozgat",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 29,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1426",
-"ad": "Hasandede Camii ve Türbesi",
-"il": "Kırıkkale",
-"tur": "Dini Yapı",
-"kelime": 29,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1427",
-"ad": "Koçubaba Türbesi",
-"il": "Kırıkkale",
-"tur": "Dini Yapı",
-"kelime": 29,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1451",
-"ad": "Hıdırlık (Yeşilırmak) Köprüsü",
-"il": "Tokat",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 29,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1453",
-"ad": "Zağnos Köprüsü ve Vadisi",
-"il": "Trabzon",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 29,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1457",
-"ad": "Cafer Paşa Hamamı (Gazimağusa)",
-"il": "Gazimağusa",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 29,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1468",
-"ad": "Cinci Hamamı",
-"il": "Karabük",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 29,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1485",
-"ad": "Kaymakamlar Müze Evi",
-"il": "Karabük",
-"tur": "Müze",
-"kelime": 29,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1489",
-"ad": "Tophane Saat Kulesi (Bursa)",
-"il": "Bursa",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 29,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1500",
-"ad": "Güvercinlik Vadisi",
-"il": "Nevşehir",
-"tur": "Ören Yeri",
-"kelime": 29,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY748",
-"ad": "Zeyrek Camii (Pantokrator Manastırı)",
-"il": "İstanbul",
-"tur": "Dini Yapı",
-"kelime": 29,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY761",
-"ad": "Hüdavendigar (I. Murad) Camii",
-"il": "Bursa",
-"tur": "Dini Yapı",
-"kelime": 29,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY767",
-"ad": "Venedik Sütunu",
-"il": "Lefkoşa",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 29,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY776",
-"ad": "Battalgazi Ulu Camii",
-"il": "Malatya",
-"tur": "Dini Yapı",
-"kelime": 29,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY808",
-"ad": "Hatuniye Medresesi (Karaman)",
-"il": "Karaman",
-"tur": "Dini Yapı",
-"kelime": 29,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY810",
-"ad": "Tapınakçılar ve Hastane Şövalyeleri Kiliseleri (İkiz Kiliseler)",
-"il": "Gazimağusa",
-"tur": "Dini Yapı",
-"kelime": 29,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY816",
-"ad": "Pervane Medresesi",
-"il": "Sinop",
-"tur": "Dini Yapı",
-"kelime": 29,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY817",
-"ad": "Nasrullah Camii",
-"il": "Kastamonu",
-"tur": "Dini Yapı",
-"kelime": 29,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY818",
-"ad": "Gedik Ahmet Paşa (İmaret) Camii",
-"il": "Afyonkarahisar",
-"tur": "Dini Yapı",
-"kelime": 29,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY821",
-"ad": "St. Francis Kilisesi (Gazimağusa)",
-"il": "Gazimağusa",
-"tur": "Dini Yapı",
-"kelime": 29,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1003",
-"ad": "Kusura Höyüğü",
-"il": "Afyonkarahisar",
-"tur": "Ören Yeri",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1167",
-"ad": "Hydai Antik Kenti (Damlıboğaz)",
-"il": "Muğla",
-"tur": "Ören Yeri",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1171",
-"ad": "Tabala Antik Kenti",
-"il": "Manisa",
-"tur": "Ören Yeri",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1174",
-"ad": "Çemişgezek İn Delikleri (Kaya Odaları)",
-"il": "Tunceli",
-"tur": "Ören Yeri",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1179",
-"ad": "Tortum Kalesi",
-"il": "Erzurum",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1181",
-"ad": "Engüzekkapı Kalesi",
-"il": "Erzurum",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1182",
-"ad": "Ayios Ioannis Khrysostomos Manastırı (Güngör)",
-"il": "Girne",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1194",
-"ad": "Eğri Minare (Kızıl Minare)",
-"il": "Aksaray",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1204",
-"ad": "Kanlıca İskender Paşa Camii",
-"il": "İstanbul",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1222",
-"ad": "Notre Dame de Tyr (Lefkoşa Ermeni Kilisesi)",
-"il": "Lefkoşa",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1225",
-"ad": "Rumelifeneri Kalesi",
-"il": "İstanbul",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1231",
-"ad": "Taşhoron (Üç Horan) Kilisesi",
-"il": "Malatya",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1249",
-"ad": "Fethiye Camii (Aleksandr Nevski Kilisesi)",
-"il": "Kars",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1269",
-"ad": "Bodrum Camii (Myrelaion Kilisesi)",
-"il": "İstanbul",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1277",
-"ad": "Ayazma Camii",
-"il": "İstanbul",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1280",
-"ad": "Pertevniyal Valide Sultan Camii",
-"il": "İstanbul",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1292",
-"ad": "Halifet Gazi Kümbeti",
-"il": "Amasya",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1294",
-"ad": "Şah Melek Paşa Camii",
-"il": "Edirne",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1329",
-"ad": "Köprülü Mehmet Paşa Camii (Safranbolu)",
-"il": "Karabük",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1330",
-"ad": "Çorum Ulu Camii",
-"il": "Çorum",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1331",
-"ad": "Kurşunlu Camii ve Külliyesi (Eskişehir)",
-"il": "Eskişehir",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1334",
-"ad": "Firdevs Bey Bedesteni (Isparta)",
-"il": "Isparta",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1361",
-"ad": "Burdur Ulu Camii",
-"il": "Burdur",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1365",
-"ad": "Vefa Kilise Camii (Molla Gürani Camii)",
-"il": "İstanbul",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1368",
-"ad": "Mimar Sinan Türbesi",
-"il": "İstanbul",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1372",
-"ad": "Sadreddin Konevi Camii ve Türbesi",
-"il": "Konya",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1384",
-"ad": "Manazan Mağaraları",
-"il": "Karaman",
-"tur": "Ören Yeri",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1390",
-"ad": "Vize Kalesi",
-"il": "Kırklareli",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1391",
-"ad": "Kıyıköy Kalesi ve Aya Nikola Manastırı",
-"il": "Kırklareli",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1416",
-"ad": "Harput Kurşunlu Camii",
-"il": "Elazığ",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1418",
-"ad": "Iğdır Kervansarayı (Ejder / Harmandöven Hanı)",
-"il": "Iğdır",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1433",
-"ad": "Çorum Saat Kulesi",
-"il": "Çorum",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1442",
-"ad": "Alaçatı Taş Evleri ve Yel Değirmenleri",
-"il": "İzmir",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1472",
-"ad": "Ali Paşa Hamamı (Tokat)",
-"il": "Tokat",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1477",
-"ad": "Somuncu Baba Külliyesi",
-"il": "Malatya",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1479",
-"ad": "Manisa Mevlevihanesi",
-"il": "Manisa",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1493",
-"ad": "Panagia Eleousa Manastırı (Dipkarpaz)",
-"il": "İskele",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1494",
-"ad": "Keşlik Manastırı",
-"il": "Nevşehir",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1515",
-"ad": "Kamondo Merdivenleri",
-"il": "İstanbul",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY754",
-"ad": "Nuruosmaniye Camii",
-"il": "İstanbul",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY763",
-"ad": "Eşrefoğlu Camii",
-"il": "Konya",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY778",
-"ad": "Burmalı Minare Camii",
-"il": "Amasya",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY785",
-"ad": "Ağa Cafer Paşa Camii",
-"il": "Girne",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY790",
-"ad": "Merzifon Kara Mustafa Paşa Camii",
-"il": "Amasya",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY791",
-"ad": "Niksar Ulu Camii",
-"il": "Tokat",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY802",
-"ad": "Yağ Camii (Adana)",
-"il": "Adana",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY804",
-"ad": "Sahip Ata Külliyesi",
-"il": "Konya",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY814",
-"ad": "Firuz Bey Camii",
-"il": "Muğla",
-"tur": "Dini Yapı",
-"kelime": 30,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1005",
-"ad": "Korucutepe",
-"il": "Elazığ",
-"tur": "Ören Yeri",
-"kelime": 31,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1117",
-"ad": "Komba Antik Kenti",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"kelime": 31,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1130",
-"ad": "Kadoi Antik Kenti",
-"il": "Kütahya",
-"tur": "Ören Yeri",
-"kelime": 31,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1153",
-"ad": "Marpessos Antik Kenti",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"kelime": 31,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1189",
-"ad": "Piyale Paşa Camii",
-"il": "İstanbul",
-"tur": "Dini Yapı",
-"kelime": 31,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1190",
-"ad": "Hekimoğlu Ali Paşa Camii",
-"il": "İstanbul",
-"tur": "Dini Yapı",
-"kelime": 31,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1203",
-"ad": "Balıklı Meryem Ana Rum Manastırı (Zoodohos Pigi)",
-"il": "İstanbul",
-"tur": "Dini Yapı",
-"kelime": 31,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1215",
-"ad": "Ali Paşa Camii (Tokat)",
-"il": "Tokat",
-"tur": "Dini Yapı",
-"kelime": 31,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1220",
-"ad": "Aziz Bartholomeus Manastırı (Albayrak)",
-"il": "Van",
-"tur": "Dini Yapı",
-"kelime": 31,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1228",
-"ad": "Baç (Justinianus) Köprüsü",
-"il": "Mersin",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 31,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1232",
-"ad": "Behramşah Camii (Şebinkarahisar)",
-"il": "Giresun",
-"tur": "Dini Yapı",
-"kelime": 31,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1236",
-"ad": "Aziz Barlaam Manastırı (Kel Dağı)",
-"il": "Hatay",
-"tur": "Dini Yapı",
-"kelime": 31,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1237",
-"ad": "Mater Dolorosa Katolik Kilisesi",
-"il": "Samsun",
-"tur": "Dini Yapı",
-"kelime": 31,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1241",
-"ad": "Laleli Camii (Lefkoşa)",
-"il": "Lefkoşa",
-"tur": "Dini Yapı",
-"kelime": 31,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1243",
-"ad": "Kadırga Sokollu Mehmet Paşa Camii",
-"il": "İstanbul",
-"tur": "Dini Yapı",
-"kelime": 31,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1244",
-"ad": "Zal Mahmut Paşa Camii",
-"il": "İstanbul",
-"tur": "Dini Yapı",
-"kelime": 31,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1245",
-"ad": "Şemsi Ahmet Paşa Camii",
-"il": "İstanbul",
-"tur": "Dini Yapı",
-"kelime": 31,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1250",
-"ad": "İsmail Bey Külliyesi",
-"il": "Kastamonu",
-"tur": "Dini Yapı",
-"kelime": 31,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1252",
-"ad": "Kütahya Ulu Camii",
-"il": "Kütahya",
-"tur": "Dini Yapı",
-"kelime": 31,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1253",
-"ad": "Rüstem Paşa Kervansarayı (Taşhan, Erzurum)",
-"il": "Erzurum",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 31,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1255",
-"ad": "Sultan Camii (Hafsa Sultan Külliyesi)",
-"il": "Manisa",
-"tur": "Dini Yapı",
-"kelime": 31,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1257",
-"ad": "Cenabi Ahmet Paşa Camii",
-"il": "Ankara",
-"tur": "Dini Yapı",
-"kelime": 31,
-"tarih": "2026-12-17T20:40:32Z"
-},
-{
-"zid": "ZY1263",
-"ad": "Azapkapı Sokollu Mehmet Paşa Camii",
-"il": "İstanbul",
-"tur": "Dini Yapı",
-"kelime": 31,
-"tarih": "2026-12-17T20:40:32Z"
-}
-],
+"isleniyor": [],
 "tamamlanan": [
 {
 "zid": "ZY1452",
@@ -6236,6 +5435,406 @@
 },
 {
 "zid": "ZY1371",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1376",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1379",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1381",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1394",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1400",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1404",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1406",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1409",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1417",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1423",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1426",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1427",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1451",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1453",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1457",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1468",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1485",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1489",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1500",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY748",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY761",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY767",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY776",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY808",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY810",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY816",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY817",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY818",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY821",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1003",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1167",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1171",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1174",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1179",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1181",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1182",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1194",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1204",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1222",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1225",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1231",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1249",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1269",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1277",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1280",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1292",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1294",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1329",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1330",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1331",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1334",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1361",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1365",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1368",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1372",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1384",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1390",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1391",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1416",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1418",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1433",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1442",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1472",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1477",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1479",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1493",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1494",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1515",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY754",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY763",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY778",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY785",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY790",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY791",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY802",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY804",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY814",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1005",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1117",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1130",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1153",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1189",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1190",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1203",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1215",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1220",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1228",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1232",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1236",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1237",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1241",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1243",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1244",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1245",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1250",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1252",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1253",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1255",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1257",
+"tarih": "2026-12-17"
+},
+{
+"zid": "ZY1263",
 "tarih": "2026-12-17"
 }
 ]
