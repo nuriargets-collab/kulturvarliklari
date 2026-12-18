@@ -7449,208 +7449,7 @@
 "tur": "Kale & Tarihi Yapı"
 }
 ],
-"isleniyor": [
-{
-"sid": "Y1125",
-"ad": "Sinuri Kutsal Alanı",
-"il": "Muğla",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T20:29:20Z",
-"parti": "gz017"
-},
-{
-"sid": "Y652",
-"ad": "Syangela (Alazeytin)",
-"il": "Muğla",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T20:29:20Z",
-"parti": "gz017"
-},
-{
-"sid": "Y1128",
-"ad": "Telandros Antik Kenti (Tersane Adası)",
-"il": "Muğla",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T20:29:20Z",
-"parti": "gz017"
-},
-{
-"sid": "Y1166",
-"ad": "Telmissos Antik Kenti (Karya)",
-"il": "Muğla",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T20:29:20Z",
-"parti": "gz017"
-},
-{
-"sid": "Y1110",
-"ad": "Termera Antik Kenti",
-"il": "Muğla",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T20:29:20Z",
-"parti": "gz017"
-},
-{
-"sid": "Y576",
-"ad": "Theangela Antik Kenti",
-"il": "Muğla",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T20:29:20Z",
-"parti": "gz017"
-},
-{
-"sid": "Y1168",
-"ad": "Thera Antik Kenti (Karya)",
-"il": "Muğla",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T20:29:20Z",
-"parti": "gz017"
-},
-{
-"sid": "Y1084",
-"ad": "Tymnos Antik Kenti",
-"il": "Muğla",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T20:29:20Z",
-"parti": "gz017"
-},
-{
-"sid": "Y969",
-"ad": "Aştişat Ören Yeri (Yücetepe)",
-"il": "Muş",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T20:29:20Z",
-"parti": "gz017"
-},
-{
-"sid": "Y1500",
-"ad": "Güvercinlik Vadisi",
-"il": "Nevşehir",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T20:29:20Z",
-"parti": "gz017"
-},
-{
-"sid": "Y1024",
-"ad": "Topaklı Höyük",
-"il": "Nevşehir",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T20:29:20Z",
-"parti": "gz017"
-},
-{
-"sid": "Y713",
-"ad": "Faustinopolis",
-"il": "Niğde",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T20:29:20Z",
-"parti": "gz017"
-},
-{
-"sid": "Y560",
-"ad": "Göllüdağ Geç Hitit Kenti",
-"il": "Niğde",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T20:29:20Z",
-"parti": "gz017"
-},
-{
-"sid": "Y1038",
-"ad": "Kaletepe Deresi 3",
-"il": "Niğde",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T20:29:20Z",
-"parti": "gz017"
-},
-{
-"sid": "Y1736",
-"ad": "Karatlı Kuş Kayası Kaya Mezarları",
-"il": "Niğde",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T20:29:20Z",
-"parti": "gz017"
-},
-{
-"sid": "Y1020",
-"ad": "Köşk Höyük",
-"il": "Niğde",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T20:29:20Z",
-"parti": "gz017"
-},
-{
-"sid": "Y1044",
-"ad": "Kınık Höyük",
-"il": "Niğde",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T20:29:20Z",
-"parti": "gz017"
-},
-{
-"sid": "Y624",
-"ad": "Porsuk (Zeyve Höyük)",
-"il": "Niğde",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T20:29:20Z",
-"parti": "gz017"
-},
-{
-"sid": "Y1096",
-"ad": "Sasima Antik Kenti",
-"il": "Niğde",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T20:29:20Z",
-"parti": "gz017"
-},
-{
-"sid": "Y706",
-"ad": "Tepecik-Çiftlik Höyüğü",
-"il": "Niğde",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T20:29:20Z",
-"parti": "gz017"
-},
-{
-"sid": "Y1158",
-"ad": "Kotyora (Bozukkale)",
-"il": "Ordu",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T20:29:20Z",
-"parti": "gz017"
-},
-{
-"sid": "Y629",
-"ad": "Polemonion Antik Kenti",
-"il": "Ordu",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T20:29:20Z",
-"parti": "gz017"
-},
-{
-"sid": "Y1160",
-"ad": "Athenai Antik Kenti",
-"il": "Rize",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T20:29:20Z",
-"parti": "gz017"
-},
-{
-"sid": "Y1149",
-"ad": "Chadisia Antik Kenti",
-"il": "Samsun",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T20:29:20Z",
-"parti": "gz017"
-},
-{
-"sid": "Y1046",
-"ad": "Dündartepe Höyüğü",
-"il": "Samsun",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T20:29:20Z",
-"parti": "gz017"
-}
-],
+"isleniyor": [],
 "tamamlanan": [
 {
 "sid": "Y1452",
@@ -10316,6 +10115,141 @@
 "zaman": "2026-12-18T19:29:09Z",
 "parti": "gz016",
 "bitti": "2026-12-18T19:43:24Z"
+},
+{
+"sid": "Y1125",
+"ad": "Sinuri Kutsal Alanı",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T20:29:20Z",
+"parti": "gz017",
+"bitti": "2026-12-18T20:40:35Z"
+},
+{
+"sid": "Y652",
+"ad": "Syangela (Alazeytin)",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T20:29:20Z",
+"parti": "gz017",
+"bitti": "2026-12-18T20:40:35Z"
+},
+{
+"sid": "Y1128",
+"ad": "Telandros Antik Kenti (Tersane Adası)",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T20:29:20Z",
+"parti": "gz017",
+"bitti": "2026-12-18T20:40:35Z"
+},
+{
+"sid": "Y1110",
+"ad": "Termera Antik Kenti",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T20:29:20Z",
+"parti": "gz017",
+"bitti": "2026-12-18T20:40:35Z"
+},
+{
+"sid": "Y576",
+"ad": "Theangela Antik Kenti",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T20:29:20Z",
+"parti": "gz017",
+"bitti": "2026-12-18T20:40:35Z"
+},
+{
+"sid": "Y1168",
+"ad": "Thera Antik Kenti (Karya)",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T20:29:20Z",
+"parti": "gz017",
+"bitti": "2026-12-18T20:40:35Z"
+},
+{
+"sid": "Y1500",
+"ad": "Güvercinlik Vadisi",
+"il": "Nevşehir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T20:29:20Z",
+"parti": "gz017",
+"bitti": "2026-12-18T20:40:35Z"
+},
+{
+"sid": "Y1024",
+"ad": "Topaklı Höyük",
+"il": "Nevşehir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T20:29:20Z",
+"parti": "gz017",
+"bitti": "2026-12-18T20:40:35Z"
+},
+{
+"sid": "Y560",
+"ad": "Göllüdağ Geç Hitit Kenti",
+"il": "Niğde",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T20:29:20Z",
+"parti": "gz017",
+"bitti": "2026-12-18T20:40:35Z"
+},
+{
+"sid": "Y1736",
+"ad": "Karatlı Kuş Kayası Kaya Mezarları",
+"il": "Niğde",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T20:29:20Z",
+"parti": "gz017",
+"bitti": "2026-12-18T20:40:35Z"
+},
+{
+"sid": "Y1044",
+"ad": "Kınık Höyük",
+"il": "Niğde",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T20:29:20Z",
+"parti": "gz017",
+"bitti": "2026-12-18T20:40:35Z"
+},
+{
+"sid": "Y624",
+"ad": "Porsuk (Zeyve Höyük)",
+"il": "Niğde",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T20:29:20Z",
+"parti": "gz017",
+"bitti": "2026-12-18T20:40:35Z"
+},
+{
+"sid": "Y706",
+"ad": "Tepecik-Çiftlik Höyüğü",
+"il": "Niğde",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T20:29:20Z",
+"parti": "gz017",
+"bitti": "2026-12-18T20:40:35Z"
+},
+{
+"sid": "Y629",
+"ad": "Polemonion Antik Kenti",
+"il": "Ordu",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T20:29:20Z",
+"parti": "gz017",
+"bitti": "2026-12-18T20:40:35Z"
+},
+{
+"sid": "Y1046",
+"ad": "Dündartepe Höyüğü",
+"il": "Samsun",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T20:29:20Z",
+"parti": "gz017",
+"bitti": "2026-12-18T20:40:35Z"
 }
 ],
 "zaman_kagidi_kuyruk": [],
@@ -11047,6 +10981,106 @@
 "parti": "gz016",
 "bitti": "2026-12-18T19:43:24Z",
 "neden": "Pisilis kalıntıları 1980'lerde yapılan bir otelin arazisi içinde kalmış; alan halka kapalı, yalnız otel misafirleri ya da müze izniyle girilebiliyor; okul gezisine uygun değil."
+},
+{
+"sid": "Y1166",
+"ad": "Telmissos Antik Kenti (Karya)",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T20:29:20Z",
+"parti": "gz017",
+"bitti": "2026-12-18T20:40:35Z",
+"neden": "Gürece'deki kalıntıların Telmissos olduğu kesin değil, kazıyla doğrulanmamış; yerde bugün ne görüldüğü (yalnız belediye kitapçığında 'tepede Helenistik burç kalıntıları' notu) ve erişim/ziyaret durumu güvenilir kaynakla doğrulanamadı."
+},
+{
+"sid": "Y1084",
+"ad": "Tymnos Antik Kenti",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T20:29:20Z",
+"parti": "gz017",
+"bitti": "2026-12-18T20:40:35Z",
+"neden": "Tymnos'un kalıntıları bugünkü Bozburun yerleşimi ve çevresine (Kaletepe, Avlana) dağılmış durumda; düzenlenmiş bir ören yeri yok, yerinde bugün neyin görülebildiği ve erişim (yerleşim/özel arazi içinde) güvenilir kaynakla doğrulanamadı."
+},
+{
+"sid": "Y969",
+"ad": "Aştişat Ören Yeri (Yücetepe)",
+"il": "Muş",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T20:29:20Z",
+"parti": "gz017",
+"bitti": "2026-12-18T20:40:35Z",
+"neden": "Aştişat kalıntıları bugün yerleşik Yücetepe köyü içinde; kiliselerin bugünkü durumu ve ziyarete açıklığı resmî/akademik kaynakla doğrulanamadı (yalnız Wikipedia ve basın; tahribat haberleri var)."
+},
+{
+"sid": "Y713",
+"ad": "Faustinopolis",
+"il": "Niğde",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T20:29:20Z",
+"parti": "gz017",
+"bitti": "2026-12-18T20:40:35Z",
+"neden": "Bugün Başmakçı köyünde yüzeyde ne görüldüğü doğrulanamadı (kaynaklar yalnız konum ve yazıtlardan söz ediyor; tapınak vb. kalıntı belirtilmiyor); alan ziyarete düzenlenmemiş."
+},
+{
+"sid": "Y1038",
+"ad": "Kaletepe Deresi 3",
+"il": "Niğde",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T20:29:20Z",
+"parti": "gz017",
+"bitti": "2026-12-18T20:40:35Z",
+"neden": "Açık hava Paleolitik kazı yeri; kazılar 2006 yılında bitmiş, alan ziyarete düzenlenmemiş ve bugün yerinde neyin görülebildiği (kesit, açma) doğrulanamadı."
+},
+{
+"sid": "Y1020",
+"ad": "Köşk Höyük",
+"il": "Niğde",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T20:29:20Z",
+"parti": "gz017",
+"bitti": "2026-12-18T20:40:35Z",
+"neden": "Höyüğün bugünkü görünümü doğrulanamadı: tepenin üstü Niğde–Adana karayolu yapımında kesilmiş, alanda görülebilir kalıntı ya da bilgi levhası olduğuna dair kaynak bulunamadı; ünlü buluntular (sıvalı kafataslar, ev canlandırması) Niğde Müzesi'nde."
+},
+{
+"sid": "Y1096",
+"ad": "Sasima Antik Kenti",
+"il": "Niğde",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T20:29:20Z",
+"parti": "gz017",
+"bitti": "2026-12-18T20:40:35Z",
+"neden": "Antik Sasima kentine ait bugün görülebilir kalıntı doğrulanamadı; Hasaköy'de görülebilen kilise 19. yüzyıla aittir ve antik kentle ilgili değildir (kaynaklar köyü Bor ilçesinde de gösteriyor)."
+},
+{
+"sid": "Y1158",
+"ad": "Kotyora (Bozukkale)",
+"il": "Ordu",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T20:29:20Z",
+"parti": "gz017",
+"bitti": "2026-12-18T20:40:35Z",
+"neden": "Bozukkale yarımadası (Kirazlimanı) 2. derece arkeolojik sit olarak tescilli, ancak bugün yerinde hangi kalıntıların (sur, kule vb.) görülebildiği hiçbir resmî/akademik kaynakta doğrulanamadı."
+},
+{
+"sid": "Y1160",
+"ad": "Athenai Antik Kenti",
+"il": "Rize",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T20:29:20Z",
+"parti": "gz017",
+"bitti": "2026-12-18T20:40:35Z",
+"neden": "Pazar'da Athenai'ye ait görünür antik kalıntı doğrulanamadı; kıyı açığındaki Kız Kulesi sonraki Orta Çağ (muhtemelen Trabzon dönemi) yapısıdır, Athenai kalıntısı değildir."
+},
+{
+"sid": "Y1149",
+"ad": "Chadisia Antik Kenti",
+"il": "Samsun",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T20:29:20Z",
+"parti": "gz017",
+"bitti": "2026-12-18T20:40:35Z",
+"neden": "Chadisia yalnızca antik yazılı kaynaklardan bilinir; kesin yeri belirsiz, yerinde görülebilen kalıntı doğrulanamadı."
 }
 ]
 }
