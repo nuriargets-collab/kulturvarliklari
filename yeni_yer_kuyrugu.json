@@ -849,88 +849,7 @@
    "kaynak": "https://www.kulturportali.gov.tr/turkiye/kirklareli/kulturenvanteri/kadi-camii158563"
   }
  ],
- "isleniyor": [
-  {
-   "kod": "ICR-EDR-08",
-   "ad": "Peykler Medresesi (Edirne)",
-   "durum": "Tarihî yer adayı • Katalogda bağımsız başlık yok.",
-   "not": "Fatih döneminde kurulan medrese. Özgün kısımlar ile restorasyonu ayırın.",
-   "kaynak": "https://kulturportali.gov.tr/turkiye/edirne/kulturenvanteri/peykler-medresesi",
-   "saat": "2026-12-18T07:57Z"
-  },
-  {
-   "kod": "ICR-EDR-09",
-   "ad": "Hacı Adil Bey Çeşmesi (Edirne)",
-   "durum": "Tarihî yer adayı • Katalogda bağımsız başlık yok.",
-   "not": "1904’te Hacı Adil Bey’in oğlu anısına yaptırdığı çeşme.",
-   "kaynak": "https://kulturportali.gov.tr/turkiye/edirne/gezilecekyer/haci-adil-bey-cesmesi",
-   "saat": "2026-12-18T07:57Z"
-  },
-  {
-   "kod": "ICR-BIL-01",
-   "ad": "Rüstem Paşa Camii (Osmaneli, Bilecik)",
-   "durum": "Ayrı başlık yok • Dini Yapı",
-   "not": "Ulu Cami adıyla da biliniyor. Tekirdağ ve İstanbul’daki adaşlarından ayırın.",
-   "kaynak": "https://bilecik.ktb.gov.tr/TR-69103/rustem-pasa-camii.html",
-   "saat": "2026-12-18T07:57Z"
-  },
-  {
-   "kod": "ICR-BIL-02",
-   "ad": "Hamidiye Camii (Söğüt, Bilecik)",
-   "durum": "Ayrı başlık yok • Dini Yapı",
-   "not": "1903–1905 tarihli Çifte Minareli Cami. Çelebi Sultan Mehmed Camii ile birleştirmeyin.",
-   "kaynak": "https://kulturportali.gov.tr/turkiye/bilecik/gezilecekyer/hamdye-cam",
-   "saat": "2026-12-18T07:57Z"
-  },
-  {
-   "kod": "ICR-IZM-OYKAM",
-   "ad": "Yıldız Oteli (Keçecizade Hanı, Ödemiş, İzmir)",
-   "durum": "Ayrı başlık yok • Tarihî yapı ve müze",
-   "not": "Tarihî otel bugün Ödemiş Yıldız Kent Arşivi ve Müzesi. ODM02 Ödemiş Müzesi farklı kurumdur.",
-   "kaynak": "https://www.odemis.bel.tr/upload/raporlardosyalar/odZAqYJxEXRjx9c.pdf#page=147 | https://commons.wikimedia.org/wiki/Category:Ödemiş_Yıldız_Kent_Arşivi_ve_Müzesi",
-   "saat": "2026-12-18T07:57Z"
-  },
-  {
-   "kod": "ICR-KLS-01",
-   "ad": "Ulu Cami (Cami-i Kebir, Kilis)",
-   "durum": "Tarihî ibadet yapısı • Ayrı başlık yok.",
-   "not": "Hacı Gümüş Mahallesi. Cami-i Kebir adını aynı kayıtta tutun.",
-   "kaynak": "https://kilis.ktb.gov.tr/TR-61694/ulu-cami-cami-i-kebir.html",
-   "saat": "2026-12-18T07:57Z"
-  },
-  {
-   "kod": "ICR-KLS-02",
-   "ad": "Paşa Hamamı (Kilis)",
-   "durum": "Tarihî hamam • Ayrı başlık yok.",
-   "not": "Tekke Mahallesi. Giriş kitabesinde Canbolad Bey anılır. Tekke Camii ile ayrı yapılardır.",
-   "kaynak": "https://kilis.ktb.gov.tr/TR-61672/pasa-hamami.html",
-   "saat": "2026-12-18T07:57Z"
-  },
-  {
-   "kod": "ICR-USK-01",
-   "ad": "Uşak Ulu Camii (Merkez, Uşak)",
-   "durum": "Tarihî yapı • Katalogda bağımsız başlık yok.",
-   "not": "Germiyan Beyi II. Yakub dönemi. 1419 tarihinin avludaki çeşme kitabesine ait olduğunu belirtin.",
-   "kaynak": "https://usak.ktb.gov.tr/TR-295201/ulu-cami-grand-mosque.html",
-   "saat": "2026-12-18T07:57Z"
-  },
-  {
-   "kod": "ICR-USK-02",
-   "ad": "Burma Camii (Merkez, Uşak)",
-   "durum": "Tarihî yapı • Bağımsız başlık yok.",
-   "not": "Helezonik tuğla minareyi vurgulayın. 1769 onarım tarihidir.",
-   "kaynak": "https://usak.ktb.gov.tr/TR-295200/burma-cami-burma-mosque.html",
-   "saat": "2026-12-18T07:57Z"
-  },
-  {
-   "kod": "ICR-CAN-01",
-   "ad": "Saat Kulesi (Çanakkale, Merkez)",
-   "durum": "Tarihî yapı • Bağımsız başlık yok.",
-   "not": "1897 tarihli kent anıtı. Vitalis bağlantısını ve kent merkezindeki konumunu açıklayın.",
-   "kaynak": "https://www.kulturportali.gov.tr/portal/tarihin-taniklari--saat-kuleleri",
-   "saat": "2026-12-18T07:57Z"
-  }
- ],
+ "isleniyor": [],
  "tamamlanan": [
   {
    "kod": "ICR-001",
@@ -1103,6 +1022,46 @@
   {
    "kod": "ICR-EDR-05",
    "sid": "Y1803"
+  },
+  {
+   "kod": "ICR-EDR-08",
+   "sid": "Y1804"
+  },
+  {
+   "kod": "ICR-EDR-09",
+   "sid": "Y1805"
+  },
+  {
+   "kod": "ICR-BIL-01",
+   "sid": "Y1806"
+  },
+  {
+   "kod": "ICR-BIL-02",
+   "sid": "Y1807"
+  },
+  {
+   "kod": "ICR-IZM-OYKAM",
+   "sid": "Y1808"
+  },
+  {
+   "kod": "ICR-KLS-01",
+   "sid": "Y1809"
+  },
+  {
+   "kod": "ICR-KLS-02",
+   "sid": "Y1810"
+  },
+  {
+   "kod": "ICR-USK-01",
+   "sid": "Y1811"
+  },
+  {
+   "kod": "ICR-USK-02",
+   "sid": "Y1812"
+  },
+  {
+   "kod": "ICR-CAN-01",
+   "sid": "Y1813"
   }
  ],
  "atlanan": [
