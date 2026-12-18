@@ -2,156 +2,6 @@
 "aciklama": "Okul gezisi kâğıdı kuyruğu (17 Ara 2026). Yöntem: GEZI.md",
 "kuyruk": [
 {
-"sid": "Y666",
-"ad": "Ilıpınar Höyüğü",
-"il": "Bursa",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y591",
-"ad": "Kios Antik Kenti",
-"il": "Bursa",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1022",
-"ad": "Menteşe Höyük",
-"il": "Bursa",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1131",
-"ad": "Miletupolis Antik Kenti",
-"il": "Bursa",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1133",
-"ad": "Myrleia (Apameia) Antik Kenti",
-"il": "Bursa",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1129",
-"ad": "Apollon Lairbenos Kutsal Alanı",
-"il": "Denizli",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1037",
-"ad": "Ekşi Höyük",
-"il": "Denizli",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y574",
-"ad": "Eumeneia Antik Kenti",
-"il": "Denizli",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1113",
-"ad": "Kidrama Antik Kenti",
-"il": "Denizli",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1111",
-"ad": "Girikihaciyan Höyüğü",
-"il": "Diyarbakır",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1139",
-"ad": "Hakemi Use Höyüğü",
-"il": "Diyarbakır",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1596",
-"ad": "Hilar Mağaraları (Kaya Mezarları)",
-"il": "Diyarbakır",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y973",
-"ad": "Hirbemerdon Tepe",
-"il": "Diyarbakır",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1137",
-"ad": "Kavuşan Höyük",
-"il": "Diyarbakır",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y994",
-"ad": "Kenan Tepe",
-"il": "Diyarbakır",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y673",
-"ad": "Körtiktepe",
-"il": "Diyarbakır",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y602",
-"ad": "Ziyaret Tepe (Tuşhan)",
-"il": "Diyarbakır",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y974",
-"ad": "Üçtepe Höyüğü (Kurkh)",
-"il": "Diyarbakır",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1035",
-"ad": "Hoca Çeşme Höyüğü",
-"il": "Edirne",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y941",
-"ad": "Kypsela Antik Kenti",
-"il": "Edirne",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1754",
-"ad": "Lalapaşa Dolmenleri",
-"il": "Edirne",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y686",
-"ad": "Arsamosata",
-"il": "Elazığ",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1005",
-"ad": "Korucutepe",
-"il": "Elazığ",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y674",
-"ad": "Norşuntepe",
-"il": "Elazığ",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y949",
-"ad": "Elegeia Antik Kenti",
-"il": "Erzurum",
-"tur": "Ören Yeri"
-},
-{
 "sid": "Y1002",
 "ad": "Sos Höyük",
 "il": "Erzurum",
@@ -8349,7 +8199,183 @@
 "tur": "Kale & Tarihi Yapı"
 }
 ],
-"isleniyor": [],
+"isleniyor": [
+{
+"sid": "Y666",
+"ad": "Ilıpınar Höyüğü",
+"il": "Bursa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z"
+},
+{
+"sid": "Y591",
+"ad": "Kios Antik Kenti",
+"il": "Bursa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z"
+},
+{
+"sid": "Y1022",
+"ad": "Menteşe Höyük",
+"il": "Bursa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z"
+},
+{
+"sid": "Y1131",
+"ad": "Miletupolis Antik Kenti",
+"il": "Bursa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z"
+},
+{
+"sid": "Y1133",
+"ad": "Myrleia (Apameia) Antik Kenti",
+"il": "Bursa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z"
+},
+{
+"sid": "Y1129",
+"ad": "Apollon Lairbenos Kutsal Alanı",
+"il": "Denizli",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z"
+},
+{
+"sid": "Y1037",
+"ad": "Ekşi Höyük",
+"il": "Denizli",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z"
+},
+{
+"sid": "Y574",
+"ad": "Eumeneia Antik Kenti",
+"il": "Denizli",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z"
+},
+{
+"sid": "Y1113",
+"ad": "Kidrama Antik Kenti",
+"il": "Denizli",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z"
+},
+{
+"sid": "Y1111",
+"ad": "Girikihaciyan Höyüğü",
+"il": "Diyarbakır",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z"
+},
+{
+"sid": "Y1139",
+"ad": "Hakemi Use Höyüğü",
+"il": "Diyarbakır",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z"
+},
+{
+"sid": "Y1596",
+"ad": "Hilar Mağaraları (Kaya Mezarları)",
+"il": "Diyarbakır",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z"
+},
+{
+"sid": "Y973",
+"ad": "Hirbemerdon Tepe",
+"il": "Diyarbakır",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z"
+},
+{
+"sid": "Y1137",
+"ad": "Kavuşan Höyük",
+"il": "Diyarbakır",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z"
+},
+{
+"sid": "Y994",
+"ad": "Kenan Tepe",
+"il": "Diyarbakır",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z"
+},
+{
+"sid": "Y673",
+"ad": "Körtiktepe",
+"il": "Diyarbakır",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z"
+},
+{
+"sid": "Y602",
+"ad": "Ziyaret Tepe (Tuşhan)",
+"il": "Diyarbakır",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z"
+},
+{
+"sid": "Y974",
+"ad": "Üçtepe Höyüğü (Kurkh)",
+"il": "Diyarbakır",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z"
+},
+{
+"sid": "Y1035",
+"ad": "Hoca Çeşme Höyüğü",
+"il": "Edirne",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z"
+},
+{
+"sid": "Y941",
+"ad": "Kypsela Antik Kenti",
+"il": "Edirne",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z"
+},
+{
+"sid": "Y1754",
+"ad": "Lalapaşa Dolmenleri",
+"il": "Edirne",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z"
+},
+{
+"sid": "Y686",
+"ad": "Arsamosata",
+"il": "Elazığ",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z"
+},
+{
+"sid": "Y1005",
+"ad": "Korucutepe",
+"il": "Elazığ",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z"
+},
+{
+"sid": "Y674",
+"ad": "Norşuntepe",
+"il": "Elazığ",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z"
+},
+{
+"sid": "Y949",
+"ad": "Elegeia Antik Kenti",
+"il": "Erzurum",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z"
+}
+],
 "tamamlanan": [
 {
 "sid": "Y1452",
