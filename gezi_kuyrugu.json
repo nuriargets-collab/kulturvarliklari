@@ -8936,183 +8936,7 @@
 "tur": "Dini Yapı"
 }
 ],
-"isleniyor": [
-{
-"sid": "QGI01",
-"ad": "Girne İkon Müzesi",
-"il": "Girne",
-"tur": "Müze",
-"zaman": "2026-12-18T01:27"
-},
-{
-"sid": "Y1567",
-"ad": "Mavi Köşk",
-"il": "Girne",
-"tur": "Müze",
-"zaman": "2026-12-18T01:27"
-},
-{
-"sid": "STP01",
-"ad": "St. Pierre Anıt Müzesi",
-"il": "Hatay",
-"tur": "Müze",
-"zaman": "2026-12-18T01:27"
-},
-{
-"sid": "Y372",
-"ad": "İskenderun Deniz Müzesi",
-"il": "Hatay",
-"tur": "Müze",
-"zaman": "2026-12-18T01:27"
-},
-{
-"sid": "Y247",
-"ad": "Iğdır Soykırım Anıtı ve Müzesi",
-"il": "Iğdır",
-"tur": "Müze",
-"zaman": "2026-12-18T01:27"
-},
-{
-"sid": "Y1420",
-"ad": "Karakoyunlu Koçbaşlı Açık Hava Müzesi",
-"il": "Iğdır",
-"tur": "Müze",
-"zaman": "2026-12-18T01:27"
-},
-{
-"sid": "Y1485",
-"ad": "Kaymakamlar Müze Evi",
-"il": "Karabük",
-"tur": "Müze",
-"zaman": "2026-12-18T01:27"
-},
-{
-"sid": "Y1638",
-"ad": "Türkiye Kahve Müzesi",
-"il": "Karabük",
-"tur": "Müze",
-"zaman": "2026-12-18T01:27"
-},
-{
-"sid": "Y226",
-"ad": "Boğatepe Peynir Müzesi",
-"il": "Kars",
-"tur": "Müze",
-"zaman": "2026-12-18T01:27"
-},
-{
-"sid": "Y771",
-"ad": "Gevher Nesibe Şifahanesi (Selçuklu Uygarlığı Müzesi)",
-"il": "Kayseri",
-"tur": "Müze",
-"zaman": "2026-12-18T01:27"
-},
-{
-"sid": "Y1601",
-"ad": "Mimar Sinan Evi Müzesi (Ağırnas)",
-"il": "Kayseri",
-"tur": "Müze",
-"zaman": "2026-12-18T01:27"
-},
-{
-"sid": "OHM01",
-"ad": "Osman Hamdi Bey Müzesi",
-"il": "Kocaeli",
-"tur": "Müze",
-"zaman": "2026-12-18T01:27"
-},
-{
-"sid": "Y212",
-"ad": "Seka Kâğıt Müzesi",
-"il": "Kocaeli",
-"tur": "Müze",
-"zaman": "2026-12-18T01:27"
-},
-{
-"sid": "Y411",
-"ad": "İzmit Deprem Anma ve Farkındalık Müzesi",
-"il": "Kocaeli",
-"tur": "Müze",
-"zaman": "2026-12-18T01:27"
-},
-{
-"sid": "Y1400",
-"ad": "Akşehir Taş Medrese (Taş Eserler Müzesi)",
-"il": "Konya",
-"tur": "Müze",
-"zaman": "2026-12-18T01:27"
-},
-{
-"sid": "KRT02",
-"ad": "Karatay (Çini Eserler) Müzesi",
-"il": "Konya",
-"tur": "Müze",
-"zaman": "2026-12-18T01:27"
-},
-{
-"sid": "Y105",
-"ad": "Konya Panorama Müzesi",
-"il": "Konya",
-"tur": "Müze",
-"zaman": "2026-12-18T01:27"
-},
-{
-"sid": "Y1607",
-"ad": "Velespit Müzesi",
-"il": "Konya",
-"tur": "Müze",
-"zaman": "2026-12-18T01:27"
-},
-{
-"sid": "Y1727",
-"ad": "Zaman Müzesi (Sille)",
-"il": "Konya",
-"tur": "Müze",
-"zaman": "2026-12-18T01:27"
-},
-{
-"sid": "Y769",
-"ad": "İnce Minareli Medrese (Taş ve Ahşap Eserler Müzesi)",
-"il": "Konya",
-"tur": "Müze",
-"zaman": "2026-12-18T01:27"
-},
-{
-"sid": "Y1492",
-"ad": "Evliya Çelebi Evi (Kütahya)",
-"il": "Kütahya",
-"tur": "Müze",
-"zaman": "2026-12-18T01:27"
-},
-{
-"sid": "Y1674",
-"ad": "Simav Kent Müzesi",
-"il": "Kütahya",
-"tur": "Müze",
-"zaman": "2026-12-18T01:27"
-},
-{
-"sid": "KCM01",
-"ad": "Çini Müzesi",
-"il": "Kütahya",
-"tur": "Müze",
-"zaman": "2026-12-18T01:27"
-},
-{
-"sid": "Y1672",
-"ad": "Özel Ahmet Yakupoğlu Müzesi",
-"il": "Kütahya",
-"tur": "Müze",
-"zaman": "2026-12-18T01:27"
-},
-{
-"sid": "Y890",
-"ad": "Kırıkkale Silah Müzesi",
-"il": "Kırıkkale",
-"tur": "Müze",
-"zaman": "2026-12-18T01:27"
-}
-],
+"isleniyor": [],
 "tamamlanan": [
 {
 "sid": "Y1452",
@@ -9792,6 +9616,231 @@
 "zaman": "2026-12-17T23:27",
 "bitti": "2026-12-17T23:39:42Z",
 "dosya": "gz004"
+},
+{
+"sid": "QGI01",
+"ad": "Girne İkon Müzesi",
+"il": "Girne",
+"tur": "Müze",
+"zaman": "2026-12-18T01:27",
+"bitti": "2026-12-18T01:41:44Z",
+"dosya": "gz005"
+},
+{
+"sid": "Y1567",
+"ad": "Mavi Köşk",
+"il": "Girne",
+"tur": "Müze",
+"zaman": "2026-12-18T01:27",
+"bitti": "2026-12-18T01:41:44Z",
+"dosya": "gz005"
+},
+{
+"sid": "STP01",
+"ad": "St. Pierre Anıt Müzesi",
+"il": "Hatay",
+"tur": "Müze",
+"zaman": "2026-12-18T01:27",
+"bitti": "2026-12-18T01:41:44Z",
+"dosya": "gz005"
+},
+{
+"sid": "Y372",
+"ad": "İskenderun Deniz Müzesi",
+"il": "Hatay",
+"tur": "Müze",
+"zaman": "2026-12-18T01:27",
+"bitti": "2026-12-18T01:41:44Z",
+"dosya": "gz005"
+},
+{
+"sid": "Y247",
+"ad": "Iğdır Soykırım Anıtı ve Müzesi",
+"il": "Iğdır",
+"tur": "Müze",
+"zaman": "2026-12-18T01:27",
+"bitti": "2026-12-18T01:41:44Z",
+"dosya": "gz005"
+},
+{
+"sid": "Y1420",
+"ad": "Karakoyunlu Koçbaşlı Açık Hava Müzesi",
+"il": "Iğdır",
+"tur": "Müze",
+"zaman": "2026-12-18T01:27",
+"bitti": "2026-12-18T01:41:44Z",
+"dosya": "gz005"
+},
+{
+"sid": "Y1485",
+"ad": "Kaymakamlar Müze Evi",
+"il": "Karabük",
+"tur": "Müze",
+"zaman": "2026-12-18T01:27",
+"bitti": "2026-12-18T01:41:44Z",
+"dosya": "gz005"
+},
+{
+"sid": "Y1638",
+"ad": "Türkiye Kahve Müzesi",
+"il": "Karabük",
+"tur": "Müze",
+"zaman": "2026-12-18T01:27",
+"bitti": "2026-12-18T01:41:44Z",
+"dosya": "gz005"
+},
+{
+"sid": "Y226",
+"ad": "Boğatepe Peynir Müzesi",
+"il": "Kars",
+"tur": "Müze",
+"zaman": "2026-12-18T01:27",
+"bitti": "2026-12-18T01:41:44Z",
+"dosya": "gz005"
+},
+{
+"sid": "Y771",
+"ad": "Gevher Nesibe Şifahanesi (Selçuklu Uygarlığı Müzesi)",
+"il": "Kayseri",
+"tur": "Müze",
+"zaman": "2026-12-18T01:27",
+"bitti": "2026-12-18T01:41:44Z",
+"dosya": "gz005"
+},
+{
+"sid": "Y1601",
+"ad": "Mimar Sinan Evi Müzesi (Ağırnas)",
+"il": "Kayseri",
+"tur": "Müze",
+"zaman": "2026-12-18T01:27",
+"bitti": "2026-12-18T01:41:44Z",
+"dosya": "gz005"
+},
+{
+"sid": "OHM01",
+"ad": "Osman Hamdi Bey Müzesi",
+"il": "Kocaeli",
+"tur": "Müze",
+"zaman": "2026-12-18T01:27",
+"bitti": "2026-12-18T01:41:44Z",
+"dosya": "gz005"
+},
+{
+"sid": "Y212",
+"ad": "Seka Kâğıt Müzesi",
+"il": "Kocaeli",
+"tur": "Müze",
+"zaman": "2026-12-18T01:27",
+"bitti": "2026-12-18T01:41:44Z",
+"dosya": "gz005"
+},
+{
+"sid": "Y411",
+"ad": "İzmit Deprem Anma ve Farkındalık Müzesi",
+"il": "Kocaeli",
+"tur": "Müze",
+"zaman": "2026-12-18T01:27",
+"bitti": "2026-12-18T01:41:44Z",
+"dosya": "gz005"
+},
+{
+"sid": "Y1400",
+"ad": "Akşehir Taş Medrese (Taş Eserler Müzesi)",
+"il": "Konya",
+"tur": "Müze",
+"zaman": "2026-12-18T01:27",
+"bitti": "2026-12-18T01:41:44Z",
+"dosya": "gz005"
+},
+{
+"sid": "KRT02",
+"ad": "Karatay (Çini Eserler) Müzesi",
+"il": "Konya",
+"tur": "Müze",
+"zaman": "2026-12-18T01:27",
+"bitti": "2026-12-18T01:41:44Z",
+"dosya": "gz005"
+},
+{
+"sid": "Y105",
+"ad": "Konya Panorama Müzesi",
+"il": "Konya",
+"tur": "Müze",
+"zaman": "2026-12-18T01:27",
+"bitti": "2026-12-18T01:41:44Z",
+"dosya": "gz005"
+},
+{
+"sid": "Y1607",
+"ad": "Velespit Müzesi",
+"il": "Konya",
+"tur": "Müze",
+"zaman": "2026-12-18T01:27",
+"bitti": "2026-12-18T01:41:44Z",
+"dosya": "gz005"
+},
+{
+"sid": "Y1727",
+"ad": "Zaman Müzesi (Sille)",
+"il": "Konya",
+"tur": "Müze",
+"zaman": "2026-12-18T01:27",
+"bitti": "2026-12-18T01:41:44Z",
+"dosya": "gz005"
+},
+{
+"sid": "Y769",
+"ad": "İnce Minareli Medrese (Taş ve Ahşap Eserler Müzesi)",
+"il": "Konya",
+"tur": "Müze",
+"zaman": "2026-12-18T01:27",
+"bitti": "2026-12-18T01:41:44Z",
+"dosya": "gz005"
+},
+{
+"sid": "Y1492",
+"ad": "Evliya Çelebi Evi (Kütahya)",
+"il": "Kütahya",
+"tur": "Müze",
+"zaman": "2026-12-18T01:27",
+"bitti": "2026-12-18T01:41:44Z",
+"dosya": "gz005"
+},
+{
+"sid": "Y1674",
+"ad": "Simav Kent Müzesi",
+"il": "Kütahya",
+"tur": "Müze",
+"zaman": "2026-12-18T01:27",
+"bitti": "2026-12-18T01:41:44Z",
+"dosya": "gz005"
+},
+{
+"sid": "KCM01",
+"ad": "Çini Müzesi",
+"il": "Kütahya",
+"tur": "Müze",
+"zaman": "2026-12-18T01:27",
+"bitti": "2026-12-18T01:41:44Z",
+"dosya": "gz005"
+},
+{
+"sid": "Y1672",
+"ad": "Özel Ahmet Yakupoğlu Müzesi",
+"il": "Kütahya",
+"tur": "Müze",
+"zaman": "2026-12-18T01:27",
+"bitti": "2026-12-18T01:41:44Z",
+"dosya": "gz005"
+},
+{
+"sid": "Y890",
+"ad": "Kırıkkale Silah Müzesi",
+"il": "Kırıkkale",
+"tur": "Müze",
+"zaman": "2026-12-18T01:27",
+"bitti": "2026-12-18T01:41:44Z",
+"dosya": "gz005"
 }
 ],
 "zaman_kagidi_kuyruk": [],
