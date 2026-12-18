@@ -1,6 +1,7 @@
 name: toplu-ses
-# Türkçe ve İngilizce sesli anlatımları (açıklama + hikâye) toplu üretir.
+# Türkçe, İngilizce ve Rusça sesli anlatımları (açıklama + hikâye) toplu üretir.
 # Açıklama ve hikâye kuyrukları bitmeden çalışmaz: metin kesinleşmeden ses üretilmez.
+# Rusça: seslendir.php $LANGS ve texts.json'a ru eklenince kendiliğinden dahil olur (o zamana kadar yok sayılır).
 # Parola yalnızca GitHub secret'ında: TTS_TOPLU_PAROLA. Yoksa iş hiçbir şey yapmadan biter.
 on:
   schedule:
@@ -39,7 +40,7 @@ jobs:
               d=json.load(open(f)); n+=len(d.get('kuyruk',[]))+len(d.get('isleniyor',[]) or [])
           print('kalan=%d'%n)
           E
-      - name: Üret (TR + EN)
+      - name: Üret (TR + EN + RU)
         if: steps.p.outputs.ok == '1' && (steps.k.outputs.kalan == '0' || github.event.inputs.zorla == '1')
         env:
           P: ${{ secrets.TTS_TOPLU_PAROLA }}
@@ -47,7 +48,7 @@ jobs:
           U="https://kulturvarliklari.com.tr/api/seslendir.php"
           bas=$(date +%s); top=0; hata=0
           while [ $(( $(date +%s) - bas )) -lt 3000 ]; do
-            j=$(curl -s -G --max-time 90 -A "kv-toplu-ses" "$U" --data-urlencode "toplu=$P" --data-urlencode "lang=tr,en") || { hata=$((hata+1)); sleep 20; [ $hata -gt 5 ] && exit 1; continue; }
+            j=$(curl -s -G --max-time 90 -A "kv-toplu-ses" "$U" --data-urlencode "toplu=$P" --data-urlencode "lang=tr,en,ru") || { hata=$((hata+1)); sleep 20; [ $hata -gt 5 ] && exit 1; continue; }
             u=$(echo "$j" | python3 -c 'import sys,json;d=json.load(sys.stdin);print(d.get("uretilen",0),d.get("kalan",0),len(d.get("hatalar",[])))' 2>/dev/null) || { echo "Beklenmeyen yanıt (ilk 200 karakter): ${j:0:200}"; exit 1; }
             set -- $u; top=$((top+$1))
             echo "üretilen=$1 kalan=$2 hata=$3 toplam=$top"
