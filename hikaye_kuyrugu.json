@@ -2564,328 +2564,7 @@
 "kelime": 33
 }
 ],
-"isleniyor": [
-{
-"zid": "ZY715",
-"ad": "Arabahmet Camii",
-"il": "Lefkoşa",
-"tur": "Dini Yapı",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY722",
-"ad": "Sultan II. Bayezid Külliyesi",
-"il": "Amasya",
-"tur": "Dini Yapı",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY725",
-"ad": "Lala Mustafa Paşa Camii (Erzurum)",
-"il": "Erzurum",
-"tur": "Dini Yapı",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY734",
-"ad": "Trabzon Kalesi",
-"il": "Trabzon",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY741",
-"ad": "Lüzinyan Evi",
-"il": "Lefkoşa",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY744",
-"ad": "Mısır Çarşısı",
-"il": "İstanbul",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY752",
-"ad": "Fatih Camii",
-"il": "İstanbul",
-"tur": "Dini Yapı",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY755",
-"ad": "Tekfur Sarayı Müzesi",
-"il": "İstanbul",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY770",
-"ad": "Gök Medrese (Sivas)",
-"il": "Sivas",
-"tur": "Dini Yapı",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY775",
-"ad": "Ahi Evran Camii ve Türbesi",
-"il": "Kırşehir",
-"tur": "Dini Yapı",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY846",
-"ad": "Hacı Özbek Camii",
-"il": "Bursa",
-"tur": "Dini Yapı",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY852",
-"ad": "Yakup Ağa Külliyesi",
-"il": "Kastamonu",
-"tur": "Dini Yapı",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY861",
-"ad": "Kars Taşköprü",
-"il": "Kars",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY863",
-"ad": "İplik Pazarı Camii",
-"il": "Lefkoşa",
-"tur": "Dini Yapı",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY865",
-"ad": "Gülbahar Hatun Camii",
-"il": "Trabzon",
-"tur": "Dini Yapı",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY867",
-"ad": "Amasya Gök Medrese Camii",
-"il": "Amasya",
-"tur": "Dini Yapı",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY868",
-"ad": "Beyazıt Paşa Camii",
-"il": "Amasya",
-"tur": "Dini Yapı",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY891",
-"ad": "Elti Hatun Camii ve Türbesi",
-"il": "Tunceli",
-"tur": "Dini Yapı",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY894",
-"ad": "Alaaddin Bey Camii (Muş)",
-"il": "Muş",
-"tur": "Dini Yapı",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY895",
-"ad": "Haspet Kalesi",
-"il": "Muş",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY901",
-"ad": "Üçayak Kilisesi",
-"il": "Kırşehir",
-"tur": "Dini Yapı",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY906",
-"ad": "Selime Katedrali",
-"il": "Aksaray",
-"tur": "Dini Yapı",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY907",
-"ad": "Hüdavend Hatun Türbesi",
-"il": "Niğde",
-"tur": "Dini Yapı",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY911",
-"ad": "Halime Hatun Kümbeti",
-"il": "Van",
-"tur": "Dini Yapı",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY912",
-"ad": "Mudurnu Yıldırım Bayezid Camii",
-"il": "Bolu",
-"tur": "Dini Yapı",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY935",
-"ad": "Cafer Höyük",
-"il": "Malatya",
-"tur": "Ören Yeri",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY938",
-"ad": "İpsos Savaş Alanı",
-"il": "Afyonkarahisar",
-"tur": "Ören Yeri",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY944",
-"ad": "Perkote Antik Kenti",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY947",
-"ad": "Antigonia Antik Kenti",
-"il": "Hatay",
-"tur": "Ören Yeri",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY949",
-"ad": "Elegeia Antik Kenti",
-"il": "Erzurum",
-"tur": "Ören Yeri",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY952",
-"ad": "Leukai Antik Kenti",
-"il": "İzmir",
-"tur": "Ören Yeri",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY966",
-"ad": "Kolonai Antik Kenti",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY968",
-"ad": "Mağazberd Kalesi",
-"il": "Kars",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY969",
-"ad": "Aştişat Ören Yeri (Yücetepe)",
-"il": "Muş",
-"tur": "Ören Yeri",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY979",
-"ad": "Tille Höyük",
-"il": "Adıyaman",
-"tur": "Ören Yeri",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY988",
-"ad": "Yenibademli Höyük",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY998",
-"ad": "Tell Kurdu",
-"il": "Hatay",
-"tur": "Ören Yeri",
-"kelime": 37,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY1000",
-"ad": "Tavşanlı Höyük",
-"il": "Kütahya",
-"tur": "Ören Yeri",
-"kelime": 38,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY1021",
-"ad": "Aktopraklık Höyük ve Arkeopark",
-"il": "Bursa",
-"tur": "Ören Yeri",
-"kelime": 38,
-"tarih": "2026-12-18T06:12:38Z"
-},
-{
-"zid": "ZY1025",
-"ad": "Höyücek Höyük",
-"il": "Burdur",
-"tur": "Ören Yeri",
-"kelime": 38,
-"tarih": "2026-12-18T06:12:38Z"
-}
-],
+"isleniyor": [],
 "tamamlanan": [
 {
 "zid": "ZY1452",
@@ -4973,6 +4652,166 @@
 },
 {
 "zid": "ZY709",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY715",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY722",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY725",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY734",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY741",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY744",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY752",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY755",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY770",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY775",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY846",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY852",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY861",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY863",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY865",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY867",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY868",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY891",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY894",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY895",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY901",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY906",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY907",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY911",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY912",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY935",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY938",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY944",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY947",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY949",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY952",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY966",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY968",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY969",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY979",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY988",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY998",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY1000",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY1021",
+"tarih": "2026-12-18"
+},
+{
+"zid": "ZY1025",
 "tarih": "2026-12-18"
 }
 ]
