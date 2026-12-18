@@ -8199,183 +8199,7 @@
 "tur": "Kale & Tarihi Yapı"
 }
 ],
-"isleniyor": [
-{
-"sid": "Y666",
-"ad": "Ilıpınar Höyüğü",
-"il": "Bursa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T15:29Z"
-},
-{
-"sid": "Y591",
-"ad": "Kios Antik Kenti",
-"il": "Bursa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T15:29Z"
-},
-{
-"sid": "Y1022",
-"ad": "Menteşe Höyük",
-"il": "Bursa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T15:29Z"
-},
-{
-"sid": "Y1131",
-"ad": "Miletupolis Antik Kenti",
-"il": "Bursa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T15:29Z"
-},
-{
-"sid": "Y1133",
-"ad": "Myrleia (Apameia) Antik Kenti",
-"il": "Bursa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T15:29Z"
-},
-{
-"sid": "Y1129",
-"ad": "Apollon Lairbenos Kutsal Alanı",
-"il": "Denizli",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T15:29Z"
-},
-{
-"sid": "Y1037",
-"ad": "Ekşi Höyük",
-"il": "Denizli",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T15:29Z"
-},
-{
-"sid": "Y574",
-"ad": "Eumeneia Antik Kenti",
-"il": "Denizli",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T15:29Z"
-},
-{
-"sid": "Y1113",
-"ad": "Kidrama Antik Kenti",
-"il": "Denizli",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T15:29Z"
-},
-{
-"sid": "Y1111",
-"ad": "Girikihaciyan Höyüğü",
-"il": "Diyarbakır",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T15:29Z"
-},
-{
-"sid": "Y1139",
-"ad": "Hakemi Use Höyüğü",
-"il": "Diyarbakır",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T15:29Z"
-},
-{
-"sid": "Y1596",
-"ad": "Hilar Mağaraları (Kaya Mezarları)",
-"il": "Diyarbakır",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T15:29Z"
-},
-{
-"sid": "Y973",
-"ad": "Hirbemerdon Tepe",
-"il": "Diyarbakır",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T15:29Z"
-},
-{
-"sid": "Y1137",
-"ad": "Kavuşan Höyük",
-"il": "Diyarbakır",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T15:29Z"
-},
-{
-"sid": "Y994",
-"ad": "Kenan Tepe",
-"il": "Diyarbakır",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T15:29Z"
-},
-{
-"sid": "Y673",
-"ad": "Körtiktepe",
-"il": "Diyarbakır",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T15:29Z"
-},
-{
-"sid": "Y602",
-"ad": "Ziyaret Tepe (Tuşhan)",
-"il": "Diyarbakır",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T15:29Z"
-},
-{
-"sid": "Y974",
-"ad": "Üçtepe Höyüğü (Kurkh)",
-"il": "Diyarbakır",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T15:29Z"
-},
-{
-"sid": "Y1035",
-"ad": "Hoca Çeşme Höyüğü",
-"il": "Edirne",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T15:29Z"
-},
-{
-"sid": "Y941",
-"ad": "Kypsela Antik Kenti",
-"il": "Edirne",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T15:29Z"
-},
-{
-"sid": "Y1754",
-"ad": "Lalapaşa Dolmenleri",
-"il": "Edirne",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T15:29Z"
-},
-{
-"sid": "Y686",
-"ad": "Arsamosata",
-"il": "Elazığ",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T15:29Z"
-},
-{
-"sid": "Y1005",
-"ad": "Korucutepe",
-"il": "Elazığ",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T15:29Z"
-},
-{
-"sid": "Y674",
-"ad": "Norşuntepe",
-"il": "Elazığ",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T15:29Z"
-},
-{
-"sid": "Y949",
-"ad": "Elegeia Antik Kenti",
-"il": "Erzurum",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T15:29Z"
-}
-],
+"isleniyor": [],
 "tamamlanan": [
 {
 "sid": "Y1452",
@@ -10459,6 +10283,54 @@
 "zaman": "2026-12-18T13:27",
 "bitti": "2026-12-18T13:39:49Z",
 "dosya": "gz011"
+},
+{
+"sid": "Y666",
+"ad": "Ilıpınar Höyüğü",
+"il": "Bursa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z",
+"bitti": "2026-12-18T15:38:41Z"
+},
+{
+"sid": "Y1037",
+"ad": "Ekşi Höyük",
+"il": "Denizli",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z",
+"bitti": "2026-12-18T15:38:41Z"
+},
+{
+"sid": "Y574",
+"ad": "Eumeneia Antik Kenti",
+"il": "Denizli",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z",
+"bitti": "2026-12-18T15:38:41Z"
+},
+{
+"sid": "Y1596",
+"ad": "Hilar Mağaraları (Kaya Mezarları)",
+"il": "Diyarbakır",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z",
+"bitti": "2026-12-18T15:38:41Z"
+},
+{
+"sid": "Y974",
+"ad": "Üçtepe Höyüğü (Kurkh)",
+"il": "Diyarbakır",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z",
+"bitti": "2026-12-18T15:38:41Z"
+},
+{
+"sid": "Y1754",
+"ad": "Lalapaşa Dolmenleri",
+"il": "Edirne",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z",
+"bitti": "2026-12-18T15:38:41Z"
 }
 ],
 "zaman_kagidi_kuyruk": [],
@@ -10666,6 +10538,177 @@
 "zaman": "2026-12-18T13:27",
 "bitti": "2026-12-18T13:39:49Z",
 "neden": "Ilısu Baraj Gölü alanında olduğu bildiriliyor; yerinde görülebilen bir şey doğrulanamadı"
+},
+{
+"sid": "Y591",
+"ad": "Kios Antik Kenti",
+"il": "Bursa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z",
+"bitti": "2026-12-18T15:38:41Z",
+"neden": "antik kent modern Gemlik altında; yerinde görülebilen kalıntılar doğrulanamadı"
+},
+{
+"sid": "Y1022",
+"ad": "Menteşe Höyük",
+"il": "Bursa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z",
+"bitti": "2026-12-18T15:38:41Z",
+"neden": "tarım alanı içinde, ziyarete düzenlenmemiş Neolitik höyük; görülebilir öğe doğrulanamadı"
+},
+{
+"sid": "Y1131",
+"ad": "Miletupolis Antik Kenti",
+"il": "Bursa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z",
+"bitti": "2026-12-18T15:38:41Z",
+"neden": "kalıntıların büyük bölümü tarım arazisi altında; görülebilir kalıntı doğrulanamadı"
+},
+{
+"sid": "Y1133",
+"ad": "Myrleia (Apameia) Antik Kenti",
+"il": "Bursa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z",
+"bitti": "2026-12-18T15:38:41Z",
+"neden": "arkeopark projesi sürüyor; yerinde görülebilen kalıntılar doğrulanamadı"
+},
+{
+"sid": "Y1129",
+"ad": "Apollon Lairbenos Kutsal Alanı",
+"il": "Denizli",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z",
+"bitti": "2026-12-18T15:38:41Z",
+"neden": "kutsal alanda yerinde görülebilen mimari kalıntılar doğrulanamadı"
+},
+{
+"sid": "Y1113",
+"ad": "Kidrama Antik Kenti",
+"il": "Denizli",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z",
+"bitti": "2026-12-18T15:38:41Z",
+"neden": "antik kalıntılar Yorga köyü içinde dağınık; yerinde görülebilenler doğrulanamadı"
+},
+{
+"sid": "Y1111",
+"ad": "Girikihaciyan Höyüğü",
+"il": "Diyarbakır",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z",
+"bitti": "2026-12-18T15:38:41Z",
+"neden": "alçak höyük, ziyarete düzenlenmemiş; görülebilir öğe doğrulanamadı"
+},
+{
+"sid": "Y1139",
+"ad": "Hakemi Use Höyüğü",
+"il": "Diyarbakır",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z",
+"bitti": "2026-12-18T15:38:41Z",
+"neden": "Ilısu Baraj Gölü alanında; yerinde görülebilen bir şey doğrulanamadı"
+},
+{
+"sid": "Y973",
+"ad": "Hirbemerdon Tepe",
+"il": "Diyarbakır",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z",
+"bitti": "2026-12-18T15:38:41Z",
+"neden": "Ilısu Baraj Gölü alanında; yerinde görülebilen bir şey doğrulanamadı"
+},
+{
+"sid": "Y1137",
+"ad": "Kavuşan Höyük",
+"il": "Diyarbakır",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z",
+"bitti": "2026-12-18T15:38:41Z",
+"neden": "Ilısu Baraj Gölü alanında; yerinde görülebilen bir şey doğrulanamadı"
+},
+{
+"sid": "Y994",
+"ad": "Kenan Tepe",
+"il": "Diyarbakır",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z",
+"bitti": "2026-12-18T15:38:41Z",
+"neden": "Ilısu Baraj Gölü alanında; yerinde görülebilen bir şey doğrulanamadı"
+},
+{
+"sid": "Y673",
+"ad": "Körtiktepe",
+"il": "Diyarbakır",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z",
+"bitti": "2026-12-18T15:38:41Z",
+"neden": "kazıdan sonra toprakla örtülmüş, Ilısu Baraj Gölü altında; yerinde görülecek bir şey yok"
+},
+{
+"sid": "Y602",
+"ad": "Ziyaret Tepe (Tuşhan)",
+"il": "Diyarbakır",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z",
+"bitti": "2026-12-18T15:38:41Z",
+"neden": "kerpiç yapılar toprakla yeniden örtülmüş, Ilısu baraj alanında; görülebilir öğe doğrulanamadı"
+},
+{
+"sid": "Y1035",
+"ad": "Hoca Çeşme Höyüğü",
+"il": "Edirne",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z",
+"bitti": "2026-12-18T15:38:41Z",
+"neden": "ziyarete düzenlenmemiş Neolitik alan; görülebilir öğe doğrulanamadı"
+},
+{
+"sid": "Y941",
+"ad": "Kypsela Antik Kenti",
+"il": "Edirne",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z",
+"bitti": "2026-12-18T15:38:41Z",
+"neden": "antik kent modern İpsala altında; yerinde görülebilen kalıntılar doğrulanamadı"
+},
+{
+"sid": "Y686",
+"ad": "Arsamosata",
+"il": "Elazığ",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z",
+"bitti": "2026-12-18T15:38:41Z",
+"neden": "kalıntılar büyük ölçüde Keban Baraj Gölü altında; erişim ve görülebilir kalıntı doğrulanamadı"
+},
+{
+"sid": "Y1005",
+"ad": "Korucutepe",
+"il": "Elazığ",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z",
+"bitti": "2026-12-18T15:38:41Z",
+"neden": "Keban Baraj Gölü altında; yerinde görülecek bir şey yok"
+},
+{
+"sid": "Y674",
+"ad": "Norşuntepe",
+"il": "Elazığ",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z",
+"bitti": "2026-12-18T15:38:41Z",
+"neden": "Kültür Envanteri kaydına göre Keban Baraj Gölü altında (su altında); görülebilir öğe doğrulanamadı"
+},
+{
+"sid": "Y949",
+"ad": "Elegeia Antik Kenti",
+"il": "Erzurum",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T15:29Z",
+"bitti": "2026-12-18T15:38:41Z",
+"neden": "alanda düzenlenmiş ören yeri yok; görülebilir kalıntı doğrulanamadı"
 }
 ]
 }
