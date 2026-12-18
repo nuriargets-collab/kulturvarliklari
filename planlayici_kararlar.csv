@@ -1,4 +1,4 @@
-Kimlik;Yer;İl;Tür;uygun;gerekçe
+Kimlik;Yer;İl;Tür;evet;gerekçe
 Y1769;Darıca Kalesi;Kocaeli;Kale & Tarihi Yapı;evet;doğrulandı, g117 ile eklendi
 Y1770;Bektaş Bey Camii (Çamoluk);Giresun;Dini Yapı;evet;doğrulandı, g117 ile eklendi
 Y1771;Hundi Hatun Camii (Pınarhisar);Kırklareli;Dini Yapı;evet;doğrulandı, g117 ile eklendi
@@ -9,3 +9,13 @@ ICR-027;Kırkharman Kilisesi (Yağlıdere, Giresun);;;hayır;Yapı iyi belgelenm
 ICR-028;Akarca Köprüsü (Pehlivanköy, Kırklareli);;;hayır;Köprü hakkında koruma kaydı dışında bilgi ve köy koordinatı bulunamadı; dönemi ve durumu doğrulanamadı.
 ICR-032;Hisarbey Kaya Mezarı (Çamaş, Ordu);;;hayır;Kültür Portalı sayfası var ama okunamadı; alınlık kabartması, tarih ve kesin konum bağımsız kaynakla doğrulanamadı.
 ICR-034;Meletios Kalesi (Mesudiye, Ordu);;;hayır;"Meletios Kalesi" için kaynak bulunamadı (Meletios Mesudiye'nin eski adı olarak geçiyor); Yeşilçit'te kale varlığı ve konumu doğrulanamadı.
+Y1773;Çerkez Bey Türbesi (Çayıralan);Yozgat;Dini Yapı;evet;Kümbetli Cami avlusunda, 1587–1588 tarihli tescilli Osmanlı türbesi; dışarıdan görülebilir.
+Y1774;Haliliye (Hacı Halil Paşa) Medresesi (Gümüşhacıköy);Amasya;Dini Yapı;evet;1413–1415 tarihli erken Osmanlı medresesi; 2009 onarımlı, hafızlık kursu olarak kullanılıyor.
+Y1775;İnebey Medresesi (Bursa);Bursa;Dini Yapı;evet;15. yüzyıl başı medrese; Bursa Yazma ve Eski Basma Eserler Kütüphanesi olarak açık.
+Y1776;Çivitçioğlu Medresesi (Çankırı);Çankırı;Dini Yapı;evet;Ulu Cami yanında iki katlı ahşap revaklı medrese; kültür-sanat merkezi olarak açık.
+Y1777;Cimcime Hatun Kümbeti (Erzurum);Erzurum;Dini Yapı;evet;1304 kitabeli kent içi kümbet; Cumhuriyet Caddesi'nde dışarıdan görülebilir.
+Y1778;Alemşah Kümbeti (Sivrihisar);Eskişehir;Dini Yapı;evet;1327–1328 kitabeli iki katlı türbe-mescit; restore edilmiş, park içinde.
+Y1779;Doğan Aslan Mescidi (Mülkköy, Sivrihisar);Eskişehir;Dini Yapı;evet;1247 tarihli Selçuklu köy mescidi; Mülkköy'de ayakta.
+ICR-039;Koşa Köprüsü (Şefaatli, Yozgat);;;hayır;Kültür Portalı okunamadı; dönem, ölçü ve onarım bilgisi bağımsız kaynakla doğrulanamadı.
+ICR-043;Ahmed Paşa Medresesi (Bursa);;;hayır;Mevcut Y1490 (Uluumay Osmanlı Halk Kıyafetleri ve Takıları Müzesi) ile aynı yapı.
+ICR-046;Ahmediye Medresesi (Erzurum);;;hayır;Murat Paşa Camii bitişiğindeki yapının koordinatı ve bugünkü durumu/ziyaret edilebilirliği doğrulanamadı; tarih okuması tartışmalı.

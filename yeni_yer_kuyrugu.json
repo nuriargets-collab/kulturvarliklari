@@ -1129,88 +1129,7 @@
 "kaynak": "https://www.kulturportali.gov.tr/turkiye/kirklareli/kulturenvanteri/kadi-camii158563"
 }
 ],
-"isleniyor": [
-{
-"kod": "ICR-038",
-"ad": "Çerkez Bey Türbesi (Çayıralan, Yozgat)",
-"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
-"not": "Kategori önerisi Türbe. 16. yüzyılda Bozok ve Kırşehir’de görev alan Çerkez Bey’le ilişkili anıt. Alternatif ad ve koordinatla teyit edin.",
-"kaynak": "https://cayiralan.meb.gov.tr/www/ilcemiz-tarihi-yerler/icerik/417",
-"rezerve": "2026-12-17T23:57Z"
-},
-{
-"kod": "ICR-039",
-"ad": "Koşa Köprüsü (Şefaatli, Yozgat)",
-"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
-"not": "Kategori önerisi Köprü. KOP raporunda 36 metre uzunluğundaki tarihî köprünün 2017’de restore edildiği belirtiliyor. Alternatif ad ve koordinatla teyit edin.",
-"kaynak": "https://www.kop.gov.tr/storage/attachments/JYOMROQ1Uxkuwuhp8v6Ejve2fnkEyEkBq2OkATry.pdf#page=80",
-"rezerve": "2026-12-17T23:57Z"
-},
-{
-"kod": "ICR-042",
-"ad": "Haliliye Medresesi (Amasya)",
-"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
-"not": "Kategori önerisi Medrese. 1415. Gümüş’te Halil Paşa’nın eğitim yapısı. Taş beden duvarları korunmuş, avlu kubbesi kaybolmuş ve çatı sonradan eklenmiş. Alternatif ad ve koordinatla teyit edin.",
-"kaynak": "https://www.kulturportali.gov.tr/turkiye/amasya/gezilecekyer/hallye-medreses",
-"rezerve": "2026-12-17T23:57Z"
-},
-{
-"kod": "ICR-043",
-"ad": "Ahmed Paşa Medresesi (Bursa)",
-"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
-"not": "Kategori önerisi Medrese. 15. yüzyıl. Şair Ahmed Paşa ile ilişkili Geyikli Medrese. Taş ve tuğla örgüsüyle erken Osmanlı eğitim mimarisini yansıtıyor. 1967’de onarılmış. Alternatif ad ve koordinatla teyit edin.",
-"kaynak": "https://www.kulturportali.gov.tr/turkiye/bursa/gezilecekyer/ahmed-pasa-medresesi",
-"rezerve": "2026-12-17T23:57Z"
-},
-{
-"kod": "ICR-044",
-"ad": "İne Bey Medresesi (Bursa)",
-"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
-"not": "Kategori önerisi Medrese. Yıldırım Bayezid dönemi. Üst kattaki kütüphane ve dershane, medrese ile kitap kültürünün ilişkisini gösteriyor. 1678’de onarım kaydı var. Alternatif ad ve koordinatla teyit edin.",
-"kaynak": "https://www.kulturportali.gov.tr/turkiye/bursa/gezilecekyer/nebey-medresesi",
-"rezerve": "2026-12-17T23:57Z"
-},
-{
-"kod": "ICR-045",
-"ad": "Çivitcioğlu Medresesi (Çankırı)",
-"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
-"not": "Kategori önerisi Medrese. 17. yüzyıl. Hücrelerin önünde iki kat boyunca devam eden ahşap revaklar, Çankırı’daki eğitim yapılarının yerel bir örneği. Alternatif ad ve koordinatla teyit edin.",
-"kaynak": "https://www.kulturportali.gov.tr/turkiye/cankiri/gezilecekyer/civitcioglu-medresesi",
-"rezerve": "2026-12-17T23:57Z"
-},
-{
-"kod": "ICR-046",
-"ad": "Ahmediye Medresesi (Erzurum)",
-"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
-"not": "Kategori önerisi Medrese. 1314. İlhanlı dönemi eğitim yapısı. Kapalı avlu düzeni ve dikdörtgen planı ayırt edici. Alternatif ad ve koordinatla teyit edin.",
-"kaynak": "https://www.kulturportali.gov.tr/turkiye/erzurum/gezilecekyer/ahmediye-medresesi",
-"rezerve": "2026-12-17T23:57Z"
-},
-{
-"kod": "ICR-047",
-"ad": "Cimcime Hatun Kümbeti (Erzurum)",
-"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
-"not": "Kategori önerisi Kümbet. 1304, kitabe. Erzurum kent içindeki kitabeli mezar anıtı. Kimin gömülü olduğu tartışmalı, halk arasındaki adı kesin kişi bilgisi saymayın. Alternatif ad ve koordinatla teyit edin.",
-"kaynak": "https://www.kulturportali.gov.tr/turkiye/erzurum/gezilecekyer/cimcime-sultan-kumbeti",
-"rezerve": "2026-12-17T23:57Z"
-},
-{
-"kod": "ICR-048",
-"ad": "Alemşah Kümbeti (Eskişehir)",
-"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
-"not": "Kategori önerisi Kümbet. 1328. Sivrihisar’da Sultan Şah anısına yaptırılan iki katlı, kare planlı kesme taş anıt. Alternatif ad ve koordinatla teyit edin.",
-"kaynak": "https://www.kulturportali.gov.tr/turkiye/eskisehir/gezilecekyer/alemsah-kumbeti-sivrihisar",
-"rezerve": "2026-12-17T23:57Z"
-},
-{
-"kod": "ICR-049",
-"ad": "Doğan Aslan Mescidi (Eskişehir)",
-"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
-"not": "Kategori önerisi Mescit. 1247. Sivrihisar’daki yapıda sekiz dilimli kubbe ve son cemaat bölümü ayırt edici. Alternatif ad ve koordinatla teyit edin.",
-"kaynak": "https://www.kulturportali.gov.tr/turkiye/eskisehir/gezilecekyer/dogan-aslan-mescidi",
-"rezerve": "2026-12-17T23:57Z"
-}
-],
+"isleniyor": [],
 "tamamlanan": [
 {
 "kod": "ICR-001",
@@ -1259,6 +1178,34 @@
 {
 "kod": "ICR-036",
 "sid": "Y1772"
+},
+{
+"kod": "ICR-038",
+"sid": "Y1773"
+},
+{
+"kod": "ICR-042",
+"sid": "Y1774"
+},
+{
+"kod": "ICR-044",
+"sid": "Y1775"
+},
+{
+"kod": "ICR-045",
+"sid": "Y1776"
+},
+{
+"kod": "ICR-047",
+"sid": "Y1777"
+},
+{
+"kod": "ICR-048",
+"sid": "Y1778"
+},
+{
+"kod": "ICR-049",
+"sid": "Y1779"
 }
 ],
 "atlanan": [
@@ -1348,6 +1295,39 @@
 "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
 "not": "Kategori önerisi Kale. Yeşilçit’teki tarihî kale. Yastura adıyla da mükerrer kontrolü yapın. Alternatif ad ve koordinatla teyit edin.",
 "kaynak": "https://ordu.meb.gov.tr/meb_iys_dosyalar/2019_08/22120450_OKULUM_ORDU_-_YLKOKUL.pdf#page=197"
+}
+},
+{
+"kod": "ICR-039",
+"sebep": "Kültür Portalı sayfası okunamadı; dönem, uzunluk ve onarım bilgisi bağımsız kaynakla doğrulanamadı (yalnız Vikianıtlar koordinatı var).",
+"aday": {
+"kod": "ICR-039",
+"ad": "Koşa Köprüsü (Şefaatli, Yozgat)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Köprü. KOP raporunda 36 metre uzunluğundaki tarihî köprünün 2017’de restore edildiği belirtiliyor. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://www.kop.gov.tr/storage/attachments/JYOMROQ1Uxkuwuhp8v6Ejve2fnkEyEkBq2OkATry.pdf#page=80"
+}
+},
+{
+"kod": "ICR-043",
+"sebep": "mevcut Y1490 (Uluumay Osmanlı Halk Kıyafetleri ve Takıları Müzesi, Şair Ahmed Paşa Medresesi içinde).",
+"aday": {
+"kod": "ICR-043",
+"ad": "Ahmed Paşa Medresesi (Bursa)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Medrese. 15. yüzyıl. Şair Ahmed Paşa ile ilişkili Geyikli Medrese. Taş ve tuğla örgüsüyle erken Osmanlı eğitim mimarisini yansıtıyor. 1967’de onarılmış. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/bursa/gezilecekyer/ahmed-pasa-medresesi"
+}
+},
+{
+"kod": "ICR-046",
+"sebep": "Murat Paşa Camii bitişiğindeki yapının koordinatı ve bugünkü durumu/ziyaret edilebilirliği doğrulanamadı; kitabe tarihi (714/724) tartışmalı.",
+"aday": {
+"kod": "ICR-046",
+"ad": "Ahmediye Medresesi (Erzurum)",
+"durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
+"not": "Kategori önerisi Medrese. 1314. İlhanlı dönemi eğitim yapısı. Kapalı avlu düzeni ve dikdörtgen planı ayırt edici. Alternatif ad ve koordinatla teyit edin.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/erzurum/gezilecekyer/ahmediye-medresesi"
 }
 }
 ]
