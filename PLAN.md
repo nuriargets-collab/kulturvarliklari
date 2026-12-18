@@ -102,5 +102,5 @@ Eski sitegen/gen.py ortam sıfırlanınca kayboldu (GitHub'da hiç yoktu). Bu da
 - Gerekçe: 2025'te en çok ziyaretçi gönderen ülke Rusya (6,90 milyon).
 - Kapsam: /ru/ altında tüm sayfalar (yerler, kentler, müzeler, eserler, statik sayfalar), arayüz metinleri, texts.json'a 'ru'.
 - Mevcut sayfalara yalnız dil menüsüne "Русский" ve hreflang ru bağlantısı eklenir; mevcut title/meta/og/JSON-LD/URL'ye dokunulmaz (kullanıcı Rusça eklemeyi onayladı).
-- Ses: ru, ilk dinlemede üretilir (toplu üretim yok). seslendir.php $LANGS'a ru (Chirp 3 HD ru-RU) eklenecek.
+- Ses: ru TOPLU üretilir (kullanıcı 18 Ara 21:20: "üç dili üretelim" — TR, EN, RU). toplu-ses.yml lang=tr,en,ru hazır; ru, $LANGS ve texts.json'a eklenince kendiliğinden üretilir. Hikâyeler yalnız TR/EN kalır. seslendir.php $LANGS'a ru (Chirp 3 HD ru-RU) eklenecek.
 - Metin kesinleşmeden çeviri yapılmaz (kuyruklar bitmeli), yoksa iki kez çeviri olur.
