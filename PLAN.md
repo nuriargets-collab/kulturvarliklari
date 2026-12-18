@@ -104,3 +104,4 @@ Eski sitegen/gen.py ortam sıfırlanınca kayboldu (GitHub'da hiç yoktu). Bu da
 - Mevcut sayfalara yalnız dil menüsüne "Русский" ve hreflang ru bağlantısı eklenir; mevcut title/meta/og/JSON-LD/URL'ye dokunulmaz (kullanıcı Rusça eklemeyi onayladı).
 - Ses: ru TOPLU üretilir (kullanıcı 18 Ara 21:20: "üç dili üretelim" — TR, EN, RU). toplu-ses.yml lang=tr,en,ru hazır; ru, $LANGS ve texts.json'a eklenince kendiliğinden üretilir. Hikâyeler yalnız TR/EN kalır. seslendir.php $LANGS'a ru (Chirp 3 HD ru-RU) eklenecek.
 - Metin kesinleşmeden çeviri yapılmaz (kuyruklar bitmeli), yoksa iki kez çeviri olur.
+- Dil menüsü sırası (kullanıcı 18 Ara 21:21): Türkçe, English, Русский, 日本語, sonra kalanlar mevcut sırayla (中文, हिन्दी, Español, العربية, Deutsch). Rusça eklenirken tüm sayfalarda menü bu sıraya tek seferde getirilir (sayfalara iki kez dokunmamak için). Yalnız görünen menü; head içindeki hreflang/title/meta'ya dokunulmaz (ru hreflang eklemek hariç).
