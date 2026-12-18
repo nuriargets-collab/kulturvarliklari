@@ -7749,208 +7749,7 @@
 "tur": "Kale & Tarihi Yapı"
 }
 ],
-"isleniyor": [
-{
-"sid": "Y975",
-"ad": "Türkmen-Karahöyük",
-"il": "Konya",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T18:28:13Z",
-"parti": "gz015"
-},
-{
-"sid": "Y1726",
-"ad": "Vasada Antik Kenti",
-"il": "Konya",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T18:28:13Z",
-"parti": "gz015"
-},
-{
-"sid": "Y1130",
-"ad": "Kadoi Antik Kenti",
-"il": "Kütahya",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T18:28:13Z",
-"parti": "gz015"
-},
-{
-"sid": "Y1018",
-"ad": "Seyitömer Höyük",
-"il": "Kütahya",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T18:28:13Z",
-"parti": "gz015"
-},
-{
-"sid": "Y1000",
-"ad": "Tavşanlı Höyük",
-"il": "Kütahya",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T18:28:13Z",
-"parti": "gz015"
-},
-{
-"sid": "Y1033",
-"ad": "Aşağı Pınar Höyüğü ve Açık Hava Müzesi",
-"il": "Kırklareli",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T18:28:13Z",
-"parti": "gz015"
-},
-{
-"sid": "Y937",
-"ad": "Drizipara Antik Kenti",
-"il": "Kırklareli",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T18:28:13Z",
-"parti": "gz015"
-},
-{
-"sid": "Y1034",
-"ad": "Kanlıgeçit Höyüğü ve Açık Hava Müzesi",
-"il": "Kırklareli",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T18:28:13Z",
-"parti": "gz015"
-},
-{
-"sid": "Y610",
-"ad": "Büklükale",
-"il": "Kırıkkale",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T18:28:13Z",
-"parti": "gz015"
-},
-{
-"sid": "Y1733",
-"ad": "Ceritkale Kaya Mezarları",
-"il": "Kırıkkale",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T18:28:13Z",
-"parti": "gz015"
-},
-{
-"sid": "Y1716",
-"ad": "Dulkadirli (İnlimurat) Yeraltı Şehri",
-"il": "Kırşehir",
-"tur": "Yeraltı Şehri",
-"zaman": "2026-12-18T18:28:13Z",
-"parti": "gz015"
-},
-{
-"sid": "Y1717",
-"ad": "Kepez Yeraltı Şehri",
-"il": "Kırşehir",
-"tur": "Yeraltı Şehri",
-"zaman": "2026-12-18T18:28:13Z",
-"parti": "gz015"
-},
-{
-"sid": "Y1008",
-"ad": "Yassıhöyük",
-"il": "Kırşehir",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T18:28:13Z",
-"parti": "gz015"
-},
-{
-"sid": "Y581",
-"ad": "Petra tou Limniti",
-"il": "Lefke",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T18:28:13Z",
-"parti": "gz015"
-},
-{
-"sid": "Y604",
-"ad": "Khytri Antik Kenti",
-"il": "Lefkoşa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T18:28:13Z",
-"parti": "gz015"
-},
-{
-"sid": "Y935",
-"ad": "Cafer Höyük",
-"il": "Malatya",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T18:28:13Z",
-"parti": "gz015"
-},
-{
-"sid": "Y936",
-"ad": "Değirmentepe Höyüğü",
-"il": "Malatya",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T18:28:13Z",
-"parti": "gz015"
-},
-{
-"sid": "Y1098",
-"ad": "Apollonis Antik Kenti",
-"il": "Manisa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T18:28:13Z",
-"parti": "gz015"
-},
-{
-"sid": "Y1101",
-"ad": "Daldis Antik Kenti",
-"il": "Manisa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T18:28:13Z",
-"parti": "gz015"
-},
-{
-"sid": "Y1102",
-"ad": "Hierokaisareia Antik Kenti",
-"il": "Manisa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T18:28:13Z",
-"parti": "gz015"
-},
-{
-"sid": "Y650",
-"ad": "Maionia Antik Kenti",
-"il": "Manisa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T18:28:13Z",
-"parti": "gz015"
-},
-{
-"sid": "Y1522",
-"ad": "Niobe Kayası (Ağlayan Kaya)",
-"il": "Manisa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T18:28:13Z",
-"parti": "gz015"
-},
-{
-"sid": "Y628",
-"ad": "Saittai Antik Kenti",
-"il": "Manisa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T18:28:13Z",
-"parti": "gz015"
-},
-{
-"sid": "Y1171",
-"ad": "Tabala Antik Kenti",
-"il": "Manisa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T18:28:13Z",
-"parti": "gz015"
-},
-{
-"sid": "Y603",
-"ad": "Boncuklu Tarla",
-"il": "Mardin",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T18:28:13Z",
-"parti": "gz015"
-}
-],
+"isleniyor": [],
 "tamamlanan": [
 {
 "sid": "Y1452",
@@ -10346,6 +10145,150 @@
 "tur": "Ören Yeri",
 "zaman": "2026-12-18T17:29Z",
 "bitti": "2026-12-18T17:40:20Z"
+},
+{
+"sid": "Y975",
+"ad": "Türkmen-Karahöyük",
+"il": "Konya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T18:28:13Z",
+"parti": "gz015",
+"bitti": "2026-12-18T18:37:43Z"
+},
+{
+"sid": "Y1726",
+"ad": "Vasada Antik Kenti",
+"il": "Konya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T18:28:13Z",
+"parti": "gz015",
+"bitti": "2026-12-18T18:37:43Z"
+},
+{
+"sid": "Y1000",
+"ad": "Tavşanlı Höyük",
+"il": "Kütahya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T18:28:13Z",
+"parti": "gz015",
+"bitti": "2026-12-18T18:37:43Z"
+},
+{
+"sid": "Y1033",
+"ad": "Aşağı Pınar Höyüğü ve Açık Hava Müzesi",
+"il": "Kırklareli",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T18:28:13Z",
+"parti": "gz015",
+"bitti": "2026-12-18T18:37:43Z"
+},
+{
+"sid": "Y1034",
+"ad": "Kanlıgeçit Höyüğü ve Açık Hava Müzesi",
+"il": "Kırklareli",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T18:28:13Z",
+"parti": "gz015",
+"bitti": "2026-12-18T18:37:43Z"
+},
+{
+"sid": "Y610",
+"ad": "Büklükale",
+"il": "Kırıkkale",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T18:28:13Z",
+"parti": "gz015",
+"bitti": "2026-12-18T18:37:43Z"
+},
+{
+"sid": "Y1733",
+"ad": "Ceritkale Kaya Mezarları",
+"il": "Kırıkkale",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T18:28:13Z",
+"parti": "gz015",
+"bitti": "2026-12-18T18:37:43Z"
+},
+{
+"sid": "Y1716",
+"ad": "Dulkadirli (İnlimurat) Yeraltı Şehri",
+"il": "Kırşehir",
+"tur": "Yeraltı Şehri",
+"zaman": "2026-12-18T18:28:13Z",
+"parti": "gz015",
+"bitti": "2026-12-18T18:37:43Z"
+},
+{
+"sid": "Y1717",
+"ad": "Kepez Yeraltı Şehri",
+"il": "Kırşehir",
+"tur": "Yeraltı Şehri",
+"zaman": "2026-12-18T18:28:13Z",
+"parti": "gz015",
+"bitti": "2026-12-18T18:37:43Z"
+},
+{
+"sid": "Y1008",
+"ad": "Yassıhöyük",
+"il": "Kırşehir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T18:28:13Z",
+"parti": "gz015",
+"bitti": "2026-12-18T18:37:43Z"
+},
+{
+"sid": "Y581",
+"ad": "Petra tou Limniti",
+"il": "Lefke",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T18:28:13Z",
+"parti": "gz015",
+"bitti": "2026-12-18T18:37:43Z"
+},
+{
+"sid": "Y1098",
+"ad": "Apollonis Antik Kenti",
+"il": "Manisa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T18:28:13Z",
+"parti": "gz015",
+"bitti": "2026-12-18T18:37:43Z"
+},
+{
+"sid": "Y1522",
+"ad": "Niobe Kayası (Ağlayan Kaya)",
+"il": "Manisa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T18:28:13Z",
+"parti": "gz015",
+"bitti": "2026-12-18T18:37:43Z"
+},
+{
+"sid": "Y628",
+"ad": "Saittai Antik Kenti",
+"il": "Manisa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T18:28:13Z",
+"parti": "gz015",
+"bitti": "2026-12-18T18:37:43Z"
+},
+{
+"sid": "Y1171",
+"ad": "Tabala Antik Kenti",
+"il": "Manisa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T18:28:13Z",
+"parti": "gz015",
+"bitti": "2026-12-18T18:37:43Z"
+},
+{
+"sid": "Y603",
+"ad": "Boncuklu Tarla",
+"il": "Mardin",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T18:28:13Z",
+"parti": "gz015",
+"bitti": "2026-12-18T18:37:43Z"
 }
 ],
 "zaman_kagidi_kuyruk": [],
@@ -10877,6 +10820,96 @@
 "zaman": "2026-12-18T17:29Z",
 "bitti": "2026-12-18T17:40:20Z",
 "neden": "Yunuslar'da düzenli bir ören yeri yok; görülebilen antik parçalar (lahit, mil taşı, devşirme taşlar) özel ev avlularında ve köy mezarlığında, ünlü Herakles lahdi ise Konya Arkeoloji Müzesi'nde. Okul grubu için yerinde gezilebilecek kalıntı doğrulanamadı."
+},
+{
+"sid": "Y1130",
+"ad": "Kadoi Antik Kenti",
+"il": "Kütahya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T18:28:13Z",
+"parti": "gz015",
+"bitti": "2026-12-18T18:37:43Z",
+"neden": "Antik kentin yerinde doğrulanabilen, görülebilir kalıntı yok; kent kazılmamış, bilinen parçalar devşirme olarak kullanılmış ya da müzeye taşınmış."
+},
+{
+"sid": "Y1018",
+"ad": "Seyitömer Höyük",
+"il": "Kütahya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T18:28:13Z",
+"parti": "gz015",
+"bitti": "2026-12-18T18:37:43Z",
+"neden": "Höyük linyit maden sahası içinde; ziyarete kapalı ve güvenli değil, buluntular Kütahya müzelerinde."
+},
+{
+"sid": "Y937",
+"ad": "Drizipara Antik Kenti",
+"il": "Kırklareli",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T18:28:13Z",
+"parti": "gz015",
+"bitti": "2026-12-18T18:37:43Z",
+"neden": "Drizipara: yerinde bugün görülebilen kalıntılar (bazilika vb.) güvenilir kaynakla doğrulanamadı; yerin konumu da kaynaklarda tutarsız (Büyükkarıştıran / Misinli), ziyaret durumu belirsiz."
+},
+{
+"sid": "Y604",
+"ad": "Khytri Antik Kenti",
+"il": "Lefkoşa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T18:28:13Z",
+"parti": "gz015",
+"bitti": "2026-12-18T18:37:43Z",
+"neden": "Antik kent kazılmamıştır; yerinde düzenlenmiş, görülebilir kalıntı yoktur (kutsal alanlardan da yer üstünde önemli bir şey kalmamıştır), buluntular Kıbrıs Müzesi'ndedir."
+},
+{
+"sid": "Y935",
+"ad": "Cafer Höyük",
+"il": "Malatya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T18:28:13Z",
+"parti": "gz015",
+"bitti": "2026-12-18T18:37:43Z",
+"neden": "Karakaya Baraj Gölü'nün suları altında kaldı; yerinde görülecek bir şey yok."
+},
+{
+"sid": "Y936",
+"ad": "Değirmentepe Höyüğü",
+"il": "Malatya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T18:28:13Z",
+"parti": "gz015",
+"bitti": "2026-12-18T18:37:43Z",
+"neden": "Karakaya Baraj Gölü'nün suları altında kaldı; yerinde görülecek bir şey yok."
+},
+{
+"sid": "Y1101",
+"ad": "Daldis Antik Kenti",
+"il": "Manisa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T18:28:13Z",
+"parti": "gz015",
+"bitti": "2026-12-18T18:37:43Z",
+"neden": "Kalıntılar büyük ölçüde toprak altında; tepede görülebilir kalıntı doğrulanamadı, buluntular okul bahçesine taşınmış, yer tespiti de tartışmalı."
+},
+{
+"sid": "Y1102",
+"ad": "Hierokaisareia Antik Kenti",
+"il": "Manisa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T18:28:13Z",
+"parti": "gz015",
+"bitti": "2026-12-18T18:37:43Z",
+"neden": "Kazı/yüzey araştırması yok; yerinde görülebilir kalıntı doğrulanamadı, bilinen buluntular Manisa Müzesi'nde."
+},
+{
+"sid": "Y650",
+"ad": "Maionia Antik Kenti",
+"il": "Manisa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T18:28:13Z",
+"parti": "gz015",
+"bitti": "2026-12-18T18:37:43Z",
+"neden": "Kalıntılar bugünkü Gökçeören yerleşimine dağılmış, alan ziyarete düzenlenmemiş; yerinde görülebilen belirli bir kalıntı kaynaklarla doğrulanamadı (bilinenler çoğunlukla yazıtlı taşlar/müze buluntuları)."
 }
 ]
 }
