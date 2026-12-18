@@ -8299,6 +8299,54 @@
 "ad": "Korgan Köprüsü (Akşar, Bayburt)",
 "il": "Bayburt",
 "tur": "Kale & Tarihi Yapı"
+},
+{
+"sid": "Y1823",
+"ad": "Ferahşat Bey Camii (Gökçedere, Demirözü)",
+"il": "Bayburt",
+"tur": "Dini Yapı"
+},
+{
+"sid": "Y1824",
+"ad": "Kuşkayası Yol Anıtı (Amasra)",
+"il": "Bartın",
+"tur": "Kale & Tarihi Yapı"
+},
+{
+"sid": "Y1825",
+"ad": "Taşhan (Bartın)",
+"il": "Bartın",
+"tur": "Kale & Tarihi Yapı"
+},
+{
+"sid": "Y1826",
+"ad": "Tartan Konağı (Karaman)",
+"il": "Karaman",
+"tur": "Kale & Tarihi Yapı"
+},
+{
+"sid": "Y1827",
+"ad": "Tol Medrese (Ermenek)",
+"il": "Karaman",
+"tur": "Dini Yapı"
+},
+{
+"sid": "Y1828",
+"ad": "Gödet Kanyonu (Güldere, Karaman)",
+"il": "Karaman",
+"tur": "Kanyon"
+},
+{
+"sid": "Y1829",
+"ad": "Şeyh Muhiddin Yavsi Camii (İskilip)",
+"il": "Çorum",
+"tur": "Dini Yapı"
+},
+{
+"sid": "Y1830",
+"ad": "Kandiber Kalesi (Osmancık)",
+"il": "Çorum",
+"tur": "Kale & Tarihi Yapı"
 }
 ],
 "isleniyor": [],

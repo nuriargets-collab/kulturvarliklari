@@ -74,3 +74,12 @@ Y1821;Karafenk Kalesi (Hasanbeyli);Osmaniye;Kale & Tarihi Yapı;evet;castles.nl 
 Y1822;Korgan Köprüsü (Akşar, Bayburt);Bayburt;Kale & Tarihi Yapı;evet;timeturk + Bayburt Üniv. tanıtım kataloğu; konum Akşar köy merkezi
 ICR-OSM-01;Çardak Kalesi (Osmaniye);Osmaniye;Kale & Tarihi Yapı;hayır;Erişim belirsiz: kale ormanlık tepede, yol/patika ve işaret yok (köyden ~5 km yürüyüş; castles.nl, artofwayfaring); güvenli ziyaret tarifi ve kesin konum doğrulanamadı. CHARLVA konumu 37°04′N 36°19′E (dakika hassasiyeti).
 ICR-OSM-03;Babaoğlan Kalesi (Osmaniye);Osmaniye;Kale & Tarihi Yapı;hayır;Erişim belirsiz: tepe ve harabe bitki örtüsüyle kaplı, harabeye giden belirgin patika yok (castles.nl); kabartmanın niteliği kaynaklarda çelişkili (castles.nl "Hitit insan-at kabartması", aday "süvari kabartması"); kesin konum doğrulanamadı.
+Y1823;Ferahşat Bey Camii (Gökçedere, Demirözü);Bayburt;Dini Yapı;evet;TRT Haber/DHA 2021 + Wikipedia Gökçedere + DergiPark kitabe çalışmaları; konum belde merkezi
+Y1824;Kuşkayası Yol Anıtı (Amasra);Bartın;Kale & Tarihi Yapı;evet;Wikipedia Kuşkayası Monument + vici.org 25847 (konum); Y889 metninde anılıyor ama ayrı ziyaret edilen yapı
+Y1825;Taşhan (Bartın);Bartın;Kale & Tarihi Yapı;evet;Bartın İKTM Bartın Hanları + kulturenvanteri + visitbartin (konum)
+Y1826;Tartan Konağı (Karaman);Karaman;Kale & Tarihi Yapı;evet;İHA 2017 (Vali Tapsız) + artofwayfaring + DergiPark TOJDAC; konum Çeşmeli Kilise yakını, yaklaşık
+Y1827;Tol Medrese (Ermenek);Karaman;Dini Yapı;evet;kulturenvanteri (konum) + Daily Sabah/AA + ermenekinsesi + FSM İlmî Araştırmalar; restorasyon durumu belirsiz, metinde uyarı
+Y1828;Gödet Kanyonu (Güldere, Karaman);Karaman;Kanyon;evet;TRT Haber 2019 + İHA 2026 + Karaman Ansiklopedisi; konum köy merkezi (bamwor), yaklaşık
+Y1829;Şeyh Muhiddin Yavsi Camii (İskilip);Çorum;Dini Yapı;evet;Belleten 249 (2003) + Çorum İKTM + istiklal; konum ilçe merkezi, yaklaşık
+Y1830;Kandiber Kalesi (Osmancık);Çorum;Kale & Tarihi Yapı;evet;Küre Ans. (AA, Osmancık Bld., Çorum İKTM) + Çorum İKTM + castles.nl; konum ilçe merkezi, yaklaşık
+ICR-BAR-03;Küçük Kilise (Amasra, Bartın);Bartın;Dini Yapı;hayır;Amasra Kalesi (Y211) Kaleiçi alt yapısı; büyük ölçüde temel ve duvar kalıntısı (amasra.net); aday da alt başlık öneriyor

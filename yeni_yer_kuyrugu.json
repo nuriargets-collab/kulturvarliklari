@@ -677,64 +677,6 @@
    "not": "Yapımına 1923’te başlanan kulenin 29 Ekim 1924’te tamamlandığını belirtin.",
    "kaynak": "https://karadeniz.gov.tr/saat-kulesi/",
    "ertelendi": "18.12.2026: timeturk: yapımı 1923, Cumhuriyetin ilanından sonra ~1 yıl sürdü, 21 m. Resmî kaynak (karadeniz.gov.tr) açılamadı; güvenilir koordinat bulunamadı."
-  }
- ],
- "isleniyor": [
-  {
-   "kod": "ICR-BAY-03",
-   "ad": "Ferahşat Bey Camii (Demirözü, Bayburt)",
-   "durum": "Ayrı başlık yok • Dini yapı",
-   "not": "1517 tarihli cami. Pulur ve Gökçedere yer adlarını aynı kayıtta kullanın.",
-   "kaynak": "https://www.bayburt.gov.tr/bayburt-camileri",
-   "saat": "2026-12-18T13:58Z"
-  },
-  {
-   "kod": "ICR-BAR-01",
-   "ad": "Kuş Kayası Yol Anıtı (Amasra, Bartın)",
-   "durum": "Y889’da anılıyor, ayrı başlık yok.",
-   "not": "Claudius döneminin yol anıtını Kemerdere Köprüsü ile ilişkilendirin. Kuşkayası alternatif yazımıdır.",
-   "kaynak": "https://www.bartin.gov.tr/kus-kayasi-yol-aniti",
-   "saat": "2026-12-18T13:58Z"
-  },
-  {
-   "kod": "ICR-BAR-02",
-   "ad": "Taşhan (Bartın)",
-   "durum": "Tarihî yapı • Ayrı başlık yok.",
-   "not": "1832–1835 yıllarına tarihlenen iki katlı taş ve tuğla han. Afyonkarahisar’daki adaşından ayrı tutun.",
-   "kaynak": "https://bartinarge.meb.gov.tr/meb_iys_dosyalar/2021_08/20162816_Yehrimiz_BartYn.pdf#page=83",
-   "saat": "2026-12-18T13:58Z"
-  },
-  {
-   "kod": "ICR-BAR-03",
-   "ad": "Küçük Kilise (Amasra, Bartın)",
-   "durum": "Amasra Kalesi alt yapı adayı.",
-   "not": "Şapeli kale içinde alt başlık olarak ele alın. Fatih Camii ile karıştırmayın.",
-   "kaynak": "https://kulturportali.gov.tr/turkiye/bartin/gezilecekyer/kucuk-klse",
-   "saat": "2026-12-18T13:58Z"
-  },
-  {
-   "kod": "ICR-KRM-01",
-   "ad": "Tartan Konağı (Karaman, Merkez)",
-   "durum": "Ayrı başlık yok • Tarihî konak",
-   "not": "1810 yılında Hacı Ahmet Efendi’nin yaptırdığı konak. Tartan ailesi ve konut mimarisini birlikte anlatın.",
-   "kaynak": "https://karaman.ktb.gov.tr/TR-364449/tartan-konagi.html",
-   "saat": "2026-12-18T13:58Z"
-  },
-  {
-   "kod": "ICR-KRM-02",
-   "ad": "Tol Medrese (Karaman, Ermenek)",
-   "durum": "Ayrı başlık yok • Tarihî medrese",
-   "not": "Çınarlı Mahallesi, 1339. Karamanoğlu Emir Musa Bey’in yaptırdığı medreseyi Tolmedrese yazımıyla tek kayıtta tutun.",
-   "kaynak": "https://www.ermenek.gov.tr/tolmedrese",
-   "saat": "2026-12-18T13:58Z"
-  },
-  {
-   "kod": "ICR-KRM-03",
-   "ad": "Gödet Saklı Cennet Kanyonu ve Kaya Kilise Mağaraları (Karaman)",
-   "durum": "Ayrı başlık yok • Kanyon ve kaya kiliseleri",
-   "not": "Güldere köyündeki tarihî kalıntıları kanyonla ilişkilendirin. Taşkale’deki Manazan ile karıştırmayın.",
-   "kaynak": "https://karaman.ktb.gov.tr/TR-364482/godet-sakli-cennet-kanyonu-ve-kaya-kilise-magaralari.html",
-   "saat": "2026-12-18T13:58Z"
   },
   {
    "kod": "ICR-COR-01",
@@ -742,25 +684,10 @@
    "durum": "Ayrı başlık yok • Dini yapı",
    "not": "Cami ve türbeleri tek başlıkta değerlendirin. Ziyaret geleneklerini tarihsel iddialardan ayırın.",
    "kaynak": "https://www.kulturportali.gov.tr/turkiye/corum/gezilecekyer/hidirlik",
-   "saat": "2026-12-18T13:58Z"
-  },
-  {
-   "kod": "ICR-COR-02",
-   "ad": "Şeyh Muhiddin Yavsi Camii (İskilip, Çorum)",
-   "durum": "Ayrı başlık yok • Dini yapı",
-   "not": "İskilip tarihî merkezinde değerlendirin. Şeyh Yavsi Hamamı ile karıştırmayın.",
-   "kaynak": "https://corum.ktb.gov.tr/Eklenti/7232%2Cgezirehberi.pdf?0=#page=31",
-   "saat": "2026-12-18T13:58Z"
-  },
-  {
-   "kod": "ICR-COR-03",
-   "ad": "Kandiber Kalesi (Osmancık, Çorum)",
-   "durum": "Ayrı başlık yok • Tarihî kale",
-   "not": "Kızılırmak’ın kuzey kıyısındaki kayalık üzerinde. Koyunbaba Köprüsü ile ilişkilendirin.",
-   "kaynak": "https://www.kulturportali.gov.tr/turkiye/corum/gezilecekyer/osmancik-kandiber-kalesi",
-   "saat": "2026-12-18T13:58Z"
+   "ertelendi": "Olgular doğrulandı (Küre Ans., Çorum İKTM); güvenilir koordinat bulunamadı (18 Ara 2026)"
   }
  ],
+ "isleniyor": [],
  "tamamlanan": [
   {
    "kod": "ICR-001",
@@ -1009,6 +936,38 @@
   {
    "kod": "ICR-BAY-02",
    "sid": "Y1822"
+  },
+  {
+   "kod": "ICR-BAY-03",
+   "sid": "Y1823"
+  },
+  {
+   "kod": "ICR-BAR-01",
+   "sid": "Y1824"
+  },
+  {
+   "kod": "ICR-BAR-02",
+   "sid": "Y1825"
+  },
+  {
+   "kod": "ICR-KRM-01",
+   "sid": "Y1826"
+  },
+  {
+   "kod": "ICR-KRM-02",
+   "sid": "Y1827"
+  },
+  {
+   "kod": "ICR-KRM-03",
+   "sid": "Y1828"
+  },
+  {
+   "kod": "ICR-COR-02",
+   "sid": "Y1829"
+  },
+  {
+   "kod": "ICR-COR-03",
+   "sid": "Y1830"
   }
  ],
  "atlanan": [
@@ -1263,6 +1222,17 @@
     "durum": "Ayrı başlık yok • Tarihî kale",
     "not": "Süvari kabartmasını açıklayın. Tarkondimotos ile ilişkiyi kesin bilgi olarak vermeyin.",
     "kaynak": "https://osmaniye.ktb.gov.tr/TR-60829/kaleler.html"
+   }
+  },
+  {
+   "kod": "ICR-BAR-03",
+   "sebep": "Amasra Kalesi (Y211) Kaleiçi'nde alt yapı; büyük ölçüde temel ve duvar kalıntısı (amasra.net), ayrı başlık gerektirmiyor; aday da alt başlık öneriyor.",
+   "aday": {
+    "kod": "ICR-BAR-03",
+    "ad": "Küçük Kilise (Amasra, Bartın)",
+    "durum": "Amasra Kalesi alt yapı adayı.",
+    "not": "Şapeli kale içinde alt başlık olarak ele alın. Fatih Camii ile karıştırmayın.",
+    "kaynak": "https://kulturportali.gov.tr/turkiye/bartin/gezilecekyer/kucuk-klse"
    }
   }
  ]
