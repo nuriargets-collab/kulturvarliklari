@@ -2,76 +2,6 @@
  "aciklama": "GPT teslimi 18 Ara 2026 — yeni yer adayları. Yöntem: YENI_YER.md",
  "kuyruk": [
   {
-   "kod": "ICR-AFY-01",
-   "ad": "Mısri Sultan Camii (Afyonkarahisar)",
-   "durum": "Ayrı başlık yok • Dini yapı",
-   "not": "Kasımpaşa adıyla aynı kayıtta tutun. Yanındaki Abdurrahim Mısri Türbesi ile ilişkilendirin.",
-   "kaynak": "https://www.afyondayiz.gov.tr/sayfa-misri-sultan-kasimpasa-cami/"
-  },
-  {
-   "kod": "ICR-AFY-02",
-   "ad": "Taşhan Çarşısı (Afyonkarahisar)",
-   "durum": "Ayrı başlık yok • Tarihî han",
-   "not": "Hoca Üveys Hanı adıyla birleştirin. Yemeniciler Çarşısı’ndaki iki katlı hanın mimarisini ve esnafın katkısını anlatın.",
-   "kaynak": "https://www.afyondayiz.gov.tr/sayfa-tashan-carsisi/"
-  },
-  {
-   "kod": "ICR-AFY-03",
-   "ad": "Kırkgöz Köprüsü (Bolvadin, Afyonkarahisar)",
-   "durum": "Ayrı başlık yok • Tarihî köprü",
-   "not": "Akarçay üzerindeki köprünün Bizans ve Osmanlı evrelerini ayırın. Limyra Köprüsü ile karıştırmayın.",
-   "kaynak": "https://www.kulturportali.gov.tr/turkiye/afyonkarahisar/gezilecekyer/kirk-goz-koprusu"
-  },
-  {
-   "kod": "ICR-OSM-01",
-   "ad": "Çardak Kalesi (Osmaniye)",
-   "durum": "Ayrı başlık yok • Tarihî kale",
-   "not": "Çardak köyünün yakınındaki kervan yolunu koruyan askerî yapı.",
-   "kaynak": "https://osmaniye.ktb.gov.tr/TR-60829/kaleler.html"
-  },
-  {
-   "kod": "ICR-OSM-02",
-   "ad": "Karafenk Kalesi (Osmaniye)",
-   "durum": "Ayrı başlık yok • Tarihî kale",
-   "not": "Hasanbeyli’deki dört köşe kuleli kale. Kara Frenk adıyla aynı kayıtta değerlendirin.",
-   "kaynak": "https://osmaniye.ktb.gov.tr/TR-60829/kaleler.html"
-  },
-  {
-   "kod": "ICR-OSM-03",
-   "ad": "Babaoğlan Kalesi (Osmaniye)",
-   "durum": "Ayrı başlık yok • Tarihî kale",
-   "not": "Süvari kabartmasını açıklayın. Tarkondimotos ile ilişkiyi kesin bilgi olarak vermeyin.",
-   "kaynak": "https://osmaniye.ktb.gov.tr/TR-60829/kaleler.html"
-  },
-  {
-   "kod": "ICR-BIT-01",
-   "ad": "Emir Bayındır Köprüsü (Ahlat, Bitlis)",
-   "durum": "Ayrı başlık yok • Tarihî köprü",
-   "not": "Harabeşehir ile Meydanlık Mezarlığı arasındaki dereyi geçen yapıyı aynı adlı kümbetten ayrı değerlendirin.",
-   "kaynak": "https://www.kulturportali.gov.tr/turkiye/bitlis/kulturenvanteri/emr-bayindir-koprusu"
-  },
-  {
-   "kod": "ICR-BIT-02",
-   "ad": "İskender Paşa Camii (Ahlat, Bitlis)",
-   "durum": "Ayrı başlık yok • Dini yapı",
-   "not": "Sahil Kalesi içindeki caminin kitabesi 1564–65 tarihini veriyor. Hamamla birlikte anlatın.",
-   "kaynak": "https://kulturportali.gov.tr/turkiye/bitlis/gezilecekyer/skender-pasa-camii--ahlat"
-  },
-  {
-   "kod": "ICR-BAY-01",
-   "ad": "Bayburt Saat Kulesi (Merkez, Bayburt)",
-   "durum": "Ayrı başlık yok • Tarihî yapı",
-   "not": "Yapımına 1923’te başlanan kulenin 29 Ekim 1924’te tamamlandığını belirtin.",
-   "kaynak": "https://karadeniz.gov.tr/saat-kulesi/"
-  },
-  {
-   "kod": "ICR-BAY-02",
-   "ad": "Korgan Köprüsü (Akşar, Bayburt)",
-   "durum": "Ayrı başlık yok • Tarihî köprü",
-   "not": "Meliğin Köprüsü adıyla aynı kayıtta tutun. Tarihî İpek Yolu bağlantısını anlatın.",
-   "kaynak": "https://kulturportali.gov.tr/turkiye/bayburt/gezilecekyer/korgan-koprusu"
-  },
-  {
    "kod": "ICR-BAY-03",
    "ad": "Ferahşat Bey Camii (Demirözü, Bayburt)",
    "durum": "Ayrı başlık yok • Dini yapı",
@@ -779,7 +709,88 @@
    "kaynak": "https://www.kulturportali.gov.tr/turkiye/kirklareli/kulturenvanteri/kadi-camii158563"
   }
  ],
- "isleniyor": [],
+ "isleniyor": [
+  {
+   "kod": "ICR-AFY-01",
+   "ad": "Mısri Sultan Camii (Afyonkarahisar)",
+   "durum": "Ayrı başlık yok • Dini yapı",
+   "not": "Kasımpaşa adıyla aynı kayıtta tutun. Yanındaki Abdurrahim Mısri Türbesi ile ilişkilendirin.",
+   "kaynak": "https://www.afyondayiz.gov.tr/sayfa-misri-sultan-kasimpasa-cami/",
+   "saat": "2026-12-18T11:58Z"
+  },
+  {
+   "kod": "ICR-AFY-02",
+   "ad": "Taşhan Çarşısı (Afyonkarahisar)",
+   "durum": "Ayrı başlık yok • Tarihî han",
+   "not": "Hoca Üveys Hanı adıyla birleştirin. Yemeniciler Çarşısı’ndaki iki katlı hanın mimarisini ve esnafın katkısını anlatın.",
+   "kaynak": "https://www.afyondayiz.gov.tr/sayfa-tashan-carsisi/",
+   "saat": "2026-12-18T11:58Z"
+  },
+  {
+   "kod": "ICR-AFY-03",
+   "ad": "Kırkgöz Köprüsü (Bolvadin, Afyonkarahisar)",
+   "durum": "Ayrı başlık yok • Tarihî köprü",
+   "not": "Akarçay üzerindeki köprünün Bizans ve Osmanlı evrelerini ayırın. Limyra Köprüsü ile karıştırmayın.",
+   "kaynak": "https://www.kulturportali.gov.tr/turkiye/afyonkarahisar/gezilecekyer/kirk-goz-koprusu",
+   "saat": "2026-12-18T11:58Z"
+  },
+  {
+   "kod": "ICR-OSM-01",
+   "ad": "Çardak Kalesi (Osmaniye)",
+   "durum": "Ayrı başlık yok • Tarihî kale",
+   "not": "Çardak köyünün yakınındaki kervan yolunu koruyan askerî yapı.",
+   "kaynak": "https://osmaniye.ktb.gov.tr/TR-60829/kaleler.html",
+   "saat": "2026-12-18T11:58Z"
+  },
+  {
+   "kod": "ICR-OSM-02",
+   "ad": "Karafenk Kalesi (Osmaniye)",
+   "durum": "Ayrı başlık yok • Tarihî kale",
+   "not": "Hasanbeyli’deki dört köşe kuleli kale. Kara Frenk adıyla aynı kayıtta değerlendirin.",
+   "kaynak": "https://osmaniye.ktb.gov.tr/TR-60829/kaleler.html",
+   "saat": "2026-12-18T11:58Z"
+  },
+  {
+   "kod": "ICR-OSM-03",
+   "ad": "Babaoğlan Kalesi (Osmaniye)",
+   "durum": "Ayrı başlık yok • Tarihî kale",
+   "not": "Süvari kabartmasını açıklayın. Tarkondimotos ile ilişkiyi kesin bilgi olarak vermeyin.",
+   "kaynak": "https://osmaniye.ktb.gov.tr/TR-60829/kaleler.html",
+   "saat": "2026-12-18T11:58Z"
+  },
+  {
+   "kod": "ICR-BIT-01",
+   "ad": "Emir Bayındır Köprüsü (Ahlat, Bitlis)",
+   "durum": "Ayrı başlık yok • Tarihî köprü",
+   "not": "Harabeşehir ile Meydanlık Mezarlığı arasındaki dereyi geçen yapıyı aynı adlı kümbetten ayrı değerlendirin.",
+   "kaynak": "https://www.kulturportali.gov.tr/turkiye/bitlis/kulturenvanteri/emr-bayindir-koprusu",
+   "saat": "2026-12-18T11:58Z"
+  },
+  {
+   "kod": "ICR-BIT-02",
+   "ad": "İskender Paşa Camii (Ahlat, Bitlis)",
+   "durum": "Ayrı başlık yok • Dini yapı",
+   "not": "Sahil Kalesi içindeki caminin kitabesi 1564–65 tarihini veriyor. Hamamla birlikte anlatın.",
+   "kaynak": "https://kulturportali.gov.tr/turkiye/bitlis/gezilecekyer/skender-pasa-camii--ahlat",
+   "saat": "2026-12-18T11:58Z"
+  },
+  {
+   "kod": "ICR-BAY-01",
+   "ad": "Bayburt Saat Kulesi (Merkez, Bayburt)",
+   "durum": "Ayrı başlık yok • Tarihî yapı",
+   "not": "Yapımına 1923’te başlanan kulenin 29 Ekim 1924’te tamamlandığını belirtin.",
+   "kaynak": "https://karadeniz.gov.tr/saat-kulesi/",
+   "saat": "2026-12-18T11:58Z"
+  },
+  {
+   "kod": "ICR-BAY-02",
+   "ad": "Korgan Köprüsü (Akşar, Bayburt)",
+   "durum": "Ayrı başlık yok • Tarihî köprü",
+   "not": "Meliğin Köprüsü adıyla aynı kayıtta tutun. Tarihî İpek Yolu bağlantısını anlatın.",
+   "kaynak": "https://kulturportali.gov.tr/turkiye/bayburt/gezilecekyer/korgan-koprusu",
+   "saat": "2026-12-18T11:58Z"
+  }
+ ],
  "tamamlanan": [
   {
    "kod": "ICR-001",
