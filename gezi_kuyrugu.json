@@ -2,156 +2,6 @@
 "aciklama": "Okul gezisi kâğıdı kuyruğu (17 Ara 2026). Yöntem: GEZI.md",
 "kuyruk": [
 {
-"sid": "Y1663",
-"ad": "Ümran Baradan Oyun ve Oyuncak Müzesi",
-"il": "İzmir",
-"tur": "Müze"
-},
-{
-"sid": "Y1661",
-"ad": "İzmir Kadın Müzesi",
-"il": "İzmir",
-"tur": "Müze"
-},
-{
-"sid": "ITK01",
-"ad": "İzmir Kültür Sanat Fabrikası",
-"il": "İzmir",
-"tur": "Müze"
-},
-{
-"sid": "IRE01",
-"ad": "İzmir Resim Heykel Müzesi",
-"il": "İzmir",
-"tur": "Müze"
-},
-{
-"sid": "Y1719",
-"ad": "Urfa Kent Müzesi (Mahmutoğlu Kulesi)",
-"il": "Şanlıurfa",
-"tur": "Müze"
-},
-{
-"sid": "Y685",
-"ad": "Mallos Antik Kenti",
-"il": "Adana",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1043",
-"ad": "Tatarlı Höyük",
-"il": "Adana",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1135",
-"ad": "Hayaz Höyük",
-"il": "Adıyaman",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y671",
-"ad": "Samsat Höyüğü (Samosata)",
-"il": "Adıyaman",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y979",
-"ad": "Tille Höyük",
-"il": "Adıyaman",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y618",
-"ad": "Dokimeion Antik Kenti ve Mermer Ocakları",
-"il": "Afyonkarahisar",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1112",
-"ad": "Eukarpia Antik Kenti",
-"il": "Afyonkarahisar",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y575",
-"ad": "Kelainai-Apameia Antik Kenti",
-"il": "Afyonkarahisar",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1003",
-"ad": "Kusura Höyüğü",
-"il": "Afyonkarahisar",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y619",
-"ad": "Prymnessos Antik Kenti",
-"il": "Afyonkarahisar",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y617",
-"ad": "Synnada Antik Kenti",
-"il": "Afyonkarahisar",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y938",
-"ad": "İpsos Savaş Alanı",
-"il": "Afyonkarahisar",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y648",
-"ad": "Mokissos (Viranşehir) Antik Kenti",
-"il": "Aksaray",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y705",
-"ad": "Musular",
-"il": "Aksaray",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1386",
-"ad": "Aynalı Mağara",
-"il": "Amasya",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1042",
-"ad": "Doğantepe Höyüğü",
-"il": "Amasya",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1421",
-"ad": "Ferhat Su Kanalı",
-"il": "Amasya",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y997",
-"ad": "Bitik Höyüğü",
-"il": "Ankara",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y996",
-"ad": "Hacıtuğrul Höyüğü",
-"il": "Ankara",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1041",
-"ad": "Karaoğlan Höyüğü",
-"il": "Ankara",
-"tur": "Ören Yeri"
-},
-{
 "sid": "Y1087",
 "ad": "Andeda Antik Kenti",
 "il": "Antalya",
@@ -8697,7 +8547,183 @@
 "tur": "Kale & Tarihi Yapı"
 }
 ],
-"isleniyor": [],
+"isleniyor": [
+{
+"sid": "Y1663",
+"ad": "Ümran Baradan Oyun ve Oyuncak Müzesi",
+"il": "İzmir",
+"tur": "Müze",
+"zaman": "2026-12-18T09:28"
+},
+{
+"sid": "Y1661",
+"ad": "İzmir Kadın Müzesi",
+"il": "İzmir",
+"tur": "Müze",
+"zaman": "2026-12-18T09:28"
+},
+{
+"sid": "ITK01",
+"ad": "İzmir Kültür Sanat Fabrikası",
+"il": "İzmir",
+"tur": "Müze",
+"zaman": "2026-12-18T09:28"
+},
+{
+"sid": "IRE01",
+"ad": "İzmir Resim Heykel Müzesi",
+"il": "İzmir",
+"tur": "Müze",
+"zaman": "2026-12-18T09:28"
+},
+{
+"sid": "Y1719",
+"ad": "Urfa Kent Müzesi (Mahmutoğlu Kulesi)",
+"il": "Şanlıurfa",
+"tur": "Müze",
+"zaman": "2026-12-18T09:28"
+},
+{
+"sid": "Y685",
+"ad": "Mallos Antik Kenti",
+"il": "Adana",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T09:28"
+},
+{
+"sid": "Y1043",
+"ad": "Tatarlı Höyük",
+"il": "Adana",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T09:28"
+},
+{
+"sid": "Y1135",
+"ad": "Hayaz Höyük",
+"il": "Adıyaman",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T09:28"
+},
+{
+"sid": "Y671",
+"ad": "Samsat Höyüğü (Samosata)",
+"il": "Adıyaman",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T09:28"
+},
+{
+"sid": "Y979",
+"ad": "Tille Höyük",
+"il": "Adıyaman",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T09:28"
+},
+{
+"sid": "Y618",
+"ad": "Dokimeion Antik Kenti ve Mermer Ocakları",
+"il": "Afyonkarahisar",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T09:28"
+},
+{
+"sid": "Y1112",
+"ad": "Eukarpia Antik Kenti",
+"il": "Afyonkarahisar",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T09:28"
+},
+{
+"sid": "Y575",
+"ad": "Kelainai-Apameia Antik Kenti",
+"il": "Afyonkarahisar",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T09:28"
+},
+{
+"sid": "Y1003",
+"ad": "Kusura Höyüğü",
+"il": "Afyonkarahisar",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T09:28"
+},
+{
+"sid": "Y619",
+"ad": "Prymnessos Antik Kenti",
+"il": "Afyonkarahisar",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T09:28"
+},
+{
+"sid": "Y617",
+"ad": "Synnada Antik Kenti",
+"il": "Afyonkarahisar",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T09:28"
+},
+{
+"sid": "Y938",
+"ad": "İpsos Savaş Alanı",
+"il": "Afyonkarahisar",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T09:28"
+},
+{
+"sid": "Y648",
+"ad": "Mokissos (Viranşehir) Antik Kenti",
+"il": "Aksaray",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T09:28"
+},
+{
+"sid": "Y705",
+"ad": "Musular",
+"il": "Aksaray",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T09:28"
+},
+{
+"sid": "Y1386",
+"ad": "Aynalı Mağara",
+"il": "Amasya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T09:28"
+},
+{
+"sid": "Y1042",
+"ad": "Doğantepe Höyüğü",
+"il": "Amasya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T09:28"
+},
+{
+"sid": "Y1421",
+"ad": "Ferhat Su Kanalı",
+"il": "Amasya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T09:28"
+},
+{
+"sid": "Y997",
+"ad": "Bitik Höyüğü",
+"il": "Ankara",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T09:28"
+},
+{
+"sid": "Y996",
+"ad": "Hacıtuğrul Höyüğü",
+"il": "Ankara",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T09:28"
+},
+{
+"sid": "Y1041",
+"ad": "Karaoğlan Höyüğü",
+"il": "Ankara",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T09:28"
+}
+],
 "tamamlanan": [
 {
 "sid": "Y1452",
