@@ -2,156 +2,6 @@
 "aciklama": "Okul gezisi kâğıdı kuyruğu (17 Ara 2026). Yöntem: GEZI.md",
 "kuyruk": [
 {
-"sid": "Y609",
-"ad": "İnandıktepe",
-"il": "Çankırı",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1048",
-"ad": "Büyük Güllücek Kaletepe Yerleşimi",
-"il": "Çorum",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y645",
-"ad": "Eskiyapar Höyüğü",
-"il": "Çorum",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y646",
-"ad": "Hüseyindede Tepesi",
-"il": "Çorum",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1040",
-"ad": "Kalehisar Ören Yeri",
-"il": "Çorum",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1004",
-"ad": "Resuloğlu Höyüğü ve Mezarlığı",
-"il": "Çorum",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y662",
-"ad": "Kastros Neolitik Yerleşimi",
-"il": "İskele",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y594",
-"ad": "Bathonea Antik Yerleşimi",
-"il": "İstanbul",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1036",
-"ad": "Fikirtepe Höyüğü",
-"il": "İstanbul",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1519",
-"ad": "Soğukçeşme Sokağı",
-"il": "İstanbul",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y668",
-"ad": "Yarımburgaz Mağarası",
-"il": "İstanbul",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y669",
-"ad": "Allianoi Antik Kaplıcası",
-"il": "İzmir",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y556",
-"ad": "Atarneus Antik Kenti",
-"il": "İzmir",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1007",
-"ad": "Bakla Tepe",
-"il": "İzmir",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1031",
-"ad": "Ege Gübre Neolitik Yerleşimi",
-"il": "İzmir",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1119",
-"ad": "Gambrion Antik Kenti",
-"il": "İzmir",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y605",
-"ad": "Hypaipa Antik Kenti",
-"il": "İzmir",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y555",
-"ad": "Larisa (Buruncuk) Antik Kenti",
-"il": "İzmir",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y952",
-"ad": "Leukai Antik Kenti",
-"il": "İzmir",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1017",
-"ad": "Liman Tepe",
-"il": "İzmir",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1165",
-"ad": "Myonnesos (Çıfıt Kalesi Adası)",
-"il": "İzmir",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1006",
-"ad": "Panaztepe",
-"il": "İzmir",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y980",
-"ad": "Taş Kule (Pers Mezar Anıtı)",
-"il": "İzmir",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y683",
-"ad": "Temnos Antik Kenti",
-"il": "İzmir",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1164",
-"ad": "Tisna Antik Kenti",
-"il": "İzmir",
-"tur": "Ören Yeri"
-},
-{
 "sid": "Y1016",
 "ad": "Ulucak Höyük",
 "il": "İzmir",
@@ -7149,7 +6999,208 @@
 "tur": "Kale & Tarihi Yapı"
 }
 ],
-"isleniyor": [],
+"isleniyor": [
+{
+"sid": "Y609",
+"ad": "İnandıktepe",
+"il": "Çankırı",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020"
+},
+{
+"sid": "Y1048",
+"ad": "Büyük Güllücek Kaletepe Yerleşimi",
+"il": "Çorum",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020"
+},
+{
+"sid": "Y645",
+"ad": "Eskiyapar Höyüğü",
+"il": "Çorum",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020"
+},
+{
+"sid": "Y646",
+"ad": "Hüseyindede Tepesi",
+"il": "Çorum",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020"
+},
+{
+"sid": "Y1040",
+"ad": "Kalehisar Ören Yeri",
+"il": "Çorum",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020"
+},
+{
+"sid": "Y1004",
+"ad": "Resuloğlu Höyüğü ve Mezarlığı",
+"il": "Çorum",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020"
+},
+{
+"sid": "Y662",
+"ad": "Kastros Neolitik Yerleşimi",
+"il": "İskele",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020"
+},
+{
+"sid": "Y594",
+"ad": "Bathonea Antik Yerleşimi",
+"il": "İstanbul",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020"
+},
+{
+"sid": "Y1036",
+"ad": "Fikirtepe Höyüğü",
+"il": "İstanbul",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020"
+},
+{
+"sid": "Y1519",
+"ad": "Soğukçeşme Sokağı",
+"il": "İstanbul",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020"
+},
+{
+"sid": "Y668",
+"ad": "Yarımburgaz Mağarası",
+"il": "İstanbul",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020"
+},
+{
+"sid": "Y669",
+"ad": "Allianoi Antik Kaplıcası",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020"
+},
+{
+"sid": "Y556",
+"ad": "Atarneus Antik Kenti",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020"
+},
+{
+"sid": "Y1007",
+"ad": "Bakla Tepe",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020"
+},
+{
+"sid": "Y1031",
+"ad": "Ege Gübre Neolitik Yerleşimi",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020"
+},
+{
+"sid": "Y1119",
+"ad": "Gambrion Antik Kenti",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020"
+},
+{
+"sid": "Y605",
+"ad": "Hypaipa Antik Kenti",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020"
+},
+{
+"sid": "Y555",
+"ad": "Larisa (Buruncuk) Antik Kenti",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020"
+},
+{
+"sid": "Y952",
+"ad": "Leukai Antik Kenti",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020"
+},
+{
+"sid": "Y1017",
+"ad": "Liman Tepe",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020"
+},
+{
+"sid": "Y1165",
+"ad": "Myonnesos (Çıfıt Kalesi Adası)",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020"
+},
+{
+"sid": "Y1006",
+"ad": "Panaztepe",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020"
+},
+{
+"sid": "Y980",
+"ad": "Taş Kule (Pers Mezar Anıtı)",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020"
+},
+{
+"sid": "Y683",
+"ad": "Temnos Antik Kenti",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020"
+},
+{
+"sid": "Y1164",
+"ad": "Tisna Antik Kenti",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020"
+}
+],
 "tamamlanan": [
 {
 "sid": "Y1452",
