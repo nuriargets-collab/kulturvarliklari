@@ -6999,208 +6999,7 @@
 "tur": "Kale & Tarihi Yapı"
 }
 ],
-"isleniyor": [
-{
-"sid": "Y609",
-"ad": "İnandıktepe",
-"il": "Çankırı",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T23:28:04Z",
-"parti": "gz020"
-},
-{
-"sid": "Y1048",
-"ad": "Büyük Güllücek Kaletepe Yerleşimi",
-"il": "Çorum",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T23:28:04Z",
-"parti": "gz020"
-},
-{
-"sid": "Y645",
-"ad": "Eskiyapar Höyüğü",
-"il": "Çorum",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T23:28:04Z",
-"parti": "gz020"
-},
-{
-"sid": "Y646",
-"ad": "Hüseyindede Tepesi",
-"il": "Çorum",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T23:28:04Z",
-"parti": "gz020"
-},
-{
-"sid": "Y1040",
-"ad": "Kalehisar Ören Yeri",
-"il": "Çorum",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T23:28:04Z",
-"parti": "gz020"
-},
-{
-"sid": "Y1004",
-"ad": "Resuloğlu Höyüğü ve Mezarlığı",
-"il": "Çorum",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T23:28:04Z",
-"parti": "gz020"
-},
-{
-"sid": "Y662",
-"ad": "Kastros Neolitik Yerleşimi",
-"il": "İskele",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T23:28:04Z",
-"parti": "gz020"
-},
-{
-"sid": "Y594",
-"ad": "Bathonea Antik Yerleşimi",
-"il": "İstanbul",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T23:28:04Z",
-"parti": "gz020"
-},
-{
-"sid": "Y1036",
-"ad": "Fikirtepe Höyüğü",
-"il": "İstanbul",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T23:28:04Z",
-"parti": "gz020"
-},
-{
-"sid": "Y1519",
-"ad": "Soğukçeşme Sokağı",
-"il": "İstanbul",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T23:28:04Z",
-"parti": "gz020"
-},
-{
-"sid": "Y668",
-"ad": "Yarımburgaz Mağarası",
-"il": "İstanbul",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T23:28:04Z",
-"parti": "gz020"
-},
-{
-"sid": "Y669",
-"ad": "Allianoi Antik Kaplıcası",
-"il": "İzmir",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T23:28:04Z",
-"parti": "gz020"
-},
-{
-"sid": "Y556",
-"ad": "Atarneus Antik Kenti",
-"il": "İzmir",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T23:28:04Z",
-"parti": "gz020"
-},
-{
-"sid": "Y1007",
-"ad": "Bakla Tepe",
-"il": "İzmir",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T23:28:04Z",
-"parti": "gz020"
-},
-{
-"sid": "Y1031",
-"ad": "Ege Gübre Neolitik Yerleşimi",
-"il": "İzmir",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T23:28:04Z",
-"parti": "gz020"
-},
-{
-"sid": "Y1119",
-"ad": "Gambrion Antik Kenti",
-"il": "İzmir",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T23:28:04Z",
-"parti": "gz020"
-},
-{
-"sid": "Y605",
-"ad": "Hypaipa Antik Kenti",
-"il": "İzmir",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T23:28:04Z",
-"parti": "gz020"
-},
-{
-"sid": "Y555",
-"ad": "Larisa (Buruncuk) Antik Kenti",
-"il": "İzmir",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T23:28:04Z",
-"parti": "gz020"
-},
-{
-"sid": "Y952",
-"ad": "Leukai Antik Kenti",
-"il": "İzmir",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T23:28:04Z",
-"parti": "gz020"
-},
-{
-"sid": "Y1017",
-"ad": "Liman Tepe",
-"il": "İzmir",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T23:28:04Z",
-"parti": "gz020"
-},
-{
-"sid": "Y1165",
-"ad": "Myonnesos (Çıfıt Kalesi Adası)",
-"il": "İzmir",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T23:28:04Z",
-"parti": "gz020"
-},
-{
-"sid": "Y1006",
-"ad": "Panaztepe",
-"il": "İzmir",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T23:28:04Z",
-"parti": "gz020"
-},
-{
-"sid": "Y980",
-"ad": "Taş Kule (Pers Mezar Anıtı)",
-"il": "İzmir",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T23:28:04Z",
-"parti": "gz020"
-},
-{
-"sid": "Y683",
-"ad": "Temnos Antik Kenti",
-"il": "İzmir",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T23:28:04Z",
-"parti": "gz020"
-},
-{
-"sid": "Y1164",
-"ad": "Tisna Antik Kenti",
-"il": "İzmir",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T23:28:04Z",
-"parti": "gz020"
-}
-],
+"isleniyor": [],
 "tamamlanan": [
 {
 "sid": "Y1452",
@@ -10127,6 +9926,33 @@
 "zaman": "2026-12-18T22:29:45Z",
 "parti": "gz019",
 "bitti": "2026-12-18T22:37:49Z"
+},
+{
+"sid": "Y1519",
+"ad": "Soğukçeşme Sokağı",
+"il": "İstanbul",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020",
+"bitti": "2026-12-18T23:37:35Z"
+},
+{
+"sid": "Y555",
+"ad": "Larisa (Buruncuk) Antik Kenti",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020",
+"bitti": "2026-12-18T23:37:35Z"
+},
+{
+"sid": "Y980",
+"ad": "Taş Kule (Pers Mezar Anıtı)",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020",
+"bitti": "2026-12-18T23:37:35Z"
 }
 ],
 "zaman_kagidi_kuyruk": [],
@@ -11318,6 +11144,226 @@
 "parti": "gz019",
 "bitti": "2026-12-18T22:37:49Z",
 "neden": "Kazılan yapıların bugün yerinde görülebilirliği ve ziyaret durumu güvenilir kaynakla doğrulanamadı."
+},
+{
+"sid": "Y609",
+"ad": "İnandıktepe",
+"il": "Çankırı",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020",
+"bitti": "2026-12-18T23:37:35Z",
+"neden": "Tepedeki kazı alanında bugün yerinde görülebilen yapı kalıntısı ve erişim güvenilir kaynakla doğrulanamadı; ünlü vazo Ankara'da müzede."
+},
+{
+"sid": "Y1048",
+"ad": "Büyük Güllücek Kaletepe Yerleşimi",
+"il": "Çorum",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020",
+"bitti": "2026-12-18T23:37:35Z",
+"neden": "Sondaj kazısı yapılmış höyük; yerinde görülebilir kalıntı ya da ziyaret düzenlemesi yok."
+},
+{
+"sid": "Y645",
+"ad": "Eskiyapar Höyüğü",
+"il": "Çorum",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020",
+"bitti": "2026-12-18T23:37:35Z",
+"neden": "Alan ziyarete düzenlenmemiş; hazineler müzelerde, höyükte görülebilen kalıntı doğrulanamadı."
+},
+{
+"sid": "Y646",
+"ad": "Hüseyindede Tepesi",
+"il": "Çorum",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020",
+"bitti": "2026-12-18T23:37:35Z",
+"neden": "Yerinde görülebilen kalıntı ve ziyaret durumu doğrulanamadı; buluntular müzede."
+},
+{
+"sid": "Y1040",
+"ad": "Kalehisar Ören Yeri",
+"il": "Çorum",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020",
+"bitti": "2026-12-18T23:37:35Z",
+"neden": "Kazı sürüyor; medresede yıkılma tehlikesi bildiriliyor, alan henüz ziyarete açılmamış."
+},
+{
+"sid": "Y1004",
+"ad": "Resuloğlu Höyüğü ve Mezarlığı",
+"il": "Çorum",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020",
+"bitti": "2026-12-18T23:37:35Z",
+"neden": "Kazılan mezarlık ve yerleşimin bugün görülebilirliği ve ziyaret durumu doğrulanamadı."
+},
+{
+"sid": "Y662",
+"ad": "Kastros Neolitik Yerleşimi",
+"il": "İskele",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020",
+"bitti": "2026-12-18T23:37:35Z",
+"neden": "Alan ziyarete düzenlenmemiş (KKTC, Zafer Burnu); görülebilir kalıntı güncel kaynakla doğrulanamadı."
+},
+{
+"sid": "Y594",
+"ad": "Bathonea Antik Yerleşimi",
+"il": "İstanbul",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020",
+"bitti": "2026-12-18T23:37:35Z",
+"neden": "Kazı sürüyor; alan ören yeri olarak ziyarete düzenlenmemiş."
+},
+{
+"sid": "Y1036",
+"ad": "Fikirtepe Höyüğü",
+"il": "İstanbul",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020",
+"bitti": "2026-12-18T23:37:35Z",
+"neden": "Höyük kentleşmiş Fikirtepe semtinin altında; görülebilir kalıntı yok."
+},
+{
+"sid": "Y668",
+"ad": "Yarımburgaz Mağarası",
+"il": "İstanbul",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020",
+"bitti": "2026-12-18T23:37:35Z",
+"neden": "Kaçak kazılardan zarar görmüş, ziyarete düzenlenmemiş mağara; okul gezisine uygun ve güvenli erişim doğrulanamadı."
+},
+{
+"sid": "Y669",
+"ad": "Allianoi Antik Kaplıcası",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020",
+"bitti": "2026-12-18T23:37:35Z",
+"neden": "Yortanlı Barajı suları altında; görülemiyor."
+},
+{
+"sid": "Y556",
+"ad": "Atarneus Antik Kenti",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020",
+"bitti": "2026-12-18T23:37:35Z",
+"neden": "Tepedeki sur ve sarnıç izleri yalnız eski gezi yazılarıyla biliniyor; güncel erişim ve güvenlik güvenilir kaynakla doğrulanamadı."
+},
+{
+"sid": "Y1007",
+"ad": "Bakla Tepe",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020",
+"bitti": "2026-12-18T23:37:35Z",
+"neden": "Tahtalı Barajı gölünde ada olarak kalmış; erişilemiyor."
+},
+{
+"sid": "Y1031",
+"ad": "Ege Gübre Neolitik Yerleşimi",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020",
+"bitti": "2026-12-18T23:37:35Z",
+"neden": "Ege Gübre fabrikası sınırları içinde; ziyarete kapalı."
+},
+{
+"sid": "Y1119",
+"ad": "Gambrion Antik Kenti",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020",
+"bitti": "2026-12-18T23:37:35Z",
+"neden": "Yerinde görülebilen kalıntı ve ziyaret durumu güvenilir kaynakla doğrulanamadı."
+},
+{
+"sid": "Y605",
+"ad": "Hypaipa Antik Kenti",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020",
+"bitti": "2026-12-18T23:37:35Z",
+"neden": "Sarnıçta kazı ve temizlik sürüyor; alan ziyarete düzenlenmemiş, görülebilir kalıntıların güncel durumu doğrulanamadı."
+},
+{
+"sid": "Y952",
+"ad": "Leukai Antik Kenti",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020",
+"bitti": "2026-12-18T23:37:35Z",
+"neden": "Kentin kesin yeri tartışmalı; görülebilir kalıntı çok az."
+},
+{
+"sid": "Y1017",
+"ad": "Liman Tepe",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020",
+"bitti": "2026-12-18T23:37:35Z",
+"neden": "Kazı sürüyor; kazı alanının ziyaretçiye açık ve düzenli olduğu güvenilir kaynakla doğrulanamadı (önemli kalıntılar sualtında)."
+},
+{
+"sid": "Y1165",
+"ad": "Myonnesos (Çıfıt Kalesi Adası)",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020",
+"bitti": "2026-12-18T23:37:35Z",
+"neden": "Adaya sığ deniz geçidinden yürüyerek ulaşılıyor; okul gezisi için güvenli değil."
+},
+{
+"sid": "Y1006",
+"ad": "Panaztepe",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020",
+"bitti": "2026-12-18T23:37:35Z",
+"neden": "Kazılar bitmiş; yerinde görülebilir kalıntı ve ziyaret durumu doğrulanamadı."
+},
+{
+"sid": "Y683",
+"ad": "Temnos Antik Kenti",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020",
+"bitti": "2026-12-18T23:37:35Z",
+"neden": "Kalıntıların çoğu toprak altında; alan ziyarete düzenlenmemiş."
+},
+{
+"sid": "Y1164",
+"ad": "Tisna Antik Kenti",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T23:28:04Z",
+"parti": "gz020",
+"bitti": "2026-12-18T23:37:35Z",
+"neden": "Kazı yapılmamış arazide dağınık kalıntılar; erişim ve görülebilirlik doğrulanamadı."
 }
 ]
 }
