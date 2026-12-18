@@ -2,156 +2,6 @@
 "aciklama": "Okul gezisi kâğıdı kuyruğu (17 Ara 2026). Yöntem: GEZI.md",
 "kuyruk": [
 {
-"sid": "Y1002",
-"ad": "Sos Höyük",
-"il": "Erzurum",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1019",
-"ad": "Demircihöyük",
-"il": "Eskişehir",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y559",
-"ad": "Germia Antik Kenti",
-"il": "Eskişehir",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y972",
-"ad": "Küllüoba Höyüğü",
-"il": "Eskişehir",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1105",
-"ad": "Orkistos Antik Kenti",
-"il": "Eskişehir",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y995",
-"ad": "Gedikli Karahöyük",
-"il": "Gaziantep",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1136",
-"ad": "Horum Höyük",
-"il": "Gaziantep",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y567",
-"ad": "Sakçagözü (Coba Höyük)",
-"il": "Gaziantep",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y625",
-"ad": "Aphrodision Antik Kenti",
-"il": "Gazimağusa",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1151",
-"ad": "Koralla Antik Kenti",
-"il": "Giresun",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1054",
-"ad": "Karmi (Karaman) Tunç Çağı Mezarlıkları",
-"il": "Girne",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y956",
-"ad": "Krizokava Antik Taş Ocağı ve Ayia Mavra",
-"il": "Girne",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y582",
-"ad": "Pigadhes Tunç Çağı Kutsal Alanı",
-"il": "Girne",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1053",
-"ad": "Vounous Tunç Çağı Mezarlığı",
-"il": "Girne",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y663",
-"ad": "Vrysi (Ayios Epiktitos) Neolitik Yerleşimi",
-"il": "Girne",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y947",
-"ad": "Antigonia Antik Kenti",
-"il": "Hatay",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y946",
-"ad": "Myriandos Antik Kenti",
-"il": "Hatay",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y971",
-"ad": "Tell Cüdeyde Höyüğü",
-"il": "Hatay",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y998",
-"ad": "Tell Kurdu",
-"il": "Hatay",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y665",
-"ad": "Tell Tayinat (Kunulua)",
-"il": "Hatay",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1713",
-"ad": "Hoyran Kaya Mezarları",
-"il": "Isparta",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1052",
-"ad": "Konane (Conana) Antik Kenti",
-"il": "Isparta",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1051",
-"ad": "Prostanna Antik Kenti",
-"il": "Isparta",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y635",
-"ad": "Seleukeia Sidera Antik Kenti",
-"il": "Isparta",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1050",
-"ad": "Timbriada Antik Kenti",
-"il": "Isparta",
-"tur": "Ören Yeri"
-},
-{
 "sid": "Y931",
 "ad": "Arabissos Antik Kenti",
 "il": "Kahramanmaraş",
@@ -8199,7 +8049,183 @@
 "tur": "Kale & Tarihi Yapı"
 }
 ],
-"isleniyor": [],
+"isleniyor": [
+{
+"sid": "Y1002",
+"ad": "Sos Höyük",
+"il": "Erzurum",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T16:28Z"
+},
+{
+"sid": "Y1019",
+"ad": "Demircihöyük",
+"il": "Eskişehir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T16:28Z"
+},
+{
+"sid": "Y559",
+"ad": "Germia Antik Kenti",
+"il": "Eskişehir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T16:28Z"
+},
+{
+"sid": "Y972",
+"ad": "Küllüoba Höyüğü",
+"il": "Eskişehir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T16:28Z"
+},
+{
+"sid": "Y1105",
+"ad": "Orkistos Antik Kenti",
+"il": "Eskişehir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T16:28Z"
+},
+{
+"sid": "Y995",
+"ad": "Gedikli Karahöyük",
+"il": "Gaziantep",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T16:28Z"
+},
+{
+"sid": "Y1136",
+"ad": "Horum Höyük",
+"il": "Gaziantep",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T16:28Z"
+},
+{
+"sid": "Y567",
+"ad": "Sakçagözü (Coba Höyük)",
+"il": "Gaziantep",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T16:28Z"
+},
+{
+"sid": "Y625",
+"ad": "Aphrodision Antik Kenti",
+"il": "Gazimağusa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T16:28Z"
+},
+{
+"sid": "Y1151",
+"ad": "Koralla Antik Kenti",
+"il": "Giresun",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T16:28Z"
+},
+{
+"sid": "Y1054",
+"ad": "Karmi (Karaman) Tunç Çağı Mezarlıkları",
+"il": "Girne",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T16:28Z"
+},
+{
+"sid": "Y956",
+"ad": "Krizokava Antik Taş Ocağı ve Ayia Mavra",
+"il": "Girne",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T16:28Z"
+},
+{
+"sid": "Y582",
+"ad": "Pigadhes Tunç Çağı Kutsal Alanı",
+"il": "Girne",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T16:28Z"
+},
+{
+"sid": "Y1053",
+"ad": "Vounous Tunç Çağı Mezarlığı",
+"il": "Girne",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T16:28Z"
+},
+{
+"sid": "Y663",
+"ad": "Vrysi (Ayios Epiktitos) Neolitik Yerleşimi",
+"il": "Girne",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T16:28Z"
+},
+{
+"sid": "Y947",
+"ad": "Antigonia Antik Kenti",
+"il": "Hatay",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T16:28Z"
+},
+{
+"sid": "Y946",
+"ad": "Myriandos Antik Kenti",
+"il": "Hatay",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T16:28Z"
+},
+{
+"sid": "Y971",
+"ad": "Tell Cüdeyde Höyüğü",
+"il": "Hatay",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T16:28Z"
+},
+{
+"sid": "Y998",
+"ad": "Tell Kurdu",
+"il": "Hatay",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T16:28Z"
+},
+{
+"sid": "Y665",
+"ad": "Tell Tayinat (Kunulua)",
+"il": "Hatay",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T16:28Z"
+},
+{
+"sid": "Y1713",
+"ad": "Hoyran Kaya Mezarları",
+"il": "Isparta",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T16:28Z"
+},
+{
+"sid": "Y1052",
+"ad": "Konane (Conana) Antik Kenti",
+"il": "Isparta",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T16:28Z"
+},
+{
+"sid": "Y1051",
+"ad": "Prostanna Antik Kenti",
+"il": "Isparta",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T16:28Z"
+},
+{
+"sid": "Y635",
+"ad": "Seleukeia Sidera Antik Kenti",
+"il": "Isparta",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T16:28Z"
+},
+{
+"sid": "Y1050",
+"ad": "Timbriada Antik Kenti",
+"il": "Isparta",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T16:28Z"
+}
+],
 "tamamlanan": [
 {
 "sid": "Y1452",
