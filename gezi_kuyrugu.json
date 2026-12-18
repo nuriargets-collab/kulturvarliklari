@@ -8301,183 +8301,7 @@
 "tur": "Kale & Tarihi Yapı"
 }
 ],
-"isleniyor": [
-{
-"sid": "Y553",
-"ad": "Orthosia Antik Kenti",
-"il": "Aydın",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T13:27"
-},
-{
-"sid": "Y684",
-"ad": "Pygela Antik Kenti",
-"il": "Aydın",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T13:27"
-},
-{
-"sid": "Y992",
-"ad": "Çine-Tepecik Höyüğü",
-"il": "Aydın",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T13:27"
-},
-{
-"sid": "Y1146",
-"ad": "Artake Antik Kenti",
-"il": "Balıkesir",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T13:27"
-},
-{
-"sid": "Y1106",
-"ad": "Kisthene Antik Kenti",
-"il": "Balıkesir",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T13:27"
-},
-{
-"sid": "Y951",
-"ad": "Pordoselene Antik Kenti",
-"il": "Balıkesir",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T13:27"
-},
-{
-"sid": "Y945",
-"ad": "Thebe (Hypoplakia) Antik Kenti",
-"il": "Balıkesir",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T13:27"
-},
-{
-"sid": "Y932",
-"ad": "Zeleia Antik Kenti",
-"il": "Balıkesir",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T13:27"
-},
-{
-"sid": "Y948",
-"ad": "Kromna Antik Kenti",
-"il": "Bartın",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T13:27"
-},
-{
-"sid": "Y672",
-"ad": "Hallan Çemi",
-"il": "Batman",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T13:27"
-},
-{
-"sid": "Y1118",
-"ad": "Kuriki Höyük",
-"il": "Batman",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T13:27"
-},
-{
-"sid": "Y1138",
-"ad": "Sumaki Höyük",
-"il": "Batman",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T13:27"
-},
-{
-"sid": "Y1570",
-"ad": "Kop Dağı Müdafaası Tarihi Milli Parkı",
-"il": "Bayburt",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T13:27"
-},
-{
-"sid": "Y1759",
-"ad": "Kalkanlı Köyü Mağaraları (Yayladere)",
-"il": "Bingöl",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T13:27"
-},
-{
-"sid": "Y1592",
-"ad": "Solaklar Kaya Evleri",
-"il": "Bolu",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T13:27"
-},
-{
-"sid": "Y1025",
-"ad": "Höyücek Höyük",
-"il": "Burdur",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T13:27"
-},
-{
-"sid": "Y572",
-"ad": "Komama Antik Kenti",
-"il": "Burdur",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T13:27"
-},
-{
-"sid": "Y704",
-"ad": "Kuruçay Höyük",
-"il": "Burdur",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T13:27"
-},
-{
-"sid": "Y1086",
-"ad": "Lysinia Antik Kenti",
-"il": "Burdur",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T13:27"
-},
-{
-"sid": "Y1668",
-"ad": "Milyos (Milias) Ören Yeri",
-"il": "Burdur",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T13:27"
-},
-{
-"sid": "Y1085",
-"ad": "Olbasa Antik Kenti",
-"il": "Burdur",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T13:27"
-},
-{
-"sid": "Y1670",
-"ad": "Sia (Taştandam) Antik Kenti",
-"il": "Burdur",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T13:27"
-},
-{
-"sid": "Y1021",
-"ad": "Aktopraklık Höyük ve Arkeopark",
-"il": "Bursa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T13:27"
-},
-{
-"sid": "Y667",
-"ad": "Barcın Höyük",
-"il": "Bursa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T13:27"
-},
-{
-"sid": "Y627",
-"ad": "Hadrianoi Antik Kenti",
-"il": "Bursa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T13:27"
-}
-],
+"isleniyor": [],
 "tamamlanan": [
 {
 "sid": "Y1452",
@@ -10417,6 +10241,150 @@
 "zaman": "2026-12-18T11:28",
 "bitti": "2026-12-18T11:36:57Z",
 "dosya": "gz010"
+},
+{
+"sid": "Y553",
+"ad": "Orthosia Antik Kenti",
+"il": "Aydın",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T13:27",
+"bitti": "2026-12-18T13:39:49Z",
+"dosya": "gz011"
+},
+{
+"sid": "Y684",
+"ad": "Pygela Antik Kenti",
+"il": "Aydın",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T13:27",
+"bitti": "2026-12-18T13:39:49Z",
+"dosya": "gz011"
+},
+{
+"sid": "Y992",
+"ad": "Çine-Tepecik Höyüğü",
+"il": "Aydın",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T13:27",
+"bitti": "2026-12-18T13:39:49Z",
+"dosya": "gz011"
+},
+{
+"sid": "Y1570",
+"ad": "Kop Dağı Müdafaası Tarihi Milli Parkı",
+"il": "Bayburt",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T13:27",
+"bitti": "2026-12-18T13:39:49Z",
+"dosya": "gz011"
+},
+{
+"sid": "Y1759",
+"ad": "Kalkanlı Köyü Mağaraları (Yayladere)",
+"il": "Bingöl",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T13:27",
+"bitti": "2026-12-18T13:39:49Z",
+"dosya": "gz011"
+},
+{
+"sid": "Y1592",
+"ad": "Solaklar Kaya Evleri",
+"il": "Bolu",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T13:27",
+"bitti": "2026-12-18T13:39:49Z",
+"dosya": "gz011"
+},
+{
+"sid": "Y1025",
+"ad": "Höyücek Höyük",
+"il": "Burdur",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T13:27",
+"bitti": "2026-12-18T13:39:49Z",
+"dosya": "gz011"
+},
+{
+"sid": "Y572",
+"ad": "Komama Antik Kenti",
+"il": "Burdur",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T13:27",
+"bitti": "2026-12-18T13:39:49Z",
+"dosya": "gz011"
+},
+{
+"sid": "Y704",
+"ad": "Kuruçay Höyük",
+"il": "Burdur",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T13:27",
+"bitti": "2026-12-18T13:39:49Z",
+"dosya": "gz011"
+},
+{
+"sid": "Y1086",
+"ad": "Lysinia Antik Kenti",
+"il": "Burdur",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T13:27",
+"bitti": "2026-12-18T13:39:49Z",
+"dosya": "gz011"
+},
+{
+"sid": "Y1668",
+"ad": "Milyos (Milias) Ören Yeri",
+"il": "Burdur",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T13:27",
+"bitti": "2026-12-18T13:39:49Z",
+"dosya": "gz011"
+},
+{
+"sid": "Y1085",
+"ad": "Olbasa Antik Kenti",
+"il": "Burdur",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T13:27",
+"bitti": "2026-12-18T13:39:49Z",
+"dosya": "gz011"
+},
+{
+"sid": "Y1670",
+"ad": "Sia (Taştandam) Antik Kenti",
+"il": "Burdur",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T13:27",
+"bitti": "2026-12-18T13:39:49Z",
+"dosya": "gz011"
+},
+{
+"sid": "Y1021",
+"ad": "Aktopraklık Höyük ve Arkeopark",
+"il": "Bursa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T13:27",
+"bitti": "2026-12-18T13:39:49Z",
+"dosya": "gz011"
+},
+{
+"sid": "Y667",
+"ad": "Barcın Höyük",
+"il": "Bursa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T13:27",
+"bitti": "2026-12-18T13:39:49Z",
+"dosya": "gz011"
+},
+{
+"sid": "Y627",
+"ad": "Hadrianoi Antik Kenti",
+"il": "Bursa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T13:27",
+"bitti": "2026-12-18T13:39:49Z",
+"dosya": "gz011"
 }
 ],
 "zaman_kagidi_kuyruk": [],
@@ -10543,6 +10511,87 @@
 "zaman": "2026-12-18T09:28",
 "bitti": "2026-12-18T09:35:37Z",
 "neden": "ziyarete düzenlenmemiş Neolitik alan"
+},
+{
+"sid": "Y1146",
+"ad": "Artake Antik Kenti",
+"il": "Balıkesir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T13:27",
+"bitti": "2026-12-18T13:39:49Z",
+"neden": "antik kent modern Erdek altında; yerinde görülebilen kalıntılar doğrulanamadı"
+},
+{
+"sid": "Y1106",
+"ad": "Kisthene Antik Kenti",
+"il": "Balıkesir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T13:27",
+"bitti": "2026-12-18T13:39:49Z",
+"neden": "yalnız yüzey buluntuları; ziyarete düzenlenmemiş, görülebilen kalıntı doğrulanamadı"
+},
+{
+"sid": "Y951",
+"ad": "Pordoselene Antik Kenti",
+"il": "Balıkesir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T13:27",
+"bitti": "2026-12-18T13:39:49Z",
+"neden": "ayakta kalıntı doğrulanamadı; izler modern Cunda yerleşimi içinde dağınık"
+},
+{
+"sid": "Y945",
+"ad": "Thebe (Hypoplakia) Antik Kenti",
+"il": "Balıkesir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T13:27",
+"bitti": "2026-12-18T13:39:49Z",
+"neden": "kesin yeri bilinmiyor; alanda görülebilir kalıntı yok"
+},
+{
+"sid": "Y932",
+"ad": "Zeleia Antik Kenti",
+"il": "Balıkesir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T13:27",
+"bitti": "2026-12-18T13:39:49Z",
+"neden": "kentin yeri tartışmalı; kalıntılar sınırlı, ziyarete düzenlenmemiş"
+},
+{
+"sid": "Y948",
+"ad": "Kromna Antik Kenti",
+"il": "Bartın",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T13:27",
+"bitti": "2026-12-18T13:39:49Z",
+"neden": "görülebilir kalıntı doğrulanamadı; yeri yalnızca öneriye dayalı"
+},
+{
+"sid": "Y672",
+"ad": "Hallan Çemi",
+"il": "Batman",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T13:27",
+"bitti": "2026-12-18T13:39:49Z",
+"neden": "Batman Baraj Gölü altında; yerinde görülecek bir şey yok"
+},
+{
+"sid": "Y1118",
+"ad": "Kuriki Höyük",
+"il": "Batman",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T13:27",
+"bitti": "2026-12-18T13:39:49Z",
+"neden": "Ilısu Baraj Gölü su alanında; yerinde görülecek bir şey yok"
+},
+{
+"sid": "Y1138",
+"ad": "Sumaki Höyük",
+"il": "Batman",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T13:27",
+"bitti": "2026-12-18T13:39:49Z",
+"neden": "Ilısu Baraj Gölü alanında olduğu bildiriliyor; yerinde görülebilen bir şey doğrulanamadı"
 }
 ]
 }
