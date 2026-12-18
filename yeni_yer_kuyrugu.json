@@ -2,76 +2,6 @@
  "aciklama": "GPT teslimi 18 Ara 2026 — yeni yer adayları. Yöntem: YENI_YER.md",
  "kuyruk": [
   {
-   "kod": "ICR-CAN-02",
-   "ad": "Aynalı Çarşı (Çanakkale, Merkez)",
-   "durum": "Tarihî çarşı • Bağımsız başlık yok.",
-   "not": "Halyo Çarşısı ile tek kayıt. 1890 yapımını ve 1967 yenilemesini ayırın.",
-   "kaynak": "https://kulturportali.gov.tr/turkiye/canakkale/gezilecekyer/aynali-carsi"
-  },
-  {
-   "kod": "ICR-KRK-01",
-   "ad": "Babaeski Köprüsü (Kırklareli)",
-   "durum": "Ayrı başlık yok • Tarihî köprü",
-   "not": "1633 tarihli altı kemerli köprü. Y1552 metniyle ilişkilendirin. Alpullu Köprüsü ayrı yapıdır.",
-   "kaynak": "https://www.babaeski.gov.tr/babaeski-koprusu"
-  },
-  {
-   "kod": "ICR-KRK-02",
-   "ad": "Vize Antik Tiyatrosu (Kırklareli)",
-   "durum": "İlgili kayıtlar Y205 ve Y1390 • Ayrı başlık yok.",
-   "not": "Evren Mahallesi’ndeki Roma dönemi tiyatrosu. Envanter numarası 39-08-495. Kale ve Ayasofya ile ilişkilendirin.",
-   "kaynak": "https://kirklarelienvanteri.gov.tr/vize-antik-tiyatro-148"
-  },
-  {
-   "kod": "ICR-ADI-01",
-   "ad": "Ulu Camii (Adıyaman, Merkez)",
-   "durum": "Ayrı başlık yok.",
-   "not": "Dulkadiroğulları kökeni, 1863 yapım kitabesi ve 1902 onarımı ayrı verilmeli. Güncel fiziksel durumu doğrulayın.",
-   "kaynak": "https://adiyaman.ktb.gov.tr/TR-61375/camiler-ve-kilise.html"
-  },
-  {
-   "kod": "ICR-ADI-02",
-   "ad": "Çarşı Camii (Adıyaman, Merkez)",
-   "durum": "Ayrı başlık yok.",
-   "not": "Vakfiyeye göre 1550 yılında Hacı Abdulgani yaptırdı. Güncel fiziksel durumu doğrulayın.",
-   "kaynak": "https://adiyaman.ktb.gov.tr/TR-61375/camiler-ve-kilise.html"
-  },
-  {
-   "kod": "ICR-ADI-03",
-   "ad": "Eskisaray Camii (Adıyaman, Merkez)",
-   "durum": "Ayrı başlık yok.",
-   "not": "Hicri 1148, İbrahim Paşa. Eski Saray da deniyor. Güncel fiziksel durumu doğrulayın.",
-   "kaynak": "https://adiyaman.ktb.gov.tr/TR-61375/camiler-ve-kilise.html"
-  },
-  {
-   "kod": "ICR-ADI-04",
-   "ad": "Kab Camii (Adıyaman, Merkez)",
-   "durum": "Ayrı başlık yok.",
-   "not": "1768 ilk yapım, 1923 yeniden inşa. Güncel fiziksel durumu doğrulayın.",
-   "kaynak": "https://adiyaman.ktb.gov.tr/TR-61375/camiler-ve-kilise.html"
-  },
-  {
-   "kod": "ICR-ESK-01",
-   "ad": "Surp Yerrortutyun Ermeni Kilisesi (Sivrihisar, Eskişehir)",
-   "durum": "Ayrı başlık yok • Tarihî kilise",
-   "not": "1881 tarihli yapıyı Surp Yerortutyun yazımıyla aynı kayda bağlayın.",
-   "kaynak": "https://eskisehir.ktb.gov.tr/TR-347285/surp-yerrortutyun-ermeni-kilisesi-sivrihisar.html"
-  },
-  {
-   "kod": "ICR-YAL-01",
-   "ad": "Kara Kilise (Çiftlikköy, Yalova)",
-   "durum": "Bağımsız başlık yok • Tarihî yapı",
-   "not": "Bizans dönemindeki işlev değişimlerini anlatın. Roma su yapısı evresini araştırmaya dayalı yorum olarak belirtin.",
-   "kaynak": "https://yalova.bel.tr/tarihi-merkez/kara-kilise/18"
-  },
-  {
-   "kod": "ICR-YAL-02",
-   "ad": "Taşköprü (Çiftlikköy, Yalova)",
-   "durum": "Bağımsız başlık yok • Tarihî köprü",
-   "not": "Taşköprü beldesine adını veren yapının kesin tarihini kanıt olmadan vermeyin. Kastamonu Taşköprü ile karıştırmayın.",
-   "kaynak": "https://kulturportali.gov.tr/turkiye/yalova/kulturenvanteri/taskopru | https://yalova.meb.gov.tr/meb_iys_dosyalar/2021_06/14141517_Sehrimiz_Yalova.pdf#page=123"
-  },
-  {
    "kod": "ICR-AFY-01",
    "ad": "Mısri Sultan Camii (Afyonkarahisar)",
    "durum": "Ayrı başlık yok • Dini yapı",
@@ -849,7 +779,88 @@
    "kaynak": "https://www.kulturportali.gov.tr/turkiye/kirklareli/kulturenvanteri/kadi-camii158563"
   }
  ],
- "isleniyor": [],
+ "isleniyor": [
+  {
+   "kod": "ICR-CAN-02",
+   "ad": "Aynalı Çarşı (Çanakkale, Merkez)",
+   "durum": "Tarihî çarşı • Bağımsız başlık yok.",
+   "not": "Halyo Çarşısı ile tek kayıt. 1890 yapımını ve 1967 yenilemesini ayırın.",
+   "kaynak": "https://kulturportali.gov.tr/turkiye/canakkale/gezilecekyer/aynali-carsi",
+   "saat": "2026-12-18T09:58Z"
+  },
+  {
+   "kod": "ICR-KRK-01",
+   "ad": "Babaeski Köprüsü (Kırklareli)",
+   "durum": "Ayrı başlık yok • Tarihî köprü",
+   "not": "1633 tarihli altı kemerli köprü. Y1552 metniyle ilişkilendirin. Alpullu Köprüsü ayrı yapıdır.",
+   "kaynak": "https://www.babaeski.gov.tr/babaeski-koprusu",
+   "saat": "2026-12-18T09:58Z"
+  },
+  {
+   "kod": "ICR-KRK-02",
+   "ad": "Vize Antik Tiyatrosu (Kırklareli)",
+   "durum": "İlgili kayıtlar Y205 ve Y1390 • Ayrı başlık yok.",
+   "not": "Evren Mahallesi’ndeki Roma dönemi tiyatrosu. Envanter numarası 39-08-495. Kale ve Ayasofya ile ilişkilendirin.",
+   "kaynak": "https://kirklarelienvanteri.gov.tr/vize-antik-tiyatro-148",
+   "saat": "2026-12-18T09:58Z"
+  },
+  {
+   "kod": "ICR-ADI-01",
+   "ad": "Ulu Camii (Adıyaman, Merkez)",
+   "durum": "Ayrı başlık yok.",
+   "not": "Dulkadiroğulları kökeni, 1863 yapım kitabesi ve 1902 onarımı ayrı verilmeli. Güncel fiziksel durumu doğrulayın.",
+   "kaynak": "https://adiyaman.ktb.gov.tr/TR-61375/camiler-ve-kilise.html",
+   "saat": "2026-12-18T09:58Z"
+  },
+  {
+   "kod": "ICR-ADI-02",
+   "ad": "Çarşı Camii (Adıyaman, Merkez)",
+   "durum": "Ayrı başlık yok.",
+   "not": "Vakfiyeye göre 1550 yılında Hacı Abdulgani yaptırdı. Güncel fiziksel durumu doğrulayın.",
+   "kaynak": "https://adiyaman.ktb.gov.tr/TR-61375/camiler-ve-kilise.html",
+   "saat": "2026-12-18T09:58Z"
+  },
+  {
+   "kod": "ICR-ADI-03",
+   "ad": "Eskisaray Camii (Adıyaman, Merkez)",
+   "durum": "Ayrı başlık yok.",
+   "not": "Hicri 1148, İbrahim Paşa. Eski Saray da deniyor. Güncel fiziksel durumu doğrulayın.",
+   "kaynak": "https://adiyaman.ktb.gov.tr/TR-61375/camiler-ve-kilise.html",
+   "saat": "2026-12-18T09:58Z"
+  },
+  {
+   "kod": "ICR-ADI-04",
+   "ad": "Kab Camii (Adıyaman, Merkez)",
+   "durum": "Ayrı başlık yok.",
+   "not": "1768 ilk yapım, 1923 yeniden inşa. Güncel fiziksel durumu doğrulayın.",
+   "kaynak": "https://adiyaman.ktb.gov.tr/TR-61375/camiler-ve-kilise.html",
+   "saat": "2026-12-18T09:58Z"
+  },
+  {
+   "kod": "ICR-ESK-01",
+   "ad": "Surp Yerrortutyun Ermeni Kilisesi (Sivrihisar, Eskişehir)",
+   "durum": "Ayrı başlık yok • Tarihî kilise",
+   "not": "1881 tarihli yapıyı Surp Yerortutyun yazımıyla aynı kayda bağlayın.",
+   "kaynak": "https://eskisehir.ktb.gov.tr/TR-347285/surp-yerrortutyun-ermeni-kilisesi-sivrihisar.html",
+   "saat": "2026-12-18T09:58Z"
+  },
+  {
+   "kod": "ICR-YAL-01",
+   "ad": "Kara Kilise (Çiftlikköy, Yalova)",
+   "durum": "Bağımsız başlık yok • Tarihî yapı",
+   "not": "Bizans dönemindeki işlev değişimlerini anlatın. Roma su yapısı evresini araştırmaya dayalı yorum olarak belirtin.",
+   "kaynak": "https://yalova.bel.tr/tarihi-merkez/kara-kilise/18",
+   "saat": "2026-12-18T09:58Z"
+  },
+  {
+   "kod": "ICR-YAL-02",
+   "ad": "Taşköprü (Çiftlikköy, Yalova)",
+   "durum": "Bağımsız başlık yok • Tarihî köprü",
+   "not": "Taşköprü beldesine adını veren yapının kesin tarihini kanıt olmadan vermeyin. Kastamonu Taşköprü ile karıştırmayın.",
+   "kaynak": "https://kulturportali.gov.tr/turkiye/yalova/kulturenvanteri/taskopru | https://yalova.meb.gov.tr/meb_iys_dosyalar/2021_06/14141517_Sehrimiz_Yalova.pdf#page=123",
+   "saat": "2026-12-18T09:58Z"
+  }
+ ],
  "tamamlanan": [
   {
    "kod": "ICR-001",
