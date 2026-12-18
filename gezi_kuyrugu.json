@@ -2,156 +2,6 @@
 "aciklama": "Okul gezisi kâğıdı kuyruğu (17 Ara 2026). Yöntem: GEZI.md",
 "kuyruk": [
 {
-"sid": "Y1047",
-"ad": "Kaledoruğu Höyüğü",
-"il": "Samsun",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1065",
-"ad": "Neoklaudiopolis (Andrapa) Antik Kenti",
-"il": "Samsun",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y697",
-"ad": "Oymaağaç Höyük (Nerik)",
-"il": "Samsun",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y955",
-"ad": "Arzen Antik Kenti",
-"il": "Siirt",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y990",
-"ad": "Başur Höyük",
-"il": "Siirt",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1157",
-"ad": "Armene Antik Kenti (Akliman)",
-"il": "Sinop",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y940",
-"ad": "Karussa Antik Kenti",
-"il": "Sinop",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1148",
-"ad": "Kolussa Antik Kenti",
-"il": "Sinop",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1543",
-"ad": "Salar Kaya Mezarı",
-"il": "Sinop",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y647",
-"ad": "Kayalıpınar (Şamuha)",
-"il": "Sivas",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y562",
-"ad": "Nikopolis Antik Kenti",
-"il": "Sivas",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y950",
-"ad": "Apros Antik Kenti",
-"il": "Tekirdağ",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y958",
-"ad": "Heraion Teikhos Antik Kenti",
-"il": "Tekirdağ",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y978",
-"ad": "Horoztepe",
-"il": "Tokat",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1152",
-"ad": "Hyssos Antik Kenti",
-"il": "Trabzon",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1150",
-"ad": "Kordyle Antik Kenti",
-"il": "Trabzon",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1159",
-"ad": "Ophis Antik Kenti",
-"il": "Trabzon",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y654",
-"ad": "Kaleköy Urartu Kaya Mezarı (Mazgirt)",
-"il": "Tunceli",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1174",
-"ad": "Çemişgezek İn Delikleri (Kaya Odaları)",
-"il": "Tunceli",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y573",
-"ad": "Akmonia Antik Kenti",
-"il": "Uşak",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y601",
-"ad": "Pepuza Antik Kenti",
-"il": "Uşak",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1001",
-"ad": "Dilkaya Höyüğü",
-"il": "Van",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1429",
-"ad": "Van Ulu Camii (Eski Van)",
-"il": "Van",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1039",
-"ad": "Yoncatepe Kalesi ve Nekropolü",
-"il": "Van",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y701",
-"ad": "Zernaki Tepe",
-"il": "Van",
-"tur": "Ören Yeri"
-},
-{
 "sid": "Y590",
 "ad": "Helenopolis Antik Kenti",
 "il": "Yalova",
@@ -7449,7 +7299,208 @@
 "tur": "Kale & Tarihi Yapı"
 }
 ],
-"isleniyor": [],
+"isleniyor": [
+{
+"sid": "Y1047",
+"ad": "Kaledoruğu Höyüğü",
+"il": "Samsun",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018"
+},
+{
+"sid": "Y1065",
+"ad": "Neoklaudiopolis (Andrapa) Antik Kenti",
+"il": "Samsun",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018"
+},
+{
+"sid": "Y697",
+"ad": "Oymaağaç Höyük (Nerik)",
+"il": "Samsun",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018"
+},
+{
+"sid": "Y955",
+"ad": "Arzen Antik Kenti",
+"il": "Siirt",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018"
+},
+{
+"sid": "Y990",
+"ad": "Başur Höyük",
+"il": "Siirt",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018"
+},
+{
+"sid": "Y1157",
+"ad": "Armene Antik Kenti (Akliman)",
+"il": "Sinop",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018"
+},
+{
+"sid": "Y940",
+"ad": "Karussa Antik Kenti",
+"il": "Sinop",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018"
+},
+{
+"sid": "Y1148",
+"ad": "Kolussa Antik Kenti",
+"il": "Sinop",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018"
+},
+{
+"sid": "Y1543",
+"ad": "Salar Kaya Mezarı",
+"il": "Sinop",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018"
+},
+{
+"sid": "Y647",
+"ad": "Kayalıpınar (Şamuha)",
+"il": "Sivas",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018"
+},
+{
+"sid": "Y562",
+"ad": "Nikopolis Antik Kenti",
+"il": "Sivas",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018"
+},
+{
+"sid": "Y950",
+"ad": "Apros Antik Kenti",
+"il": "Tekirdağ",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018"
+},
+{
+"sid": "Y958",
+"ad": "Heraion Teikhos Antik Kenti",
+"il": "Tekirdağ",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018"
+},
+{
+"sid": "Y978",
+"ad": "Horoztepe",
+"il": "Tokat",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018"
+},
+{
+"sid": "Y1152",
+"ad": "Hyssos Antik Kenti",
+"il": "Trabzon",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018"
+},
+{
+"sid": "Y1150",
+"ad": "Kordyle Antik Kenti",
+"il": "Trabzon",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018"
+},
+{
+"sid": "Y1159",
+"ad": "Ophis Antik Kenti",
+"il": "Trabzon",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018"
+},
+{
+"sid": "Y654",
+"ad": "Kaleköy Urartu Kaya Mezarı (Mazgirt)",
+"il": "Tunceli",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018"
+},
+{
+"sid": "Y1174",
+"ad": "Çemişgezek İn Delikleri (Kaya Odaları)",
+"il": "Tunceli",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018"
+},
+{
+"sid": "Y573",
+"ad": "Akmonia Antik Kenti",
+"il": "Uşak",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018"
+},
+{
+"sid": "Y601",
+"ad": "Pepuza Antik Kenti",
+"il": "Uşak",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018"
+},
+{
+"sid": "Y1001",
+"ad": "Dilkaya Höyüğü",
+"il": "Van",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018"
+},
+{
+"sid": "Y1429",
+"ad": "Van Ulu Camii (Eski Van)",
+"il": "Van",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018"
+},
+{
+"sid": "Y1039",
+"ad": "Yoncatepe Kalesi ve Nekropolü",
+"il": "Van",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018"
+},
+{
+"sid": "Y701",
+"ad": "Zernaki Tepe",
+"il": "Van",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018"
+}
+],
 "tamamlanan": [
 {
 "sid": "Y1452",
