@@ -707,16 +707,14 @@
    "durum": "Ayrı başlık yok • Cami",
    "not": "Emin Ali Çelebi Camii adıyla da indeksleyin. Üç cephedeki düzgün kesme taş kaplamayı anlatın.",
    "kaynak": "https://www.kulturportali.gov.tr/turkiye/kirklareli/kulturenvanteri/kadi-camii158563"
-  }
- ],
- "isleniyor": [
+  },
   {
    "kod": "ICR-AFY-01",
    "ad": "Mısri Sultan Camii (Afyonkarahisar)",
    "durum": "Ayrı başlık yok • Dini yapı",
    "not": "Kasımpaşa adıyla aynı kayıtta tutun. Yanındaki Abdurrahim Mısri Türbesi ile ilişkilendirin.",
    "kaynak": "https://www.afyondayiz.gov.tr/sayfa-misri-sultan-kasimpasa-cami/",
-   "saat": "2026-12-18T11:58Z"
+   "ertelendi": "18.12.2026: Olgular doğrulandı (DergiPark, B. Kaya 2026: Mısri Mah., Hacı Eyüp Mısri Sk.; 1478 Şakkancıoğlu Evliya Kasım; L plan, çini mozaik mihrap) ama güvenilir koordinat bulunamadı (OSM bu oturumda erişilemedi)."
   },
   {
    "kod": "ICR-AFY-02",
@@ -724,39 +722,7 @@
    "durum": "Ayrı başlık yok • Tarihî han",
    "not": "Hoca Üveys Hanı adıyla birleştirin. Yemeniciler Çarşısı’ndaki iki katlı hanın mimarisini ve esnafın katkısını anlatın.",
    "kaynak": "https://www.afyondayiz.gov.tr/sayfa-tashan-carsisi/",
-   "saat": "2026-12-18T11:58Z"
-  },
-  {
-   "kod": "ICR-AFY-03",
-   "ad": "Kırkgöz Köprüsü (Bolvadin, Afyonkarahisar)",
-   "durum": "Ayrı başlık yok • Tarihî köprü",
-   "not": "Akarçay üzerindeki köprünün Bizans ve Osmanlı evrelerini ayırın. Limyra Köprüsü ile karıştırmayın.",
-   "kaynak": "https://www.kulturportali.gov.tr/turkiye/afyonkarahisar/gezilecekyer/kirk-goz-koprusu",
-   "saat": "2026-12-18T11:58Z"
-  },
-  {
-   "kod": "ICR-OSM-01",
-   "ad": "Çardak Kalesi (Osmaniye)",
-   "durum": "Ayrı başlık yok • Tarihî kale",
-   "not": "Çardak köyünün yakınındaki kervan yolunu koruyan askerî yapı.",
-   "kaynak": "https://osmaniye.ktb.gov.tr/TR-60829/kaleler.html",
-   "saat": "2026-12-18T11:58Z"
-  },
-  {
-   "kod": "ICR-OSM-02",
-   "ad": "Karafenk Kalesi (Osmaniye)",
-   "durum": "Ayrı başlık yok • Tarihî kale",
-   "not": "Hasanbeyli’deki dört köşe kuleli kale. Kara Frenk adıyla aynı kayıtta değerlendirin.",
-   "kaynak": "https://osmaniye.ktb.gov.tr/TR-60829/kaleler.html",
-   "saat": "2026-12-18T11:58Z"
-  },
-  {
-   "kod": "ICR-OSM-03",
-   "ad": "Babaoğlan Kalesi (Osmaniye)",
-   "durum": "Ayrı başlık yok • Tarihî kale",
-   "not": "Süvari kabartmasını açıklayın. Tarkondimotos ile ilişkiyi kesin bilgi olarak vermeyin.",
-   "kaynak": "https://osmaniye.ktb.gov.tr/TR-60829/kaleler.html",
-   "saat": "2026-12-18T11:58Z"
+   "ertelendi": "18.12.2026: ÇŞB Afyon tanıtım kitapçığı (2026): 17. yy ortası Kadı Abdullah Efendi yaptırdı, iki katlı, güney girişi avluya açılır. \"Hoca Üveys Hanı\" adı doğrulanamadı. Güvenilir koordinat bulunamadı."
   },
   {
    "kod": "ICR-BIT-01",
@@ -764,7 +730,7 @@
    "durum": "Ayrı başlık yok • Tarihî köprü",
    "not": "Harabeşehir ile Meydanlık Mezarlığı arasındaki dereyi geçen yapıyı aynı adlı kümbetten ayrı değerlendirin.",
    "kaynak": "https://www.kulturportali.gov.tr/turkiye/bitlis/kulturenvanteri/emr-bayindir-koprusu",
-   "saat": "2026-12-18T11:58Z"
+   "ertelendi": "18.12.2026: TDV İA \"Emîr Bayındır Köprüsü\": tek gözlü, ~21 m, kemer açıklığı 11,20 m, 15. yy tahmini, kitabesiz, 1954 onarım. Güvenilir koordinat bulunamadı (kümbet 38.7472, 42.4588 yakınında olmalı)."
   },
   {
    "kod": "ICR-BIT-02",
@@ -772,7 +738,7 @@
    "durum": "Ayrı başlık yok • Dini yapı",
    "not": "Sahil Kalesi içindeki caminin kitabesi 1564–65 tarihini veriyor. Hamamla birlikte anlatın.",
    "kaynak": "https://kulturportali.gov.tr/turkiye/bitlis/gezilecekyer/skender-pasa-camii--ahlat",
-   "saat": "2026-12-18T11:58Z"
+   "ertelendi": "18.12.2026: TDV İA (Ali Boran): Yenikale/Sahil Kalesi içinde, kapı kitabesi 972/1564-65, minare 978/1570, VGM onarımı 1990-95; hamam güneydoğusunda. Güvenilir koordinat bulunamadı."
   },
   {
    "kod": "ICR-BAY-01",
@@ -780,17 +746,10 @@
    "durum": "Ayrı başlık yok • Tarihî yapı",
    "not": "Yapımına 1923’te başlanan kulenin 29 Ekim 1924’te tamamlandığını belirtin.",
    "kaynak": "https://karadeniz.gov.tr/saat-kulesi/",
-   "saat": "2026-12-18T11:58Z"
-  },
-  {
-   "kod": "ICR-BAY-02",
-   "ad": "Korgan Köprüsü (Akşar, Bayburt)",
-   "durum": "Ayrı başlık yok • Tarihî köprü",
-   "not": "Meliğin Köprüsü adıyla aynı kayıtta tutun. Tarihî İpek Yolu bağlantısını anlatın.",
-   "kaynak": "https://kulturportali.gov.tr/turkiye/bayburt/gezilecekyer/korgan-koprusu",
-   "saat": "2026-12-18T11:58Z"
+   "ertelendi": "18.12.2026: timeturk: yapımı 1923, Cumhuriyetin ilanından sonra ~1 yıl sürdü, 21 m. Resmî kaynak (karadeniz.gov.tr) açılamadı; güvenilir koordinat bulunamadı."
   }
  ],
+ "isleniyor": [],
  "tamamlanan": [
   {
    "kod": "ICR-001",
@@ -1027,6 +986,18 @@
   {
    "kod": "ICR-YAL-02",
    "sid": "Y1819"
+  },
+  {
+   "kod": "ICR-AFY-03",
+   "sid": "Y1820"
+  },
+  {
+   "kod": "ICR-OSM-02",
+   "sid": "Y1821"
+  },
+  {
+   "kod": "ICR-BAY-02",
+   "sid": "Y1822"
   }
  ],
  "atlanan": [
@@ -1259,6 +1230,28 @@
     "durum": "Ayrı başlık yok.",
     "not": "1768 ilk yapım, 1923 yeniden inşa. Güncel fiziksel durumu doğrulayın.",
     "kaynak": "https://adiyaman.ktb.gov.tr/TR-61375/camiler-ve-kilise.html"
+   }
+  },
+  {
+   "kod": "ICR-OSM-01",
+   "sebep": "Erişim belirsiz: kale ormanlık tepede, yol/patika ve işaret yok (köyden ~5 km yürüyüş; castles.nl, artofwayfaring); güvenli ziyaret tarifi ve kesin konum doğrulanamadı. CHARLVA konumu 37°04′N 36°19′E (dakika hassasiyeti).",
+   "aday": {
+    "kod": "ICR-OSM-01",
+    "ad": "Çardak Kalesi (Osmaniye)",
+    "durum": "Ayrı başlık yok • Tarihî kale",
+    "not": "Çardak köyünün yakınındaki kervan yolunu koruyan askerî yapı.",
+    "kaynak": "https://osmaniye.ktb.gov.tr/TR-60829/kaleler.html"
+   }
+  },
+  {
+   "kod": "ICR-OSM-03",
+   "sebep": "Erişim belirsiz: tepe ve harabe bitki örtüsüyle kaplı, harabeye giden belirgin patika yok (castles.nl); kabartmanın niteliği kaynaklarda çelişkili (castles.nl \"Hitit insan-at kabartması\", aday \"süvari kabartması\"); kesin konum doğrulanamadı.",
+   "aday": {
+    "kod": "ICR-OSM-03",
+    "ad": "Babaoğlan Kalesi (Osmaniye)",
+    "durum": "Ayrı başlık yok • Tarihî kale",
+    "not": "Süvari kabartmasını açıklayın. Tarkondimotos ile ilişkiyi kesin bilgi olarak vermeyin.",
+    "kaynak": "https://osmaniye.ktb.gov.tr/TR-60829/kaleler.html"
    }
   }
  ]
