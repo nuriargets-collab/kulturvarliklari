@@ -989,118 +989,7 @@
 "kaynak": "https://www.kulturportali.gov.tr/turkiye/kirklareli/kulturenvanteri/kadi-camii158563"
 }
 ],
-"isleniyor": [
-{
-"kod": "ICR-YENI-2",
-"saat": "2026-12-18T03:58Z",
-"aday": {
-"kod": "ICR-YENI-2",
-"ad": "Kırşehir Lala Camii",
-"durum": "Yeni tarihî yer adayı • Ayrı başlık yok.",
-"not": "Lale Camii adıyla da bilinir. 13. yüzyıl tarihlemesi tahminî, darphane işlevi kesin değil.",
-"kaynak": "https://www.kulturportali.gov.tr/turkiye/kirsehir/gezilecekyer/lala-cam-lale"
-}
-},
-{
-"kod": "ICR-YENI-3",
-"saat": "2026-12-18T03:58Z",
-"aday": {
-"kod": "ICR-YENI-3",
-"ad": "Bayburt Şehit Osman Türbeleri",
-"durum": "Yeni tarihî yer adayı • Ayrı başlık yok.",
-"not": "Şehitlikteki iki taş kümbeti birlikte inceleyin. Banisi ve tarihini ek kaynakla doğrulayın.",
-"kaynak": "https://www.kulturportali.gov.tr/turkiye/bayburt/gezilecekyer/sehit-osman-turbeleri"
-}
-},
-{
-"kod": "ICR-YENI-4",
-"saat": "2026-12-18T03:58Z",
-"aday": {
-"kod": "ICR-YENI-4",
-"ad": "Niğde Rahmaniye Camii",
-"durum": "Yeni tarihî yer adayı • Ayrı başlık yok.",
-"not": "1747 yılında Abdurrahman Paşa tarafından yaptırılan düz damlı cami.",
-"kaynak": "https://kulturportali.gov.tr/turkiye/nigde/gezilecekyer/rahmani-ye-cami"
-}
-},
-{
-"kod": "ICR-YENI-5",
-"saat": "2026-12-18T03:58Z",
-"aday": {
-"kod": "ICR-YENI-5",
-"ad": "Tokat Takyeciler Camii",
-"durum": "Başka metinde anılıyor, ayrı başlık yok.",
-"not": "Deveciler Hanı açıklamasında geçiyor. Sulu Sokak’ta bedesten yanındaki cami. İnşa yılı ve yaptıran kesin değil.",
-"kaynak": "https://www.kulturportali.gov.tr/turkiye/tokat/gezilecekyer/takyecler-cam"
-}
-},
-{
-"kod": "ICR-YENI-6",
-"saat": "2026-12-18T03:58Z",
-"aday": {
-"kod": "ICR-YENI-6",
-"ad": "Niğde Eskiciler Mescidi",
-"durum": "Yeni tarihî yer adayı • Ayrı başlık yok.",
-"not": "Burhan Mahallesi. Kitabeye göre Hacı Mahmut, 1413–1414. Güncel işlevini doğrulayın.",
-"kaynak": "https://beta.kulturportali.gov.tr/turkiye/nigde/gezilecekyer/eskcler-mescd"
-}
-},
-{
-"kod": "ICR-YENI-7",
-"saat": "2026-12-18T03:58Z",
-"aday": {
-"kod": "ICR-YENI-7",
-"ad": "Tokat Sümbül Baba Zaviyesi",
-"durum": "Yeni tarihî yer adayı • Ayrı başlık yok.",
-"not": "Kitabeye göre 1291–1292. Darü’s-Süleha ve Sünbül Baba adlarını aynı kayıtta tutun.",
-"kaynak": "https://kulturportali.gov.tr/turkiye/tokat/kulturenvanteri/sumbul-baba-zaviyesi"
-}
-},
-{
-"kod": "ICR-YENI-8",
-"saat": "2026-12-18T03:58Z",
-"aday": {
-"kod": "ICR-YENI-8",
-"ad": "Kırşehir Kalender Baba Kümbeti",
-"durum": "Yeni tarihî yer adayı • Ayrı başlık yok.",
-"not": "Karalar köyündeki kesme taş kümbet. Tarihi ve banisini ikinci kaynak olmadan kesinleştirmeyin.",
-"kaynak": "https://www.kulturportali.gov.tr/turkiye/kirsehir/gezilecekyer/kalender-baba-kumbet"
-}
-},
-{
-"kod": "ICR-YENI-9",
-"saat": "2026-12-18T03:58Z",
-"aday": {
-"kod": "ICR-YENI-9",
-"ad": "Sadağı Kanyonu ve Kaya Hamamı (Bursa, Orhaneli)",
-"durum": "Yeni tarihî veya kültürel yer adayı • Ayrı başlık yok.",
-"not": "Kanyon • Kaya hamamını anlatın. Roma dönemiyle ilgili yerel anlatıları kaynak göstererek ayırın.",
-"kaynak": "https://www.orhaneli.gov.tr/sadagi-kanyonu"
-}
-},
-{
-"kod": "ICR-YENI-10",
-"saat": "2026-12-18T03:58Z",
-"aday": {
-"kod": "ICR-YENI-10",
-"ad": "Sütüven Şelalesi ve Hasanboğuldu Göleti (Balıkesir, Edremit)",
-"durum": "Yeni tarihî veya kültürel yer adayı • Ayrı başlık yok.",
-"not": "Şelale • Sabahattin Ali’nin öyküsüne konu olan anlatıyı efsane olarak sunun.",
-"kaynak": "https://kulturportali.gov.tr/turkiye/balikesir/gezilecekyer/kaz-dagi-da-dagi | https://turktarim.gov.tr/Haber/1146/binlerce-yillik-hikayelerin-ve-buyuleyici-guzellikte-doganin-adi-kazdagi-milli-parki"
-}
-},
-{
-"kod": "ICR-YENI-11",
-"saat": "2026-12-18T03:58Z",
-"aday": {
-"kod": "ICR-YENI-11",
-"ad": "Hünkâr Köşkü Müzesi (Bursa)",
-"durum": "Yeni tarihî veya kültürel yer adayı • Ayrı başlık yok.",
-"not": "Müze • 1844’te Sultan Abdülmecid’in ziyareti için yaptırılan tarihî köşk.",
-"kaynak": "https://www.bursa.bel.tr/etkinlik/hunkar-koskunde-zamanin-taniklari-2"
-}
-}
-],
+"isleniyor": [],
 "tamamlanan": [
 {
 "kod": "ICR-001",
@@ -1209,6 +1098,38 @@
 {
 "kod": "ICR-YENI-1",
 "sid": "Y1787"
+},
+{
+"kod": "ICR-YENI-2",
+"sid": "Y1788"
+},
+{
+"kod": "ICR-YENI-3",
+"sid": "Y1789"
+},
+{
+"kod": "ICR-YENI-4",
+"sid": "Y1790"
+},
+{
+"kod": "ICR-YENI-5",
+"sid": "Y1791"
+},
+{
+"kod": "ICR-YENI-7",
+"sid": "Y1792"
+},
+{
+"kod": "ICR-YENI-9",
+"sid": "Y1793"
+},
+{
+"kod": "ICR-YENI-10",
+"sid": "Y1794"
+},
+{
+"kod": "ICR-YENI-11",
+"sid": "Y1795"
 }
 ],
 "atlanan": [
@@ -1353,6 +1274,28 @@
 "durum": "Önceki öneri • Katalogda ayrı başlık eşleşmedi.",
 "not": "Kategori önerisi Sinagog ve cami. 1905. Çorlu’da havra olarak yapılan iki katlı kâgir bina 1970’te camiye dönüştü. Tavan bezemeleri ve sonradan eklenen ibadet öğeleri farklı dönemleri yansıtıyor. Alternatif ad ve koordinatla teyit edin.",
 "kaynak": "https://www.kulturportali.gov.tr/turkiye/tekirdag/gezilecekyer/yeni-cami--sinagog-"
+}
+},
+{
+"kod": "ICR-YENI-6",
+"sebep": "Konum kaynaklarda çelişkili (Burhan Mah. / Kale Mah. Kelikçi Sk.), yapı ibadete kapalı; koordinat ve ziyaret durumu doğrulanamadı, Kültür Portalı okunamadı.",
+"aday": {
+"kod": "ICR-YENI-6",
+"ad": "Niğde Eskiciler Mescidi",
+"durum": "Yeni tarihî yer adayı • Ayrı başlık yok.",
+"not": "Burhan Mahallesi. Kitabeye göre Hacı Mahmut, 1413–1414. Güncel işlevini doğrulayın.",
+"kaynak": "https://beta.kulturportali.gov.tr/turkiye/nigde/gezilecekyer/eskcler-mescd"
+}
+},
+{
+"kod": "ICR-YENI-8",
+"sebep": "Tarih/bani çelişkili (1135 + II. Kılıçarslan uyumsuz; TDV İslâm Ans.: kitabesiz, 13–14. yy); kümbet Karakurt Külliyesi'nin (Kalender Baba Zaviyesi) parçası, bugünkü durumu ve koordinatı doğrulanamadı.",
+"aday": {
+"kod": "ICR-YENI-8",
+"ad": "Kırşehir Kalender Baba Kümbeti",
+"durum": "Yeni tarihî yer adayı • Ayrı başlık yok.",
+"not": "Karalar köyündeki kesme taş kümbet. Tarihi ve banisini ikinci kaynak olmadan kesinleştirmeyin.",
+"kaynak": "https://www.kulturportali.gov.tr/turkiye/kirsehir/gezilecekyer/kalender-baba-kumbet"
 }
 }
 ]

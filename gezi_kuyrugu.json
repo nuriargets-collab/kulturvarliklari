@@ -8839,6 +8839,54 @@
 "il": "Samsun",
 "tur": "Müze",
 "not": "Atlandı (gz006): gemi Temmuz 2026'da İstiklal Meydanı'na taşındı, ziyarete kapalı; açık hava müzesiyle 2027'de açılması planlanıyor. Açılınca yeniden değerlendir."
+},
+{
+"sid": "Y1788",
+"ad": "Lale Camii (Kırşehir)",
+"il": "Kırşehir",
+"tur": "Dini Yapı"
+},
+{
+"sid": "Y1789",
+"ad": "Şehit Osman Türbeleri (Bayburt)",
+"il": "Bayburt",
+"tur": "Dini Yapı"
+},
+{
+"sid": "Y1790",
+"ad": "Rahmaniye Camii (Niğde)",
+"il": "Niğde",
+"tur": "Dini Yapı"
+},
+{
+"sid": "Y1791",
+"ad": "Takyeciler Camii (Tokat)",
+"il": "Tokat",
+"tur": "Dini Yapı"
+},
+{
+"sid": "Y1792",
+"ad": "Sümbül Baba Zaviyesi (Tokat)",
+"il": "Tokat",
+"tur": "Dini Yapı"
+},
+{
+"sid": "Y1793",
+"ad": "Sadağı Kanyonu ve Taş Hamam (Orhaneli)",
+"il": "Bursa",
+"tur": "Kanyon"
+},
+{
+"sid": "Y1794",
+"ad": "Sütüven Şelalesi ve Hasanboğuldu Göleti (Edremit)",
+"il": "Balıkesir",
+"tur": "Şelale"
+},
+{
+"sid": "Y1795",
+"ad": "Hünkâr Köşkü Müzesi (Bursa)",
+"il": "Bursa",
+"tur": "Müze"
 }
 ],
 "isleniyor": [],
