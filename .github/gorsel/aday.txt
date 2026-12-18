@@ -1,6 +1,2 @@
-E97|Maras stele Neo-Hittite funerary|Kahramanmaras museum stele
-E98|Sardis synagogue mosaic inscription|Manisa museum mosaic Sardis
-E99|Mardin museum Assyrian|Mardin Museum vase
-E100|Tokat museum|Tokat Archaeological Museum
-E101|Elazig museum Urartu|Elazığ Museum
-E102|Kastamonu museum Pompeiopolis|Kastamonu Archaeology Museum
+E97|Maras lion Hittite Kahramanmaras|Maraş Aslanı
+E98|Karacay stele storm god Kahramanmaras|Kahramanmaras Museum storm god stele
