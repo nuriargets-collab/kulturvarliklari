@@ -8433,183 +8433,7 @@
 "tur": "Kale & Tarihi Yapı"
 }
 ],
-"isleniyor": [
-{
-"sid": "Y1087",
-"ad": "Andeda Antik Kenti",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"tarih": "2026-12-18T11:28:57Z"
-},
-{
-"sid": "Y987",
-"ad": "Bademağacı Höyüğü",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"tarih": "2026-12-18T11:28:57Z"
-},
-{
-"sid": "Y1104",
-"ad": "Belbaşı Kaya Sığınağı",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"tarih": "2026-12-18T11:28:57Z"
-},
-{
-"sid": "Y606",
-"ad": "Hacımusalar Höyüğü",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"tarih": "2026-12-18T11:28:57Z"
-},
-{
-"sid": "Y569",
-"ad": "Hamaxia Antik Kenti",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"tarih": "2026-12-18T11:28:57Z"
-},
-{
-"sid": "Y1080",
-"ad": "Istlada Antik Kenti",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"tarih": "2026-12-18T11:28:57Z"
-},
-{
-"sid": "Y1026",
-"ad": "Karataş-Semayük",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"tarih": "2026-12-18T11:28:57Z"
-},
-{
-"sid": "Y583",
-"ad": "Kelbessos Antik Yerleşimi",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"tarih": "2026-12-18T11:28:57Z"
-},
-{
-"sid": "Y1090",
-"ad": "Kestros Antik Kenti (Kilisetepe)",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"tarih": "2026-12-18T11:28:57Z"
-},
-{
-"sid": "Y616",
-"ad": "Kolybrassos Antik Kenti",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"tarih": "2026-12-18T11:28:57Z"
-},
-{
-"sid": "Y1117",
-"ad": "Komba Antik Kenti",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"tarih": "2026-12-18T11:28:57Z"
-},
-{
-"sid": "Y1107",
-"ad": "Kotenna Antik Kenti",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"tarih": "2026-12-18T11:28:57Z"
-},
-{
-"sid": "Y712",
-"ad": "Magydos Antik Kenti",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"tarih": "2026-12-18T11:28:57Z"
-},
-{
-"sid": "Y1079",
-"ad": "Melanippe Antik Kenti",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"tarih": "2026-12-18T11:28:57Z"
-},
-{
-"sid": "Y584",
-"ad": "Neapolis (Doyran) Antik Kenti",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"tarih": "2026-12-18T11:28:57Z"
-},
-{
-"sid": "Y1091",
-"ad": "Nephelis Antik Kenti",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"tarih": "2026-12-18T11:28:57Z"
-},
-{
-"sid": "Y649",
-"ad": "Nisa (Likya) Antik Kenti",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"tarih": "2026-12-18T11:28:57Z"
-},
-{
-"sid": "Y1088",
-"ad": "Onobara Antik Kenti",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"tarih": "2026-12-18T11:28:57Z"
-},
-{
-"sid": "Y608",
-"ad": "Podalia Antik Kenti",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"tarih": "2026-12-18T11:28:57Z"
-},
-{
-"sid": "Y571",
-"ad": "Pogla Antik Kenti",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"tarih": "2026-12-18T11:28:57Z"
-},
-{
-"sid": "Y554",
-"ad": "Akharaka ve Plutonion",
-"il": "Aydın",
-"tur": "Ören Yeri",
-"tarih": "2026-12-18T11:28:57Z"
-},
-{
-"sid": "Y953",
-"ad": "Assesos Antik Kenti",
-"il": "Aydın",
-"tur": "Ören Yeri",
-"tarih": "2026-12-18T11:28:57Z"
-},
-{
-"sid": "Y637",
-"ad": "Harpasa Antik Kenti",
-"il": "Aydın",
-"tur": "Ören Yeri",
-"tarih": "2026-12-18T11:28:57Z"
-},
-{
-"sid": "Y552",
-"ad": "Mastaura Antik Kenti",
-"il": "Aydın",
-"tur": "Ören Yeri",
-"tarih": "2026-12-18T11:28:57Z"
-},
-{
-"sid": "Y984",
-"ad": "Melia Antik Kenti",
-"il": "Aydın",
-"tur": "Ören Yeri",
-"tarih": "2026-12-18T11:28:57Z"
-}
-],
+"isleniyor": [],
 "tamamlanan": [
 {
 "sid": "Y1452",
@@ -10324,6 +10148,231 @@
 "zaman": "2026-12-18T09:28",
 "bitti": "2026-12-18T09:35:37Z",
 "dosya": "gz009"
+},
+{
+"sid": "Y1087",
+"ad": "Andeda Antik Kenti",
+"il": "Antalya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T11:28",
+"bitti": "2026-12-18T11:36:57Z",
+"dosya": "gz010"
+},
+{
+"sid": "Y987",
+"ad": "Bademağacı Höyüğü",
+"il": "Antalya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T11:28",
+"bitti": "2026-12-18T11:36:57Z",
+"dosya": "gz010"
+},
+{
+"sid": "Y1104",
+"ad": "Belbaşı Kaya Sığınağı",
+"il": "Antalya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T11:28",
+"bitti": "2026-12-18T11:36:57Z",
+"dosya": "gz010"
+},
+{
+"sid": "Y606",
+"ad": "Hacımusalar Höyüğü",
+"il": "Antalya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T11:28",
+"bitti": "2026-12-18T11:36:57Z",
+"dosya": "gz010"
+},
+{
+"sid": "Y569",
+"ad": "Hamaxia Antik Kenti",
+"il": "Antalya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T11:28",
+"bitti": "2026-12-18T11:36:57Z",
+"dosya": "gz010"
+},
+{
+"sid": "Y1080",
+"ad": "Istlada Antik Kenti",
+"il": "Antalya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T11:28",
+"bitti": "2026-12-18T11:36:57Z",
+"dosya": "gz010"
+},
+{
+"sid": "Y1026",
+"ad": "Karataş-Semayük",
+"il": "Antalya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T11:28",
+"bitti": "2026-12-18T11:36:57Z",
+"dosya": "gz010"
+},
+{
+"sid": "Y583",
+"ad": "Kelbessos Antik Yerleşimi",
+"il": "Antalya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T11:28",
+"bitti": "2026-12-18T11:36:57Z",
+"dosya": "gz010"
+},
+{
+"sid": "Y1090",
+"ad": "Kestros Antik Kenti (Kilisetepe)",
+"il": "Antalya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T11:28",
+"bitti": "2026-12-18T11:36:57Z",
+"dosya": "gz010"
+},
+{
+"sid": "Y616",
+"ad": "Kolybrassos Antik Kenti",
+"il": "Antalya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T11:28",
+"bitti": "2026-12-18T11:36:57Z",
+"dosya": "gz010"
+},
+{
+"sid": "Y1117",
+"ad": "Komba Antik Kenti",
+"il": "Antalya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T11:28",
+"bitti": "2026-12-18T11:36:57Z",
+"dosya": "gz010"
+},
+{
+"sid": "Y1107",
+"ad": "Kotenna Antik Kenti",
+"il": "Antalya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T11:28",
+"bitti": "2026-12-18T11:36:57Z",
+"dosya": "gz010"
+},
+{
+"sid": "Y712",
+"ad": "Magydos Antik Kenti",
+"il": "Antalya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T11:28",
+"bitti": "2026-12-18T11:36:57Z",
+"dosya": "gz010"
+},
+{
+"sid": "Y1079",
+"ad": "Melanippe Antik Kenti",
+"il": "Antalya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T11:28",
+"bitti": "2026-12-18T11:36:57Z",
+"dosya": "gz010"
+},
+{
+"sid": "Y584",
+"ad": "Neapolis (Doyran) Antik Kenti",
+"il": "Antalya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T11:28",
+"bitti": "2026-12-18T11:36:57Z",
+"dosya": "gz010"
+},
+{
+"sid": "Y1091",
+"ad": "Nephelis Antik Kenti",
+"il": "Antalya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T11:28",
+"bitti": "2026-12-18T11:36:57Z",
+"dosya": "gz010"
+},
+{
+"sid": "Y649",
+"ad": "Nisa (Likya) Antik Kenti",
+"il": "Antalya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T11:28",
+"bitti": "2026-12-18T11:36:57Z",
+"dosya": "gz010"
+},
+{
+"sid": "Y1088",
+"ad": "Onobara Antik Kenti",
+"il": "Antalya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T11:28",
+"bitti": "2026-12-18T11:36:57Z",
+"dosya": "gz010"
+},
+{
+"sid": "Y608",
+"ad": "Podalia Antik Kenti",
+"il": "Antalya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T11:28",
+"bitti": "2026-12-18T11:36:57Z",
+"dosya": "gz010"
+},
+{
+"sid": "Y571",
+"ad": "Pogla Antik Kenti",
+"il": "Antalya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T11:28",
+"bitti": "2026-12-18T11:36:57Z",
+"dosya": "gz010"
+},
+{
+"sid": "Y554",
+"ad": "Akharaka ve Plutonion",
+"il": "Aydın",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T11:28",
+"bitti": "2026-12-18T11:36:57Z",
+"dosya": "gz010"
+},
+{
+"sid": "Y953",
+"ad": "Assesos Antik Kenti",
+"il": "Aydın",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T11:28",
+"bitti": "2026-12-18T11:36:57Z",
+"dosya": "gz010"
+},
+{
+"sid": "Y637",
+"ad": "Harpasa Antik Kenti",
+"il": "Aydın",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T11:28",
+"bitti": "2026-12-18T11:36:57Z",
+"dosya": "gz010"
+},
+{
+"sid": "Y552",
+"ad": "Mastaura Antik Kenti",
+"il": "Aydın",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T11:28",
+"bitti": "2026-12-18T11:36:57Z",
+"dosya": "gz010"
+},
+{
+"sid": "Y984",
+"ad": "Melia Antik Kenti",
+"il": "Aydın",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T11:28",
+"bitti": "2026-12-18T11:36:57Z",
+"dosya": "gz010"
 }
 ],
 "zaman_kagidi_kuyruk": [],
