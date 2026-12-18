@@ -2,156 +2,6 @@
 "aciklama": "Okul gezisi kâğıdı kuyruğu (17 Ara 2026). Yöntem: GEZI.md",
 "kuyruk": [
 {
-"sid": "Y1097",
-"ad": "Girnavaz Höyüğü",
-"il": "Mardin",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1092",
-"ad": "Adrassos Antik Kenti ve Nekropolü",
-"il": "Mersin",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y634",
-"ad": "Aphrodisias (Kilikya) Antik Kenti",
-"il": "Mersin",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1093",
-"ad": "Dalisandos Antik Kenti",
-"il": "Mersin",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y964",
-"ad": "Emirzeli Ören Yeri",
-"il": "Mersin",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y664",
-"ad": "Kilise Tepe Höyüğü",
-"il": "Mersin",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y568",
-"ad": "Nagidos Antik Kenti",
-"il": "Mersin",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1154",
-"ad": "Tekkadın Ören Yeri",
-"il": "Mersin",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y607",
-"ad": "Araxa Antik Kenti",
-"il": "Muğla",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1127",
-"ad": "Bargasa Antik Kenti",
-"il": "Muğla",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1083",
-"ad": "Bybassos Antik Kenti",
-"il": "Muğla",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1108",
-"ad": "Daidala Antik Kenti",
-"il": "Muğla",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1030",
-"ad": "Girmeler Mağarası",
-"il": "Muğla",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1167",
-"ad": "Hydai Antik Kenti (Damlıboğaz)",
-"il": "Muğla",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1115",
-"ad": "Hydisos Antik Kenti",
-"il": "Muğla",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y570",
-"ad": "Kalynda Antik Kenti",
-"il": "Muğla",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1081",
-"ad": "Kastabos Hemithea Kutsal Alanı",
-"il": "Muğla",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1121",
-"ad": "Kindye Antik Kenti",
-"il": "Muğla",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1126",
-"ad": "Koranza Antik Kenti",
-"il": "Muğla",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1109",
-"ad": "Krya Antik Kenti",
-"il": "Muğla",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1103",
-"ad": "Olymos Antik Kenti",
-"il": "Muğla",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1122",
-"ad": "Panamara Zeus Kutsal Alanı",
-"il": "Muğla",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1082",
-"ad": "Phoenix Antik Kenti",
-"il": "Muğla",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1116",
-"ad": "Physkos Antik Kenti (Asartepe)",
-"il": "Muğla",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1114",
-"ad": "Pisilis Antik Kenti",
-"il": "Muğla",
-"tur": "Ören Yeri"
-},
-{
 "sid": "Y1125",
 "ad": "Sinuri Kutsal Alanı",
 "il": "Muğla",
@@ -7749,7 +7599,208 @@
 "tur": "Kale & Tarihi Yapı"
 }
 ],
-"isleniyor": [],
+"isleniyor": [
+{
+"sid": "Y1097",
+"ad": "Girnavaz Höyüğü",
+"il": "Mardin",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016"
+},
+{
+"sid": "Y1092",
+"ad": "Adrassos Antik Kenti ve Nekropolü",
+"il": "Mersin",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016"
+},
+{
+"sid": "Y634",
+"ad": "Aphrodisias (Kilikya) Antik Kenti",
+"il": "Mersin",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016"
+},
+{
+"sid": "Y1093",
+"ad": "Dalisandos Antik Kenti",
+"il": "Mersin",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016"
+},
+{
+"sid": "Y964",
+"ad": "Emirzeli Ören Yeri",
+"il": "Mersin",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016"
+},
+{
+"sid": "Y664",
+"ad": "Kilise Tepe Höyüğü",
+"il": "Mersin",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016"
+},
+{
+"sid": "Y568",
+"ad": "Nagidos Antik Kenti",
+"il": "Mersin",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016"
+},
+{
+"sid": "Y1154",
+"ad": "Tekkadın Ören Yeri",
+"il": "Mersin",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016"
+},
+{
+"sid": "Y607",
+"ad": "Araxa Antik Kenti",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016"
+},
+{
+"sid": "Y1127",
+"ad": "Bargasa Antik Kenti",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016"
+},
+{
+"sid": "Y1083",
+"ad": "Bybassos Antik Kenti",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016"
+},
+{
+"sid": "Y1108",
+"ad": "Daidala Antik Kenti",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016"
+},
+{
+"sid": "Y1030",
+"ad": "Girmeler Mağarası",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016"
+},
+{
+"sid": "Y1167",
+"ad": "Hydai Antik Kenti (Damlıboğaz)",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016"
+},
+{
+"sid": "Y1115",
+"ad": "Hydisos Antik Kenti",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016"
+},
+{
+"sid": "Y570",
+"ad": "Kalynda Antik Kenti",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016"
+},
+{
+"sid": "Y1081",
+"ad": "Kastabos Hemithea Kutsal Alanı",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016"
+},
+{
+"sid": "Y1121",
+"ad": "Kindye Antik Kenti",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016"
+},
+{
+"sid": "Y1126",
+"ad": "Koranza Antik Kenti",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016"
+},
+{
+"sid": "Y1109",
+"ad": "Krya Antik Kenti",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016"
+},
+{
+"sid": "Y1103",
+"ad": "Olymos Antik Kenti",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016"
+},
+{
+"sid": "Y1122",
+"ad": "Panamara Zeus Kutsal Alanı",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016"
+},
+{
+"sid": "Y1082",
+"ad": "Phoenix Antik Kenti",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016"
+},
+{
+"sid": "Y1116",
+"ad": "Physkos Antik Kenti (Asartepe)",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016"
+},
+{
+"sid": "Y1114",
+"ad": "Pisilis Antik Kenti",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016"
+}
+],
 "tamamlanan": [
 {
 "sid": "Y1452",
