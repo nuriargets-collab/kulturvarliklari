@@ -92,3 +92,7 @@ Eski sitegen/gen.py ortam sıfırlanınca kayboldu (GitHub'da hiç yoktu). Bu da
 - Zamanda yolculuk hikâyesi: 50–200 kelime, yerin önemine göre (HIKAYE.md).
 - Mevcut sayfaların başlık/meta/JSON-LD/URL'si değiştirilmez (SEO).
 - Türkçe seste sayılar/MÖ/MS/UNESCO api/_okunus.php ile okunur (yalnız yeni üretilen sesler).
+
+## 18 Ara 2026 – eser97
+- E97 Maraş Aslanı (KMM02, bul Y1404). Diğer adaylar (Sardes sinagog mozaiği: Commons fotoğrafları yerindeki kopyalar; Mardin, Tokat, Elazığ, Kastamonu: uygun Commons fotoğrafı yok) atlandı.
+- eser_ekle.py: kahraman başlığı (h1 + dönem) artık değiştiriliyor; E91–E96 sayfaları onarıldı.

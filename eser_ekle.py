@@ -94,6 +94,10 @@ class EserEkle:
         ds = esc(kisalt(f'{ad} – {t}'))
         s = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m.group(1) + ds, s, count=1)
         s = re.sub(r'(<meta property="og:description" content=")[^"]*', lambda m: m.group(1) + ds, s, count=1)
+        # kahraman başlığı (18 Ara 2026: kalıptaki ad/dönem kalıyordu)
+        h_ad = esc(hecele(ad)) if L == 'tr' else esc(ad)
+        h_d = esc(hecele(d)) if L == 'tr' else esc(d)
+        s = re.sub(r'(<section class="hero sm"><div class="in">.*?<h1>).*?(</h1><p>).*?(</p>)', lambda mm: mm.group(1) + h_ad + mm.group(2) + h_d + mm.group(3), s, count=1, flags=re.S)
         # JSON-LD
         ld = dict(k_ld); ld['name'] = ad; ld['description'] = t; ld['temporalCoverage'] = d
         ld['image'] = f"{SITE}img/eser/{e['eid']}.jpg"; ld['url'] = f"{SITE}{pre(L)}eserler/{e['slug']}.html"
