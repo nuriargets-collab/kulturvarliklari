@@ -473,7 +473,7 @@ Y004 | Karkamış Antik Kenti | Karkamış/Gaziantep | Ören Yeri | Geç Hitit /
 Y005 | Zincirli Höyük (Sam'al) | İslahiye/Gaziantep | Ören Yeri | Geç Hitit / Arami |  | 37.10,36.68 | Zincirli Höyük, İslahiye yakınında Demir Çağı'nda Sam'al adlı Arami–Geç Hitit krallığının başkentiydi.
 Y006 | Tilmen Höyük | İslahiye/Gaziantep | Ören Yeri | Tunç Çağı |  | 37.03,36.70 | Tilmen Höyük, İslahiye'nin doğusunda Karasu kollarıyla çevrili ovada yükselen bir Tunç Çağı kentidir.
 Y008 | Gaziantep Savunması ve Kahramanlık Panorama Müzesi | Merkez/Gaziantep | Müze | Cumhuriyet |  | 37.07,37.38 | Gaziantep Savunması ve Kahramanlık Panorama Müzesi, Gaziantep Kalesi'nin içinde, restore edilen mahzen ve galerilerde kurulmuş, Büyükşehir…
-Y009 | Hasan Süzer Etnografya Müzesi | Şahinbey/Gaziantep | Müze | Osmanlı |  | 37.06,37.38 | Hasan Süzer Etnografya Müzesi, Gaziantep'in Bey Mahallesi'nde avlulu, taş bir Antep evinde yer alır.
+Y009 | Hasan Süzer Etnografya Müzesi | Şahinbey/Gaziantep | Müze | Osmanlı |  | 37.06,37.38 | Hasan Süzer Etnografya Müzesi, Gaziantep'in tarihi Bey Mahallesi'nde, Hanifioğlu Sokağı üzerindeki avlulu, taş bir Antep evinde yer alır.
 Y010 | Emine Göğüş Mutfak Müzesi | Şahinbey/Gaziantep | Müze | Osmanlı / Günümüz |  | 37.06,37.38 | Emine Göğüş Mutfak Müzesi, Gaziantep Kalesi'nin güneyinde restore edilmiş eski bir konakta, kentin ünlü mutfak kültürünü tanıtır.
 Y011 | Kyzikos Antik Kenti | Erdek/Balıkesir | Ören Yeri | Helenistik / Roma |  | 40.39,27.87 | Kyzikos, Balıkesir'in Erdek ilçesinde, Kapıdağ Yarımadası'nın anakaraya bağlandığı kıstağın güneyinde kurulmuş bir antik liman kentidir.
 Y012 | Daskyleion Antik Kenti | Bandırma/Balıkesir | Ören Yeri | Pers / Helenistik |  | 40.13,28.05 | Daskyleion, Bandırma'nın Ergili köyünde Manyas Gölü kıyısındaki tepede yer alır.
@@ -525,7 +525,7 @@ Y061 | Ara Güler Müzesi | Şişli/İstanbul | Müze | Cumhuriyet |  | 41.06,28
 Y062 | Kandilli Deprem Müzesi | Üsküdar/İstanbul | Müze | Cumhuriyet |  | 41.06,29.06 | Kandilli Deprem Müzesi, Boğaz'a hâkim tepedeki Kandilli Rasathanesi'nin en eski binasında yer alır.
 Y063 | Türk Vakıf Hat Sanatları Müzesi | Fatih/İstanbul | Müze | Osmanlı |  | 41.01,28.96 | Türk Vakıf Hat Sanatları Müzesi, İstanbul'da Beyazıt Meydanı'nda, II.
 Y064 | Türkiye İş Bankası Müzesi | Fatih/İstanbul | Müze | Cumhuriyet |  | 41.02,28.97 | Türkiye İş Bankası Müzesi, Eminönü Bahçekapı'da bankanın tarihi binasında, Cumhuriyet'in ilk yıllarındaki ekonomik bağımsızlık mücadelesini anlatır.
-Y065 | Beyazıt Hamam Kültürü Müzesi | Fatih/İstanbul | Müze | Osmanlı |  | 41.01,28.96 | Beyazıt Hamam Kültürü Müzesi, II.
+Y065 | Beyazıt Hamam Kültürü Müzesi | Fatih/İstanbul | Müze | Osmanlı |  | 41.01,28.96 | Beyazıt Hamam Kültürü Müzesi, İstanbul'un Beyazıt semtinde, Ordu Caddesi üzerinde, II.
 Y066 | Atatürk Müzesi (Şişli) | Şişli/İstanbul | Müze | Cumhuriyet |  | 41.06,28.99 | Şişli'deki Atatürk Müzesi, Mustafa Kemal'in 1918–1919'da İstanbul'dayken annesi ve kız kardeşiyle yaşadığı üç katlı evdir.
 Y067 | Yahya Kemal Müzesi | Fatih/İstanbul | Müze | Cumhuriyet |  | 41.01,28.97 | Yahya Kemal Müzesi, Beyazıt'ta Çarşıkapı'daki tarihî bir medrese yapısında, şair ve diplomat Yahya Kemal Beyatlı'nın hayatını ve eserlerini tanıtır.
 Y068 | Sait Faik Abasıyanık Müzesi | Adalar/İstanbul | Müze | Cumhuriyet |  | 40.88,29.07 | Sait Faik Abasıyanık Müzesi, Burgaz Adası'nda öykücünün annesiyle yaşadığı ahşap köşktür.
@@ -540,7 +540,7 @@ Y077 | Çengelhan Rahmi M. Koç Müzesi | Altındağ/Ankara | Müze | Osmanlı /
 Y078 | Ulucanlar Cezaevi Müzesi | Altındağ/Ankara | Müze | Cumhuriyet |  | 39.94,32.87 | Ulucanlar Cezaevi Müzesi, Ankara'da 1925'ten 2006'ya kadar kullanılan, birçok yazar, şair ve siyasetçinin yattığı tarihi cezaevidir.
 Y079 | CerModern | Altındağ/Ankara | Müze | Günümüz |  | 39.93,32.85 | CerModern, Ankara Garı yakınında, Cumhuriyet'in ilk yıllarında demiryollarının millîleştirilmesi sürecinde 1920'lerde inşa edilen vagon bakım ve…
 Y080 | Tcdd Açık Hava Buharlı Lokomotif Müzesi | Altındağ/Ankara | Müze | Cumhuriyet |  | 39.93,32.85 | TCDD Açık Hava Buharlı Lokomotif Müzesi, Ankara Garı'nın Celal Bayar Bulvarı tarafında, Türkiye demiryollarında kullanılmış buharlı lokomotiflerin…
-Y081 | Atatürk Konutu ve Demiryolları Müzesi | Altındağ/Ankara | Müze | Cumhuriyet |  | 39.94,32.84 | Atatürk Konutu ve Demiryolları Müzesi, Ankara Garı'nın içindeki 1892 tarihli "Direksiyon binası"dır.
+Y081 | Atatürk Konutu ve Demiryolları Müzesi | Altındağ/Ankara | Müze | Cumhuriyet |  | 39.94,32.84 | Atatürk Konutu ve Demiryolları Müzesi, Ankara'nın Ulus semtinde, Ankara Garı'nın içindeki 1892 tarihli "Direksiyon binası"dır.
 Y082 | Hava Kuvvetleri Müzesi | Erler/Ankara | Müze | Cumhuriyet |  | 39.95,32.70 | Ankara Hava Kuvvetleri Müzesi, Etimesgut'ta İstanbul yolu üzerinde, Türk Hava Kuvvetleri tarafından kurulan ve 18 Eylül 1998'de açılan geniş bir…
 Y083 | Odtü Bilim ve Teknoloji Müzesi | Çankaya/Ankara | Müze | Günümüz |  | 39.90,32.77 | ODTÜ Bilim ve Teknoloji Müzesi, Ankara'da Orta Doğu Teknik Üniversitesi kampüsünde, üniversitenin Toplum ve Bilim Uygulama ve Araştırma Merkezi…
 Y084 | Mta Şehvar Doğa Tarihi Müzesi | Çankaya/Ankara | Müze | Doğa Tarihi |  | 39.92,32.81 | MTA Tabiat Tarihi Müzesi, resmî adıyla Şehit Cuma Dağ Tabiat Tarihi Müzesi, Ankara'nın Çankaya ilçesinde, Maden Tetkik ve Arama Genel Müdürlüğü…
@@ -919,7 +919,7 @@ Y515 | Adramytteion Antik Kenti | Burhaniye/Balıkesir | Ören Yeri | Hellenisti
 Y516 | Gargara Antik Kenti | Ayvacık/Çanakkale | Ören Yeri | Hellenistik / Roma |  | 39.59,26.54 | Gargara, Çanakkale'nin Ayvacık ilçesinde, Troas bölgesinin güney kıyısında yer alan antik bir Yunan kentidir.
 Y517 | Elaious Antik Kenti | Eceabat/Çanakkale | Ören Yeri | Arkaik / Roma |  | 40.06,26.23 | Elaious, Gelibolu Yarımadası'nın güney ucunda, Çanakkale Boğazı'nın Ege Denizi'ne açıldığı yerde, bugünkü Seddülbahir yakınında kurulmuş eski…
 Y518 | Epiphaneia Antik Kenti | Erzin/Hatay | Ören Yeri | Roma |  | 36.97,36.19 | Epiphaneia, Hatay'ın Erzin ilçesinde, Gözeneler mevkiinde, Amanos Dağları'nın eteğindeki İssos ovasında kurulmuş bir Kilikya kentidir ve halk…
-Y519 | Kinet Höyük (Issos) | Dörtyol/Hatay | Ören Yeri | Tunç Çağı / Hellenistik |  | 36.85,36.16 | Kinet Höyük, Hatay'ın Dörtyol ilçesinde, İskenderun Körfezi kıyısında binlerce yıl boyunca kullanılmış bir liman yerleşimidir.
+Y519 | Kinet Höyük (Issos) | Dörtyol/Hatay | Ören Yeri | Tunç Çağı / Hellenistik |  | 36.85,36.16 | Kinet Höyük, Hatay'ın Dörtyol ilçesinde, Yeşilköy yakınlarında, İskenderun Körfezi kıyısında binlerce yıl boyunca kullanılmış bir liman…
 Y520 | Perinthos Antik Kenti | Marmaraereğlisi/Tekirdağ | Ören Yeri | Roma |  | 40.97,27.95 | Perinthos, Tekirdağ'ın Marmaraereğlisi ilçesinde, Marmara Denizi kıyısında yer alan antik bir kenttir.
 Y521 | Tavium Antik Kenti | Büyüknefes/Yozgat | Ören Yeri | Galat / Roma |  | 39.86,34.51 | Tavium, Yozgat merkeze bağlı Büyüknefes köyünde, Kızılırmak'ın doğusundaki verimli bir ovada yer alan antik bir kenttir.
 Y522 | Karadeniz Ereğli Kalesi (Herakleia Pontike) | Karadeniz Ereğli/Zonguldak | Kale & Tarihi Yapı | Antik / Ceneviz |  | 41.28,31.41 | Karadeniz Ereğli, MÖ 6.
@@ -1065,7 +1065,7 @@ Y667 | Barcın Höyük | Yenişehir/Bursa | Ören Yeri | Neolitik |  | 40.27,29.
 Y668 | Yarımburgaz Mağarası | Küçükçekmece/İstanbul | Ören Yeri | Paleolitik / Bizans |  | 41.08,28.74 | Yarımburgaz Mağarası, İstanbul'un Başakşehir ilçesinde, Altınşehir yakınındaki Sazlıdere vadisinde ve Küçükçekmece Gölü'nün yaklaşık 2,5…
 Y669 | Allianoi Antik Kaplıcası | Bergama/İzmir | Ören Yeri | Roma |  | 39.23,27.31 | Allianoi, Bergama'nın kuzeydoğusunda, Paşa Ilıcası mevkiinde bulunan bir Roma kaplıca yerleşimidir.
 Y670 | Nevalı Çori | Hilvan/Şanlıurfa | Ören Yeri | Neolitik |  | 37.52,38.61 | Nevalı Çori, Şanlıurfa'nın Hilvan ilçesinde, Fırat'a dökülen bir derenin kıyısında yer alan Çanak Çömleksiz Neolitik bir köydü.
-Y671 | Samsat Höyüğü (Samosata) | Samsat/Adıyaman | Ören Yeri | Kommagene / Roma |  | 37.58,38.48 | Samsat Höyüğü, Kommagene Krallığı'nın başkenti Samosata'nın yeriydi.
+Y671 | Samsat Höyüğü (Samosata) | Samsat/Adıyaman | Ören Yeri | Kommagene / Roma |  | 37.58,38.48 | Samsat Höyüğü, Adıyaman'ın Samsat ilçesinde, Fırat Nehri'nin kıyısında yükselen büyük bir yerleşim höyüğüdür.
 Y672 | Hallan Çemi | Kozluk/Batman | Ören Yeri | Neolitik |  | 38.22,41.24 | Hallan Çemi, Batman'ın Kozluk ilçesinde, Batman Çayı kıyısında bulunan ve Yukarı Dicle'nin en eski yerleşik köylerinden biri olan bir Neolitik…
 Y673 | Körtiktepe | Bismil/Diyarbakır | Ören Yeri | Neolitik |  | 37.81,40.99 | Körtiktepe, Diyarbakır'ın Bismil ilçesinde, Batman Çayı'nın Dicle'ye karıştığı yerin yakınında bulunan Çanak Çömleksiz Neolitik bir yerleşimdir.
 Y674 | Norşuntepe | Merkez/Elazığ | Ören Yeri | Kalkolitik / Tunç Çağı |  | 38.62,39.47 | Norşuntepe, Elazığ'ın Altınova ovasında yükselen büyük bir höyüktür.
@@ -1090,7 +1090,7 @@ Y692 | Kumarcılar Hanı | Lefkoşa/Lefkoşa | Kale & Tarihi Yapı | Osmanlı | 
 Y693 | Girne Kapısı | Lefkoşa/Lefkoşa | Kale & Tarihi Yapı | Venedik / Osmanlı |  | 35.18,33.36 | Girne Kapısı, Lefkoşa'yı çevreleyen Venedik surlarının kuzeydeki kapısıdır.
 Y694 | Sinan Paşa Camii (St. Peter ve Paul Kilisesi) | Gazimağusa/Gazimağusa | Dini Yapı | Lüzinyan / Osmanlı |  | 35.13,33.94 | Sinan Paşa Camii, Gazimağusa'nın surlarla çevrili kentinde, Lüzinyan döneminde St.
 Y695 | Sourp Magar Manastırı | Alevkayası/Girne | Dini Yapı | Ermeni |  | 35.29,33.52 | Sourp Magar Manastırı, Beşparmak Dağları'nın ormanlık yamacında, Alevkayası yakınlarında bulunan bir Ermeni manastırıdır.
-Y696 | Gideros Koyu (Kytoros) | Cide/Kastamonu | Ören Yeri | Antik / Bizans |  | 41.86,32.86 | Gideros Koyu, Kastamonu'nun Cide ilçesinde, Karadeniz kıyısında dar bir girişle denize açılan doğal bir limandır.
+Y696 | Gideros Koyu (Kytoros) | Cide/Kastamonu | Ören Yeri | Antik / Bizans |  | 41.86,32.86 | Gideros Koyu, Kastamonu'nun Cide ilçesinde, Cide ile Bartın arasındaki kıyı yolunun yakınında, Karadeniz'e dar bir girişle açılan doğal bir…
 Y697 | Oymaağaç Höyük (Nerik) | Vezirköprü/Samsun | Ören Yeri | Hitit |  | 41.21,35.42 | Oymaağaç Höyük, Samsun'un Vezirköprü ilçesinde bulunan bir Hitit yerleşimidir.
 Y698 | Dörtkilise (Otkhta Eklesia) | Yusufeli/Artvin | Dini Yapı | Gürcü / Ortaçağ |  | 40.81,41.47 | Dörtkilise, Artvin'in Yusufeli ilçesinde, Tekkale köyü yakınındaki ormanlık bir vadide yükselen büyük bir Gürcü manastır kilisesidir.
 Y699 | Bana Kilisesi | Şenkaya/Erzurum | Dini Yapı | Ortaçağ |  | 40.67,42.27 | Bana Kilisesi, Erzurum'un Şenkaya ilçesine bağlı Penek yakınında, bir tepenin üzerinde bulunan Ortaçağ kilisesidir.
@@ -1111,7 +1111,7 @@ Y714 | Bedesten (Ayios Nikolaos Kilisesi) | Lefkoşa/Lefkoşa | Dini Yapı | Biz
 Y715 | Arabahmet Camii | Lefkoşa/Lefkoşa | Dini Yapı | Osmanlı |  | 35.18,33.36 | Arabahmet Camii, Lefkoşa'nın surlarla çevrili eski kentinin batısında, adını taşıyan tarihi mahallede bulunan bir Osmanlı camisidir.
 Y716 | Haydarpaşa Camii (St. Catherine Kilisesi) | Lefkoşa/Lefkoşa | Dini Yapı | Lüzinyan / Osmanlı |  | 35.18,33.37 | Haydarpaşa Camii, Lefkoşa'nın eski kentinde, Lüzinyan döneminde 14.
 Y717 | Büyük Hamam | Lefkoşa/Lefkoşa | Kale & Tarihi Yapı | Lüzinyan / Osmanlı |  | 35.18,33.36 | Büyük Hamam, Lefkoşa'nın surlarla çevrili eski kentinde, Lüzinyan döneminde 14.
-Y718 | Canbulat Burcu ve Müzesi | Gazimağusa/Gazimağusa | Kale & Tarihi Yapı | Venedik / Osmanlı |  | 35.12,33.94 | Canbulat Burcu, Gazimağusa'yı çevreleyen Venedik surlarının güneydoğu köşesindeki büyük tabyadır.
+Y718 | Canbulat Burcu ve Müzesi | Gazimağusa/Gazimağusa | Kale & Tarihi Yapı | Venedik / Osmanlı |  | 35.12,33.94 | Canbulat Burcu, Gazimağusa'yı çevreleyen Venedik surlarının güneydoğu köşesinde yer alan büyük ve yuvarlak bir tabyadır.
 Y719 | Venedik Sarayı (Palazzo del Provveditore) | Gazimağusa/Gazimağusa | Kale & Tarihi Yapı | Lüzinyan / Venedik |  | 35.13,33.94 | Venedik Sarayı, Gazimağusa'nın merkezinde, Lala Mustafa Paşa Camii'nin karşısında bulunan Lüzinyan kraliyet sarayının kalıntılarıdır.
 Y720 | Rum Ortodoks St. George Kilisesi | Gazimağusa/Gazimağusa | Dini Yapı | Lüzinyan / Bizans |  | 35.12,33.94 | Rum Ortodoks St.
 Y721 | Akhiropiitos Manastırı | Alsancak/Girne | Dini Yapı | Bizans |  | 35.35,33.19 | Akhiropiitos Manastırı, Girne'nin Alsancak bölgesinde, antik Lambousa kentinin kıyı kesiminde yükselen bir Bizans manastırıdır.
@@ -1132,7 +1132,7 @@ Y735 | Giresun Adası (Aretias) | Merkez/Giresun | Ören Yeri | Antik / Bizans |
 Y736 | Tokat Kalesi | Merkez/Tokat | Kale & Tarihi Yapı | Pontus / Bizans / Selçuklu |  | 40.32,36.55 | Tokat Kalesi, kentin ortasında yükselen sarp bir kayalığın üzerinde yer alır.
 Y737 | Ravanda Kalesi | Merkez/Kilis | Kale & Tarihi Yapı | Haçlı / Eyyubi |  | 36.86,36.99 | Ravanda Kalesi, Kilis'in yaklaşık 24 kilometre kuzeybatısında, Polateli ilçesine bağlı Belenözü köyü yakınında, Afrin Çayı vadisine hâkim konik…
 Y738 | Tumlu Kalesi | Ceyhan/Adana | Kale & Tarihi Yapı | Kilikya Ermeni Krallığı |  | 37.15,35.70 | Tumlu Kalesi, Adana'nın Ceyhan ilçesinde, Tumlu mahallesinin hemen üzerinde, Çukurova düzlüğünden aniden yükselen sarp bir kayalık tepede yer…
-Y739 | Kastamonu Kalesi | Merkez/Kastamonu | Kale & Tarihi Yapı | Bizans / Çandaroğulları |  | 41.37,33.77 | Kastamonu Kalesi, kentin merkezine hâkim bir kayalık tepenin üzerinde yer alır.
+Y739 | Kastamonu Kalesi | Merkez/Kastamonu | Kale & Tarihi Yapı | Bizans / Çandaroğulları |  | 41.37,33.77 | Kastamonu Kalesi, kent merkezinin batısında, şehre yaklaşık 120 metre yükseklikten bakan kayalık bir tepenin üzerinde yer alır.
 Y740 | Zinciriye Medresesi (Sultan İsa Medresesi) | Artuklu/Mardin | Dini Yapı | Artuklu |  | 37.31,40.73 | Zinciriye Medresesi, Mardin'in eski kentinde, yamaçta yükselen ve iki yivli kubbesiyle dikkat çeken bir Artuklu medresesidir.
 Y741 | Lüzinyan Evi | Lefkoşa/Lefkoşa | Kale & Tarihi Yapı | Lüzinyan / Osmanlı |  | 35.18,33.36 | Lüzinyan Evi, Lefkoşa'nın surlarla çevrili eski kentinde, Arabahmet Mahallesi yakınında bulunan tarihi bir konaktır.
 Y742 | Nesturi Kilisesi | Gazimağusa/Gazimağusa | Dini Yapı | Lüzinyan |  | 35.12,33.94 | Nesturi Kilisesi, Gazimağusa'nın surlarla çevrili kentinde, 14.
@@ -1145,7 +1145,7 @@ Y748 | Zeyrek Camii (Pantokrator Manastırı) | Fatih/İstanbul | Dini Yapı | B
 Y749 | Ortaköy Camii | Beşiktaş/İstanbul | Dini Yapı | Osmanlı |  | 41.05,29.03 | Ortaköy Camii (Büyük Mecidiye Camii), İstanbul'un Beşiktaş ilçesinde, Boğaz kıyısında 1854–1856 yıllarında Sultan Abdülmecid için mimar Nikoğos…
 Y750 | Atik Valide Külliyesi | Üsküdar/İstanbul | Dini Yapı | Osmanlı |  | 41.02,29.02 | Atik Valide Külliyesi, İstanbul'un Üsküdar ilçesinde, Sultan III.
 Y751 | Büyük Valide Han | Fatih/İstanbul | Kale & Tarihi Yapı | Osmanlı |  | 41.01,28.97 | Büyük Valide Han, İstanbul'da Kapalıçarşı'nın hemen yanında, 1651 yılında Kösem Sultan tarafından yaptırılmış büyük bir Osmanlı hanıdır.
-Y752 | Fatih Camii | Fatih/İstanbul | Dini Yapı | Osmanlı |  | 41.02,28.95 | Fatih Camii, İstanbul'un Fatih ilçesinde, Fatih Sultan Mehmet'in fetihten sonra 1463–1470 yıllarında yaptırdığı büyük külliyenin merkezidir.
+Y752 | Fatih Camii | Fatih/İstanbul | Dini Yapı | Osmanlı |  | 41.02,28.95 | Fatih Camii, İstanbul'un Fatih ilçesinde, şehrin dördüncü tepesinde yükselir ve Fatih Sultan Mehmet'in fetihten sonra 1463–1470 yılları arasında…
 Y753 | Beyazıt Camii | Fatih/İstanbul | Dini Yapı | Osmanlı |  | 41.01,28.96 | Beyazıt Camii, İstanbul'un Beyazıt Meydanı'nda, Sultan II.
 Y754 | Nuruosmaniye Camii | Fatih/İstanbul | Dini Yapı | Osmanlı |  | 41.01,28.97 | Nuruosmaniye Camii, İstanbul'da Kapalıçarşı'nın hemen yanında yer alır.
 Y755 | Tekfur Sarayı Müzesi | Fatih/İstanbul | Kale & Tarihi Yapı | Bizans / Osmanlı |  | 41.03,28.94 | Tekfur Sarayı, İstanbul'un Fatih ilçesinde, kara surlarının yanında yükselen geç Bizans dönemine ait bir saray yapısıdır.
@@ -1157,7 +1157,7 @@ Y760 | Yıldırım Bayezid Külliyesi | Yıldırım/Bursa | Dini Yapı | Osmanl�
 Y761 | Hüdavendigar (I. Murad) Camii | Osmangazi/Bursa | Dini Yapı | Osmanlı |  | 40.20,29.02 | Hüdavendigar Camii, Bursa'nın Osmangazi ilçesindeki Çekirge semtinde, Sultan I.
 Y762 | Aslanhane Camii (Ahi Şerafettin) | Altındağ/Ankara | Dini Yapı | Selçuklu / Ahi |  | 39.94,32.87 | Aslanhane Camii (Ahi Şerafettin Camii), Ankara Kalesi'nin eteğinde, 1290 yılında Ahi Şerafettin tarafından yaptırılmıştır.
 Y763 | Eşrefoğlu Camii | Beyşehir/Konya | Dini Yapı | Beylikler |  | 37.68,31.72 | Eşrefoğlu Camii, Konya'nın Beyşehir ilçesinde, Eşrefoğulları Beyi Süleyman Bey tarafından 1296–1299 yıllarında yaptırılmıştır.
-Y764 | Afyonkarahisar Ulu Camii | Merkez/Afyonkarahisar | Dini Yapı | Selçuklu |  | 38.76,30.54 | Afyonkarahisar Ulu Camii, kentin kalesinin eteğindeki eski mahallelerde, 1272–1273 yıllarında Selçuklu döneminde yaptırılmıştır.
+Y764 | Afyonkarahisar Ulu Camii | Merkez/Afyonkarahisar | Dini Yapı | Selçuklu |  | 38.76,30.54 | Afyonkarahisar Ulu Camii, kentin simgesi olan kalenin eteğindeki tarihi mahallelerde yer alır ve Anadolu Selçuklu döneminde, 1272–1273…
 Y765 | Sivrihisar Ulu Camii | Sivrihisar/Eskişehir | Dini Yapı | Selçuklu |  | 39.45,31.54 | Sivrihisar Ulu Camii, Eskişehir'in Sivrihisar ilçesinde, 1274 yılında Selçuklu döneminde bugünkü biçimini almıştır.
 Y766 | İsa Bey Camii | Selçuk/İzmir | Dini Yapı | Aydınoğulları |  | 37.95,27.37 | İsa Bey Camii, İzmir'in Selçuk ilçesinde, Ayasuluk Tepesi'nin eteğinde, Aydınoğulları Beyi İsa Bey için 1375'te mimar Ali bin Dımışki tarafından…
 Y767 | Venedik Sütunu | Lefkoşa/Lefkoşa | Kale & Tarihi Yapı | Venedik |  | 35.18,33.36 | Venedik Sütunu, Lefkoşa'nın surlarla çevrili eski kentinin ortasındaki, Atatürk Meydanı olarak da bilinen Sarayönü Meydanı'nda yükselen gri…
@@ -1168,7 +1168,7 @@ Y771 | Gevher Nesibe Şifahanesi (Selçuklu Uygarlığı Müzesi) | Kocasinan/Ka
 Y772 | Buruciye Medresesi | Merkez/Sivas | Dini Yapı | Selçuklu |  | 39.75,37.02 | Buruciye Medresesi, Sivas'ın merkezinde, Selçuklu yapılarının bir arada bulunduğu alanda, I.
 Y773 | Niğde Alaeddin Camii | Merkez/Niğde | Dini Yapı | Selçuklu |  | 37.97,34.68 | Niğde Alaaddin Camii, Niğde Kalesi'nin bulunduğu Alaaddin Tepesi'nde, iç kalenin güneyinde yer alan bir Anadolu Selçuklu camisidir.
 Y774 | Sungurbey Camii | Merkez/Niğde | Dini Yapı | İlhanlı |  | 37.97,34.68 | Sungurbey Camii, Niğde'nin merkezinde, İlhanlı döneminin Niğde valisi Sungur Bey tarafından yaptırılmıştır.
-Y775 | Ahi Evran Camii ve Türbesi | Merkez/Kırşehir | Dini Yapı | Selçuklu / Ahi |  | 39.15,34.16 | Ahi Evran Camii ve Türbesi, Kırşehir'in merkezinde, Anadolu'daki esnaf ve zanaatkâr örgütü Ahiliğin kurucusu sayılan Ahi Evran'ın (13.
+Y775 | Ahi Evran Camii ve Türbesi | Merkez/Kırşehir | Dini Yapı | Selçuklu / Ahi |  | 39.15,34.16 | Ahi Evran Camii ve Türbesi, Kırşehir'in merkezinde, Anadolu'daki esnaf ve zanaatkâr örgütü Ahiliğin kurucusu sayılan 13.
 Y776 | Battalgazi Ulu Camii | Battalgazi/Malatya | Dini Yapı | Selçuklu |  | 38.42,38.37 | Battalgazi Ulu Camii, Malatya'nın Battalgazi ilçesinde, Eski Malatya surlarının içinde yer alır.
 Y777 | Hacı Kılıç Camii ve Medresesi | Kocasinan/Kayseri | Dini Yapı | Selçuklu |  | 38.73,35.49 | Hacı Kılıç Camii ve Medresesi, Kayseri'nin merkezinde, Selçuklu Sultanı II.
 Y778 | Burmalı Minare Camii | Merkez/Amasya | Dini Yapı | Selçuklu |  | 40.65,35.83 | Burmalı Minare Camii, Amasya'nın merkezinde, Selçuklu Sultanı II.
@@ -1181,13 +1181,13 @@ Y784 | Harput Ulu Camii | Merkez/Elazığ | Dini Yapı | Artuklu |  | 38.71,39.2
 Y785 | Ağa Cafer Paşa Camii | Girne/Girne | Dini Yapı | Osmanlı |  | 35.34,33.32 | Ağa Cafer Paşa Camii, Girne'nin eski kentinde, limana inen dik ve taş döşeli bir sokağın kenarında yer alır.
 Y786 | Samanbahçe Evleri | Lefkoşa/Lefkoşa | Kale & Tarihi Yapı | İngiliz dönemi |  | 35.18,33.36 | Samanbahçe Evleri, Lefkoşa'nın surlarla çevrili eski kentinde, İngiliz yönetimi döneminde 1918–1925 yılları arasında Evkaf İdaresi tarafından…
 Y787 | Alanya Tersanesi | Alanya/Antalya | Kale & Tarihi Yapı | Selçuklu |  | 36.53,32.00 | Alanya Tersanesi, Antalya'nın Alanya ilçesinde, kale yarımadasının doğu eteğinde, Kızılkule'nin hemen güneyinde yer alır.
-Y788 | Damlataş Mağarası | Alanya/Antalya | Doğal Alan | Doğal |  | 36.54,31.99 | Damlataş Mağarası, Alanya'da Kleopatra Plajı'nın başında, 1948'de taş ocağı çalışmaları sırasında rastlantıyla bulunmuş bir mağaradır.
+Y788 | Damlataş Mağarası | Alanya/Antalya | Doğal Alan | Doğal |  | 36.54,31.99 | Damlataş Mağarası, Alanya'da tarihi kalenin yükseldiği yarımadanın batı kıyısında, Kleopatra Plajı'nın başında yer alır.
 Y789 | Midyat Taş Konakları | Midyat/Mardin | Kale & Tarihi Yapı | Osmanlı / Süryani |  | 37.42,41.35 | Midyat, Mardin'in doğusunda, sarımsı kalkerden yapılmış oymalı taş konakları ve Süryani kiliseleriyle tanınan tarihi bir kenttir.
 Y790 | Merzifon Kara Mustafa Paşa Camii | Merzifon/Amasya | Dini Yapı | Osmanlı |  | 40.87,35.46 | Merzifon Kara Mustafa Paşa Camii, Amasya'nın Merzifon ilçesinde, Sadrazam Merzifonlu Kara Mustafa Paşa tarafından yaptırılmıştır; kapı…
 Y791 | Niksar Ulu Camii | Niksar/Tokat | Dini Yapı | Danişmendli |  | 40.59,36.96 | Niksar Ulu Camii, Tokat'ın Niksar ilçesinde, Niksar Kalesi'nin kuzeydoğu eteğindeki Cami-i Kebir Mahallesi'nde yer alır.
 Y792 | Yağıbasan Medresesi | Niksar/Tokat | Dini Yapı | Danişmendli |  | 40.59,36.96 | Yağıbasan Medresesi, Tokat'ın Niksar ilçesinde, Niksar Kalesi'nin içinde yer alır.
 Y793 | Zeytinliköy (Gökçeada) | Gökçeada/Çanakkale | Kale & Tarihi Yapı | Osmanlı / Rum |  | 40.17,25.81 | Zeytinliköy, Çanakkale'nin Gökçeada ilçesinde, ada merkezine yaklaşık 3 kilometre uzaklıkta, 100 metre kadar yükseklikte bir yamaca kurulmuş…
-Y794 | Zincirli Bedesten | Şahinbey/Gaziantep | Kale & Tarihi Yapı | Osmanlı |  | 37.06,37.39 | Zincirli Bedesten, Gaziantep'in tarihi çarşı bölgesinde, 1781'de Hüseyin Paşa tarafından yaptırılmış kapalı bir çarşıdır.
+Y794 | Zincirli Bedesten | Şahinbey/Gaziantep | Kale & Tarihi Yapı | Osmanlı |  | 37.06,37.39 | Zincirli Bedesten, Gaziantep'in Şahinbey ilçesindeki tarihi çarşı bölgesinde, 1718'de Darendeli Hüseyin Paşa tarafından yaptırılmış kapalı bir…
 Y795 | Behram Paşa Camii | Sur/Diyarbakır | Dini Yapı | Osmanlı |  | 37.91,40.23 | Behram Paşa Camii, Diyarbakır'ın surlarla çevrili tarihi merkezinde yer alır.
 Y796 | Meryem Ana Süryani Kilisesi (Diyarbakır) | Sur/Diyarbakır | Dini Yapı | Süryani |  | 37.91,40.23 | Meryem Ana Süryani Kadim Kilisesi, Diyarbakır'ın surlarla çevrili tarihi merkezinde, kentin Süryanilerinin yoğun olarak yaşadığı Lalebey…
 Y797 | Gazimağusa Deniz Kapısı | Gazimağusa/Gazimağusa | Kale & Tarihi Yapı | Venedik |  | 35.13,33.94 | Gazimağusa Deniz Kapısı, İtalyanca adıyla Porta del Mare, kentin Venedik surlarında limana açılan kapıdır.
@@ -1239,9 +1239,9 @@ Y843 | Ilgın Lala Mustafa Paşa Külliyesi | Ilgın/Konya | Dini Yapı | Osmanl
 Y844 | St. George Latin Kilisesi (Gazimağusa) | Gazimağusa/Gazimağusa | Dini Yapı | Lüzinyan |  | 35.13,33.94 | St.
 Y845 | Nasreddin Hoca Türbesi | Akşehir/Konya | Dini Yapı | Selçuklu |  | 38.36,31.42 | Nasreddin Hoca Türbesi, Konya'nın Akşehir ilçesinde, 13.
 Y846 | Hacı Özbek Camii | İznik/Bursa | Dini Yapı | Osmanlı |  | 40.43,29.72 | Hacı Özbek Camii, Bursa'nın İznik ilçesinde, şehrin Osmanlılarca fethinden kısa süre sonra, 1333'te Hacı Özbek bin Muhammed tarafından yaptırılmıştır.
-Y847 | İznik Yeşil Cami | İznik/Bursa | Dini Yapı | Osmanlı |  | 40.43,29.73 | İznik Yeşil Cami, Bursa'nın İznik ilçesinde, Çandarlı Kara Halil Hayreddin Paşa adına 1378–1391 yılları arasında yapılmıştır.
+Y847 | İznik Yeşil Cami | İznik/Bursa | Dini Yapı | Osmanlı |  | 40.43,29.73 | İznik Yeşil Cami, Bursa'nın İznik ilçesinde, Sultan I.
 Y848 | Edirne Muradiye Camii | Merkez/Edirne | Dini Yapı | Osmanlı |  | 41.68,26.56 | Edirne Muradiye Camii, Sultan II.
-Y849 | Havsa Sokullu Mehmet Paşa Külliyesi | Havsa/Edirne | Dini Yapı | Osmanlı |  | 41.55,26.82 | Havsa Sokullu Mehmet Paşa Külliyesi, Edirne'nin Havsa ilçesinde, Sadrazam Sokullu Mehmet Paşa için Mimar Sinan tarafından 1576–1577'de yapılmıştır.
+Y849 | Havsa Sokullu Mehmet Paşa Külliyesi | Havsa/Edirne | Dini Yapı | Osmanlı |  | 41.55,26.82 | Havsa Sokullu Mehmet Paşa Külliyesi, Edirne'nin Havsa ilçesinde, Sadrazam Sokullu Mehmet Paşa tarafından, kendisinden önce ölen oğlu Kasım…
 Y850 | Gebze Çoban Mustafa Paşa Külliyesi | Gebze/Kocaeli | Dini Yapı | Osmanlı |  | 40.80,29.43 | Gebze Çoban Mustafa Paşa Külliyesi, Kocaeli'nin Gebze ilçesinde, Yavuz Sultan Selim'in damadı ve Kanuni döneminin vezirlerinden Çoban Mustafa…
 Y851 | Hızırbey Külliyesi | Merkez/Kırklareli | Dini Yapı | Osmanlı |  | 41.74,27.22 | Hızırbey Külliyesi, Kırklareli kent merkezinde, cami, çifte hamam ve arastadan oluşan bir Osmanlı külliyesidir.
 Y852 | Yakup Ağa Külliyesi | Merkez/Kastamonu | Dini Yapı | Osmanlı |  | 41.38,33.78 | Yakup Ağa Külliyesi, Kastamonu kent merkezinde, Kanuni Sultan Süleyman'ın kilercibaşısı Yakup Ağa tarafından 1547'de yaptırılmıştır.
@@ -1304,7 +1304,7 @@ Y911 | Halime Hatun Kümbeti | Gevaş/Van | Dini Yapı | Orta Çağ |  | 38.31,4
 Y912 | Mudurnu Yıldırım Bayezid Camii | Mudurnu/Bolu | Dini Yapı | Osmanlı |  | 40.46,31.21 | Yıldırım Bayezid Camii, Bolu'nun Mudurnu ilçesinin merkezinde yer alır.
 Y913 | Birecik Kalesi | Birecik/Şanlıurfa | Kale & Tarihi Yapı | Orta Çağ |  | 37.03,37.98 | Birecik Kalesi, Şanlıurfa'nın Birecik ilçesinde, Fırat Nehri'nin sol kıyısında yükselen sarp bir kayalığın üzerinde yer alır.
 Y914 | Ertuğrul Gazi Türbesi | Söğüt/Bilecik | Dini Yapı | Osmanlı |  | 40.03,30.18 | Ertuğrul Gazi Türbesi, Bilecik'in Söğüt ilçesinde, Osmanlı Beyliği'nin kurucusu Osman Gazi'nin babası Ertuğrul Gazi'nin yattığı yerdir.
-Y916 | Ahlat Ulu Kümbet | Ahlat/Bitlis | Dini Yapı | Selçuklu |  | 38.75,42.48 | Ulu Kümbet, Bitlis'in Ahlat ilçesinde, Van Gölü kıyısına yakın Selçuklu meydan mezarlığının güneyinde yer alır.
+Y916 | Ahlat Ulu Kümbet | Ahlat/Bitlis | Dini Yapı | Selçuklu |  | 38.75,42.48 | Ulu Kümbet, Bitlis'in Ahlat ilçesinde, Van Gölü kıyısına yakın Selçuklu Meydan Mezarlığı'nın güneyinde, Ahlat Müzesi'nin karşısında yer alır.
 Y917 | Divriği Kalesi | Divriği/Sivas | Kale & Tarihi Yapı | Mengücekli |  | 39.38,38.12 | Divriği Kalesi, Sivas'ın Divriği ilçesinde, kente ve Çaltı Çayı vadisine hâkim sarp bir tepenin üzerinde yer alır.
 Y918 | İspir Kalesi | İspir/Erzurum | Kale & Tarihi Yapı | Orta Çağ |  | 40.48,41.00 | İspir Kalesi, Erzurum'un İspir ilçesinde, Çoruh Nehri'nin sol kıyısında, kente hâkim bir kayalığın üzerinde yer alır.
 Y919 | Panagia Apsinthiotissa Manastırı | Kaynakköy/Girne | Dini Yapı | Bizans |  | 35.28,33.39 | Panagia Apsinthiotissa Manastırı, Girne bölgesinde Beşparmak Dağları'nın güney eteğinde, Kaynakköy ile Taşkent arasında yer alır.
