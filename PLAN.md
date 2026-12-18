@@ -96,3 +96,11 @@ Eski sitegen/gen.py ortam sıfırlanınca kayboldu (GitHub'da hiç yoktu). Bu da
 ## 18 Ara 2026 – eser97
 - E97 Maraş Aslanı (KMM02, bul Y1404). Diğer adaylar (Sardes sinagog mozaiği: Commons fotoğrafları yerindeki kopyalar; Mardin, Tokat, Elazığ, Kastamonu: uygun Commons fotoğrafı yok) atlandı.
 - eser_ekle.py: kahraman başlığı (h1 + dönem) artık değiştiriliyor; E91–E96 sayfaları onarıldı.
+
+## Rusça (9. dil) — kullanıcı onayı 18 Ara 2026 21:15
+- Kullanıcı: "ruscayıda ekleyelim". Sıra: mevcut açıklama/hikâye düzeltmeleri bitince, yeni yerlere geçmeden ÖNCE.
+- Gerekçe: 2025'te en çok ziyaretçi gönderen ülke Rusya (6,90 milyon).
+- Kapsam: /ru/ altında tüm sayfalar (yerler, kentler, müzeler, eserler, statik sayfalar), arayüz metinleri, texts.json'a 'ru'.
+- Mevcut sayfalara yalnız dil menüsüne "Русский" ve hreflang ru bağlantısı eklenir; mevcut title/meta/og/JSON-LD/URL'ye dokunulmaz (kullanıcı Rusça eklemeyi onayladı).
+- Ses: ru, ilk dinlemede üretilir (toplu üretim yok). seslendir.php $LANGS'a ru (Chirp 3 HD ru-RU) eklenecek.
+- Metin kesinleşmeden çeviri yapılmaz (kuyruklar bitmeli), yoksa iki kez çeviri olur.
