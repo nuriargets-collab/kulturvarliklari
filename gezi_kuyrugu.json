@@ -8637,183 +8637,7 @@
 "tur": "Kale & Tarihi Yapı"
 }
 ],
-"isleniyor": [
-{
-"sid": "Y071",
-"ad": "Miniatürk",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T07:27"
-},
-{
-"sid": "Y056",
-"ad": "Müze Gazhane",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T07:27"
-},
-{
-"sid": "Y047",
-"ad": "Panorama 1453 Tarih Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T07:27"
-},
-{
-"sid": "WPE01",
-"ad": "Pera Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T07:27"
-},
-{
-"sid": "WRK01",
-"ad": "Rahmi M. Koç Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T07:27"
-},
-{
-"sid": "Y053",
-"ad": "Sadberk Hanım Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T07:27"
-},
-{
-"sid": "WSS01",
-"ad": "Sakıp Sabancı Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T07:27"
-},
-{
-"sid": "Y050",
-"ad": "Salt Galata",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T07:27"
-},
-{
-"sid": "Y063",
-"ad": "Türk Vakıf Hat Sanatları Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T07:27"
-},
-{
-"sid": "TIE01",
-"ad": "Türk ve İslam Eserleri Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T07:27"
-},
-{
-"sid": "Y064",
-"ad": "Türkiye İş Bankası Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T07:27"
-},
-{
-"sid": "Y383",
-"ad": "Yıldız Porselen Fabrikası",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T07:27"
-},
-{
-"sid": "Y1531",
-"ad": "Zeyrek Çinili Hamam",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T07:27"
-},
-{
-"sid": "Y057",
-"ad": "santralistanbul Enerji Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T07:27"
-},
-{
-"sid": "IBT01",
-"ad": "İslam Bilim ve Teknoloji Tarihi Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T07:27"
-},
-{
-"sid": "Y051",
-"ad": "İstanbul Deniz Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T07:27"
-},
-{
-"sid": "Y060",
-"ad": "İstanbul Havacılık Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T07:27"
-},
-{
-"sid": "WIM01",
-"ad": "İstanbul Modern",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T07:27"
-},
-{
-"sid": "Y059",
-"ad": "İstanbul Oyuncak Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T07:27"
-},
-{
-"sid": "Y021",
-"ad": "Arkas Sanat Merkezi",
-"il": "İzmir",
-"tur": "Müze",
-"zaman": "2026-12-18T07:27"
-},
-{
-"sid": "EFS03",
-"ad": "Efes Deneyim Müzesi",
-"il": "İzmir",
-"tur": "Müze",
-"zaman": "2026-12-18T07:27"
-},
-{
-"sid": "Y371",
-"ad": "Ege Üniversitesi Tabiat Tarihi Müzesi",
-"il": "İzmir",
-"tur": "Müze",
-"zaman": "2026-12-18T07:27"
-},
-{
-"sid": "Y391",
-"ad": "Key Museum (Klasik Otomobil Müzesi)",
-"il": "İzmir",
-"tur": "Müze",
-"zaman": "2026-12-18T07:27"
-},
-{
-"sid": "Y1662",
-"ad": "Radyo ve Demokrasi Müzesi",
-"il": "İzmir",
-"tur": "Müze",
-"zaman": "2026-12-18T07:27"
-},
-{
-"sid": "Y024",
-"ad": "Çamlık Buharlı Lokomotif Müzesi",
-"il": "İzmir",
-"tur": "Müze",
-"zaman": "2026-12-18T07:27"
-}
-],
+"isleniyor": [],
 "tamamlanan": [
 {
 "sid": "Y1452",
@@ -10159,6 +9983,231 @@
 "zaman": "2026-12-18T05:31",
 "bitti": "2026-12-18T05:43:00Z",
 "dosya": "gz007"
+},
+{
+"sid": "Y071",
+"ad": "Miniatürk",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T07:27",
+"bitti": "2026-12-18T07:44:00Z",
+"dosya": "gz008"
+},
+{
+"sid": "Y056",
+"ad": "Müze Gazhane",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T07:27",
+"bitti": "2026-12-18T07:44:00Z",
+"dosya": "gz008"
+},
+{
+"sid": "Y047",
+"ad": "Panorama 1453 Tarih Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T07:27",
+"bitti": "2026-12-18T07:44:00Z",
+"dosya": "gz008"
+},
+{
+"sid": "WPE01",
+"ad": "Pera Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T07:27",
+"bitti": "2026-12-18T07:44:00Z",
+"dosya": "gz008"
+},
+{
+"sid": "WRK01",
+"ad": "Rahmi M. Koç Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T07:27",
+"bitti": "2026-12-18T07:44:00Z",
+"dosya": "gz008"
+},
+{
+"sid": "Y053",
+"ad": "Sadberk Hanım Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T07:27",
+"bitti": "2026-12-18T07:44:00Z",
+"dosya": "gz008"
+},
+{
+"sid": "WSS01",
+"ad": "Sakıp Sabancı Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T07:27",
+"bitti": "2026-12-18T07:44:00Z",
+"dosya": "gz008"
+},
+{
+"sid": "Y050",
+"ad": "Salt Galata",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T07:27",
+"bitti": "2026-12-18T07:44:00Z",
+"dosya": "gz008"
+},
+{
+"sid": "Y063",
+"ad": "Türk Vakıf Hat Sanatları Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T07:27",
+"bitti": "2026-12-18T07:44:00Z",
+"dosya": "gz008"
+},
+{
+"sid": "TIE01",
+"ad": "Türk ve İslam Eserleri Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T07:27",
+"bitti": "2026-12-18T07:44:00Z",
+"dosya": "gz008"
+},
+{
+"sid": "Y064",
+"ad": "Türkiye İş Bankası Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T07:27",
+"bitti": "2026-12-18T07:44:00Z",
+"dosya": "gz008"
+},
+{
+"sid": "Y383",
+"ad": "Yıldız Porselen Fabrikası",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T07:27",
+"bitti": "2026-12-18T07:44:00Z",
+"dosya": "gz008"
+},
+{
+"sid": "Y1531",
+"ad": "Zeyrek Çinili Hamam",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T07:27",
+"bitti": "2026-12-18T07:44:00Z",
+"dosya": "gz008"
+},
+{
+"sid": "Y057",
+"ad": "santralistanbul Enerji Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T07:27",
+"bitti": "2026-12-18T07:44:00Z",
+"dosya": "gz008"
+},
+{
+"sid": "IBT01",
+"ad": "İslam Bilim ve Teknoloji Tarihi Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T07:27",
+"bitti": "2026-12-18T07:44:00Z",
+"dosya": "gz008"
+},
+{
+"sid": "Y051",
+"ad": "İstanbul Deniz Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T07:27",
+"bitti": "2026-12-18T07:44:00Z",
+"dosya": "gz008"
+},
+{
+"sid": "Y060",
+"ad": "İstanbul Havacılık Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T07:27",
+"bitti": "2026-12-18T07:44:00Z",
+"dosya": "gz008"
+},
+{
+"sid": "WIM01",
+"ad": "İstanbul Modern",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T07:27",
+"bitti": "2026-12-18T07:44:00Z",
+"dosya": "gz008"
+},
+{
+"sid": "Y059",
+"ad": "İstanbul Oyuncak Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T07:27",
+"bitti": "2026-12-18T07:44:00Z",
+"dosya": "gz008"
+},
+{
+"sid": "Y021",
+"ad": "Arkas Sanat Merkezi",
+"il": "İzmir",
+"tur": "Müze",
+"zaman": "2026-12-18T07:27",
+"bitti": "2026-12-18T07:44:00Z",
+"dosya": "gz008"
+},
+{
+"sid": "EFS03",
+"ad": "Efes Deneyim Müzesi",
+"il": "İzmir",
+"tur": "Müze",
+"zaman": "2026-12-18T07:27",
+"bitti": "2026-12-18T07:44:00Z",
+"dosya": "gz008"
+},
+{
+"sid": "Y371",
+"ad": "Ege Üniversitesi Tabiat Tarihi Müzesi",
+"il": "İzmir",
+"tur": "Müze",
+"zaman": "2026-12-18T07:27",
+"bitti": "2026-12-18T07:44:00Z",
+"dosya": "gz008"
+},
+{
+"sid": "Y391",
+"ad": "Key Museum (Klasik Otomobil Müzesi)",
+"il": "İzmir",
+"tur": "Müze",
+"zaman": "2026-12-18T07:27",
+"bitti": "2026-12-18T07:44:00Z",
+"dosya": "gz008"
+},
+{
+"sid": "Y1662",
+"ad": "Radyo ve Demokrasi Müzesi",
+"il": "İzmir",
+"tur": "Müze",
+"zaman": "2026-12-18T07:27",
+"bitti": "2026-12-18T07:44:00Z",
+"dosya": "gz008"
+},
+{
+"sid": "Y024",
+"ad": "Çamlık Buharlı Lokomotif Müzesi",
+"il": "İzmir",
+"tur": "Müze",
+"zaman": "2026-12-18T07:27",
+"bitti": "2026-12-18T07:44:00Z",
+"dosya": "gz008"
 }
 ],
 "zaman_kagidi_kuyruk": [],
