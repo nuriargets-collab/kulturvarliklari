@@ -184,7 +184,7 @@ IBC02 | Birgi Çakırağa Konağı | Ödemiş/İzmir | Müze | Osmanlı |  | 38.
 ICM01 | Çeşme Müzesi | Çeşme/İzmir | Müze | Osmanlı |  | 38.32,26.30 | Çeşme Müzesi, 16.
 IKZ01 | Klazomenai Örenyeri | Urla/İzmir | Ören Yeri | Arkaik |  | 38.36,26.77 | Klazomenai, Urla'nın kıyısında, bugün Karantina Adası olarak bilinen adacık ile karşısındaki kıyıda kurulmuş bir İon kentidir.
 IME01 | Metropolis Örenyeri | Torbalı/İzmir | Ören Yeri | Helenistik / Roma |  | 38.12,27.32 | Metropolis, Torbalı yakınlarında, Küçük Menderes ovasına bakan bir tepede kurulmuş ve adı 'Ana Tanrıça'nın kenti' anlamına gelen bir antik kenttir.
-IRE01 | İzmir Resim Heykel Müzesi | Konak/İzmir | Müze | Cumhuriyet / Çağdaş |  | 38.44,27.15 | İzmir Resim ve Heykel Müzesi, Ege'nin bu kültür ve sanat şehrinde, Türk resim ve heykel sanatının gelişimini izleme olanağı sunar.
+IRE01 | İzmir Resim Heykel Müzesi | Konak/İzmir | Müze | Cumhuriyet / Çağdaş |  | 38.44,27.15 | İzmir Resim ve Heykel Müzesi, Türk resim ve heykel sanatının gelişimini izleme olanağı sunan bir devlet müzesidir.
 ITK01 | İzmir Kültür Sanat Fabrikası | Konak/İzmir | Müze | Cumhuriyet / Çağdaş |  | 38.44,27.15 | İzmir Kültür Sanat Fabrikası, şehrin sanayi mirasına ait tarihi bir yapının yeniden işlevlendirilmesiyle oluşturulmuş bir kültür ve sanat merkezidir.
 ITM01 | Tire Müzesi | Tire/İzmir | Müze | Çok Dönemli |  | 38.09,27.73 | Tire Müzesi, Küçük Menderes ovasının bereketli topraklarında, Aydınoğulları ve erken Osmanlı döneminde önemli bir kültür ve ticaret merkezi olan…
 IZA02 | İzmir Arkeoloji Müzesi | Konak/İzmir | Müze | Çok Dönemli |  | 38.41,27.13 | İzmir Arkeoloji Müzesi, Konak'ta, İon kentlerinin ve Ege kıyısındaki antik yerleşimlerin zengin mirasını bir araya getiren köklü bir müzedir.
@@ -300,7 +300,7 @@ ENK02 | El Nazar Kilisesi | Göreme/Nevşehir | Dini Yapı | Bizans (10. yy) | 1
 HCB01 | Hacıbektaş Müzesi | Hacıbektaş/Nevşehir | Müze | Selçuklu / Osmanlı |  | 38.94,34.56 | Hacıbektaş Müzesi, 13.
 MAZ02 | Mazı Yeraltı Şehri | Ürgüp/Nevşehir | Yeraltı Şehri | Bizans |  | 38.47,34.84 | Mazı Yeraltı Şehri, Ürgüp'e bağlı Mazı köyünde yer alan ve Kapadokya'nın daha az kalabalık yeraltı şehirlerinden biridir.
 NGK02 | Gülşehir-St.Jean Kilisesi | Gülşehir/Nevşehir | Dini Yapı | Bizans (13. yy) |  | 38.74,34.63 | Gülşehir St.
-NHA01 | Nevşehir Hacıbektaş Atatürk Evi Müzesi | Hacıbektaş/Nevşehir | Müze | Cumhuriyet |  | 38.94,34.56 | Hacıbektaş Atatürk Evi Müzesi, Atatürk'ün Kurtuluş Savaşı öncesinde, 1919'da Sivas Kongresi'nin ardından Hacıbektaş'a yaptığı ziyarette konakladığı…
+NHA01 | Nevşehir Hacıbektaş Atatürk Evi Müzesi | Hacıbektaş/Nevşehir | Müze | Cumhuriyet |  | 38.94,34.56 | Hacıbektaş Atatürk Evi Müzesi, Nevşehir'in Hacıbektaş ilçesinde, Mustafa Kemal'in Milli Mücadele yıllarında, Aralık 1919'da Erzurum ve Sivas…
 NHC01 | Nevşehir Hacıbektaş Arkeoloji ve Etnografya Müzesi | Hacıbektaş/Nevşehir | Müze | Çok Dönemli |  | 38.94,34.56 | Hacıbektaş Arkeoloji ve Etnografya Müzesi, Hacıbektaş ilçesi ve çevresinden gelen arkeolojik buluntular ile yöre kültürünü yansıtan etnografik…
 NVM01 | Nevşehir Müzesi | Merkez/Nevşehir | Müze | Çok Dönemli |  | 38.63,34.73 | Nevşehir Müzesi, Kapadokya bölgesinin tarih öncesinden Osmanlı dönemine uzanan geçmişini tanıtan modern bir müzedir.
 NVT01 | Tatlarin Yeraltı Şehri | Acıgöl/Nevşehir | Yeraltı Şehri | Bizans |  | 38.63,34.46 | Tatlarin Yeraltı Şehri, Acıgöl ilçesine bağlı Tatlarin kasabasında yer alır.
@@ -508,7 +508,7 @@ Y043 | Yedikule Hisarı | Fatih/İstanbul | Kale & Tarihi Yapı | Bizans / Osman
 Y045 | Binbirdirek Sarnıcı | Fatih/İstanbul | Kale & Tarihi Yapı | Bizans |  | 41.01,28.97 | Binbirdirek Sarnıcı, Sultanahmet'te 4.
 Y046 | Şerefiye Sarnıcı | Fatih/İstanbul | Kale & Tarihi Yapı | Bizans |  | 41.01,28.97 | Şerefiye (Theodosius) Sarnıcı, Sultanahmet'te 5.
 Y047 | Panorama 1453 Tarih Müzesi | Zeytinburnu/İstanbul | Müze | Osmanlı |  | 41.02,28.92 | Panorama 1453 Tarih Müzesi, Topkapı'da surların hemen dibindeki Topkapı Kültür Parkı'nda, 1453 İstanbul kuşatmasının son anını 360 derecelik dev…
-Y048 | Masumiyet Müzesi | Beyoğlu/İstanbul | Müze | Günümüz |  | 41.03,28.98 | Masumiyet Müzesi, Çukurcuma'da Orhan Pamuk'un aynı adlı romanından yola çıkarak kurduğu, 2012'de açılan bir müzedir.
+Y048 | Masumiyet Müzesi | Beyoğlu/İstanbul | Müze | Günümüz |  | 41.03,28.98 | Masumiyet Müzesi, Beyoğlu'nun antikacılarıyla bilinen Çukurcuma semtinde, Orhan Pamuk'un 2008'de yayımlanan aynı adlı romanından yola çıkarak…
 Y049 | Arter | Beyoğlu/İstanbul | Müze | Günümüz |  | 41.04,28.98 | Arter, Vehbi Koç Vakfı'nın çağdaş sanat kurumudur.
 Y050 | Salt Galata | Beyoğlu/İstanbul | Müze | Osmanlı / Günümüz |  | 41.02,28.97 | SALT Galata, Karaköy'de Bankalar Caddesi üzerinde, mimar Alexandre Vallaury'nin tasarladığı ve 1892'den 1999'a kadar Osmanlı Bankası'nın genel…
 Y051 | İstanbul Deniz Müzesi | Beşiktaş/İstanbul | Müze | Osmanlı / Cumhuriyet |  | 41.04,29.01 | İstanbul Deniz Müzesi, Beşiktaş iskelesinin yanında Deniz Kuvvetleri'ne bağlı, Türkiye'nin en büyük denizcilik müzesidir.
@@ -526,7 +526,7 @@ Y062 | Kandilli Deprem Müzesi | Üsküdar/İstanbul | Müze | Cumhuriyet |  | 4
 Y063 | Türk Vakıf Hat Sanatları Müzesi | Fatih/İstanbul | Müze | Osmanlı |  | 41.01,28.96 | Türk Vakıf Hat Sanatları Müzesi, İstanbul'da Beyazıt Meydanı'nda, II.
 Y064 | Türkiye İş Bankası Müzesi | Fatih/İstanbul | Müze | Cumhuriyet |  | 41.02,28.97 | Türkiye İş Bankası Müzesi, Eminönü Bahçekapı'da bankanın tarihi binasında, Cumhuriyet'in ilk yıllarındaki ekonomik bağımsızlık mücadelesini anlatır.
 Y065 | Beyazıt Hamam Kültürü Müzesi | Fatih/İstanbul | Müze | Osmanlı |  | 41.01,28.96 | Beyazıt Hamam Kültürü Müzesi, İstanbul'un Beyazıt semtinde, Ordu Caddesi üzerinde, II.
-Y066 | Atatürk Müzesi (Şişli) | Şişli/İstanbul | Müze | Cumhuriyet |  | 41.06,28.99 | Şişli'deki Atatürk Müzesi, Mustafa Kemal'in 1918–1919'da İstanbul'dayken annesi ve kız kardeşiyle yaşadığı üç katlı evdir.
+Y066 | Atatürk Müzesi (Şişli) | Şişli/İstanbul | Müze | Cumhuriyet |  | 41.06,28.99 | Şişli'deki Atatürk Müzesi, Halaskargazi Caddesi üzerinde, 1908'de yapılmış üç katlı bir evdir.
 Y067 | Yahya Kemal Müzesi | Fatih/İstanbul | Müze | Cumhuriyet |  | 41.01,28.97 | Yahya Kemal Müzesi, Beyazıt'ta Çarşıkapı'daki tarihî bir medrese yapısında, şair ve diplomat Yahya Kemal Beyatlı'nın hayatını ve eserlerini tanıtır.
 Y068 | Sait Faik Abasıyanık Müzesi | Adalar/İstanbul | Müze | Cumhuriyet |  | 40.88,29.07 | Sait Faik Abasıyanık Müzesi, Burgaz Adası'nda öykücünün annesiyle yaşadığı ahşap köşktür.
 Y069 | İsmet İnönü Evi Müzesi | Adalar/İstanbul | Müze | Cumhuriyet |  | 40.88,29.09 | İsmet İnönü Evi Müzesi, Heybeliada'da, Refah Şehitleri Caddesi üzerindeki neoklasik üslupta kâgir bir köşktür.
@@ -558,7 +558,7 @@ Y095 | Cumalıkızık Köyü | Yıldırım/Bursa | Kale & Tarihi Yapı | Osmanl�
 Y096 | Muradiye Külliyesi | Osmangazi/Bursa | Dini Yapı | Osmanlı |  | 40.19,29.05 | Muradiye Külliyesi, Bursa'da II.
 Y097 | Odunpazarı Modern Müze | Odunpazarı/Eskişehir | Müze | Günümüz |  | 39.76,30.52 | Odunpazarı Modern Müze (OMM), Eskişehir'in tarihi Odunpazarı evlerinin arasında, Japon mimar Kengo Kuma'nın üst üste yığılmış ahşap kutuları andıran…
 Y098 | Çağdaş Cam Sanatları Müzesi | Odunpazarı/Eskişehir | Müze | Günümüz |  | 39.77,30.52 | Çağdaş Cam Sanatları Müzesi, Eskişehir'in tarihi Odunpazarı semtinde, Eskişehir Büyükşehir Belediyesi, Anadolu Üniversitesi ve Cam Dostları…
-Y099 | Lületaşı Müzesi | Odunpazarı/Eskişehir | Müze | Osmanlı / Günümüz |  | 39.76,30.52 | Lületaşı Müzesi, Eskişehir Odunpazarı'nda, dünyada en çok bu bölgede çıkarılan beyaz, yumuşak lületaşından (deniz köpüğü) yapılmış el sanatlarını…
+Y099 | Lületaşı Müzesi | Odunpazarı/Eskişehir | Müze | Osmanlı / Günümüz |  | 39.76,30.52 | Lületaşı Müzesi, Eskişehir Odunpazarı'nda, 16.
 Y100 | Yılmaz Büyükerşen Balmumu Heykeller Müzesi | Odunpazarı/Eskişehir | Müze | Günümüz |  | 39.77,30.52 | Yılmaz Büyükerşen Balmumu Heykeller Müzesi, Eskişehir'in Odunpazarı ilçesinde, Atatürk Bulvarı üzerindeki Büyükşehir Belediyesi müzeler…
 Y101 | Eskişehir Kurtuluş Müzesi | Odunpazarı/Eskişehir | Müze | Cumhuriyet |  | 39.76,30.52 | Eskişehir Kurtuluş Müzesi, Odunpazarı'nda Eskişehir Büyükşehir Belediyesi tarafından kurulan ve 29 Ekim 2016'da açılan bir Kurtuluş Savaşı…
 Y102 | Devrim Arabaları Müzesi | Tepebaşı/Eskişehir | Müze | Cumhuriyet |  | 39.78,30.51 | Devrim Arabaları Müzesi, Eskişehir'de TÜRASAŞ (eski TÜLOMSAŞ) yerleşkesinde, 1961'de yalnızca 129 günde üretilen ilk yerli otomobil "Devrim"in…
@@ -583,7 +583,7 @@ Y122 | Tyana Antik Kenti ve Roma Havuzu (Kemerhisar) | Bor/Niğde | Ören Yeri |
 Y123 | Cacabey Medresesi | Merkez/Kırşehir | Dini Yapı | Selçuklu |  | 39.15,34.16 | Cacabey Medresesi, Kırşehir merkezinde 1272'de Selçuklu emiri Nureddin Cebrail bin Caca Bey tarafından gökbilim (astronomi) eğitimi için…
 Y124 | Elaiussa Sebaste Antik Kenti | Erdemli/Mersin | Ören Yeri | Roma |  | 36.48,34.17 | Elaiussa Sebaste, Mersin Erdemli'de Ayaş kıyısında, bir zamanlar adacık olan yarımada üzerinde kurulmuş zengin bir Roma liman kentiydi.
 Y126 | Korykos ve Kızkalesi | Erdemli/Mersin | Kale & Tarihi Yapı | Roma / Ortaçağ |  | 36.47,34.15 | Korykos, Erdemli'nin Kızkalesi beldesinde antik bir liman kentiydi.
-Y127 | Olba Antik Kenti | Silifke/Mersin | Ören Yeri | Helenistik / Roma |  | 36.58,33.97 | Olba, Silifke'nin kuzeyinde Uğuralanı köyünde, Helenistik dönemde Zeus rahip-krallarının yönettiği Olba devletinin merkeziydi.
+Y127 | Olba Antik Kenti | Silifke/Mersin | Ören Yeri | Helenistik / Roma |  | 36.58,33.97 | Olba, Silifke'nin yaklaşık 30 kilometre kuzeyinde, Uzuncaburç'un 4 kilometre doğusunda, Ura olarak da bilinen Ören mevkiinde yer alan antik…
 Y128 | Soli Pompeiopolis Antik Kenti | Mezitli/Mersin | Ören Yeri | Helenistik / Roma |  | 36.74,34.54 | Soli Pompeiopolis, Mersin Mezitli'de sahile yakın bir antik kenttir.
 Y129 | Adamkayalar | Silifke/Mersin | Ören Yeri | Roma |  | 36.48,34.12 | Adamkayalar, Silifke–Erdemli arasında Şeytan Deresi kanyonunun dik kayalıklarına oyulmuş, Roma dönemine ait bir grup insan kabartmasıdır.
 Y130 | Kelenderis Antik Kenti | Aydıncık/Mersin | Ören Yeri | Roma |  | 36.14,33.32 | Kelenderis, Mersin'in Aydıncık ilçesinde, antik kaynaklara göre Kıbrıslılar tarafından kurulmuş bir liman kentidir.
@@ -592,7 +592,7 @@ Y133 | Yumuktepe Höyüğü | Toroslar/Mersin | Ören Yeri | Neolitik – Ortaç
 Y134 | Tarsus Gözlükule | Tarsus/Mersin | Ören Yeri | Tunç Çağı – Roma |  | 36.91,34.89 | Gözlükule, Tarsus'un güneybatısında bugün park olarak düzenlenmiş, Neolitik'ten Roma dönemine uzanan katmanları olan bir höyüktür.
 Y135 | Tarsus Kleopatra Kapısı ve Antik Yol | Tarsus/Mersin | Ören Yeri | Roma |  | 36.91,34.89 | Kleopatra Kapısı, Tarsus'un girişinde Roma dönemine ait bir kent kapısıdır; adını, Marcus Antonius ile buluşmak için Tarsus'a gelen Mısır Kraliçesi…
 Y136 | Yılankale | Ceyhan/Adana | Kale & Tarihi Yapı | Kilikya Ermeni Krallığı |  | 37.02,35.76 | Yılankale, Adana'nın Ceyhan ilçesinde Ceyhan Nehri ovasına hâkim kayalık bir tepede, 12–13.
-Y137 | Misis (Mopsuestia) Antik Kenti | Yüreğir/Adana | Ören Yeri | Roma / Bizans |  | 36.96,35.62 | Misis (Mopsuestia), Adana Yüreğir'de Ceyhan Nehri kıyısında, İpek Yolu üzerinde kurulmuş bir antik kenttir.
+Y137 | Misis (Mopsuestia) Antik Kenti | Yüreğir/Adana | Ören Yeri | Roma / Bizans |  | 36.96,35.62 | Misis (Mopsuestia), Adana'nın yaklaşık 27 kilometre doğusunda, Yüreğir'e bağlı Yakapınar'da, Ceyhan Nehri kıyısında kurulmuş bir antik kenttir.
 Y139 | Magarsus Antik Kenti | Karataş/Adana | Ören Yeri | Helenistik / Roma |  | 36.54,35.35 | Magarsus, Adana Karataş'ta Ceyhan Nehri'nin eski ağzında, denize bakan bir tepe üzerinde kurulmuş antik kenttir.
 Y140 | Ayas (Yumurtalık) Kalesi | Yumurtalık/Adana | Kale & Tarihi Yapı | Ortaçağ |  | 36.77,35.79 | Ayas, bugünkü Yumurtalık'ta, antik Aigeai kentinin yerinde kurulmuş, Ortaçağ'da Kilikya Ermeni Krallığı'nın en önemli limanıydı; Marco Polo da Doğu…
 Y141 | Varda Köprüsü | Karaisalı/Adana | Kale & Tarihi Yapı | Cumhuriyet öncesi (1912) |  | 37.24,34.98 | Varda Köprüsü, Adana Karaisalı'da Hacıkırı köyü yakınında, Bağdat Demiryolu için Alman mühendislerce 1912'de tamamlanmış taş kemerli bir demiryolu…
@@ -606,11 +606,11 @@ Y148 | Ashab-ı Kehf Külliyesi | Afşin/Kahramanmaraş | Dini Yapı | Selçuklu
 Y150 | Selge Antik Kenti | Manavgat/Antalya | Ören Yeri | Helenistik / Roma |  | 37.23,31.13 | Selge, Antalya'nın Manavgat ilçesinde, Köprülü Kanyon Milli Parkı içinde, Toros Dağları'nın yaklaşık 1.000 metre yüksekliğindeki bir platosunda…
 Y151 | Seleukeia (Pamfilya) Antik Kenti | Manavgat/Antalya | Ören Yeri | Helenistik / Roma |  | 36.87,31.48 | Seleukeia, Manavgat'ın kuzeyinde Şihlar köyü yakınında, çam ormanları içinde saklı bir Pamfilya kentidir.
 Y152 | Sillyon Antik Kenti | Serik/Antalya | Ören Yeri | Helenistik / Roma |  | 36.99,30.99 | Sillyon, Antalya'nın Serik ilçesine bağlı Yanköy mahallesinde, antik Pamfilya bölgesinde kurulmuş bir kenttir.
-Y153 | Iotape Antik Kenti | Alanya/Antalya | Ören Yeri | Roma |  | 36.32,32.23 | Iotape, Alanya ile Gazipaşa arasında, denize uzanan küçük bir burun üzerinde kurulmuş Roma dönemi liman kentidir.
+Y153 | Iotape Antik Kenti | Alanya/Antalya | Ören Yeri | Roma |  | 36.32,32.23 | Iotape, Alanya'nın yaklaşık 33 kilometre doğusunda, Gazipaşa yolunda, denize uzanan küçük bir burun üzerinde kurulmuş Roma dönemi liman kentidir.
 Y154 | Selinus Antik Kenti | Gazipaşa/Antalya | Ören Yeri | Roma |  | 36.26,32.28 | Selinus, Gazipaşa'da Hacımusa Çayı'nın denize döküldüğü yerde kurulmuş bir antik kenttir.
 Y155 | Antiokheia ad Cragum Antik Kenti | Gazipaşa/Antalya | Ören Yeri | Roma |  | 36.16,32.42 | Antiokheia ad Cragum, Gazipaşa'nın Güneyköy mahallesinde, denize dik inen yamaçlarda kurulmuş bir Dağlık Kilikya kentidir.
 Y156 | Aperlai Antik Kenti | Kaş/Antalya | Ören Yeri | Likya / Roma |  | 36.16,29.78 | Aperlai, Kaş ile Kekova arasında Sıçak Yarımadası'nın koyunda kurulmuş bir Likya liman kentidir.
-Y157 | Teimiussa Antik Kenti | Demre/Antalya | Ören Yeri | Likya |  | 36.20,29.85 | Teimiussa, Kekova'da Üçağız köyünün hemen kenarında, kıyı boyunca sıralanan Likya lahitleriyle ünlü küçük bir antik yerleşimdir.
+Y157 | Teimiussa Antik Kenti | Demre/Antalya | Ören Yeri | Likya |  | 36.20,29.85 | Teimiussa, Antalya'nın Kekova bölgesinde, Üçağız köyünün hemen doğusunda, Kekova Adası'na bakan korunaklı bir koyda kurulmuş küçük bir Likya…
 Y158 | Kyaneai Antik Kenti | Demre/Antalya | Ören Yeri | Likya / Roma |  | 36.25,29.82 | Kyaneai, Kaş ile Demre arasında Yavu köyü yakınında, ormanlık bir tepe üzerinde kurulmuş bir Likya kentidir.
 Y159 | Sura Antik Kenti | Demre/Antalya | Ören Yeri | Likya |  | 36.24,29.94 | Sura, Demre yakınında, Myra'nın limanı Andriake'ye bakan tepede kurulmuş küçük bir Likya yerleşimidir.
 Y160 | Apollonia (Likya) Antik Kenti | Kaş/Antalya | Ören Yeri | Likya |  | 36.19,29.76 | Apollonia, Kaş'a bağlı Sahilkılınçlı (Kılınçlı) köyünde, Kekova'ya bakan bir tepede kurulmuş bir Likya kentidir.
@@ -626,7 +626,7 @@ Y170 | Balbura Antik Kenti | Altınyayla/Burdur | Ören Yeri | Roma |  | 36.95,2
 Y171 | Hacılar Höyük | Merkez/Burdur | Ören Yeri | Neolitik / Kalkolitik |  | 37.58,30.08 | Hacılar Höyük, Burdur'un 26 km güneybatısında, MÖ 7.
 Y172 | Oinoanda Antik Kenti | Seydikemer/Muğla | Ören Yeri | Likya / Roma |  | 36.81,29.55 | Oinoanda, Fethiye Seydikemer'in kuzeyinde, Ksanthos vadisinin yukarısında yüksek bir sırtta kurulmuş bir Likya kentidir.
 Y173 | Kadyanda Antik Kenti | Fethiye/Muğla | Ören Yeri | Likya / Roma |  | 36.72,29.24 | Kadyanda, Fethiye'nin Üzümlü köyü üzerindeki çam ormanlarıyla kaplı bir dağ sırtında kurulmuş bir Likya kentidir.
-Y175 | Amos Antik Kenti | Marmaris/Muğla | Ören Yeri | Helenistik |  | 36.76,28.27 | Amos, Marmaris'in Turunç beldesi yakınında, Kumlubük koyuna bakan bir tepe üzerinde kurulmuş Helenistik bir Karya kentidir.
+Y175 | Amos Antik Kenti | Marmaris/Muğla | Ören Yeri | Helenistik |  | 36.76,28.27 | Amos, Marmaris'in Turunç beldesinin yaklaşık 2 kilometre güneyinde, Kumlubük koyuna bakan 102 metre yükseklikteki Asarcık burnunda kurulmuş…
 Y176 | Loryma Antik Kenti | Marmaris/Muğla | Ören Yeri | Helenistik |  | 36.57,28.02 | Loryma, Marmaris'in Bozburun Yarımadası'nın güney ucunda, Bozukkale koyuna hâkim bir sırtta yer alan Helenistik dönem kalesidir.
 Y178 | Sidyma Antik Kenti | Seydikemer/Muğla | Ören Yeri | Likya / Roma |  | 36.41,29.19 | Sidyma, Fethiye Seydikemer'de Dodurga köyünün içinde ve çevresinde yer alan bir Likya kentidir.
 Y182 | Myndos Antik Kenti | Bodrum/Muğla | Ören Yeri | Helenistik |  | 37.05,27.23 | Myndos, Bodrum Gümüşlük'te Karya hükümdarı Mausolos'un kurdurduğu bir liman kentidir.
@@ -650,7 +650,7 @@ Y205 | Vize Ayasofya (Gazi Süleyman Paşa) Camii | Vize/Kırklareli | Dini Yap�
 Y206 | Dupnisa Mağarası | Demirköy/Kırklareli | Doğal Alan | Doğal Alan |  | 41.86,27.56 | Dupnisa Mağarası, Kırklareli'nin Demirköy ilçesinde, Sarpdere köyü yakınında, Istranca (Yıldız) Dağları'nın ormanları içindedir.
 Y207 | Namık Kemal Evi Müzesi | Merkez/Tekirdağ | Müze | Osmanlı |  | 40.98,27.52 | Namık Kemal Evi Müzesi, Tekirdağ'da "Vatan Şairi" Namık Kemal'in doğduğu evin yerinde yeniden inşa edilmiş, 1993'te açılmış bir müzedir.
 Y208 | Justinianus (Beşköprü) Köprüsü | Serdivan/Sakarya | Kale & Tarihi Yapı | Bizans |  | 40.74,30.37 | Justinianus Köprüsü (Beşköprü), Sakarya'da Bizans İmparatoru I.
-Y209 | Prusias ad Hypium (Konuralp) Antik Kenti | Merkez/Düzce | Ören Yeri | Roma |  | 40.91,31.15 | Prusias ad Hypium, Düzce'nin Konuralp beldesinde antik Bithynia'nın önemli kentlerinden biridir.
+Y209 | Prusias ad Hypium (Konuralp) Antik Kenti | Merkez/Düzce | Ören Yeri | Roma |  | 40.91,31.15 | Prusias ad Hypium, Düzce'nin yaklaşık 8 kilometre kuzeyinde, Konuralp beldesinde yer alan antik Bithynia'nın önemli kentlerinden biridir.
 Y211 | Amasra Kalesi | Amasra/Bartın | Kale & Tarihi Yapı | Bizans / Ceneviz |  | 41.75,32.39 | Amasra Kalesi, Bartın Amasra'da iki koy arasındaki yarımada ve Boztepe adası üzerinde yükselen, Roma ve Bizans dönemlerinde yapılıp Cenevizliler…
 Y212 | Seka Kâğıt Müzesi | İzmit/Kocaeli | Müze | Cumhuriyet |  | 40.76,29.91 | SEKA Kâğıt Müzesi, İzmit'te Türkiye'nin ilk kâğıt fabrikası SEKA'nın 1934'te kurulan tesislerinde açılmış bir endüstri mirası müzesidir.
 Y213 | Bandırma Vapuru Gemi Müzesi | İlkadım/Samsun | Müze | Cumhuriyet |  | 41.27,36.37 | Bandırma Vapuru Gemi Müzesi, Samsun'da Mustafa Kemal'i 19 Mayıs 1919'da İstanbul'dan Samsun'a getiren geminin aslına uygun olarak yeniden yapılmış…
@@ -692,7 +692,7 @@ Y253 | Cinci Hanı | Safranbolu/Karabük | Kale & Tarihi Yapı | Osmanlı |  | 4
 Y254 | Yörük Köyü | Safranbolu/Karabük | Kale & Tarihi Yapı | Osmanlı |  | 41.22,32.80 | Yörük Köyü, Safranbolu'ya 11 km uzaklıkta, geleneksel ahşap ve taş evleri bozulmadan korunmuş, UNESCO Dünya Mirası Safranbolu'nun tamamlayıcısı…
 Y255 | Şirince Köyü | Selçuk/İzmir | Kale & Tarihi Yapı | Osmanlı |  | 37.94,27.43 | Şirince, Selçuk'a 8 km uzaklıkta, Efes'e yakın tepelerde, 19.
 Y256 | Kemaliye (Eğin) Tarihi Kenti | Kemaliye/Erzincan | Kale & Tarihi Yapı | Osmanlı |  | 39.26,38.49 | Kemaliye (eski adıyla Eğin), Erzincan'da Fırat Nehri'nin derin kanyonuna bakan yamaçlara kurulmuş, Osmanlı dönemi ahşap konaklarıyla ünlü bir…
-Y258 | Üç Kümbetler | Yakutiye/Erzurum | Dini Yapı | Saltuklu |  | 39.90,41.28 | Üç Kümbetler, Erzurum'da Çifte Minareli Medrese'nin güneyinde, 12–14.
+Y258 | Üç Kümbetler | Yakutiye/Erzurum | Dini Yapı | Saltuklu |  | 39.90,41.28 | Üç Kümbetler, Erzurum'da Çifte Minareli Medrese'nin yaklaşık 300 metre güneyinde, Tebriz Kapı yakınında yer alan, 12.
 Y260 | Malabadi Köprüsü | Silvan/Diyarbakır | Kale & Tarihi Yapı | Artuklu |  | 38.15,41.20 | Malabadi Köprüsü, Diyarbakır Silvan yakınında Batman Çayı üzerinde, Artuklular döneminde 1147'de yapılmış tek kemerli bir taş köprüdür.
 Y261 | Havariler (Kümbet) Camii | Merkez/Kars | Dini Yapı | Bagratlı / Osmanlı |  | 40.61,43.09 | Havariler Kilisesi (Kümbet Camii), Kars Kalesi'nin eteğinde, 10.
 Y262 | Giresun Kalesi | Merkez/Giresun | Kale & Tarihi Yapı | Pontus / Bizans |  | 40.92,38.39 | Giresun Kalesi, Giresun'un kuzeyinde denize uzanan yarımadanın tepesinde, MÖ 2.
@@ -786,7 +786,7 @@ Y370 | Tayfun Talipoğlu Daktilo Müzesi | Odunpazarı/Eskişehir | Müze | Gün
 Y371 | Ege Üniversitesi Tabiat Tarihi Müzesi | Bornova/İzmir | Müze | Doğa Tarihi |  | 38.46,27.23 | Ege Üniversitesi Tabiat Tarihi Müzesi, İzmir'in Bornova ilçesindeki üniversite kampüsünde, Fen Fakültesi'nin yanında yer alan bir doğa tarihi…
 Y372 | İskenderun Deniz Müzesi | İskenderun/Hatay | Müze | Denizcilik |  | 36.59,36.16 | İskenderun Deniz Müzesi, Hatay'ın İskenderun ilçesinde, sahile paralel uzanan Atatürk Bulvarı üzerindedir.
 Y373 | Ali Demirsoy Doğal Tarih Müzesi | Kemaliye/Erzincan | Müze | Doğa Tarihi |  | 39.26,38.50 | Ali Demirsoy Doğa Tarihi Müzesi, Erzincan'ın Kemaliye ilçesinde, Erzincan Binali Yıldırım Üniversitesi'ne bağlı Kemaliye Hacı Ali Akın Meslek…
-Y374 | Sarıhan Kervansarayı | Nevşehir/Nevşehir | Kale & Tarihi Yapı | Selçuklu |  | 38.71,34.91 | Sarıhan, Avanos'un 5 km güneydoğusunda, Damsa vadisinde, II.
+Y374 | Sarıhan Kervansarayı | Nevşehir/Nevşehir | Kale & Tarihi Yapı | Selçuklu |  | 38.71,34.91 | Sarıhan, Nevşehir'in Avanos ilçesinin yaklaşık 6 kilometre doğusunda, Kayseri yolu üzerinde, Kızılırmak'ın güneyindeki Damsa Çayı vadisinde yer…
 Y375 | Demirköy Dökümhanesi | Demirköy/Kırklareli | Ören Yeri | Osmanlı |  | 41.82,27.81 | Demirköy Dökümhanesi, Kırklareli'nin Demirköy ilçesinde, Istranca ormanları içinde yer alan ve Osmanlı'nın top güllesi ile demir ürünleri ürettiği…
 Y376 | Sebastopolis Antik Kenti | Sulusaray/Tokat | Ören Yeri | Roma |  | 40.00,36.08 | Sebastopolis, Tokat'ın Sulusaray ilçe merkezinde yer alan ve Roma döneminde Pontus'un önemli kentlerinden biri olan antik kenttir.
 Y378 | Fasıllar Anıtı | Beyşehir/Konya | Ören Yeri | Hitit |  | 37.66,31.90 | Fasıllar Anıtı, Beyşehir'in Fasıllar köyünde, yamaçta yatık hâlde duran yaklaşık 7,4 metre uzunluğunda dev bir Hitit kabartmalı taş anıttır.
@@ -795,7 +795,7 @@ Y380 | Alarahan | Alanya/Antalya | Kale & Tarihi Yapı | Selçuklu |  | 36.69,31
 Y382 | Fenerbahçe Müzesi | Kadıköy/İstanbul | Müze | Cumhuriyet |  | 40.99,29.04 | Fenerbahçe Müzesi, İstanbul Kadıköy'deki Şükrü Saracoğlu Stadyumu'nun içinde yer alan bir spor müzesidir ve 2005 yılında açılmıştır.
 Y383 | Yıldız Porselen Fabrikası | Beşiktaş/İstanbul | Müze | Osmanlı |  | 41.05,29.02 | Yıldız Çini ve Porselen Fabrikası, Sultan II.
 Y385 | Alagöz Karargâh Müzesi | Polatlı/Ankara | Müze | Kurtuluş Savaşı |  | 39.75,32.48 | Alagöz Karargâh Müzesi, Ankara ile Polatlı arasındaki Alagöz köyünde, Türkoğlu Ali Ağa'ya ait iki katlı sade bir çiftlik evidir.
-Y386 | Latife Hanım Köşkü Anı Evi | İzmir/İzmir | Müze | Cumhuriyet |  | 38.46,27.11 | Latife Hanım Köşkü Anı Evi, Karşıyaka'da Latife Hanım'ın ailesi Uşakizadelere ait yazlık köşktür; Atatürk'ün annesi Zübeyde Hanım son günlerini…
+Y386 | Latife Hanım Köşkü Anı Evi | İzmir/İzmir | Müze | Cumhuriyet |  | 38.46,27.11 | Latife Hanım Köşkü Anı Evi, İzmir'in Karşıyaka ilçesinde, Karşıyaka İstasyonu yakınında yer alan, 19.
 Y387 | Jandarma Müzesi | Çankaya/Ankara | Müze | Osmanlı / Cumhuriyet |  | 39.84,32.75 | Jandarma Müzesi, Ankara'nın Çankaya ilçesine bağlı Ahlatlıbel'de, Jandarma ve Sahil Güvenlik Akademisi yerleşkesinde yer alır ve 21 Kasım…
 Y388 | Altınköy Açık Hava Müzesi | Altındağ/Ankara | Müze | Anadolu Köy Yaşamı |  | 39.98,32.96 | Altınköy Açık Hava Müzesi, Ankara'nın Altındağ ilçesinde, Altındağ Belediyesi tarafından eski Anadolu köy yaşamını yaşatmak ve gelecek kuşaklara…
 Y389 | Tcdd Malıköy Tren İstasyonu Müzesi | Polatlı/Ankara | Müze | Kurtuluş Savaşı |  | 39.79,32.39 | TCDD Malıköy Tren İstasyonu Müzesi, Polatlı ilçesinde Ankara–Eskişehir demiryolu hattı üzerindeki Malıköy istasyonunda yer alır.
@@ -827,10 +827,10 @@ Y414 | Hakkari Meydan Medresesi | Merkez/Hakkari | Kale & Tarihi Yapı | Osmanl�
 Y415 | Siirt Ulu Camii | Merkez/Siirt | Dini Yapı | Selçuklu |  | 37.93,41.94 | Siirt Ulu Camii, kentin tarihi merkezinde, Anadolu'daki en eski Selçuklu dönemi camilerinden biridir.
 Y416 | Cizre Kırmızı Medrese | Cizre/Şırnak | Kale & Tarihi Yapı | Ortaçağ |  | 37.33,42.20 | Kırmızı Medrese (Medreseya Sor), Şırnak'ın Cizre ilçesinde, Dicle Nehri yakınındaki tarihi kent merkezinde yer alan bir medrese ve cami külliyesidir.
 Y417 | Yürüyen Köşk | Merkez/Yalova | Müze | Cumhuriyet |  | 40.66,29.28 | Yürüyen Köşk, Yalova'da Millet Çiftliği içinde yer alan ve Atatürk'ün isteğiyle 1929'da yaklaşık üç hafta gibi kısa bir sürede yapılan iki katlı bir…
-JOL01 | Ölüdeniz | Fethiye/Muğla | Koy & Plaj | Doğal Alan |  | 36.55,29.12 | Ölüdeniz, Fethiye'nin güneyinde, dar bir boğazla denize bağlanan sakin lagünü ve uzun Belcekız plajıyla tanınır.
+JOL01 | Ölüdeniz | Fethiye/Muğla | Koy & Plaj | Doğal Alan |  | 36.55,29.12 | Ölüdeniz, Fethiye'nin yaklaşık 15 kilometre güneyinde, dar bir boğazla denize bağlanan sakin lagünü ve uzun Belcekız plajıyla tanınır.
 JPA01 | Patara Plajı | Kaş/Antalya | Koy & Plaj | Doğal Alan |  | 36.26,29.29 | Patara Plajı, yaklaşık 18 kilometreyle Türkiye'nin en uzun kumsallarından biridir.
 JKP01 | Kaputaş Plajı | Kaş/Antalya | Koy & Plaj | Doğal Alan |  | 36.23,29.45 | Kaputaş, Kaş ile Kalkan arasında, derin bir vadinin denize açıldığı noktada yer alan küçük bir koydur.
-JCI01 | Çıralı Plajı | Kemer/Antalya | Koy & Plaj | Doğal Alan |  | 36.41,30.48 | Çıralı, Olympos antik kentine uzanan yaklaşık 3,5 kilometrelik çakıllı bir plajdır.
+JCI01 | Çıralı Plajı | Kemer/Antalya | Koy & Plaj | Doğal Alan |  | 36.41,30.48 | Çıralı, Antalya'nın Kemer ilçesinde, Olympos antik kentine uzanan yaklaşık 3 kilometrelik bir kumsaldır.
 JIZ01 | İztuzu Plajı | Ortaca/Muğla | Koy & Plaj | Doğal Alan |  | 36.78,28.63 | İztuzu, Dalyan Çayı'nın denize döküldüğü yerde, bir yanında Akdeniz bir yanında sazlık delta bulunan yaklaşık 4,5 kilometrelik bir kum şerididir.
 JKL01 | Kleopatra Plajı | Alanya/Antalya | Koy & Plaj | Doğal Alan |  | 36.55,31.99 | Kleopatra Plajı, Alanya Kalesi'nin yükseldiği kayalık yarımadanın batısında uzanan ince kumlu bir sahildir.
 JKO01 | Konyaaltı Plajı | Konyaaltı/Antalya | Koy & Plaj | Doğal Alan |  | 36.86,30.64 | Konyaaltı Plajı, Antalya kent merkezinin batısında yaklaşık 7 kilometre boyunca uzanan çakıllı bir sahildir.
@@ -866,11 +866,11 @@ RSK01 | Sakarya Nehri | Adapazarı/Sakarya | Akarsu | Doğal Alan |  | 40.75,30.
 RKM01 | Karamenderes Çayı | Merkez/Çanakkale | Akarsu | Doğal Alan |  | 39.95,26.22 | Karamenderes, antik adıyla Skamandros, Kaz Dağları'ndan (antik İda Dağı) doğup Troya ovasından geçerek Çanakkale Boğazı'nın girişine yakın Ege'ye…
 RKC01 | Köprüçay | Serik/Antalya | Akarsu | Doğal Alan |  | 36.94,31.17 | Köprüçay, antik adıyla Eurymedon, Toros Dağları'ndan doğup Köprülü Kanyon'u oyarak Pamfilya ovasına inen ve Antalya'nın doğusunda denize dökülen bir…
 RMN01 | Manavgat Irmağı | Manavgat/Antalya | Akarsu | Doğal Alan |  | 36.79,31.44 | Manavgat Irmağı, antik adıyla Melas, Toros Dağları'ndan gelen soğuk ve bol suyuyla Manavgat kentinin içinden geçerek denize dökülür.
-RSY01 | Seyhan Nehri | Seyhan/Adana | Akarsu | Doğal Alan |  | 36.98,35.33 | Seyhan, antik adıyla Saros, Toros Dağları'ndan doğup Adana kentinin ortasından geçerek Çukurova'yı suladıktan sonra Akdeniz'e dökülen bir nehirdir.
+RSY01 | Seyhan Nehri | Seyhan/Adana | Akarsu | Doğal Alan |  | 36.98,35.33 | Seyhan, antik adıyla Saros, Toroslar'ın iç kesimlerinden doğan ve yaklaşık 560 kilometre yol aldıktan sonra Tarsus yakınlarında bir delta…
 RCY01 | Ceyhan Nehri | Yüreğir/Adana | Akarsu | Doğal Alan |  | 36.96,35.63 | Ceyhan Nehri, antik adıyla Pyramos, Kahramanmaraş'ın Elbistan ilçesindeki Pınarbaşı kaynaklarından doğar.
 RAS01 | Asi Nehri | Antakya/Hatay | Akarsu | Doğal Alan |  | 36.20,36.16 | Asi, antik adıyla Orontes, Lübnan'dan doğup Suriye'yi geçtikten sonra Hatay'a giren ve Antakya'nın içinden akarak Samandağ'da Akdeniz'e dökülen bir…
 RGS01 | Göksu Nehri | Silifke/Mersin | Akarsu | Doğal Alan |  | 36.38,33.93 | Göksu, antik adıyla Kalykadnos, Toros Dağları'ndan doğup Mut ve Silifke'den geçerek Akdeniz'e dökülen bir nehirdir.
-RKD01 | Kanlıdere (Pedieos) | Lefkoşa/Lefkoşa | Akarsu | Doğal Alan |  | 35.19,33.36 | Kanlıdere, antik adıyla Pedieos, Kıbrıs'ın en uzun akarsuyudur; Trodos Dağları'ndan doğup Lefkoşa'nın içinden geçer ve Mesarya Ovası'nı aşarak…
+RKD01 | Kanlıdere (Pedieos) | Lefkoşa/Lefkoşa | Akarsu | Doğal Alan |  | 35.19,33.36 | Kanlıdere, antik adıyla Pedieos, yaklaşık 100 kilometrelik uzunluğuyla Kıbrıs'ın en uzun akarsuyudur.
 NJA01 | Saklıkent Kayak Merkezi | Konyaaltı/Antalya | Kayak Merkezi | Doğal Alan |  | 36.86,30.34 | Saklıkent Kayak Merkezi, Antalya'nın yaklaşık 50 kilometre kuzeybatısında, Bakırlı Dağı'nın yamaçlarındadır.
 NJB01 | Ergan Dağı Kayak Merkezi | Merkez/Erzincan | Kayak Merkezi | Doğal Alan |  | 39.68,39.56 | Ergan Dağı Kayak Merkezi, Erzincan kent merkezinin hemen güneyinde yükselen Ergan Dağı'nın yamaçlarındadır.
 NJC01 | Zigana Kayak Merkezi | Torul/Gümüşhane | Kayak Merkezi | Doğal Alan |  | 40.63,39.40 | Zigana Kayak Merkezi, Gümüşhane ile Trabzon arasındaki tarihî Zigana Geçidi'nin yakınında, ladin ve çam ormanlarıyla çevrili yamaçlardadır.
@@ -1277,7 +1277,7 @@ Y883 | Taş Mescit (Cemaleddin Ferruh Darülhadisi) | Merkez/Çankırı | Dini Y
 Y884 | Rakoczi Müzesi | Süleymanpaşa/Tekirdağ | Müze | Osmanlı |  | 40.97,27.51 | Rakoczi Müzesi, Tekirdağ'ın Süleymanpaşa ilçesinde, Marmara Denizi'ne bakan bir tepede, Avusturya'ya karşı Macar bağımsızlık mücadelesinin…
 Y885 | Piri Mehmet Paşa Camii (Lefke) | Lefke/Lefke | Dini Yapı | Osmanlı |  | 35.11,32.85 | Piri Mehmet Paşa Camii, KKTC'nin Lefke kentindeki camilerin en eskisidir ve Yukarı Cami ya da Minareli Cami adlarıyla da bilinir.
 Y886 | Kiğı Camii | Kiğı/Bingöl | Dini Yapı | Akkoyunlu |  | 39.31,40.35 | Kiğı Camii, Bingöl'ün Kiğı ilçe merkezinin kuzeyinde yer alan Akkoyunlu dönemi camisidir.
-Y887 | Mar Şalita Kilisesi (Konak Köyü) | Merkez/Hakkari | Dini Yapı | Osmanlı |  | 37.75,43.73 | Mar Şalita Kilisesi, Hakkari merkezin yaklaşık 20 km kuzeyinde, bugün Konak adıyla bilinen tarihi Koçanis köyünde yer alır.
+Y887 | Mar Şalita Kilisesi (Konak Köyü) | Merkez/Hakkari | Dini Yapı | Osmanlı |  | 37.75,43.73 | Mar Şalita Kilisesi, Hakkari merkezin yaklaşık 20 kilometre kuzeyinde, küçük bir dağ düzlüğünde kurulu, bugün Konak adıyla bilinen tarihi…
 Y888 | Kemere Köprüsü | Amasra/Bartın | Kale & Tarihi Yapı | Roma |  | 41.75,32.38 | Kemere Köprüsü, Bartın'ın Amasra ilçesinde, kentin bulunduğu yarımadayı Boztepe Adası'na bağlayan tek gözlü, yuvarlak kemerli taş köprüdür.
 Y889 | Kemerdere Köprüsü | Amasra/Bartın | Kale & Tarihi Yapı | Roma |  | 41.73,32.39 | Kemerdere Köprüsü, Bartın'ın Amasra ilçesine yaklaşık 3 km uzaklıkta, Cevizlik Vadisi'ndeki derenin üzerinde yer alan Roma dönemi taş köprüsüdür.
 Y890 | Kırıkkale Silah Müzesi | Merkez/Kırıkkale | Müze | Cumhuriyet |  | 39.85,33.52 | Kırıkkale Silah Müzesi, Makine ve Kimya Endüstrisi (MKE) tarafından Kırıkkale'deki silah fabrikası bünyesinde 15 Temmuz 1990'da kurulmuş, 1993'te…
@@ -1348,7 +1348,7 @@ Y956 | Krizokava Antik Taş Ocağı ve Ayia Mavra | Girne/Girne | Ören Yeri | R
 Y957 | Paktye Antik Kenti | Gelibolu/Çanakkale | Ören Yeri | Arkaik / Klasik |  | 40.48,26.78 | Paktye, Gelibolu Yarımadası'nın en dar yeri olan boyun kısmında, Marmara Denizi kıyısında kurulmuş küçük bir Yunan kentiydi.
 Y958 | Heraion Teikhos Antik Kenti | Süleymanpaşa/Tekirdağ | Ören Yeri | Trak / Roma / Bizans |  | 41.01,27.69 | Heraion Teikhos, Tekirdağ'ın yaklaşık 10-15 km doğusunda, Marmara kıyısındaki Karaevlialtı mevkiinde kurulmuş bir Trak yerleşimidir.
 Y959 | Mancınık Kalesi | Silifke/Mersin | Kale & Tarihi Yapı | Helenistik |  | 36.52,34.05 | Mancınık Kalesi, Mersin'in Silifke ilçesinde, Narlıkuyu ve Cennet-Cehennem'in kuzeyinde, denizden kuş uçuşu yaklaşık 10 km içeride, Şeytanderesi…
-Y960 | Dağlı Kalesi | Erdemli/Mersin | Kale & Tarihi Yapı | Roma / Orta Çağ |  | 36.71,34.26 | Dağlı Kalesi, Erdemli'ye bağlı Dağlı köyünün yukarısında, 900 metreyi aşan bir yükseltidedir.
+Y960 | Dağlı Kalesi | Erdemli/Mersin | Kale & Tarihi Yapı | Roma / Orta Çağ |  | 36.71,34.26 | Dağlı Kalesi, Mersin'in Erdemli ilçesine bağlı Dağlı köyünün yukarısında, Karakız vadisine bakan yaklaşık 900 metre yükseklikteki bir tepededir.
 Y961 | Yeniyurt Kalesi | Erdemli/Mersin | Kale & Tarihi Yapı | Helenistik / Orta Çağ |  | 36.63,34.13 | Yeniyurt Kalesi, Mersin'in Erdemli ilçesinin kuzeybatısında, Erdemli'ye yaklaşık 25 kilometre uzaklıkta, antik adı Lamos olan Limonlu Çayı'nın…
 Y962 | Tece Kalesi | Mezitli/Mersin | Kale & Tarihi Yapı | Orta Çağ |  | 36.72,34.45 | Tece Kalesi, Mezitli'ye bağlı Seymenli Mahallesi'nde, Tece Deresi'nin doğu kıyısında, Mersin merkezine yaklaşık 19-20 km uzaklıkta, deniz…
 Y963 | Cemilli Kalesi | Mezitli/Mersin | Kale & Tarihi Yapı | Orta Çağ |  | 36.80,34.45 | Cemilli Kalesi, Kaleburnu Kalesi olarak da bilinir ve Mezitli'ye bağlı Cemilli köyünün doğusunda, Mersin kent merkezinin yaklaşık 30 km…
@@ -1537,7 +1537,7 @@ Y1155 | Ayios Simeon Kilisesi (Gazimağusa) | Suriçi/Gazimağusa | Dini Yapı |
 Y1156 | Abonuteikhos (İonopolis) Antik Kenti | İnebolu/Kastamonu | Ören Yeri | Hellenistik – Roma – Bizans |  | 41.98,33.76 | Abonuteikhos, bugünkü Kastamonu'nun İnebolu ilçesinin yerinde bulunan antik kenttir.
 Y1157 | Armene Antik Kenti (Akliman) | Merkez/Sinop | Ören Yeri | Klasik – Roma |  | 42.05,35.04 | Armene, Sinop kent merkezinin yaklaşık 50 stadion (9 kilometre) batısında, bugünkü Akliman koyunda yer alan antik Paphlagonia kentidir.
 Y1158 | Kotyora (Bozukkale) | Altınordu/Ordu | Ören Yeri | Klasik – Orta Çağ |  | 41.02,37.87 | Kotyora, bugünkü Ordu kentinin antik öncülüdür; Altınordu ilçesindeki Bozukkale mevkiinde kalıntıları görülen kale, kentin yerleşim alanıyla…
-Y1159 | Ophis Antik Kenti | Of/Trabzon | Ören Yeri | Antik çağ – Roma |  | 40.94,40.26 | Ophis, Trabzon'un Of ilçesinde, aynı adı taşıyan Ophis Irmağı'nın Karadeniz'e döküldüğü yerin yakınında kurulmuş antik Pontos kasabasıdır.
+Y1159 | Ophis Antik Kenti | Of/Trabzon | Ören Yeri | Antik çağ – Roma |  | 40.94,40.26 | Ophis, Trabzon'un Of ilçesinde, bugün Solaklı Deresi olarak bilinen antik Ophis Irmağı'nın Karadeniz'e döküldüğü yerin çevresindeki antik Pontos…
 Y1160 | Athenai Antik Kenti | Pazar/Rize | Ören Yeri | Roma – Bizans |  | 41.18,40.89 | Athenai, Rize'nin Pazar ilçesinin yerinde bulunan antik Pontos liman kentidir; Lazca "Atina" adı da bunu yaşatır.
 Y1161 | Rize Kalesi | Merkez/Rize | Kale & Tarihi Yapı | Bizans (6. yüzyıl) – 13. yüzyıl |  | 41.03,40.51 | Rize Kalesi, Rize kent merkezinin yaklaşık 1,5 kilometre güneybatısında, Kale Mahallesi'ndeki bir tepe üzerinde yer alır ve kenti panoramik bir…
 Y1162 | Gergis Antik Kenti | Bayramiç/Çanakkale | Ören Yeri | Arkaik – Hellenistik |  | 39.90,26.61 | Gergis (Gergithos, Gergitha), Çanakkale'nin Bayramiç ilçesine bağlı Karıncalı köyü yakınlarında, Skamander (Karamenderes) Irmağı'nın kuzeyinde yer…
