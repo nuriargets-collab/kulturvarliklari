@@ -8832,185 +8832,16 @@
 "ad": "Buğday Pazarı (Hazımiye) Medresesi (Çankırı)",
 "il": "Çankırı",
 "tur": "Dini Yapı"
-}
-],
-"isleniyor": [
-{
-"sid": "Y1600",
-"ad": "Kırşehir Ahilik Müzesi",
-"il": "Kırşehir",
-"tur": "Müze",
-"t": "2026-12-18 03:27"
-},
-{
-"sid": "Y345",
-"ad": "Barbarlık Müzesi",
-"il": "Lefkoşa",
-"tur": "Müze",
-"t": "2026-12-18 03:27"
-},
-{
-"sid": "Y1430",
-"ad": "Dr. Fazıl Küçük Müzesi",
-"il": "Lefkoşa",
-"tur": "Müze",
-"t": "2026-12-18 03:27"
-},
-{
-"sid": "Y1414",
-"ad": "Kıbrıs Türk Tarih, Kültür ve Millî Mücadele Müzesi",
-"il": "Lefkoşa",
-"tur": "Müze",
-"t": "2026-12-18 03:27"
-},
-{
-"sid": "QMT01",
-"ad": "Mevlevi Tekke Müzesi",
-"il": "Lefkoşa",
-"tur": "Müze",
-"t": "2026-12-18 03:27"
-},
-{
-"sid": "Y898",
-"ad": "Sultan II. Mahmut Kütüphanesi",
-"il": "Lefkoşa",
-"tur": "Müze",
-"t": "2026-12-18 03:27"
-},
-{
-"sid": "Y1678",
-"ad": "Mustafa Erim Mersin Kent Tarihi Müzesi",
-"il": "Mersin",
-"tur": "Müze",
-"t": "2026-12-18 03:27"
-},
-{
-"sid": "MPM02",
-"ad": "Tarsus St. Paul Anıt Müzesi",
-"il": "Mersin",
-"tur": "Müze",
-"t": "2026-12-18 03:27"
-},
-{
-"sid": "BSA05",
-"ad": "Bodrum Serçe Limanı Cam Batığı Sergi Salonu",
-"il": "Muğla",
-"tur": "Müze",
-"t": "2026-12-18 03:27"
-},
-{
-"sid": "MMI01",
-"ad": "Milas İassos Balık Pazarı Müzesi",
-"il": "Muğla",
-"tur": "Müze",
-"t": "2026-12-18 03:27"
-},
-{
-"sid": "MAU02",
-"ad": "Muğla Bodrum Mausoleium Anıt Müzesi",
-"il": "Muğla",
-"tur": "Müze",
-"t": "2026-12-18 03:27"
-},
-{
-"sid": "ZEK02",
-"ad": "Zeki Müren Sanat Müzesi",
-"il": "Muğla",
-"tur": "Müze",
-"t": "2026-12-18 03:27"
-},
-{
-"sid": "Y1608",
-"ad": "Güray Müze (Yeraltı Seramik Müzesi)",
-"il": "Nevşehir",
-"tur": "Müze",
-"t": "2026-12-18 03:27"
-},
-{
-"sid": "HCB01",
-"ad": "Hacıbektaş Müzesi",
-"il": "Nevşehir",
-"tur": "Müze",
-"t": "2026-12-18 03:27"
-},
-{
-"sid": "Y1635",
-"ad": "Kahraman Sağra Fındık Müzesi",
-"il": "Ordu",
-"tur": "Müze",
-"t": "2026-12-18 03:27"
-},
-{
-"sid": "RZM01",
-"ad": "Rize Müzesi",
-"il": "Rize",
-"tur": "Müze",
-"t": "2026-12-18 03:27"
-},
-{
-"sid": "SBM01",
-"ad": "Bafra Müzesi",
-"il": "Samsun",
-"tur": "Müze",
-"t": "2026-12-18 03:27"
 },
 {
 "sid": "Y213",
 "ad": "Bandırma Vapuru Gemi Müzesi",
 "il": "Samsun",
 "tur": "Müze",
-"t": "2026-12-18 03:27"
-},
-{
-"sid": "Y1637",
-"ad": "Cerrahi Aletler ve Sağlık Müzesi",
-"il": "Samsun",
-"tur": "Müze",
-"t": "2026-12-18 03:27"
-},
-{
-"sid": "Y1648",
-"ad": "Savaş Atları Müzesi",
-"il": "Sivas",
-"tur": "Müze",
-"t": "2026-12-18 03:27"
-},
-{
-"sid": "Y1643",
-"ad": "Trabzonspor Şamil Ekinci Müzesi",
-"il": "Trabzon",
-"tur": "Müze",
-"t": "2026-12-18 03:27"
-},
-{
-"sid": "Y1681",
-"ad": "İnteraktif Taşkın Müzesi (DSİ)",
-"il": "Trabzon",
-"tur": "Müze",
-"t": "2026-12-18 03:27"
-},
-{
-"sid": "VAN01",
-"ad": "Akdamar Anıt Müzesi",
-"il": "Van",
-"tur": "Müze",
-"t": "2026-12-18 03:27"
-},
-{
-"sid": "Y1624",
-"ad": "Dilburnu Deniz Feneri Müzesi",
-"il": "Yalova",
-"tur": "Müze",
-"t": "2026-12-18 03:27"
-},
-{
-"sid": "Y1623",
-"ad": "Yalova Kent Müzesi",
-"il": "Yalova",
-"tur": "Müze",
-"t": "2026-12-18 03:27"
+"not": "Atlandı (gz006): gemi Temmuz 2026'da İstiklal Meydanı'na taşındı, ziyarete kapalı; açık hava müzesiyle 2027'de açılması planlanıyor. Açılınca yeniden değerlendir."
 }
 ],
+"isleniyor": [],
 "tamamlanan": [
 {
 "sid": "Y1452",
@@ -9915,6 +9746,222 @@
 "zaman": "2026-12-18T01:27",
 "bitti": "2026-12-18T01:41:44Z",
 "dosya": "gz005"
+},
+{
+"sid": "Y1600",
+"ad": "Kırşehir Ahilik Müzesi",
+"il": "Kırşehir",
+"tur": "Müze",
+"zaman": "2026-12-18T03:34",
+"bitti": "2026-12-18T03:33:00Z",
+"dosya": "gz006"
+},
+{
+"sid": "Y345",
+"ad": "Barbarlık Müzesi",
+"il": "Lefkoşa",
+"tur": "Müze",
+"zaman": "2026-12-18T03:34",
+"bitti": "2026-12-18T03:33:00Z",
+"dosya": "gz006"
+},
+{
+"sid": "Y1430",
+"ad": "Dr. Fazıl Küçük Müzesi",
+"il": "Lefkoşa",
+"tur": "Müze",
+"zaman": "2026-12-18T03:34",
+"bitti": "2026-12-18T03:33:00Z",
+"dosya": "gz006"
+},
+{
+"sid": "Y1414",
+"ad": "Kıbrıs Türk Tarih, Kültür ve Millî Mücadele Müzesi",
+"il": "Lefkoşa",
+"tur": "Müze",
+"zaman": "2026-12-18T03:34",
+"bitti": "2026-12-18T03:33:00Z",
+"dosya": "gz006"
+},
+{
+"sid": "QMT01",
+"ad": "Mevlevi Tekke Müzesi",
+"il": "Lefkoşa",
+"tur": "Müze",
+"zaman": "2026-12-18T03:34",
+"bitti": "2026-12-18T03:33:00Z",
+"dosya": "gz006"
+},
+{
+"sid": "Y898",
+"ad": "Sultan II. Mahmut Kütüphanesi",
+"il": "Lefkoşa",
+"tur": "Müze",
+"zaman": "2026-12-18T03:34",
+"bitti": "2026-12-18T03:33:00Z",
+"dosya": "gz006"
+},
+{
+"sid": "Y1678",
+"ad": "Mustafa Erim Mersin Kent Tarihi Müzesi",
+"il": "Mersin",
+"tur": "Müze",
+"zaman": "2026-12-18T03:34",
+"bitti": "2026-12-18T03:33:00Z",
+"dosya": "gz006"
+},
+{
+"sid": "MPM02",
+"ad": "Tarsus St. Paul Anıt Müzesi",
+"il": "Mersin",
+"tur": "Müze",
+"zaman": "2026-12-18T03:34",
+"bitti": "2026-12-18T03:33:00Z",
+"dosya": "gz006"
+},
+{
+"sid": "BSA05",
+"ad": "Bodrum Serçe Limanı Cam Batığı Sergi Salonu",
+"il": "Muğla",
+"tur": "Müze",
+"zaman": "2026-12-18T03:34",
+"bitti": "2026-12-18T03:33:00Z",
+"dosya": "gz006"
+},
+{
+"sid": "MMI01",
+"ad": "Milas İassos Balık Pazarı Müzesi",
+"il": "Muğla",
+"tur": "Müze",
+"zaman": "2026-12-18T03:34",
+"bitti": "2026-12-18T03:33:00Z",
+"dosya": "gz006"
+},
+{
+"sid": "MAU02",
+"ad": "Muğla Bodrum Mausoleium Anıt Müzesi",
+"il": "Muğla",
+"tur": "Müze",
+"zaman": "2026-12-18T03:34",
+"bitti": "2026-12-18T03:33:00Z",
+"dosya": "gz006"
+},
+{
+"sid": "ZEK02",
+"ad": "Zeki Müren Sanat Müzesi",
+"il": "Muğla",
+"tur": "Müze",
+"zaman": "2026-12-18T03:34",
+"bitti": "2026-12-18T03:33:00Z",
+"dosya": "gz006"
+},
+{
+"sid": "Y1608",
+"ad": "Güray Müze (Yeraltı Seramik Müzesi)",
+"il": "Nevşehir",
+"tur": "Müze",
+"zaman": "2026-12-18T03:34",
+"bitti": "2026-12-18T03:33:00Z",
+"dosya": "gz006"
+},
+{
+"sid": "HCB01",
+"ad": "Hacıbektaş Müzesi",
+"il": "Nevşehir",
+"tur": "Müze",
+"zaman": "2026-12-18T03:34",
+"bitti": "2026-12-18T03:33:00Z",
+"dosya": "gz006"
+},
+{
+"sid": "Y1635",
+"ad": "Kahraman Sağra Fındık Müzesi",
+"il": "Ordu",
+"tur": "Müze",
+"zaman": "2026-12-18T03:34",
+"bitti": "2026-12-18T03:33:00Z",
+"dosya": "gz006"
+},
+{
+"sid": "RZM01",
+"ad": "Rize Müzesi",
+"il": "Rize",
+"tur": "Müze",
+"zaman": "2026-12-18T03:34",
+"bitti": "2026-12-18T03:33:00Z",
+"dosya": "gz006"
+},
+{
+"sid": "SBM01",
+"ad": "Bafra Müzesi",
+"il": "Samsun",
+"tur": "Müze",
+"zaman": "2026-12-18T03:34",
+"bitti": "2026-12-18T03:33:00Z",
+"dosya": "gz006"
+},
+{
+"sid": "Y1637",
+"ad": "Cerrahi Aletler ve Sağlık Müzesi",
+"il": "Samsun",
+"tur": "Müze",
+"zaman": "2026-12-18T03:34",
+"bitti": "2026-12-18T03:33:00Z",
+"dosya": "gz006"
+},
+{
+"sid": "Y1648",
+"ad": "Savaş Atları Müzesi",
+"il": "Sivas",
+"tur": "Müze",
+"zaman": "2026-12-18T03:34",
+"bitti": "2026-12-18T03:33:00Z",
+"dosya": "gz006"
+},
+{
+"sid": "Y1643",
+"ad": "Trabzonspor Şamil Ekinci Müzesi",
+"il": "Trabzon",
+"tur": "Müze",
+"zaman": "2026-12-18T03:34",
+"bitti": "2026-12-18T03:33:00Z",
+"dosya": "gz006"
+},
+{
+"sid": "Y1681",
+"ad": "İnteraktif Taşkın Müzesi (DSİ)",
+"il": "Trabzon",
+"tur": "Müze",
+"zaman": "2026-12-18T03:34",
+"bitti": "2026-12-18T03:33:00Z",
+"dosya": "gz006"
+},
+{
+"sid": "VAN01",
+"ad": "Akdamar Anıt Müzesi",
+"il": "Van",
+"tur": "Müze",
+"zaman": "2026-12-18T03:34",
+"bitti": "2026-12-18T03:33:00Z",
+"dosya": "gz006"
+},
+{
+"sid": "Y1624",
+"ad": "Dilburnu Deniz Feneri Müzesi",
+"il": "Yalova",
+"tur": "Müze",
+"zaman": "2026-12-18T03:34",
+"bitti": "2026-12-18T03:33:00Z",
+"dosya": "gz006"
+},
+{
+"sid": "Y1623",
+"ad": "Yalova Kent Müzesi",
+"il": "Yalova",
+"tur": "Müze",
+"zaman": "2026-12-18T03:34",
+"bitti": "2026-12-18T03:33:00Z",
+"dosya": "gz006"
 }
 ],
 "zaman_kagidi_kuyruk": [],
