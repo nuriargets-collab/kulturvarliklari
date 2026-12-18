@@ -8739,183 +8739,7 @@
 "tur": "Müze"
 }
 ],
-"isleniyor": [
-{
-"sid": "Y1609",
-"ad": "İbrahim Müteferrika Kâğıt Müzesi",
-"il": "Yalova",
-"tur": "Müze",
-"zaman": "2026-12-18T05:31"
-},
-{
-"sid": "Y1628",
-"ad": "Gazi Alemdar Gemisi Müzesi",
-"il": "Zonguldak",
-"tur": "Müze",
-"zaman": "2026-12-18T05:31"
-},
-{
-"sid": "ZMM02",
-"ad": "Maden Müzesi",
-"il": "Zonguldak",
-"tur": "Müze",
-"zaman": "2026-12-18T05:31"
-},
-{
-"sid": "Y201",
-"ad": "Adatepe Zeytinyağı Müzesi",
-"il": "Çanakkale",
-"tur": "Müze",
-"zaman": "2026-12-18T05:31"
-},
-{
-"sid": "CKK01",
-"ad": "Kilitbahir Kale Müzesi",
-"il": "Çanakkale",
-"tur": "Müze",
-"zaman": "2026-12-18T05:31"
-},
-{
-"sid": "Y1604",
-"ad": "Çanakkale Belediyesi Seramik Müzesi",
-"il": "Çanakkale",
-"tur": "Müze",
-"zaman": "2026-12-18T05:31"
-},
-{
-"sid": "Y198",
-"ad": "Çanakkale Deniz Müzesi",
-"il": "Çanakkale",
-"tur": "Müze",
-"zaman": "2026-12-18T05:31"
-},
-{
-"sid": "QIK01",
-"ad": "İskele İkon Müzesi",
-"il": "İskele",
-"tur": "Müze",
-"zaman": "2026-12-18T05:31"
-},
-{
-"sid": "Y1690",
-"ad": "500. Yıl Vakfı Türk Musevileri Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T05:31"
-},
-{
-"sid": "Y061",
-"ad": "Ara Güler Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T05:31"
-},
-{
-"sid": "Y049",
-"ad": "Arter",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T05:31"
-},
-{
-"sid": "ATL01",
-"ad": "Atlas 1948 İstanbul Sinema Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T05:31"
-},
-{
-"sid": "YSM01",
-"ad": "Ayasofya Tarih ve Deneyim Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T05:31"
-},
-{
-"sid": "Y1689",
-"ad": "Aşiyan Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T05:31"
-},
-{
-"sid": "Y070",
-"ad": "Beykoz Cam ve Billur Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T05:31"
-},
-{
-"sid": "Y410",
-"ad": "Cendere Sanat Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T05:31"
-},
-{
-"sid": "Y058",
-"ad": "Elgiz Çağdaş Sanat Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T05:31"
-},
-{
-"sid": "Y382",
-"ad": "Fenerbahçe Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T05:31"
-},
-{
-"sid": "GLT01",
-"ad": "Galata Mevlevihanesi Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T05:31"
-},
-{
-"sid": "Y1691",
-"ad": "Galatasaray Stadyum Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T05:31"
-},
-{
-"sid": "Y379",
-"ad": "Hilmi Nakipoğlu Fotoğraf Makineleri Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T05:31"
-},
-{
-"sid": "Y271",
-"ad": "Hisart Canlı Tarih ve Diorama Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T05:31"
-},
-{
-"sid": "Y062",
-"ad": "Kandilli Deprem Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T05:31"
-},
-{
-"sid": "Y1692",
-"ad": "Kartal Belediyesi Masal Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T05:31"
-},
-{
-"sid": "Y048",
-"ad": "Masumiyet Müzesi",
-"il": "İstanbul",
-"tur": "Müze",
-"zaman": "2026-12-18T05:31"
-}
-],
+"isleniyor": [],
 "tamamlanan": [
 {
 "sid": "Y1452",
@@ -10036,6 +9860,231 @@
 "zaman": "2026-12-18T03:34",
 "bitti": "2026-12-18T03:33:00Z",
 "dosya": "gz006"
+},
+{
+"sid": "Y1609",
+"ad": "İbrahim Müteferrika Kâğıt Müzesi",
+"il": "Yalova",
+"tur": "Müze",
+"zaman": "2026-12-18T05:31",
+"bitti": "2026-12-18T05:43:00Z",
+"dosya": "gz007"
+},
+{
+"sid": "Y1628",
+"ad": "Gazi Alemdar Gemisi Müzesi",
+"il": "Zonguldak",
+"tur": "Müze",
+"zaman": "2026-12-18T05:31",
+"bitti": "2026-12-18T05:43:00Z",
+"dosya": "gz007"
+},
+{
+"sid": "ZMM02",
+"ad": "Maden Müzesi",
+"il": "Zonguldak",
+"tur": "Müze",
+"zaman": "2026-12-18T05:31",
+"bitti": "2026-12-18T05:43:00Z",
+"dosya": "gz007"
+},
+{
+"sid": "Y201",
+"ad": "Adatepe Zeytinyağı Müzesi",
+"il": "Çanakkale",
+"tur": "Müze",
+"zaman": "2026-12-18T05:31",
+"bitti": "2026-12-18T05:43:00Z",
+"dosya": "gz007"
+},
+{
+"sid": "CKK01",
+"ad": "Kilitbahir Kale Müzesi",
+"il": "Çanakkale",
+"tur": "Müze",
+"zaman": "2026-12-18T05:31",
+"bitti": "2026-12-18T05:43:00Z",
+"dosya": "gz007"
+},
+{
+"sid": "Y1604",
+"ad": "Çanakkale Belediyesi Seramik Müzesi",
+"il": "Çanakkale",
+"tur": "Müze",
+"zaman": "2026-12-18T05:31",
+"bitti": "2026-12-18T05:43:00Z",
+"dosya": "gz007"
+},
+{
+"sid": "Y198",
+"ad": "Çanakkale Deniz Müzesi",
+"il": "Çanakkale",
+"tur": "Müze",
+"zaman": "2026-12-18T05:31",
+"bitti": "2026-12-18T05:43:00Z",
+"dosya": "gz007"
+},
+{
+"sid": "QIK01",
+"ad": "İskele İkon Müzesi",
+"il": "İskele",
+"tur": "Müze",
+"zaman": "2026-12-18T05:31",
+"bitti": "2026-12-18T05:43:00Z",
+"dosya": "gz007"
+},
+{
+"sid": "Y1690",
+"ad": "500. Yıl Vakfı Türk Musevileri Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T05:31",
+"bitti": "2026-12-18T05:43:00Z",
+"dosya": "gz007"
+},
+{
+"sid": "Y061",
+"ad": "Ara Güler Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T05:31",
+"bitti": "2026-12-18T05:43:00Z",
+"dosya": "gz007"
+},
+{
+"sid": "Y049",
+"ad": "Arter",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T05:31",
+"bitti": "2026-12-18T05:43:00Z",
+"dosya": "gz007"
+},
+{
+"sid": "ATL01",
+"ad": "Atlas 1948 İstanbul Sinema Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T05:31",
+"bitti": "2026-12-18T05:43:00Z",
+"dosya": "gz007"
+},
+{
+"sid": "YSM01",
+"ad": "Ayasofya Tarih ve Deneyim Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T05:31",
+"bitti": "2026-12-18T05:43:00Z",
+"dosya": "gz007"
+},
+{
+"sid": "Y1689",
+"ad": "Aşiyan Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T05:31",
+"bitti": "2026-12-18T05:43:00Z",
+"dosya": "gz007"
+},
+{
+"sid": "Y070",
+"ad": "Beykoz Cam ve Billur Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T05:31",
+"bitti": "2026-12-18T05:43:00Z",
+"dosya": "gz007"
+},
+{
+"sid": "Y410",
+"ad": "Cendere Sanat Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T05:31",
+"bitti": "2026-12-18T05:43:00Z",
+"dosya": "gz007"
+},
+{
+"sid": "Y058",
+"ad": "Elgiz Çağdaş Sanat Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T05:31",
+"bitti": "2026-12-18T05:43:00Z",
+"dosya": "gz007"
+},
+{
+"sid": "Y382",
+"ad": "Fenerbahçe Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T05:31",
+"bitti": "2026-12-18T05:43:00Z",
+"dosya": "gz007"
+},
+{
+"sid": "GLT01",
+"ad": "Galata Mevlevihanesi Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T05:31",
+"bitti": "2026-12-18T05:43:00Z",
+"dosya": "gz007"
+},
+{
+"sid": "Y1691",
+"ad": "Galatasaray Stadyum Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T05:31",
+"bitti": "2026-12-18T05:43:00Z",
+"dosya": "gz007"
+},
+{
+"sid": "Y379",
+"ad": "Hilmi Nakipoğlu Fotoğraf Makineleri Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T05:31",
+"bitti": "2026-12-18T05:43:00Z",
+"dosya": "gz007"
+},
+{
+"sid": "Y271",
+"ad": "Hisart Canlı Tarih ve Diorama Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T05:31",
+"bitti": "2026-12-18T05:43:00Z",
+"dosya": "gz007"
+},
+{
+"sid": "Y062",
+"ad": "Kandilli Deprem Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T05:31",
+"bitti": "2026-12-18T05:43:00Z",
+"dosya": "gz007"
+},
+{
+"sid": "Y1692",
+"ad": "Kartal Belediyesi Masal Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T05:31",
+"bitti": "2026-12-18T05:43:00Z",
+"dosya": "gz007"
+},
+{
+"sid": "Y048",
+"ad": "Masumiyet Müzesi",
+"il": "İstanbul",
+"tur": "Müze",
+"zaman": "2026-12-18T05:31",
+"bitti": "2026-12-18T05:43:00Z",
+"dosya": "gz007"
 }
 ],
 "zaman_kagidi_kuyruk": [],
