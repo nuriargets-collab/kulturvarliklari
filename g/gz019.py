@@ -1,0 +1,31 @@
+# Okul gezisi kâğıtları gz019 (19 Ara 2026)
+G = {'Y557': {
+    'tr': dict(
+        ad='Priapos Antik Kenti',
+        once="Priapos, Çanakkale'nin Biga ilçesine bağlı Karabiga'da, Marmara kıyısındaki Kale Burnu'nda kurulmuş antik bir liman kentidir; adını bağ ve bahçelerin koruyucusu sayılan tanrı Priapos'tan alır ve şarabıyla tanınırdı. Bizans döneminde Pegai adıyla surlarla çevrili bir kaleye dönüştü; burnu karadan ve denizden çeviren Bizans surları bugün de yer yer ayaktadır. Alan ziyarete düzenlenmemiştir, çitle çevrili değildir ve yüksek bir yarın kenarındadır: surlara yalnız dışarıdan, güvenli uzaklıktan bakın, yıkılmaya yüz tutmuş duvarlara yaklaşmayın; sağlam ayakkabı ve uzun pantolon giyin.",
+        dusun='Bir kenti denize uzanan bir burnun üstüne kurmak insanlara ne gibi kolaylıklar ve zorluklar getirmiş olabilir? Tahminini yaz.',
+        bul=[['Burun ve deniz', 'Kale Burnu denize nasıl uzanıyor? Kentin üç yanı mı, iki yanı mı suyla çevrili?'],
+             ['Sur duvarı', 'Uzaktan gördüğün sur duvarı neden yapılmış olabilir? Taşlar düzgün mü, karışık mı dizilmiş?'],
+             ['Duvarın durumu', 'Duvarın sağlam ve yıkılmış kesimlerini karşılaştır. Duvarları en çok ne yıpratmış olabilir?'],
+             ['Liman', 'Bugünkü Karabiga limanına bak. Antik çağda gemiler bu kıyıyı neden seçmiş olabilir?'],
+             ['Çevre', 'Burnun çevresindeki ovaya ve tepelere bak. Bağ ve bahçe için uygun bir yer mi?']],
+        sonra=['Priapos ile ziyaret ettiğin ya da bildiğin başka bir kıyı kalesini karşılaştır: hangisini savunmak daha kolay olurdu, neden?',
+               'Kale Burnu ile surları denizden görünüyormuş gibi çiz ve bir kartpostal yazısı ekle.'],
+        cevap="Priapos, Marmara kıyısında denize uzanan Kale Burnu'nda kurulmuştur; böyle bir burun hem limana yakınlık hem de kolay savunma sağlar. Bizans döneminde Pegai adıyla anılan kaleyi karadan ve denizden çeviren surlar bugün yer yer ayaktadır, ama araştırmacılar duvarların yıkılmaya yüz tuttuğunu belirtir. Kent antik çağda önemli bir limandı ve şarabıyla tanınırdı; adını bağ ve bahçelerin koruyucusu sayılan tanrıdan alması da bu yüzden anlamlıdır. Burnun biçimi, taş dizilişi, duvarın durumu ve çevrenin uygunluğu gözleme dayalıdır.",
+        kucuk="1) Priapos hangi denizin kıyısındadır? · 2) Kentin çevresine neden duvar örülmüş olabilir? · Çizim: denize uzanan bir burun ve üstünde surlu bir kale çiz.",
+        lise="Priapos'un MÖ 7. yüzyılda bir liman kenti olarak kurulup Bizans döneminde surlu bir kaleye dönüşmesi, yerin önemindeki hangi değişikliği gösterir? (İpucu: ticaret ve şarap, deniz yolu, savunma, Boğaz'a yakınlık)"),
+    'en': dict(
+        ad='Priapus Ancient City',
+        once="Priapus is an ancient harbour town on Kale Burnu, a headland on the Sea of Marmara at Karabiga in the Biga district of Çanakkale; it was named after Priapus, a god thought to protect vineyards and gardens, and was known for its wine. In the Byzantine period, under the name Pegae, it became a walled castle; Byzantine walls that enclosed the headland on the land and sea sides still stand in places today. The site is not arranged for visitors, is not fenced and lies beside a high cliff: look at the walls only from outside and from a safe distance, keep away from crumbling walls, and wear sturdy shoes and long trousers.",
+        dusun='What advantages and difficulties might building a town on a headland jutting into the sea have brought? Write your guess.',
+        bul=[['Headland and sea', 'How does Kale Burnu stretch into the sea? Is the town surrounded by water on three sides or two?'],
+             ['City wall', 'Why might the wall you see from a distance have been built? Are the stones laid neatly or mixed?'],
+             ['State of the wall', 'Compare the solid and collapsed parts of the wall. What might have worn the walls down most?'],
+             ['Harbour', "Look at today's Karabiga harbour. Why might ships in ancient times have chosen this shore?"],
+             ['Surroundings', 'Look at the plain and hills around the headland. Is it a good place for vineyards and gardens?']],
+        sonra=['Compare Priapus with another coastal castle you have visited or know: which would be easier to defend, and why?',
+               'Draw Kale Burnu and its walls as if seen from the sea, and add a postcard message.'],
+        cevap="Priapus was built on Kale Burnu, a headland reaching into the Sea of Marmara; a headland like this gives both a harbour close by and easy defence. The walls that enclosed the castle, known as Pegae in the Byzantine period, on the land and sea sides still stand in places, but researchers note that the walls are close to collapse. In ancient times the town was an important harbour and was known for its wine, which is why being named after a god of vineyards and gardens makes sense. The shape of the headland, the stonework, the state of the wall and how suitable the surroundings are, are based on observation.",
+        kucuk="1) Which sea is Priapus beside? · 2) Why might a wall have been built around the town? · Drawing: draw a headland reaching into the sea with a walled castle on top.",
+        lise="Priapus was founded as a harbour town in the 7th century BC and became a walled castle in the Byzantine period. What change in the importance of the place does this show? (Hint: trade and wine, sea routes, defence, closeness to the Dardanelles)"),
+}}

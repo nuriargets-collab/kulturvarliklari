@@ -7149,208 +7149,7 @@
 "tur": "Kale & Tarihi Yapı"
 }
 ],
-"isleniyor": [
-{
-"sid": "Y590",
-"ad": "Helenopolis Antik Kenti",
-"il": "Yalova",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T22:29:45Z",
-"parti": "gz019"
-},
-{
-"sid": "Y611",
-"ad": "Çadır Höyük",
-"il": "Yozgat",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T22:29:45Z",
-"parti": "gz019"
-},
-{
-"sid": "Y585",
-"ad": "Abydos Antik Kenti",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T22:29:45Z",
-"parti": "gz019"
-},
-{
-"sid": "Y928",
-"ad": "Aigospotamoi Savaş Alanı",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T22:29:45Z",
-"parti": "gz019"
-},
-{
-"sid": "Y943",
-"ad": "Akhilleion Antik Kenti",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T22:29:45Z",
-"parti": "gz019"
-},
-{
-"sid": "Y588",
-"ad": "Dardanos Antik Kenti",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T22:29:45Z",
-"parti": "gz019"
-},
-{
-"sid": "Y1162",
-"ad": "Gergis Antik Kenti",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T22:29:45Z",
-"parti": "gz019"
-},
-{
-"sid": "Y1120",
-"ad": "Hamaksitos Antik Kenti",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T22:29:45Z",
-"parti": "gz019"
-},
-{
-"sid": "Y929",
-"ad": "Kardia Antik Kenti",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T22:29:45Z",
-"parti": "gz019"
-},
-{
-"sid": "Y620",
-"ad": "Kebrene Antik Kenti",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T22:29:45Z",
-"parti": "gz019"
-},
-{
-"sid": "Y966",
-"ad": "Kolonai Antik Kenti",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T22:29:45Z",
-"parti": "gz019"
-},
-{
-"sid": "Y1023",
-"ad": "Kumtepe",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T22:29:45Z",
-"parti": "gz019"
-},
-{
-"sid": "Y981",
-"ad": "Lamponeia Antik Kenti",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T22:29:45Z",
-"parti": "gz019"
-},
-{
-"sid": "Y587",
-"ad": "Lampsakos Antik Kenti",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T22:29:45Z",
-"parti": "gz019"
-},
-{
-"sid": "Y681",
-"ad": "Lysimakheia Antik Kenti",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T22:29:45Z",
-"parti": "gz019"
-},
-{
-"sid": "Y1153",
-"ad": "Marpessos Antik Kenti",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T22:29:45Z",
-"parti": "gz019"
-},
-{
-"sid": "Y651",
-"ad": "Ophryneion Antik Kenti",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T22:29:45Z",
-"parti": "gz019"
-},
-{
-"sid": "Y957",
-"ad": "Paktye Antik Kenti",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T22:29:45Z",
-"parti": "gz019"
-},
-{
-"sid": "Y944",
-"ad": "Perkote Antik Kenti",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T22:29:45Z",
-"parti": "gz019"
-},
-{
-"sid": "Y1169",
-"ad": "Polymedion Antik Kenti",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T22:29:45Z",
-"parti": "gz019"
-},
-{
-"sid": "Y557",
-"ad": "Priapos Antik Kenti",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T22:29:45Z",
-"parti": "gz019"
-},
-{
-"sid": "Y586",
-"ad": "Sestos Antik Kenti",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T22:29:45Z",
-"parti": "gz019"
-},
-{
-"sid": "Y680",
-"ad": "Sigeion Antik Kenti",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T22:29:45Z",
-"parti": "gz019"
-},
-{
-"sid": "Y589",
-"ad": "Skepsis Antik Kenti",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T22:29:45Z",
-"parti": "gz019"
-},
-{
-"sid": "Y988",
-"ad": "Yenibademli Höyük",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T22:29:45Z",
-"parti": "gz019"
-}
-],
+"isleniyor": [],
 "tamamlanan": [
 {
 "sid": "Y1452",
@@ -10268,6 +10067,15 @@
 "zaman": "2026-12-18T21:29:09Z",
 "parti": "gz018",
 "bitti": "2026-12-18T21:40:05Z"
+},
+{
+"sid": "Y557",
+"ad": "Priapos Antik Kenti",
+"il": "Çanakkale",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T22:29:45Z",
+"parti": "gz019",
+"bitti": "2026-12-18T22:37:49Z"
 }
 ],
 "zaman_kagidi_kuyruk": [],
@@ -11219,6 +11027,246 @@
 "parti": "gz018",
 "bitti": "2026-12-18T21:40:05Z",
 "neden": "Kazılar 2008'de bitti; bugün sarayın ve oda mezarların yerinde ne ölçüde görülebildiğini doğrulayan güvenilir bir güncel kaynak bulunamadı. Alan ziyarete düzenlenmemiş, yaklaşık 2.050 m yükseklikte bir tepededir ve kuyu girişli oda mezarlar öğrenci grubu için güvenlik sorunu oluşturur."
+},
+{
+"sid": "Y590",
+"ad": "Helenopolis Antik Kenti",
+"il": "Yalova",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T22:29:45Z",
+"parti": "gz019",
+"bitti": "2026-12-18T22:37:49Z",
+"neden": "Kent merkezi henüz jeoradarla aranıyor; Hersek'te bugün yerinde görülebilen kalıntı güvenilir kaynakla doğrulanamadı, alan ziyarete düzenlenmemiş."
+},
+{
+"sid": "Y611",
+"ad": "Çadır Höyük",
+"il": "Yozgat",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T22:29:45Z",
+"parti": "gz019",
+"bitti": "2026-12-18T22:37:49Z",
+"neden": "Kazı sürüyor; açılan yapıların (Hitit kapısı, Bizans suru, şapel) bugün ziyaretçiye görünür ve erişilebilir olduğu güvenilir kaynakla doğrulanamadı."
+},
+{
+"sid": "Y585",
+"ad": "Abydos Antik Kenti",
+"il": "Çanakkale",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T22:29:45Z",
+"parti": "gz019",
+"bitti": "2026-12-18T22:37:49Z",
+"neden": "Yüzeyde mimari kalıntı çok az; kalıntılar büyük ölçüde toprak altında ve alan askerî bölge içinde."
+},
+{
+"sid": "Y928",
+"ad": "Aigospotamoi Savaş Alanı",
+"il": "Çanakkale",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T22:29:45Z",
+"parti": "gz019",
+"bitti": "2026-12-18T22:37:49Z",
+"neden": "Antik ırmağın ve yerleşimin yeri tartışmalı; alanda ziyaretçiye yönelik düzenleme ve görülebilir kalıntı yok."
+},
+{
+"sid": "Y943",
+"ad": "Akhilleion Antik Kenti",
+"il": "Çanakkale",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T22:29:45Z",
+"parti": "gz019",
+"bitti": "2026-12-18T22:37:49Z",
+"neden": "Görülebilir kalıntı çok az; alan ziyarete düzenlenmemiş."
+},
+{
+"sid": "Y588",
+"ad": "Dardanos Antik Kenti",
+"il": "Çanakkale",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T22:29:45Z",
+"parti": "gz019",
+"bitti": "2026-12-18T22:37:49Z",
+"neden": "Akropol üzerindeki Dardanos Tabyası'nın ve tümülüsün (üniversite arazisinde) bugünkü görünürlüğü ve ziyaret durumu güvenilir kaynakla doğrulanamadı; buluntular Troya Müzesi'nde."
+},
+{
+"sid": "Y1162",
+"ad": "Gergis Antik Kenti",
+"il": "Çanakkale",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T22:29:45Z",
+"parti": "gz019",
+"bitti": "2026-12-18T22:37:49Z",
+"neden": "Yalnız antik yazılı kaynaklardan biliniyor; Karıncalı yakınında yerinde görülebilen kalıntı güvenilir kaynakla doğrulanamadı."
+},
+{
+"sid": "Y1120",
+"ad": "Hamaksitos Antik Kenti",
+"il": "Çanakkale",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T22:29:45Z",
+"parti": "gz019",
+"bitti": "2026-12-18T22:37:49Z",
+"neden": "Yerinde görülebilen kent kalıntısı güvenilir kaynakla doğrulanamadı; alan ziyarete düzenlenmemiş."
+},
+{
+"sid": "Y929",
+"ad": "Kardia Antik Kenti",
+"il": "Çanakkale",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T22:29:45Z",
+"parti": "gz019",
+"bitti": "2026-12-18T22:37:49Z",
+"neden": "Kalıntılar çok az; alan ziyarete düzenlenmemiş, yerinde görülebilen kalıntı doğrulanamadı."
+},
+{
+"sid": "Y620",
+"ad": "Kebrene Antik Kenti",
+"il": "Çanakkale",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T22:29:45Z",
+"parti": "gz019",
+"bitti": "2026-12-18T22:37:49Z",
+"neden": "Sur kalıntıları Çal Dağı yamacında; alan ziyarete düzenlenmemiş, bugünkü erişim ve görünürlük güncel güvenilir kaynakla doğrulanamadı."
+},
+{
+"sid": "Y966",
+"ad": "Kolonai Antik Kenti",
+"il": "Çanakkale",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T22:29:45Z",
+"parti": "gz019",
+"bitti": "2026-12-18T22:37:49Z",
+"neden": "Alan ziyarete düzenlenmemiş; yerinde görülebilir kalıntı doğrulanamadı."
+},
+{
+"sid": "Y1023",
+"ad": "Kumtepe",
+"il": "Çanakkale",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T22:29:45Z",
+"parti": "gz019",
+"bitti": "2026-12-18T22:37:49Z",
+"neden": "Üst tabakalar tarım ve aşınmayla bozulmuş; yerinde görülebilir kalıntı ya da düzenleme yok."
+},
+{
+"sid": "Y981",
+"ad": "Lamponeia Antik Kenti",
+"il": "Çanakkale",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T22:29:45Z",
+"parti": "gz019",
+"bitti": "2026-12-18T22:37:49Z",
+"neden": "Sırttaki yerleşimde bugün görülebilen kalıntılar ve erişim güvenilir kaynakla doğrulanamadı."
+},
+{
+"sid": "Y587",
+"ad": "Lampsakos Antik Kenti",
+"il": "Çanakkale",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T22:29:45Z",
+"parti": "gz019",
+"bitti": "2026-12-18T22:37:49Z",
+"neden": "Antik kent bugünkü Lapseki'nin altında; gezilebilir kalıntı alanı yok, buluntular müzede."
+},
+{
+"sid": "Y681",
+"ad": "Lysimakheia Antik Kenti",
+"il": "Çanakkale",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T22:29:45Z",
+"parti": "gz019",
+"bitti": "2026-12-18T22:37:49Z",
+"neden": "Yüzeyde pek az kalıntı; alan ziyarete düzenlenmemiş, görülebilir kalıntı doğrulanamadı."
+},
+{
+"sid": "Y1153",
+"ad": "Marpessos Antik Kenti",
+"il": "Çanakkale",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T22:29:45Z",
+"parti": "gz019",
+"bitti": "2026-12-18T22:37:49Z",
+"neden": "Yalnız antik yazılı kaynaklardan biliniyor; yerinde görülebilen kalıntı doğrulanamadı."
+},
+{
+"sid": "Y651",
+"ad": "Ophryneion Antik Kenti",
+"il": "Çanakkale",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T22:29:45Z",
+"parti": "gz019",
+"bitti": "2026-12-18T22:37:49Z",
+"neden": "Tepede ayakta yapı yok, yalnız yüzeyde çanak çömlek parçaları; alan ziyarete düzenlenmemiş."
+},
+{
+"sid": "Y957",
+"ad": "Paktye Antik Kenti",
+"il": "Çanakkale",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T22:29:45Z",
+"parti": "gz019",
+"bitti": "2026-12-18T22:37:49Z",
+"neden": "Kesin yeri tartışmalı; görülebilir kalıntı yok."
+},
+{
+"sid": "Y944",
+"ad": "Perkote Antik Kenti",
+"il": "Çanakkale",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T22:29:45Z",
+"parti": "gz019",
+"bitti": "2026-12-18T22:37:49Z",
+"neden": "Yeri tartışmalı; görülebilir kalıntı alanı kalmamış."
+},
+{
+"sid": "Y1169",
+"ad": "Polymedion Antik Kenti",
+"il": "Çanakkale",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T22:29:45Z",
+"parti": "gz019",
+"bitti": "2026-12-18T22:37:49Z",
+"neden": "Asarlık burnundaki kalıntıların bugünkü durumu ve erişimi güvenilir kaynakla doğrulanamadı."
+},
+{
+"sid": "Y586",
+"ad": "Sestos Antik Kenti",
+"il": "Çanakkale",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T22:29:45Z",
+"parti": "gz019",
+"bitti": "2026-12-18T22:37:49Z",
+"neden": "Kalıntılar az; alan ziyarete düzenlenmemiş, yerinde görülebilen kalıntı doğrulanamadı."
+},
+{
+"sid": "Y680",
+"ad": "Sigeion Antik Kenti",
+"il": "Çanakkale",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T22:29:45Z",
+"parti": "gz019",
+"bitti": "2026-12-18T22:37:49Z",
+"neden": "Ayakta kalıntı yok (yalnız toprak altında yapı izleri); alan ziyarete düzenlenmemiş."
+},
+{
+"sid": "Y589",
+"ad": "Skepsis Antik Kenti",
+"il": "Çanakkale",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T22:29:45Z",
+"parti": "gz019",
+"bitti": "2026-12-18T22:37:49Z",
+"neden": "Kazılan hamam ve kilise Bayramiç Barajı suları altında; yalnız kurak dönemlerde görünüyor, okul gezisine uygun değil."
+},
+{
+"sid": "Y988",
+"ad": "Yenibademli Höyük",
+"il": "Çanakkale",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T22:29:45Z",
+"parti": "gz019",
+"bitti": "2026-12-18T22:37:49Z",
+"neden": "Kazılan yapıların bugün yerinde görülebilirliği ve ziyaret durumu güvenilir kaynakla doğrulanamadı."
 }
 ]
 }
