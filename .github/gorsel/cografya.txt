@@ -1743,3 +1743,6 @@ Y1816|41.57526|27.76710|5.0|Vize Antik Tiyatrosu
 Y1817|39.45355|31.53514|5.0|Surp Yerrortutyun Ermeni Kilisesi (Sivrihisar)
 Y1818|40.66850|29.31637|5.0|Kara Kilise (Çiftlikköy, Yalova)
 Y1819|40.68040|29.38980|5.0|Taşköprü (Çiftlikköy, Yalova)
+Y1820|38.66192|31.06427|5.0|Kırkgöz Köprüsü (Bolvadin)
+Y1821|37.15000|36.58300|5.0|Karafenk Kalesi (Hasanbeyli)
+Y1822|40.35070|39.97400|5.0|Korgan Köprüsü (Akşar, Bayburt)
