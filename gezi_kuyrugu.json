@@ -8545,6 +8545,42 @@
 "ad": "Saat Kulesi (Çanakkale)",
 "il": "Çanakkale",
 "tur": "Kale & Tarihi Yapı"
+},
+{
+"sid": "Y1814",
+"ad": "Aynalı Çarşı (Çanakkale)",
+"il": "Çanakkale",
+"tur": "Kale & Tarihi Yapı"
+},
+{
+"sid": "Y1815",
+"ad": "Babaeski Köprüsü",
+"il": "Kırklareli",
+"tur": "Kale & Tarihi Yapı"
+},
+{
+"sid": "Y1816",
+"ad": "Vize Antik Tiyatrosu",
+"il": "Kırklareli",
+"tur": "Ören Yeri"
+},
+{
+"sid": "Y1817",
+"ad": "Surp Yerrortutyun Ermeni Kilisesi (Sivrihisar)",
+"il": "Eskişehir",
+"tur": "Dini Yapı"
+},
+{
+"sid": "Y1818",
+"ad": "Kara Kilise (Çiftlikköy, Yalova)",
+"il": "Yalova",
+"tur": "Dini Yapı"
+},
+{
+"sid": "Y1819",
+"ad": "Taşköprü (Çiftlikköy, Yalova)",
+"il": "Yalova",
+"tur": "Kale & Tarihi Yapı"
 }
 ],
 "isleniyor": [],
