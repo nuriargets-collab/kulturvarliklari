@@ -2,156 +2,6 @@
 "aciklama": "Okul gezisi kâğıdı kuyruğu (17 Ara 2026). Yöntem: GEZI.md",
 "kuyruk": [
 {
-"sid": "Y931",
-"ad": "Arabissos Antik Kenti",
-"il": "Kahramanmaraş",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1029",
-"ad": "Direkli Mağarası",
-"il": "Kahramanmaraş",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y623",
-"ad": "Domuztepe Höyüğü",
-"il": "Kahramanmaraş",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y678",
-"ad": "Can Hasan Höyüğü",
-"il": "Karaman",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1384",
-"ad": "Manazan Mağaraları",
-"il": "Karaman",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y970",
-"ad": "Philadelphia Antik Kenti (Gökçeseki)",
-"il": "Karaman",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y967",
-"ad": "Bagaran Antik Kenti (Kilittaşı)",
-"il": "Kars",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1156",
-"ad": "Abonuteikhos (İonopolis) Antik Kenti",
-"il": "Kastamonu",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1548",
-"ad": "Evkaya Kaya Mezarları",
-"il": "Kastamonu",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1549",
-"ad": "Ilgarini Mağarası",
-"il": "Kastamonu",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y954",
-"ad": "Karambis (Kerempe Burnu)",
-"il": "Kastamonu",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1147",
-"ad": "Kinolis Antik Kenti",
-"il": "Kastamonu",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1412",
-"ad": "Ağırnas Yeraltı Şehri",
-"il": "Kayseri",
-"tur": "Yeraltı Şehri"
-},
-{
-"sid": "Y1509",
-"ad": "Erdemli Vadisi",
-"il": "Kayseri",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1508",
-"ad": "Koramaz Vadisi",
-"il": "Kayseri",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1028",
-"ad": "Kululu Höyük ve Stelleri",
-"il": "Kayseri",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1507",
-"ad": "Talas Tarihi Kent Alanı (Ali Saip Paşa Sokağı)",
-"il": "Kayseri",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1598",
-"ad": "Aidesim Ören Yeri (Mozaikli Bazilika)",
-"il": "Kilis",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y933",
-"ad": "Astakos Antik Kenti",
-"il": "Kocaeli",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1145",
-"ad": "Libyssa (Hannibal'ın Mezarı)",
-"il": "Kocaeli",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y989",
-"ad": "Erbaba Höyüğü",
-"il": "Konya",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y636",
-"ad": "Isaura (Zengibar Kalesi)",
-"il": "Konya",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1095",
-"ad": "Savatra Antik Kenti",
-"il": "Konya",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1032",
-"ad": "Süberde Höyük (Görüklük Tepe)",
-"il": "Konya",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1132",
-"ad": "Tiberiopolis Antik Kenti",
-"il": "Konya",
-"tur": "Ören Yeri"
-},
-{
 "sid": "Y975",
 "ad": "Türkmen-Karahöyük",
 "il": "Konya",
@@ -8049,7 +7899,183 @@
 "tur": "Kale & Tarihi Yapı"
 }
 ],
-"isleniyor": [],
+"isleniyor": [
+{
+"sid": "Y931",
+"ad": "Arabissos Antik Kenti",
+"il": "Kahramanmaraş",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T17:29Z"
+},
+{
+"sid": "Y1029",
+"ad": "Direkli Mağarası",
+"il": "Kahramanmaraş",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T17:29Z"
+},
+{
+"sid": "Y623",
+"ad": "Domuztepe Höyüğü",
+"il": "Kahramanmaraş",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T17:29Z"
+},
+{
+"sid": "Y678",
+"ad": "Can Hasan Höyüğü",
+"il": "Karaman",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T17:29Z"
+},
+{
+"sid": "Y1384",
+"ad": "Manazan Mağaraları",
+"il": "Karaman",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T17:29Z"
+},
+{
+"sid": "Y970",
+"ad": "Philadelphia Antik Kenti (Gökçeseki)",
+"il": "Karaman",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T17:29Z"
+},
+{
+"sid": "Y967",
+"ad": "Bagaran Antik Kenti (Kilittaşı)",
+"il": "Kars",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T17:29Z"
+},
+{
+"sid": "Y1156",
+"ad": "Abonuteikhos (İonopolis) Antik Kenti",
+"il": "Kastamonu",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T17:29Z"
+},
+{
+"sid": "Y1548",
+"ad": "Evkaya Kaya Mezarları",
+"il": "Kastamonu",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T17:29Z"
+},
+{
+"sid": "Y1549",
+"ad": "Ilgarini Mağarası",
+"il": "Kastamonu",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T17:29Z"
+},
+{
+"sid": "Y954",
+"ad": "Karambis (Kerempe Burnu)",
+"il": "Kastamonu",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T17:29Z"
+},
+{
+"sid": "Y1147",
+"ad": "Kinolis Antik Kenti",
+"il": "Kastamonu",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T17:29Z"
+},
+{
+"sid": "Y1412",
+"ad": "Ağırnas Yeraltı Şehri",
+"il": "Kayseri",
+"tur": "Yeraltı Şehri",
+"zaman": "2026-12-18T17:29Z"
+},
+{
+"sid": "Y1509",
+"ad": "Erdemli Vadisi",
+"il": "Kayseri",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T17:29Z"
+},
+{
+"sid": "Y1508",
+"ad": "Koramaz Vadisi",
+"il": "Kayseri",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T17:29Z"
+},
+{
+"sid": "Y1028",
+"ad": "Kululu Höyük ve Stelleri",
+"il": "Kayseri",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T17:29Z"
+},
+{
+"sid": "Y1507",
+"ad": "Talas Tarihi Kent Alanı (Ali Saip Paşa Sokağı)",
+"il": "Kayseri",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T17:29Z"
+},
+{
+"sid": "Y1598",
+"ad": "Aidesim Ören Yeri (Mozaikli Bazilika)",
+"il": "Kilis",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T17:29Z"
+},
+{
+"sid": "Y933",
+"ad": "Astakos Antik Kenti",
+"il": "Kocaeli",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T17:29Z"
+},
+{
+"sid": "Y1145",
+"ad": "Libyssa (Hannibal'ın Mezarı)",
+"il": "Kocaeli",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T17:29Z"
+},
+{
+"sid": "Y989",
+"ad": "Erbaba Höyüğü",
+"il": "Konya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T17:29Z"
+},
+{
+"sid": "Y636",
+"ad": "Isaura (Zengibar Kalesi)",
+"il": "Konya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T17:29Z"
+},
+{
+"sid": "Y1095",
+"ad": "Savatra Antik Kenti",
+"il": "Konya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T17:29Z"
+},
+{
+"sid": "Y1032",
+"ad": "Süberde Höyük (Görüklük Tepe)",
+"il": "Konya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T17:29Z"
+},
+{
+"sid": "Y1132",
+"ad": "Tiberiopolis Antik Kenti",
+"il": "Konya",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T17:29Z"
+}
+],
 "tamamlanan": [
 {
 "sid": "Y1452",
