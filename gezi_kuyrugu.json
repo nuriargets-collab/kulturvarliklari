@@ -7599,208 +7599,7 @@
 "tur": "Kale & Tarihi Yapı"
 }
 ],
-"isleniyor": [
-{
-"sid": "Y1097",
-"ad": "Girnavaz Höyüğü",
-"il": "Mardin",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T19:29:09Z",
-"parti": "gz016"
-},
-{
-"sid": "Y1092",
-"ad": "Adrassos Antik Kenti ve Nekropolü",
-"il": "Mersin",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T19:29:09Z",
-"parti": "gz016"
-},
-{
-"sid": "Y634",
-"ad": "Aphrodisias (Kilikya) Antik Kenti",
-"il": "Mersin",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T19:29:09Z",
-"parti": "gz016"
-},
-{
-"sid": "Y1093",
-"ad": "Dalisandos Antik Kenti",
-"il": "Mersin",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T19:29:09Z",
-"parti": "gz016"
-},
-{
-"sid": "Y964",
-"ad": "Emirzeli Ören Yeri",
-"il": "Mersin",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T19:29:09Z",
-"parti": "gz016"
-},
-{
-"sid": "Y664",
-"ad": "Kilise Tepe Höyüğü",
-"il": "Mersin",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T19:29:09Z",
-"parti": "gz016"
-},
-{
-"sid": "Y568",
-"ad": "Nagidos Antik Kenti",
-"il": "Mersin",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T19:29:09Z",
-"parti": "gz016"
-},
-{
-"sid": "Y1154",
-"ad": "Tekkadın Ören Yeri",
-"il": "Mersin",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T19:29:09Z",
-"parti": "gz016"
-},
-{
-"sid": "Y607",
-"ad": "Araxa Antik Kenti",
-"il": "Muğla",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T19:29:09Z",
-"parti": "gz016"
-},
-{
-"sid": "Y1127",
-"ad": "Bargasa Antik Kenti",
-"il": "Muğla",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T19:29:09Z",
-"parti": "gz016"
-},
-{
-"sid": "Y1083",
-"ad": "Bybassos Antik Kenti",
-"il": "Muğla",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T19:29:09Z",
-"parti": "gz016"
-},
-{
-"sid": "Y1108",
-"ad": "Daidala Antik Kenti",
-"il": "Muğla",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T19:29:09Z",
-"parti": "gz016"
-},
-{
-"sid": "Y1030",
-"ad": "Girmeler Mağarası",
-"il": "Muğla",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T19:29:09Z",
-"parti": "gz016"
-},
-{
-"sid": "Y1167",
-"ad": "Hydai Antik Kenti (Damlıboğaz)",
-"il": "Muğla",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T19:29:09Z",
-"parti": "gz016"
-},
-{
-"sid": "Y1115",
-"ad": "Hydisos Antik Kenti",
-"il": "Muğla",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T19:29:09Z",
-"parti": "gz016"
-},
-{
-"sid": "Y570",
-"ad": "Kalynda Antik Kenti",
-"il": "Muğla",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T19:29:09Z",
-"parti": "gz016"
-},
-{
-"sid": "Y1081",
-"ad": "Kastabos Hemithea Kutsal Alanı",
-"il": "Muğla",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T19:29:09Z",
-"parti": "gz016"
-},
-{
-"sid": "Y1121",
-"ad": "Kindye Antik Kenti",
-"il": "Muğla",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T19:29:09Z",
-"parti": "gz016"
-},
-{
-"sid": "Y1126",
-"ad": "Koranza Antik Kenti",
-"il": "Muğla",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T19:29:09Z",
-"parti": "gz016"
-},
-{
-"sid": "Y1109",
-"ad": "Krya Antik Kenti",
-"il": "Muğla",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T19:29:09Z",
-"parti": "gz016"
-},
-{
-"sid": "Y1103",
-"ad": "Olymos Antik Kenti",
-"il": "Muğla",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T19:29:09Z",
-"parti": "gz016"
-},
-{
-"sid": "Y1122",
-"ad": "Panamara Zeus Kutsal Alanı",
-"il": "Muğla",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T19:29:09Z",
-"parti": "gz016"
-},
-{
-"sid": "Y1082",
-"ad": "Phoenix Antik Kenti",
-"il": "Muğla",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T19:29:09Z",
-"parti": "gz016"
-},
-{
-"sid": "Y1116",
-"ad": "Physkos Antik Kenti (Asartepe)",
-"il": "Muğla",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T19:29:09Z",
-"parti": "gz016"
-},
-{
-"sid": "Y1114",
-"ad": "Pisilis Antik Kenti",
-"il": "Muğla",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T19:29:09Z",
-"parti": "gz016"
-}
-],
+"isleniyor": [],
 "tamamlanan": [
 {
 "sid": "Y1452",
@@ -10340,6 +10139,132 @@
 "zaman": "2026-12-18T18:28:13Z",
 "parti": "gz015",
 "bitti": "2026-12-18T18:37:43Z"
+},
+{
+"sid": "Y1092",
+"ad": "Adrassos Antik Kenti ve Nekropolü",
+"il": "Mersin",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016",
+"bitti": "2026-12-18T19:43:24Z"
+},
+{
+"sid": "Y634",
+"ad": "Aphrodisias (Kilikya) Antik Kenti",
+"il": "Mersin",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016",
+"bitti": "2026-12-18T19:43:24Z"
+},
+{
+"sid": "Y964",
+"ad": "Emirzeli Ören Yeri",
+"il": "Mersin",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016",
+"bitti": "2026-12-18T19:43:24Z"
+},
+{
+"sid": "Y568",
+"ad": "Nagidos Antik Kenti",
+"il": "Mersin",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016",
+"bitti": "2026-12-18T19:43:24Z"
+},
+{
+"sid": "Y1154",
+"ad": "Tekkadın Ören Yeri",
+"il": "Mersin",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016",
+"bitti": "2026-12-18T19:43:24Z"
+},
+{
+"sid": "Y607",
+"ad": "Araxa Antik Kenti",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016",
+"bitti": "2026-12-18T19:43:24Z"
+},
+{
+"sid": "Y1083",
+"ad": "Bybassos Antik Kenti",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016",
+"bitti": "2026-12-18T19:43:24Z"
+},
+{
+"sid": "Y1108",
+"ad": "Daidala Antik Kenti",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016",
+"bitti": "2026-12-18T19:43:24Z"
+},
+{
+"sid": "Y1115",
+"ad": "Hydisos Antik Kenti",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016",
+"bitti": "2026-12-18T19:43:24Z"
+},
+{
+"sid": "Y570",
+"ad": "Kalynda Antik Kenti",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016",
+"bitti": "2026-12-18T19:43:24Z"
+},
+{
+"sid": "Y1081",
+"ad": "Kastabos Hemithea Kutsal Alanı",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016",
+"bitti": "2026-12-18T19:43:24Z"
+},
+{
+"sid": "Y1122",
+"ad": "Panamara Zeus Kutsal Alanı",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016",
+"bitti": "2026-12-18T19:43:24Z"
+},
+{
+"sid": "Y1082",
+"ad": "Phoenix Antik Kenti",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016",
+"bitti": "2026-12-18T19:43:24Z"
+},
+{
+"sid": "Y1116",
+"ad": "Physkos Antik Kenti (Asartepe)",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016",
+"bitti": "2026-12-18T19:43:24Z"
 }
 ],
 "zaman_kagidi_kuyruk": [],
@@ -10961,6 +10886,116 @@
 "parti": "gz015",
 "bitti": "2026-12-18T18:37:43Z",
 "neden": "Kalıntılar bugünkü Gökçeören yerleşimine dağılmış, alan ziyarete düzenlenmemiş; yerinde görülebilen belirli bir kalıntı kaynaklarla doğrulanamadı (bilinenler çoğunlukla yazıtlı taşlar/müze buluntuları)."
+},
+{
+"sid": "Y1097",
+"ad": "Girnavaz Höyüğü",
+"il": "Mardin",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016",
+"bitti": "2026-12-18T19:43:24Z",
+"neden": "Suriye sınırına çok yakın; kazılar 1991'de ekibe yapılan saldırı üzerine durdu, kazılan mimarinin bugün görünürlüğü doğrulanamadı; okul gezisi için uygun görülmedi."
+},
+{
+"sid": "Y1093",
+"ad": "Dalisandos Antik Kenti",
+"il": "Mersin",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016",
+"bitti": "2026-12-18T19:43:24Z",
+"neden": "Dalisandos'un yeri tartışmalı (aynı adlı başka kentler var; Yeşilyurt/Sınabiç yakınlarında olduğu yalnız düşünülüyor) ve yerinde bugün görülebilen kalıntı doğrulanamadı."
+},
+{
+"sid": "Y664",
+"ad": "Kilise Tepe Höyüğü",
+"il": "Mersin",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016",
+"bitti": "2026-12-18T19:43:24Z",
+"neden": "Kazı alanları koruma amacıyla 2012'de yeniden toprakla örtüldü (Cambridge proje sayfası); yerinde görülebilir kalıntı doğrulanamadı, alan ziyarete düzenlenmemiş, buluntular Silifke Müzesi'nde."
+},
+{
+"sid": "Y1127",
+"ad": "Bargasa Antik Kenti",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016",
+"bitti": "2026-12-18T19:43:24Z",
+"neden": "Gökbel ile eşleştirilmesi kaynaklarda 'büyük olasılıkla' ve düşük güvenle veriliyor; bugün yerinde görülebilir kalıntı (küçük akropol duvarı dışında, o da güncel olarak) doğrulanamadı."
+},
+{
+"sid": "Y1030",
+"ad": "Girmeler Mağarası",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016",
+"bitti": "2026-12-18T19:43:24Z",
+"neden": "Mağara önündeki höyük 1985'te tümüyle tahrip edildi; kazı sürüyor, mağaraya ve kazı alanına girilemiyor; yerinde yerleşime ait görülebilir kalıntı yok."
+},
+{
+"sid": "Y1167",
+"ad": "Hydai Antik Kenti (Damlıboğaz)",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016",
+"bitti": "2026-12-18T19:43:24Z",
+"neden": "Hydai (Damlıboğaz) kalıntılarının büyük bölümü bugünkü mahallenin altında kalmıştır; kaynaklar yalnız buluntuların Milas Müzesi'nde sergilendiğini söylüyor, yerinde bugün görülebilir kalıntıların yeri ve durumu doğrulanamadı."
+},
+{
+"sid": "Y1121",
+"ad": "Kindye Antik Kenti",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016",
+"bitti": "2026-12-18T19:43:24Z",
+"neden": "Kindye'nin yeri kesin değil: Sığırtmaç (Sırtmaç) üstündeki sırttaki surlu yerleşimin Kindye olduğu yalnızca olası görülüyor; Artemis Kindyas tapınağının yeri bilinmiyor ve sırttaki kalıntıların bugünkü durumu/ulaşılabilirliği doğrulanamadı."
+},
+{
+"sid": "Y1126",
+"ad": "Koranza Antik Kenti",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016",
+"bitti": "2026-12-18T19:43:24Z",
+"neden": "Koranza'nın tam yeri bilinmiyor (Lagina yakınında olduğu varsayılıyor); kentle ilgili bilgiler Lagina'daki yazıtlardan geliyor, yerinde görülebilir kent kalıntısı doğrulanamadı."
+},
+{
+"sid": "Y1109",
+"ad": "Krya Antik Kenti",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016",
+"bitti": "2026-12-18T19:43:24Z",
+"neden": "Krya'nın yeri kesin değil (Taşyaka yakınında olduğu düşünülüyor, kaynaklarda konum güveni 'orta'); Taşyaka çevresindeki kaya mezarlarının Krya'ya ait olduğu doğrulanamadı, başka görülebilir kalıntı belgelenmemiş."
+},
+{
+"sid": "Y1103",
+"ad": "Olymos Antik Kenti",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016",
+"bitti": "2026-12-18T19:43:24Z",
+"neden": "Olymos'ta (Kafaca yakınındaki tepe) bugün yerinde neyin görülebildiği doğrulanamadı; kaynaklar kenti yalnızca yazıtlarla tanıtıyor, kalıntılara dair güvenilir ayrıntı yok."
+},
+{
+"sid": "Y1114",
+"ad": "Pisilis Antik Kenti",
+"il": "Muğla",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T19:29:09Z",
+"parti": "gz016",
+"bitti": "2026-12-18T19:43:24Z",
+"neden": "Pisilis kalıntıları 1980'lerde yapılan bir otelin arazisi içinde kalmış; alan halka kapalı, yalnız otel misafirleri ya da müze izniyle girilebiliyor; okul gezisine uygun değil."
 }
 ]
 }
