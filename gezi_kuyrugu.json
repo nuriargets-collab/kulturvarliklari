@@ -7299,208 +7299,7 @@
 "tur": "Kale & Tarihi Yapı"
 }
 ],
-"isleniyor": [
-{
-"sid": "Y1047",
-"ad": "Kaledoruğu Höyüğü",
-"il": "Samsun",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T21:29:09Z",
-"parti": "gz018"
-},
-{
-"sid": "Y1065",
-"ad": "Neoklaudiopolis (Andrapa) Antik Kenti",
-"il": "Samsun",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T21:29:09Z",
-"parti": "gz018"
-},
-{
-"sid": "Y697",
-"ad": "Oymaağaç Höyük (Nerik)",
-"il": "Samsun",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T21:29:09Z",
-"parti": "gz018"
-},
-{
-"sid": "Y955",
-"ad": "Arzen Antik Kenti",
-"il": "Siirt",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T21:29:09Z",
-"parti": "gz018"
-},
-{
-"sid": "Y990",
-"ad": "Başur Höyük",
-"il": "Siirt",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T21:29:09Z",
-"parti": "gz018"
-},
-{
-"sid": "Y1157",
-"ad": "Armene Antik Kenti (Akliman)",
-"il": "Sinop",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T21:29:09Z",
-"parti": "gz018"
-},
-{
-"sid": "Y940",
-"ad": "Karussa Antik Kenti",
-"il": "Sinop",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T21:29:09Z",
-"parti": "gz018"
-},
-{
-"sid": "Y1148",
-"ad": "Kolussa Antik Kenti",
-"il": "Sinop",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T21:29:09Z",
-"parti": "gz018"
-},
-{
-"sid": "Y1543",
-"ad": "Salar Kaya Mezarı",
-"il": "Sinop",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T21:29:09Z",
-"parti": "gz018"
-},
-{
-"sid": "Y647",
-"ad": "Kayalıpınar (Şamuha)",
-"il": "Sivas",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T21:29:09Z",
-"parti": "gz018"
-},
-{
-"sid": "Y562",
-"ad": "Nikopolis Antik Kenti",
-"il": "Sivas",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T21:29:09Z",
-"parti": "gz018"
-},
-{
-"sid": "Y950",
-"ad": "Apros Antik Kenti",
-"il": "Tekirdağ",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T21:29:09Z",
-"parti": "gz018"
-},
-{
-"sid": "Y958",
-"ad": "Heraion Teikhos Antik Kenti",
-"il": "Tekirdağ",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T21:29:09Z",
-"parti": "gz018"
-},
-{
-"sid": "Y978",
-"ad": "Horoztepe",
-"il": "Tokat",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T21:29:09Z",
-"parti": "gz018"
-},
-{
-"sid": "Y1152",
-"ad": "Hyssos Antik Kenti",
-"il": "Trabzon",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T21:29:09Z",
-"parti": "gz018"
-},
-{
-"sid": "Y1150",
-"ad": "Kordyle Antik Kenti",
-"il": "Trabzon",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T21:29:09Z",
-"parti": "gz018"
-},
-{
-"sid": "Y1159",
-"ad": "Ophis Antik Kenti",
-"il": "Trabzon",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T21:29:09Z",
-"parti": "gz018"
-},
-{
-"sid": "Y654",
-"ad": "Kaleköy Urartu Kaya Mezarı (Mazgirt)",
-"il": "Tunceli",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T21:29:09Z",
-"parti": "gz018"
-},
-{
-"sid": "Y1174",
-"ad": "Çemişgezek İn Delikleri (Kaya Odaları)",
-"il": "Tunceli",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T21:29:09Z",
-"parti": "gz018"
-},
-{
-"sid": "Y573",
-"ad": "Akmonia Antik Kenti",
-"il": "Uşak",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T21:29:09Z",
-"parti": "gz018"
-},
-{
-"sid": "Y601",
-"ad": "Pepuza Antik Kenti",
-"il": "Uşak",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T21:29:09Z",
-"parti": "gz018"
-},
-{
-"sid": "Y1001",
-"ad": "Dilkaya Höyüğü",
-"il": "Van",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T21:29:09Z",
-"parti": "gz018"
-},
-{
-"sid": "Y1429",
-"ad": "Van Ulu Camii (Eski Van)",
-"il": "Van",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T21:29:09Z",
-"parti": "gz018"
-},
-{
-"sid": "Y1039",
-"ad": "Yoncatepe Kalesi ve Nekropolü",
-"il": "Van",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T21:29:09Z",
-"parti": "gz018"
-},
-{
-"sid": "Y701",
-"ad": "Zernaki Tepe",
-"il": "Van",
-"tur": "Ören Yeri",
-"zaman": "2026-12-18T21:29:09Z",
-"parti": "gz018"
-}
-],
+"isleniyor": [],
 "tamamlanan": [
 {
 "sid": "Y1452",
@@ -10301,6 +10100,123 @@
 "zaman": "2026-12-18T20:29:20Z",
 "parti": "gz017",
 "bitti": "2026-12-18T20:40:35Z"
+},
+{
+"sid": "Y1047",
+"ad": "Kaledoruğu Höyüğü",
+"il": "Samsun",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018",
+"bitti": "2026-12-18T21:40:05Z"
+},
+{
+"sid": "Y697",
+"ad": "Oymaağaç Höyük (Nerik)",
+"il": "Samsun",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018",
+"bitti": "2026-12-18T21:40:05Z"
+},
+{
+"sid": "Y1543",
+"ad": "Salar Kaya Mezarı",
+"il": "Sinop",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018",
+"bitti": "2026-12-18T21:40:05Z"
+},
+{
+"sid": "Y647",
+"ad": "Kayalıpınar (Şamuha)",
+"il": "Sivas",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018",
+"bitti": "2026-12-18T21:40:05Z"
+},
+{
+"sid": "Y958",
+"ad": "Heraion Teikhos Antik Kenti",
+"il": "Tekirdağ",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018",
+"bitti": "2026-12-18T21:40:05Z"
+},
+{
+"sid": "Y978",
+"ad": "Horoztepe",
+"il": "Tokat",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018",
+"bitti": "2026-12-18T21:40:05Z"
+},
+{
+"sid": "Y654",
+"ad": "Kaleköy Urartu Kaya Mezarı (Mazgirt)",
+"il": "Tunceli",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018",
+"bitti": "2026-12-18T21:40:05Z"
+},
+{
+"sid": "Y1174",
+"ad": "Çemişgezek İn Delikleri (Kaya Odaları)",
+"il": "Tunceli",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018",
+"bitti": "2026-12-18T21:40:05Z"
+},
+{
+"sid": "Y573",
+"ad": "Akmonia Antik Kenti",
+"il": "Uşak",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018",
+"bitti": "2026-12-18T21:40:05Z"
+},
+{
+"sid": "Y601",
+"ad": "Pepuza Antik Kenti",
+"il": "Uşak",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018",
+"bitti": "2026-12-18T21:40:05Z"
+},
+{
+"sid": "Y1001",
+"ad": "Dilkaya Höyüğü",
+"il": "Van",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018",
+"bitti": "2026-12-18T21:40:05Z"
+},
+{
+"sid": "Y1429",
+"ad": "Van Ulu Camii (Eski Van)",
+"il": "Van",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018",
+"bitti": "2026-12-18T21:40:05Z"
+},
+{
+"sid": "Y701",
+"ad": "Zernaki Tepe",
+"il": "Van",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018",
+"bitti": "2026-12-18T21:40:05Z"
 }
 ],
 "zaman_kagidi_kuyruk": [],
@@ -11132,6 +11048,126 @@
 "parti": "gz017",
 "bitti": "2026-12-18T20:40:35Z",
 "neden": "Chadisia yalnızca antik yazılı kaynaklardan bilinir; kesin yeri belirsiz, yerinde görülebilen kalıntı doğrulanamadı."
+},
+{
+"sid": "Y1065",
+"ad": "Neoklaudiopolis (Andrapa) Antik Kenti",
+"il": "Samsun",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018",
+"bitti": "2026-12-18T21:40:05Z",
+"neden": "Antik kent bugünkü Vezirköprü ilçe merkezinin altında kalıyor; gezilebilir bir kalıntı alanı yok. Bulunan kalıntılar altyapı kazılarında ortaya çıkıp yeniden kapanıyor, yazıtların parkta sergilendiği bilgisi güvenilir kaynakla doğrulanamadı; OMÜ kentin tam yerinin hâlâ araştırıldığını belirtiyor."
+},
+{
+"sid": "Y955",
+"ad": "Arzen Antik Kenti",
+"il": "Siirt",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018",
+"bitti": "2026-12-18T21:40:05Z",
+"neden": "Kentten bugün çok az iz kalmış, alan tarım arazisine dönmüş; yerinde görülebilir kalıntı güvenilir kaynakla doğrulanamadı."
+},
+{
+"sid": "Y990",
+"ad": "Başur Höyük",
+"il": "Siirt",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018",
+"bitti": "2026-12-18T21:40:05Z",
+"neden": "Ilısu Barajı göl alanında kalan eserleri kurtarmak için kurtarma kazısı yapılan bir höyük; bugün yerinde görülebilir kalıntı doğrulanamadı (baraj suları altında kalmış olması kuvvetle muhtemel)."
+},
+{
+"sid": "Y1157",
+"ad": "Armene Antik Kenti (Akliman)",
+"il": "Sinop",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018",
+"bitti": "2026-12-18T21:40:05Z",
+"neden": "Armene'nin Akliman'daki yeri yalnız antik yazılı kaynaklardan (Ksenophon, Strabon) bilinir; bugün koyda ziyaretçinin görebileceği bir kalıntı güvenilir kaynakla doğrulanamadı, alan yalnız doğal koy/kumsal olarak gezilebilir."
+},
+{
+"sid": "Y940",
+"ad": "Karussa Antik Kenti",
+"il": "Sinop",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018",
+"bitti": "2026-12-18T21:40:05Z",
+"neden": "Karussa'nın kalıntıları modern Gerze kent merkezinin altında, toprak altındadır (Kültür Envanteri: 'Toprak Altında'); düzenlenmiş ya da yüzeyde görünür bir ören yeri yok."
+},
+{
+"sid": "Y1148",
+"ad": "Kolussa Antik Kenti",
+"il": "Sinop",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018",
+"bitti": "2026-12-18T21:40:05Z",
+"neden": "Kolussa yalnız antik kıyı tariflerinden bilinir; Güllüsu (Türkeli) yakınındaki yerinde görünür kalıntı ya da kazı bilgisi güvenilir kaynakla doğrulanamadı."
+},
+{
+"sid": "Y562",
+"ad": "Nikopolis Antik Kenti",
+"il": "Sivas",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018",
+"bitti": "2026-12-18T21:40:05Z",
+"neden": "Kentin yeri tartışmalı (Yeşilyayla/Pürk, Koyulhisar, Bayramköy önerileri var); kalıntılar büyük ölçüde toprak altında, bugün yerinde görülebilen bir kalıntı güvenilir kaynakla doğrulanamadı."
+},
+{
+"sid": "Y950",
+"ad": "Apros Antik Kenti",
+"il": "Tekirdağ",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018",
+"bitti": "2026-12-18T21:40:05Z",
+"neden": "Kermeyan Kalesi uzun süre önce yıkılmış; yerinde yalnız yüzeyde çanak çömlek parçaları bildiriliyor, buluntular Tekirdağ Arkeoloji ve Etnografya Müzesi'nde. Gezi kâğıdına dayanak olacak görünür kent kalıntısı doğrulanamadı."
+},
+{
+"sid": "Y1152",
+"ad": "Hyssos Antik Kenti",
+"il": "Trabzon",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018",
+"bitti": "2026-12-18T21:40:05Z",
+"neden": "Antik kent bugünkü Araklı kasabasının altında kalıyor; yalnız yazılı kaynaklardan ve yüzey araştırmalarından biliniyor, yerinde görülebilen sur ya da liman kalıntısı doğrulanamadı."
+},
+{
+"sid": "Y1150",
+"ad": "Kordyle Antik Kenti",
+"il": "Trabzon",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018",
+"bitti": "2026-12-18T21:40:05Z",
+"neden": "Kordyle yalnız antik yazılı kaynaklardan (Arrianos, Tabula Peutingeriana) bilinen bir liman durağıdır; yeri Akçakale yakınları diye yaklaşık olarak verilir, bugün yerinde görülebilen bir kalıntı güvenilir kaynakla doğrulanamadı."
+},
+{
+"sid": "Y1159",
+"ad": "Ophis Antik Kenti",
+"il": "Trabzon",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018",
+"bitti": "2026-12-18T21:40:05Z",
+"neden": "Ophis yalnız antik yazılı kaynaklardan bilinen bir Pontos kasabasıdır; yeri Of yakınları diye yaklaşık olarak verilir, bugün yerinde görülebilen bir kalıntı güvenilir kaynakla doğrulanamadı."
+},
+{
+"sid": "Y1039",
+"ad": "Yoncatepe Kalesi ve Nekropolü",
+"il": "Van",
+"tur": "Ören Yeri",
+"zaman": "2026-12-18T21:29:09Z",
+"parti": "gz018",
+"bitti": "2026-12-18T21:40:05Z",
+"neden": "Kazılar 2008'de bitti; bugün sarayın ve oda mezarların yerinde ne ölçüde görülebildiğini doğrulayan güvenilir bir güncel kaynak bulunamadı. Alan ziyarete düzenlenmemiş, yaklaşık 2.050 m yükseklikte bir tepededir ve kuyu girişli oda mezarlar öğrenci grubu için güvenlik sorunu oluşturur."
 }
 ]
 }
