@@ -1737,3 +1737,9 @@ Y1810|36.71520|37.11440|5.0|Paşa Hamamı (Kilis)
 Y1811|38.67972|29.40472|5.0|Ulu Camii (Uşak)
 Y1812|38.67947|29.40643|5.0|Burma Camii (Uşak)
 Y1813|40.14961|26.40205|5.0|Saat Kulesi (Çanakkale)
+Y1814|40.14634|26.40372|5.0|Aynalı Çarşı (Çanakkale)
+Y1815|41.42830|27.09800|5.0|Babaeski Köprüsü
+Y1816|41.57526|27.76710|5.0|Vize Antik Tiyatrosu
+Y1817|39.45355|31.53514|5.0|Surp Yerrortutyun Ermeni Kilisesi (Sivrihisar)
+Y1818|40.66850|29.31637|5.0|Kara Kilise (Çiftlikköy, Yalova)
+Y1819|40.68040|29.38980|5.0|Taşköprü (Çiftlikköy, Yalova)
