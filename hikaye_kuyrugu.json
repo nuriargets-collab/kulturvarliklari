@@ -2,286 +2,6 @@
 "aciklama": "Zamanda yolculuk hikâyeleri (ZY): 50–200 kelime, yerin önemine göre. Yöntem: HIKAYE.md",
 "kuyruk": [
 {
-"zid": "ZY661",
-"ad": "Oltu Kalesi",
-"il": "Erzurum",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 45
-},
-{
-"zid": "ZY662",
-"ad": "Kastros Neolitik Yerleşimi",
-"il": "İskele",
-"tur": "Ören Yeri",
-"kelime": 45
-},
-{
-"zid": "ZY665",
-"ad": "Tell Tayinat (Kunulua)",
-"il": "Hatay",
-"tur": "Ören Yeri",
-"kelime": 45
-},
-{
-"zid": "ZY677",
-"ad": "Hacınebi Höyüğü",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri",
-"kelime": 45
-},
-{
-"zid": "ZY694",
-"ad": "Sinan Paşa Camii (St. Peter ve Paul Kilisesi)",
-"il": "Gazimağusa",
-"tur": "Dini Yapı",
-"kelime": 45
-},
-{
-"zid": "ZY825",
-"ad": "Obruk Han",
-"il": "Konya",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 45
-},
-{
-"zid": "ZY832",
-"ad": "Ak Han (Denizli)",
-"il": "Denizli",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 45
-},
-{
-"zid": "ZY835",
-"ad": "Mahperi Hatun Kervansarayı (Pazar Han)",
-"il": "Tokat",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 45
-},
-{
-"zid": "ZY927",
-"ad": "Ballıca Mağarası",
-"il": "Tokat",
-"tur": "Doğal Alan",
-"kelime": 45
-},
-{
-"zid": "ZY1595",
-"ad": "Mor Kiryakus Manastırı",
-"il": "Batman",
-"tur": "Dini Yapı",
-"kelime": 45
-},
-{
-"zid": "ZY1598",
-"ad": "Aidesim Ören Yeri (Mozaikli Bazilika)",
-"il": "Kilis",
-"tur": "Ören Yeri",
-"kelime": 45
-},
-{
-"zid": "ZY1019",
-"ad": "Demircihöyük",
-"il": "Eskişehir",
-"tur": "Ören Yeri",
-"kelime": 46
-},
-{
-"zid": "ZY1020",
-"ad": "Köşk Höyük",
-"il": "Niğde",
-"tur": "Ören Yeri",
-"kelime": 46
-},
-{
-"zid": "ZY1038",
-"ad": "Kaletepe Deresi 3",
-"il": "Niğde",
-"tur": "Ören Yeri",
-"kelime": 46
-},
-{
-"zid": "ZY1070",
-"ad": "Alpullu Sokullu Mehmet Paşa Köprüsü",
-"il": "Kırklareli",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 46
-},
-{
-"zid": "ZY531",
-"ad": "Pasinler (Hasankale) Kalesi",
-"il": "Erzurum",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 46
-},
-{
-"zid": "ZY569",
-"ad": "Hamaxia Antik Kenti",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"kelime": 46
-},
-{
-"zid": "ZY595",
-"ad": "Çimpe Kalesi",
-"il": "Çanakkale",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 46
-},
-{
-"zid": "ZY608",
-"ad": "Podalia Antik Kenti",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"kelime": 46
-},
-{
-"zid": "ZY616",
-"ad": "Kolybrassos Antik Kenti",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"kelime": 46
-},
-{
-"zid": "ZY628",
-"ad": "Saittai Antik Kenti",
-"il": "Manisa",
-"tur": "Ören Yeri",
-"kelime": 46
-},
-{
-"zid": "ZY629",
-"ad": "Polemonion Antik Kenti",
-"il": "Ordu",
-"tur": "Ören Yeri",
-"kelime": 46
-},
-{
-"zid": "ZY648",
-"ad": "Mokissos (Viranşehir) Antik Kenti",
-"il": "Aksaray",
-"tur": "Ören Yeri",
-"kelime": 46
-},
-{
-"zid": "ZY651",
-"ad": "Ophryneion Antik Kenti",
-"il": "Çanakkale",
-"tur": "Ören Yeri",
-"kelime": 46
-},
-{
-"zid": "ZY655",
-"ad": "Sefertepe",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri",
-"kelime": 46
-},
-{
-"zid": "ZY659",
-"ad": "Öşk Vank (Öşkvank) Manastırı",
-"il": "Erzurum",
-"tur": "Dini Yapı",
-"kelime": 46
-},
-{
-"zid": "ZY667",
-"ad": "Barcın Höyük",
-"il": "Bursa",
-"tur": "Ören Yeri",
-"kelime": 46
-},
-{
-"zid": "ZY693",
-"ad": "Girne Kapısı",
-"il": "Lefkoşa",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 46
-},
-{
-"zid": "ZY699",
-"ad": "Bana Kilisesi",
-"il": "Erzurum",
-"tur": "Dini Yapı",
-"kelime": 46
-},
-{
-"zid": "ZY713",
-"ad": "Faustinopolis",
-"il": "Niğde",
-"tur": "Ören Yeri",
-"kelime": 46
-},
-{
-"zid": "ZY842",
-"ad": "Dündar Bey Medresesi",
-"il": "Isparta",
-"tur": "Dini Yapı",
-"kelime": 46
-},
-{
-"zid": "ZY1599",
-"ad": "Adnan Menderes Demokrasi Müzesi",
-"il": "Aydın",
-"tur": "Müze",
-"kelime": 46
-},
-{
-"zid": "ZY1048",
-"ad": "Büyük Güllücek Kaletepe Yerleşimi",
-"il": "Çorum",
-"tur": "Ören Yeri",
-"kelime": 47
-},
-{
-"zid": "ZY1055",
-"ad": "Öresin Han (Tepesidelik Han)",
-"il": "Aksaray",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 47
-},
-{
-"zid": "ZY1058",
-"ad": "Ezinepazar Hanı",
-"il": "Amasya",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 47
-},
-{
-"zid": "ZY1060",
-"ad": "Eğirdir Han (Keyhüsrev Kervansarayı)",
-"il": "Isparta",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 47
-},
-{
-"zid": "ZY1073",
-"ad": "Oluk Köprü (Eurymedon Köprüsü)",
-"il": "Antalya",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 47
-},
-{
-"zid": "ZY584",
-"ad": "Neapolis (Doyran) Antik Kenti",
-"il": "Antalya",
-"tur": "Ören Yeri",
-"kelime": 47
-},
-{
-"zid": "ZY592",
-"ad": "Yoros Kalesi",
-"il": "İstanbul",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 47
-},
-{
-"zid": "ZY594",
-"ad": "Bathonea Antik Yerleşimi",
-"il": "İstanbul",
-"tur": "Ören Yeri",
-"kelime": 47
-},
-{
 "zid": "ZY620",
 "ad": "Kebrene Antik Kenti",
 "il": "Çanakkale",
@@ -884,7 +604,328 @@
 "kelime": 33
 }
 ],
-"isleniyor": [],
+"isleniyor": [
+{
+"zid": "ZY661",
+"ad": "Oltu Kalesi",
+"il": "Erzurum",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 45,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY662",
+"ad": "Kastros Neolitik Yerleşimi",
+"il": "İskele",
+"tur": "Ören Yeri",
+"kelime": 45,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY665",
+"ad": "Tell Tayinat (Kunulua)",
+"il": "Hatay",
+"tur": "Ören Yeri",
+"kelime": 45,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY677",
+"ad": "Hacınebi Höyüğü",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"kelime": 45,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY694",
+"ad": "Sinan Paşa Camii (St. Peter ve Paul Kilisesi)",
+"il": "Gazimağusa",
+"tur": "Dini Yapı",
+"kelime": 45,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY825",
+"ad": "Obruk Han",
+"il": "Konya",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 45,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY832",
+"ad": "Ak Han (Denizli)",
+"il": "Denizli",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 45,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY835",
+"ad": "Mahperi Hatun Kervansarayı (Pazar Han)",
+"il": "Tokat",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 45,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY927",
+"ad": "Ballıca Mağarası",
+"il": "Tokat",
+"tur": "Doğal Alan",
+"kelime": 45,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY1595",
+"ad": "Mor Kiryakus Manastırı",
+"il": "Batman",
+"tur": "Dini Yapı",
+"kelime": 45,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY1598",
+"ad": "Aidesim Ören Yeri (Mozaikli Bazilika)",
+"il": "Kilis",
+"tur": "Ören Yeri",
+"kelime": 45,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY1019",
+"ad": "Demircihöyük",
+"il": "Eskişehir",
+"tur": "Ören Yeri",
+"kelime": 46,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY1020",
+"ad": "Köşk Höyük",
+"il": "Niğde",
+"tur": "Ören Yeri",
+"kelime": 46,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY1038",
+"ad": "Kaletepe Deresi 3",
+"il": "Niğde",
+"tur": "Ören Yeri",
+"kelime": 46,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY1070",
+"ad": "Alpullu Sokullu Mehmet Paşa Köprüsü",
+"il": "Kırklareli",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 46,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY531",
+"ad": "Pasinler (Hasankale) Kalesi",
+"il": "Erzurum",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 46,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY569",
+"ad": "Hamaxia Antik Kenti",
+"il": "Antalya",
+"tur": "Ören Yeri",
+"kelime": 46,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY595",
+"ad": "Çimpe Kalesi",
+"il": "Çanakkale",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 46,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY608",
+"ad": "Podalia Antik Kenti",
+"il": "Antalya",
+"tur": "Ören Yeri",
+"kelime": 46,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY616",
+"ad": "Kolybrassos Antik Kenti",
+"il": "Antalya",
+"tur": "Ören Yeri",
+"kelime": 46,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY628",
+"ad": "Saittai Antik Kenti",
+"il": "Manisa",
+"tur": "Ören Yeri",
+"kelime": 46,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY629",
+"ad": "Polemonion Antik Kenti",
+"il": "Ordu",
+"tur": "Ören Yeri",
+"kelime": 46,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY648",
+"ad": "Mokissos (Viranşehir) Antik Kenti",
+"il": "Aksaray",
+"tur": "Ören Yeri",
+"kelime": 46,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY651",
+"ad": "Ophryneion Antik Kenti",
+"il": "Çanakkale",
+"tur": "Ören Yeri",
+"kelime": 46,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY655",
+"ad": "Sefertepe",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"kelime": 46,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY659",
+"ad": "Öşk Vank (Öşkvank) Manastırı",
+"il": "Erzurum",
+"tur": "Dini Yapı",
+"kelime": 46,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY667",
+"ad": "Barcın Höyük",
+"il": "Bursa",
+"tur": "Ören Yeri",
+"kelime": 46,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY693",
+"ad": "Girne Kapısı",
+"il": "Lefkoşa",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 46,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY699",
+"ad": "Bana Kilisesi",
+"il": "Erzurum",
+"tur": "Dini Yapı",
+"kelime": 46,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY713",
+"ad": "Faustinopolis",
+"il": "Niğde",
+"tur": "Ören Yeri",
+"kelime": 46,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY842",
+"ad": "Dündar Bey Medresesi",
+"il": "Isparta",
+"tur": "Dini Yapı",
+"kelime": 46,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY1599",
+"ad": "Adnan Menderes Demokrasi Müzesi",
+"il": "Aydın",
+"tur": "Müze",
+"kelime": 46,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY1048",
+"ad": "Büyük Güllücek Kaletepe Yerleşimi",
+"il": "Çorum",
+"tur": "Ören Yeri",
+"kelime": 47,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY1055",
+"ad": "Öresin Han (Tepesidelik Han)",
+"il": "Aksaray",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 47,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY1058",
+"ad": "Ezinepazar Hanı",
+"il": "Amasya",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 47,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY1060",
+"ad": "Eğirdir Han (Keyhüsrev Kervansarayı)",
+"il": "Isparta",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 47,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY1073",
+"ad": "Oluk Köprü (Eurymedon Köprüsü)",
+"il": "Antalya",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 47,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY584",
+"ad": "Neapolis (Doyran) Antik Kenti",
+"il": "Antalya",
+"tur": "Ören Yeri",
+"kelime": 47,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY592",
+"ad": "Yoros Kalesi",
+"il": "İstanbul",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 47,
+"t": "2026-12-18T20:16Z"
+},
+{
+"zid": "ZY594",
+"ad": "Bathonea Antik Yerleşimi",
+"il": "İstanbul",
+"tur": "Ören Yeri",
+"kelime": 47,
+"t": "2026-12-18T20:16Z"
+}
+],
 "tamamlanan": [
 {
 "zid": "ZY1452",
