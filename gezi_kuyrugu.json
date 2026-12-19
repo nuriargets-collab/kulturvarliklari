@@ -2,156 +2,6 @@
 "aciklama": "Okul gezisi kâğıdı kuyruğu (17 Ara 2026). Yöntem: GEZI.md",
 "kuyruk": [
 {
-"sid": "Y1016",
-"ad": "Ulucak Höyük",
-"il": "İzmir",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1027",
-"ad": "Çeşme-Bağlararası",
-"il": "İzmir",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1015",
-"ad": "Çukuriçi Höyük",
-"il": "İzmir",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y986",
-"ad": "Akarçay Tepe",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y976",
-"ad": "Ayanlar Höyük (Gre Hut)",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1305",
-"ad": "Bazda Mağaraları (Antik Taş Ocağı)",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y675",
-"ad": "Gürcütepe",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y677",
-"ad": "Hacınebi Höyüğü",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y977",
-"ad": "Harbetsuvan Tepesi",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1134",
-"ad": "Hassek Höyük",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1141",
-"ad": "Kazane Höyük",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1142",
-"ad": "Kumartepe",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y993",
-"ad": "Kurban Höyük",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1718",
-"ad": "Kızılkoyun Nekropolü",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y676",
-"ad": "Lidar Höyük",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y999",
-"ad": "Mezraa-Teleilat Höyüğü",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y670",
-"ad": "Nevalı Çori",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y612",
-"ad": "Sayburç",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y655",
-"ad": "Sefertepe",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1199",
-"ad": "Sultantepe Höyüğü",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y985",
-"ad": "Tilbeş Höyük",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y991",
-"ad": "Titriş Höyük",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1009",
-"ad": "Çakmaktepe",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri"
-},
-{
-"sid": "Y1460",
-"ad": "Adana Büyük Saat Kulesi",
-"il": "Adana",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y140",
-"ad": "Ayas (Yumurtalık) Kalesi",
-"il": "Adana",
-"tur": "Kale & Tarihi Yapı"
-},
-{
 "sid": "Y1698",
 "ad": "Bahri Paşa Çeşmesi",
 "il": "Adana",
@@ -6999,7 +6849,183 @@
 "tur": "Kale & Tarihi Yapı"
 }
 ],
-"isleniyor": [],
+"isleniyor": [
+{
+"sid": "Y1016",
+"ad": "Ulucak Höyük",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T00:27:48Z"
+},
+{
+"sid": "Y1027",
+"ad": "Çeşme-Bağlararası",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T00:27:48Z"
+},
+{
+"sid": "Y1015",
+"ad": "Çukuriçi Höyük",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T00:27:48Z"
+},
+{
+"sid": "Y986",
+"ad": "Akarçay Tepe",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T00:27:48Z"
+},
+{
+"sid": "Y976",
+"ad": "Ayanlar Höyük (Gre Hut)",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T00:27:48Z"
+},
+{
+"sid": "Y1305",
+"ad": "Bazda Mağaraları (Antik Taş Ocağı)",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T00:27:48Z"
+},
+{
+"sid": "Y675",
+"ad": "Gürcütepe",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T00:27:48Z"
+},
+{
+"sid": "Y677",
+"ad": "Hacınebi Höyüğü",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T00:27:48Z"
+},
+{
+"sid": "Y977",
+"ad": "Harbetsuvan Tepesi",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T00:27:48Z"
+},
+{
+"sid": "Y1134",
+"ad": "Hassek Höyük",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T00:27:48Z"
+},
+{
+"sid": "Y1141",
+"ad": "Kazane Höyük",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T00:27:48Z"
+},
+{
+"sid": "Y1142",
+"ad": "Kumartepe",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T00:27:48Z"
+},
+{
+"sid": "Y993",
+"ad": "Kurban Höyük",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T00:27:48Z"
+},
+{
+"sid": "Y1718",
+"ad": "Kızılkoyun Nekropolü",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T00:27:48Z"
+},
+{
+"sid": "Y676",
+"ad": "Lidar Höyük",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T00:27:48Z"
+},
+{
+"sid": "Y999",
+"ad": "Mezraa-Teleilat Höyüğü",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T00:27:48Z"
+},
+{
+"sid": "Y670",
+"ad": "Nevalı Çori",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T00:27:48Z"
+},
+{
+"sid": "Y612",
+"ad": "Sayburç",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T00:27:48Z"
+},
+{
+"sid": "Y655",
+"ad": "Sefertepe",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T00:27:48Z"
+},
+{
+"sid": "Y1199",
+"ad": "Sultantepe Höyüğü",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T00:27:48Z"
+},
+{
+"sid": "Y985",
+"ad": "Tilbeş Höyük",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T00:27:48Z"
+},
+{
+"sid": "Y991",
+"ad": "Titriş Höyük",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T00:27:48Z"
+},
+{
+"sid": "Y1009",
+"ad": "Çakmaktepe",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T00:27:48Z"
+},
+{
+"sid": "Y1460",
+"ad": "Adana Büyük Saat Kulesi",
+"il": "Adana",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T00:27:48Z"
+},
+{
+"sid": "Y140",
+"ad": "Ayas (Yumurtalık) Kalesi",
+"il": "Adana",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T00:27:48Z"
+}
+],
 "tamamlanan": [
 {
 "sid": "Y1452",
