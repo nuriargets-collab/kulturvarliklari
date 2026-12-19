@@ -2,182 +2,6 @@
  "aciklama": "Açıklama tamamlama kuyruğu (17 Ara 2026). Sırayla işlenir; bitenler tamamlanan listesine eklenir.",
  "kuyruk": [
   {
-   "sid": "Y300",
-   "ad": "İdyros Antik Kenti",
-   "il": "Antalya",
-   "tur": "Ören Yeri",
-   "kelime": 77,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y316",
-   "ad": "Amyzon Antik Kenti",
-   "il": "Aydın",
-   "tur": "Ören Yeri",
-   "kelime": 77,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y323",
-   "ad": "Trebenna Antik Kenti",
-   "il": "Antalya",
-   "tur": "Ören Yeri",
-   "kelime": 77,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y986",
-   "ad": "Akarçay Tepe",
-   "il": "Şanlıurfa",
-   "tur": "Ören Yeri",
-   "kelime": 77,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y987",
-   "ad": "Bademağacı Höyüğü",
-   "il": "Antalya",
-   "tur": "Ören Yeri",
-   "kelime": 77,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y1008",
-   "ad": "Yassıhöyük",
-   "il": "Kırşehir",
-   "tur": "Ören Yeri",
-   "kelime": 77,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y1108",
-   "ad": "Daidala Antik Kenti",
-   "il": "Muğla",
-   "tur": "Ören Yeri",
-   "kelime": 77,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y1109",
-   "ad": "Krya Antik Kenti",
-   "il": "Muğla",
-   "tur": "Ören Yeri",
-   "kelime": 77,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y1131",
-   "ad": "Miletupolis Antik Kenti",
-   "il": "Bursa",
-   "tur": "Ören Yeri",
-   "kelime": 77,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y1136",
-   "ad": "Horum Höyük",
-   "il": "Gaziantep",
-   "tur": "Ören Yeri",
-   "kelime": 77,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y1144",
-   "ad": "Ayios Iakovos Kilisesi (İskele)",
-   "il": "İskele",
-   "tur": "Dini Yapı",
-   "kelime": 77,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y1171",
-   "ad": "Tabala Antik Kenti",
-   "il": "Manisa",
-   "tur": "Ören Yeri",
-   "kelime": 77,
-   "is": "genislet"
-  },
-  {
-   "sid": "NKR02",
-   "ad": "Antalya Nekropol Müzesi",
-   "il": "Antalya",
-   "tur": "Müze",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
-   "sid": "ALI01",
-   "ad": "Alinda Örenyeri",
-   "il": "Aydın",
-   "tur": "Ören Yeri",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
-   "sid": "BUR02",
-   "ad": "Burdur Müzesi",
-   "il": "Burdur",
-   "tur": "Müze",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
-   "sid": "CHT01",
-   "ad": "Hamidiye Tabyası ve Çanakkale Savaşları Tarihi Müzesi",
-   "il": "Çanakkale",
-   "tur": "Müze",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
-   "sid": "DAE01",
-   "ad": "Atatürk Evi Müzesi",
-   "il": "Diyarbakır",
-   "tur": "Müze",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
-   "sid": "GZA02",
-   "ad": "Gaziantep Arkeoloji Müzesi",
-   "il": "Gaziantep",
-   "tur": "Müze",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
-   "sid": "IDM01",
-   "ad": "Adam Mickiewicz Müzesi",
-   "il": "İstanbul",
-   "tur": "Müze",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
-   "sid": "KCH02",
-   "ad": "Kars Kafkas Cephesi Harp Tarihi Müzesi",
-   "il": "Kars",
-   "tur": "Müze",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
-   "sid": "KAN01",
-   "ad": "Akşehir Nasreddin Hoca Arkeoloji ve Etnografya Müzesi",
-   "il": "Konya",
-   "tur": "Müze",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
-   "sid": "SAR02",
-   "ad": "Sardes Örenyeri",
-   "il": "Manisa",
-   "tur": "Ören Yeri",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
    "sid": "OSM01",
    "ad": "Osmaniye Müzesi",
    "il": "Osmaniye",
@@ -4973,5 +4797,94 @@
    "tarih": "2026-12-19 15:56"
   }
  ],
- "isleniyor": []
+ "isleniyor": [
+  {
+   "sid": "Y300",
+   "tarih": "2026-12-19 16:44"
+  },
+  {
+   "sid": "Y316",
+   "tarih": "2026-12-19 16:44"
+  },
+  {
+   "sid": "Y323",
+   "tarih": "2026-12-19 16:44"
+  },
+  {
+   "sid": "Y986",
+   "tarih": "2026-12-19 16:44"
+  },
+  {
+   "sid": "Y987",
+   "tarih": "2026-12-19 16:44"
+  },
+  {
+   "sid": "Y1008",
+   "tarih": "2026-12-19 16:44"
+  },
+  {
+   "sid": "Y1108",
+   "tarih": "2026-12-19 16:44"
+  },
+  {
+   "sid": "Y1109",
+   "tarih": "2026-12-19 16:44"
+  },
+  {
+   "sid": "Y1131",
+   "tarih": "2026-12-19 16:44"
+  },
+  {
+   "sid": "Y1136",
+   "tarih": "2026-12-19 16:44"
+  },
+  {
+   "sid": "Y1144",
+   "tarih": "2026-12-19 16:44"
+  },
+  {
+   "sid": "Y1171",
+   "tarih": "2026-12-19 16:44"
+  },
+  {
+   "sid": "NKR02",
+   "tarih": "2026-12-19 16:44"
+  },
+  {
+   "sid": "ALI01",
+   "tarih": "2026-12-19 16:44"
+  },
+  {
+   "sid": "BUR02",
+   "tarih": "2026-12-19 16:44"
+  },
+  {
+   "sid": "CHT01",
+   "tarih": "2026-12-19 16:44"
+  },
+  {
+   "sid": "DAE01",
+   "tarih": "2026-12-19 16:44"
+  },
+  {
+   "sid": "GZA02",
+   "tarih": "2026-12-19 16:44"
+  },
+  {
+   "sid": "IDM01",
+   "tarih": "2026-12-19 16:44"
+  },
+  {
+   "sid": "KCH02",
+   "tarih": "2026-12-19 16:44"
+  },
+  {
+   "sid": "KAN01",
+   "tarih": "2026-12-19 16:44"
+  },
+  {
+   "sid": "SAR02",
+   "tarih": "2026-12-19 16:44"
+  }
+ ]
 }
