@@ -5147,206 +5147,95 @@
   {
    "sid": "MNA01",
    "tarih": "2026-12-19T11:55:25Z"
-  }
- ],
- "isleniyor": [
+  },
   {
    "sid": "TKM01",
-   "ad": "Tekirdağ Müzesi",
-   "il": "Tekirdağ",
-   "tur": "Müze",
-   "kelime": 73,
-   "is": "genislet",
-   "tarih": "2026-12-19T12:42:39Z"
+   "tarih": "2026-12-19T12:55:34Z"
   },
   {
    "sid": "WPE01",
-   "ad": "Pera Müzesi",
-   "il": "İstanbul",
-   "tur": "Müze",
-   "kelime": 73,
-   "is": "genislet",
-   "tarih": "2026-12-19T12:42:39Z"
+   "tarih": "2026-12-19T12:55:34Z"
   },
   {
    "sid": "Y161",
-   "ad": "Phellos Antik Kenti",
-   "il": "Antalya",
-   "tur": "Ören Yeri",
-   "kelime": 73,
-   "is": "genislet",
-   "tarih": "2026-12-19T12:42:39Z"
+   "tarih": "2026-12-19T12:55:34Z"
   },
   {
    "sid": "Y173",
-   "ad": "Kadyanda Antik Kenti",
-   "il": "Muğla",
-   "tur": "Ören Yeri",
-   "kelime": 73,
-   "is": "genislet",
-   "tarih": "2026-12-19T12:42:39Z"
+   "tarih": "2026-12-19T12:55:34Z"
   },
   {
    "sid": "Y220",
-   "ad": "Büyük Ağa Medresesi",
-   "il": "Amasya",
-   "tur": "Dini Yapı",
-   "kelime": 73,
-   "is": "genislet",
-   "tarih": "2026-12-19T12:42:39Z"
+   "tarih": "2026-12-19T12:55:34Z"
   },
   {
    "sid": "Y363",
-   "ad": "Perperene Antik Kenti",
-   "il": "İzmir",
-   "tur": "Ören Yeri",
-   "kelime": 73,
-   "is": "genislet",
-   "tarih": "2026-12-19T12:42:39Z"
+   "tarih": "2026-12-19T12:55:34Z"
   },
   {
    "sid": "Y984",
-   "ad": "Melia Antik Kenti",
-   "il": "Aydın",
-   "tur": "Ören Yeri",
-   "kelime": 73,
-   "is": "genislet",
-   "tarih": "2026-12-19T12:42:39Z"
+   "tarih": "2026-12-19T12:55:34Z"
   },
   {
    "sid": "Y1107",
-   "ad": "Kotenna Antik Kenti",
-   "il": "Antalya",
-   "tur": "Ören Yeri",
-   "kelime": 73,
-   "is": "genislet",
-   "tarih": "2026-12-19T12:42:39Z"
+   "tarih": "2026-12-19T12:55:34Z"
   },
   {
    "sid": "Y1119",
-   "ad": "Gambrion Antik Kenti",
-   "il": "İzmir",
-   "tur": "Ören Yeri",
-   "kelime": 73,
-   "is": "genislet",
-   "tarih": "2026-12-19T12:42:39Z"
+   "tarih": "2026-12-19T12:55:34Z"
   },
   {
    "sid": "AYD02",
-   "ad": "Aydın Arkeoloji Müzesi",
-   "il": "Aydın",
-   "tur": "Müze",
-   "kelime": 74,
-   "is": "genislet",
-   "tarih": "2026-12-19T12:42:39Z"
+   "tarih": "2026-12-19T12:55:34Z"
   },
   {
    "sid": "BND01",
-   "ad": "Bandırma Müzesi",
-   "il": "Balıkesir",
-   "tur": "Müze",
-   "kelime": 74,
-   "is": "genislet",
-   "tarih": "2026-12-19T12:42:39Z"
+   "tarih": "2026-12-19T12:55:34Z"
   },
   {
    "sid": "AHM01",
-   "ad": "Ahlat Müzesi",
-   "il": "Bitlis",
-   "tur": "Müze",
-   "kelime": 74,
-   "is": "genislet",
-   "tarih": "2026-12-19T12:42:39Z"
+   "tarih": "2026-12-19T12:55:34Z"
   },
   {
    "sid": "BET01",
-   "ad": "Bitlis Etnografya Müzesi",
-   "il": "Bitlis",
-   "tur": "Müze",
-   "kelime": 74,
-   "is": "genislet",
-   "tarih": "2026-12-19T12:42:39Z"
+   "tarih": "2026-12-19T12:55:34Z"
   },
   {
    "sid": "BOL02",
-   "ad": "Bolu Müzesi",
-   "il": "Bolu",
-   "tur": "Müze",
-   "kelime": 74,
-   "is": "genislet",
-   "tarih": "2026-12-19T12:42:39Z"
+   "tarih": "2026-12-19T12:55:34Z"
   },
   {
    "sid": "BTI02",
-   "ad": "Bursa Türk İslam Eserleri Müzesi",
-   "il": "Bursa",
-   "tur": "Müze",
-   "kelime": 74,
-   "is": "genislet",
-   "tarih": "2026-12-19T12:42:39Z"
+   "tarih": "2026-12-19T12:55:34Z"
   },
   {
    "sid": "KOE01",
-   "ad": "Ereğli Müzesi",
-   "il": "Konya",
-   "tur": "Müze",
-   "kelime": 74,
-   "is": "genislet",
-   "tarih": "2026-12-19T12:42:39Z"
+   "tarih": "2026-12-19T12:55:34Z"
   },
   {
    "sid": "KKH01",
-   "ad": "Kossuth Evi Müzesi",
-   "il": "Kütahya",
-   "tur": "Müze",
-   "kelime": 74,
-   "is": "genislet",
-   "tarih": "2026-12-19T12:42:39Z"
+   "tarih": "2026-12-19T12:55:34Z"
   },
   {
    "sid": "KUA02",
-   "ad": "Kütahya Müzesi",
-   "il": "Kütahya",
-   "tur": "Müze",
-   "kelime": 74,
-   "is": "genislet",
-   "tarih": "2026-12-19T12:42:39Z"
+   "tarih": "2026-12-19T12:55:34Z"
   },
   {
    "sid": "MLB01",
-   "ad": "Beşkonaklar Etnografya Müzesi ve Geleneksel Malatya Evi",
-   "il": "Malatya",
-   "tur": "Müze",
-   "kelime": 74,
-   "is": "genislet",
-   "tarih": "2026-12-19T12:42:39Z"
+   "tarih": "2026-12-19T12:55:34Z"
   },
   {
    "sid": "SNM02",
-   "ad": "Silifke Narlıkuyu Mozaik Müzesi",
-   "il": "Mersin",
-   "tur": "Müze",
-   "kelime": 74,
-   "is": "genislet",
-   "tarih": "2026-12-19T12:42:39Z"
+   "tarih": "2026-12-19T12:55:34Z"
   },
   {
    "sid": "ORM01",
-   "ad": "Ordu Müzesi",
-   "il": "Ordu",
-   "tur": "Müze",
-   "kelime": 74,
-   "is": "genislet",
-   "tarih": "2026-12-19T12:42:39Z"
+   "tarih": "2026-12-19T12:55:34Z"
   },
   {
    "sid": "Y130",
-   "ad": "Kelenderis Antik Kenti",
-   "il": "Mersin",
-   "tur": "Ören Yeri",
-   "kelime": 74,
-   "is": "genislet",
-   "tarih": "2026-12-19T12:42:39Z"
+   "tarih": "2026-12-19T12:55:34Z"
   }
- ]
+ ],
+ "isleniyor": []
 }
