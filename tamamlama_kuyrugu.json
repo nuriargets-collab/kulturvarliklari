@@ -5577,206 +5577,95 @@
   {
    "sid": "Y184",
    "tarih": "2026-12-19 06:51"
-  }
- ],
- "isleniyor": [
+  },
   {
    "sid": "Y198",
-   "ad": "Çanakkale Deniz Müzesi",
-   "il": "Çanakkale",
-   "tur": "Müze",
-   "kelime": 68,
-   "is": "genislet",
-   "tarih": "2026-12-19T07:42"
+   "tarih": "2026-12-19 07:55"
   },
   {
    "sid": "Y297",
-   "ad": "Şapinuva",
-   "il": "Çorum",
-   "tur": "Ören Yeri",
-   "kelime": 68,
-   "is": "genislet",
-   "tarih": "2026-12-19T07:42"
+   "tarih": "2026-12-19 07:55"
   },
   {
    "sid": "RKC01",
-   "ad": "Köprüçay",
-   "il": "Antalya",
-   "tur": "Akarsu",
-   "kelime": 68,
-   "is": "genislet",
-   "tarih": "2026-12-19T07:42"
+   "tarih": "2026-12-19 07:55"
   },
   {
    "sid": "NJC01",
-   "ad": "Zigana Kayak Merkezi",
-   "il": "Gümüşhane",
-   "tur": "Kayak Merkezi",
-   "kelime": 68,
-   "is": "genislet",
-   "tarih": "2026-12-19T07:42"
+   "tarih": "2026-12-19 07:55"
   },
   {
    "sid": "NJK01",
-   "ad": "Salda Kayak Merkezi",
-   "il": "Burdur",
-   "tur": "Kayak Merkezi",
-   "kelime": 68,
-   "is": "genislet",
-   "tarih": "2026-12-19T07:42"
+   "tarih": "2026-12-19 07:55"
   },
   {
    "sid": "NJM01",
-   "ad": "Hesarek Kayak Merkezi",
-   "il": "Bingöl",
-   "tur": "Kayak Merkezi",
-   "kelime": 68,
-   "is": "genislet",
-   "tarih": "2026-12-19T07:42"
+   "tarih": "2026-12-19 07:55"
   },
   {
    "sid": "Y927",
-   "ad": "Ballıca Mağarası",
-   "il": "Tokat",
-   "tur": "Doğal Alan",
-   "kelime": 68,
-   "is": "genislet",
-   "tarih": "2026-12-19T07:42"
+   "tarih": "2026-12-19 07:55"
   },
   {
    "sid": "Y1080",
-   "ad": "Istlada Antik Kenti",
-   "il": "Antalya",
-   "tur": "Ören Yeri",
-   "kelime": 68,
-   "is": "genislet",
-   "tarih": "2026-12-19T07:42"
+   "tarih": "2026-12-19 07:55"
   },
   {
    "sid": "Y1085",
-   "ad": "Olbasa Antik Kenti",
-   "il": "Burdur",
-   "tur": "Ören Yeri",
-   "kelime": 68,
-   "is": "genislet",
-   "tarih": "2026-12-19T07:42"
+   "tarih": "2026-12-19 07:55"
   },
   {
    "sid": "DTM02",
-   "ad": "Doğa Tarihi Müzesi",
-   "il": "Burdur",
-   "tur": "Müze",
-   "kelime": 69,
-   "is": "genislet",
-   "tarih": "2026-12-19T07:42"
+   "tarih": "2026-12-19 07:55"
   },
   {
    "sid": "CDT01",
-   "ad": "Çanakkale Destanı Tanıtım Merkezi",
-   "il": "Çanakkale",
-   "tur": "Müze",
-   "kelime": 69,
-   "is": "genislet",
-   "tarih": "2026-12-19T07:42"
+   "tarih": "2026-12-19 07:55"
   },
   {
    "sid": "KRU02",
-   "ad": "Kırşehir Müzesi",
-   "il": "Kırşehir",
-   "tur": "Müze",
-   "kelime": 69,
-   "is": "genislet",
-   "tarih": "2026-12-19T07:42"
+   "tarih": "2026-12-19 07:55"
   },
   {
    "sid": "KLS02",
-   "ad": "Kilis Müzesi",
-   "il": "Kilis",
-   "tur": "Müze",
-   "kelime": 69,
-   "is": "genislet",
-   "tarih": "2026-12-19T07:42"
+   "tarih": "2026-12-19 07:55"
   },
   {
    "sid": "ANR01",
-   "ad": "Anamur Müzesi",
-   "il": "Mersin",
-   "tur": "Müze",
-   "kelime": 69,
-   "is": "genislet",
-   "tarih": "2026-12-19T07:42"
+   "tarih": "2026-12-19 07:55"
   },
   {
    "sid": "MPM02",
-   "ad": "Tarsus St. Paul Anıt Müzesi",
-   "il": "Mersin",
-   "tur": "Müze",
-   "kelime": 69,
-   "is": "genislet",
-   "tarih": "2026-12-19T07:42"
+   "tarih": "2026-12-19 07:55"
   },
   {
    "sid": "SIL02",
-   "ad": "Silifke Müzesi",
-   "il": "Mersin",
-   "tur": "Müze",
-   "kelime": 69,
-   "is": "genislet",
-   "tarih": "2026-12-19T07:42"
+   "tarih": "2026-12-19 07:55"
   },
   {
    "sid": "MFP01",
-   "ad": "Fethiye Pınara Örenyeri",
-   "il": "Muğla",
-   "tur": "Ören Yeri",
-   "kelime": 69,
-   "is": "genislet",
-   "tarih": "2026-12-19T07:42"
+   "tarih": "2026-12-19 07:55"
   },
   {
    "sid": "VNM01",
-   "ad": "Van Müzesi",
-   "il": "Van",
-   "tur": "Müze",
-   "kelime": 69,
-   "is": "genislet",
-   "tarih": "2026-12-19T07:42"
+   "tarih": "2026-12-19 07:55"
   },
   {
    "sid": "QNK01",
-   "ad": "Namık Kemal Zindanı ve Müzesi",
-   "il": "Gazimağusa",
-   "tur": "Müze",
-   "kelime": 69,
-   "is": "genislet",
-   "tarih": "2026-12-19T07:42"
+   "tarih": "2026-12-19 07:55"
   },
   {
    "sid": "QSO01",
-   "ad": "Soli Örenyeri",
-   "il": "Lefke",
-   "tur": "Ören Yeri",
-   "kelime": 69,
-   "is": "genislet",
-   "tarih": "2026-12-19T07:42"
+   "tarih": "2026-12-19 07:55"
   },
   {
    "sid": "Y118",
-   "ad": "Mustafapaşa (Sinasos) Köyü",
-   "il": "Nevşehir",
-   "tur": "Kale & Tarihi Yapı",
-   "kelime": 69,
-   "is": "genislet",
-   "tarih": "2026-12-19T07:42"
+   "tarih": "2026-12-19 07:55"
   },
   {
    "sid": "Y122",
-   "ad": "Tyana Antik Kenti ve Roma Havuzu (Kemerhisar)",
-   "il": "Niğde",
-   "tur": "Ören Yeri",
-   "kelime": 69,
-   "is": "genislet",
-   "tarih": "2026-12-19T07:42"
+   "tarih": "2026-12-19 07:55"
   }
- ]
+ ],
+ "isleniyor": []
 }
