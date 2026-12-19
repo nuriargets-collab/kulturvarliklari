@@ -2,182 +2,6 @@
  "aciklama": "Açıklama tamamlama kuyruğu (17 Ara 2026). Sırayla işlenir; bitenler tamamlanan listesine eklenir.",
  "kuyruk": [
   {
-   "sid": "TKT01",
-   "ad": "Tokat Müzesi",
-   "il": "Tokat",
-   "tur": "Müze",
-   "kelime": 71,
-   "is": "genislet"
-  },
-  {
-   "sid": "KOS02",
-   "ad": "Trabzon Müzesi (Kostaki Konağı)",
-   "il": "Trabzon",
-   "tur": "Müze",
-   "kelime": 71,
-   "is": "genislet"
-  },
-  {
-   "sid": "WIM01",
-   "ad": "İstanbul Modern",
-   "il": "İstanbul",
-   "tur": "Müze",
-   "kelime": 71,
-   "is": "genislet"
-  },
-  {
-   "sid": "WRK01",
-   "ad": "Rahmi M. Koç Müzesi",
-   "il": "İstanbul",
-   "tur": "Müze",
-   "kelime": 71,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y013",
-   "ad": "Antandros Antik Kenti",
-   "il": "Balıkesir",
-   "tur": "Ören Yeri",
-   "kelime": 71,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y074",
-   "ad": "Augustus Tapınağı",
-   "il": "Ankara",
-   "tur": "Ören Yeri",
-   "kelime": 71,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y075",
-   "ad": "Ankara Roma Tiyatrosu",
-   "il": "Ankara",
-   "tur": "Ören Yeri",
-   "kelime": 71,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y093",
-   "ad": "Gölyazı (Apollonia ad Rhyndacum)",
-   "il": "Bursa",
-   "tur": "Ören Yeri",
-   "kelime": 71,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y159",
-   "ad": "Sura Antik Kenti",
-   "il": "Antalya",
-   "tur": "Ören Yeri",
-   "kelime": 71,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y162",
-   "ad": "Rhodiapolis Antik Kenti",
-   "il": "Antalya",
-   "tur": "Ören Yeri",
-   "kelime": 71,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y192",
-   "ad": "Gerga Antik Kenti",
-   "il": "Aydın",
-   "tur": "Ören Yeri",
-   "kelime": 71,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y225",
-   "ad": "Kars Kalesi",
-   "il": "Kars",
-   "tur": "Kale & Tarihi Yapı",
-   "kelime": 71,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y231",
-   "ad": "Dicle Tüneli (Birkleyn Mağaraları)",
-   "il": "Diyarbakır",
-   "tur": "Ören Yeri",
-   "kelime": 71,
-   "is": "genislet"
-  },
-  {
-   "sid": "NJE01",
-   "ad": "Keltepe Kayak Merkezi",
-   "il": "Karabük",
-   "tur": "Kayak Merkezi",
-   "kelime": 71,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y980",
-   "ad": "Taş Kule (Pers Mezar Anıtı)",
-   "il": "İzmir",
-   "tur": "Ören Yeri",
-   "kelime": 71,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y1035",
-   "ad": "Hoca Çeşme Höyüğü",
-   "il": "Edirne",
-   "tur": "Ören Yeri",
-   "kelime": 71,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y1127",
-   "ad": "Bargasa Antik Kenti",
-   "il": "Muğla",
-   "tur": "Ören Yeri",
-   "kelime": 71,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y1152",
-   "ad": "Hyssos Antik Kenti",
-   "il": "Trabzon",
-   "tur": "Ören Yeri",
-   "kelime": 71,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y1729",
-   "ad": "Gökmeydan Camii",
-   "il": "Bitlis",
-   "tur": "Dini Yapı",
-   "kelime": 71,
-   "is": "genislet"
-  },
-  {
-   "sid": "BAR01",
-   "ad": "Bursa Arkeoloji Müzesi",
-   "il": "Bursa",
-   "tur": "Müze",
-   "kelime": 72,
-   "is": "genislet"
-  },
-  {
-   "sid": "MUD02",
-   "ad": "Mudanya Mütareke Evi Müzesi",
-   "il": "Bursa",
-   "tur": "Müze",
-   "kelime": 72,
-   "is": "genislet"
-  },
-  {
-   "sid": "COR02",
-   "ad": "Çorum Müzesi",
-   "il": "Çorum",
-   "tur": "Müze",
-   "kelime": 72,
-   "is": "genislet"
-  },
-  {
    "sid": "DAT01",
    "ad": "Denizli Atatürk ve Etnografya Müzesi",
    "il": "Denizli",
@@ -5496,5 +5320,204 @@
    "tarih": "2026-12-19 10:06"
   }
  ],
- "isleniyor": []
+ "isleniyor": [
+  {
+   "sid": "TKT01",
+   "ad": "Tokat Müzesi",
+   "il": "Tokat",
+   "tur": "Müze",
+   "kelime": 71,
+   "is": "genislet",
+   "tarih": "2026-12-19T10:43"
+  },
+  {
+   "sid": "KOS02",
+   "ad": "Trabzon Müzesi (Kostaki Konağı)",
+   "il": "Trabzon",
+   "tur": "Müze",
+   "kelime": 71,
+   "is": "genislet",
+   "tarih": "2026-12-19T10:43"
+  },
+  {
+   "sid": "WIM01",
+   "ad": "İstanbul Modern",
+   "il": "İstanbul",
+   "tur": "Müze",
+   "kelime": 71,
+   "is": "genislet",
+   "tarih": "2026-12-19T10:43"
+  },
+  {
+   "sid": "WRK01",
+   "ad": "Rahmi M. Koç Müzesi",
+   "il": "İstanbul",
+   "tur": "Müze",
+   "kelime": 71,
+   "is": "genislet",
+   "tarih": "2026-12-19T10:43"
+  },
+  {
+   "sid": "Y013",
+   "ad": "Antandros Antik Kenti",
+   "il": "Balıkesir",
+   "tur": "Ören Yeri",
+   "kelime": 71,
+   "is": "genislet",
+   "tarih": "2026-12-19T10:43"
+  },
+  {
+   "sid": "Y074",
+   "ad": "Augustus Tapınağı",
+   "il": "Ankara",
+   "tur": "Ören Yeri",
+   "kelime": 71,
+   "is": "genislet",
+   "tarih": "2026-12-19T10:43"
+  },
+  {
+   "sid": "Y075",
+   "ad": "Ankara Roma Tiyatrosu",
+   "il": "Ankara",
+   "tur": "Ören Yeri",
+   "kelime": 71,
+   "is": "genislet",
+   "tarih": "2026-12-19T10:43"
+  },
+  {
+   "sid": "Y093",
+   "ad": "Gölyazı (Apollonia ad Rhyndacum)",
+   "il": "Bursa",
+   "tur": "Ören Yeri",
+   "kelime": 71,
+   "is": "genislet",
+   "tarih": "2026-12-19T10:43"
+  },
+  {
+   "sid": "Y159",
+   "ad": "Sura Antik Kenti",
+   "il": "Antalya",
+   "tur": "Ören Yeri",
+   "kelime": 71,
+   "is": "genislet",
+   "tarih": "2026-12-19T10:43"
+  },
+  {
+   "sid": "Y162",
+   "ad": "Rhodiapolis Antik Kenti",
+   "il": "Antalya",
+   "tur": "Ören Yeri",
+   "kelime": 71,
+   "is": "genislet",
+   "tarih": "2026-12-19T10:43"
+  },
+  {
+   "sid": "Y192",
+   "ad": "Gerga Antik Kenti",
+   "il": "Aydın",
+   "tur": "Ören Yeri",
+   "kelime": 71,
+   "is": "genislet",
+   "tarih": "2026-12-19T10:43"
+  },
+  {
+   "sid": "Y225",
+   "ad": "Kars Kalesi",
+   "il": "Kars",
+   "tur": "Kale & Tarihi Yapı",
+   "kelime": 71,
+   "is": "genislet",
+   "tarih": "2026-12-19T10:43"
+  },
+  {
+   "sid": "Y231",
+   "ad": "Dicle Tüneli (Birkleyn Mağaraları)",
+   "il": "Diyarbakır",
+   "tur": "Ören Yeri",
+   "kelime": 71,
+   "is": "genislet",
+   "tarih": "2026-12-19T10:43"
+  },
+  {
+   "sid": "NJE01",
+   "ad": "Keltepe Kayak Merkezi",
+   "il": "Karabük",
+   "tur": "Kayak Merkezi",
+   "kelime": 71,
+   "is": "genislet",
+   "tarih": "2026-12-19T10:43"
+  },
+  {
+   "sid": "Y980",
+   "ad": "Taş Kule (Pers Mezar Anıtı)",
+   "il": "İzmir",
+   "tur": "Ören Yeri",
+   "kelime": 71,
+   "is": "genislet",
+   "tarih": "2026-12-19T10:43"
+  },
+  {
+   "sid": "Y1035",
+   "ad": "Hoca Çeşme Höyüğü",
+   "il": "Edirne",
+   "tur": "Ören Yeri",
+   "kelime": 71,
+   "is": "genislet",
+   "tarih": "2026-12-19T10:43"
+  },
+  {
+   "sid": "Y1127",
+   "ad": "Bargasa Antik Kenti",
+   "il": "Muğla",
+   "tur": "Ören Yeri",
+   "kelime": 71,
+   "is": "genislet",
+   "tarih": "2026-12-19T10:43"
+  },
+  {
+   "sid": "Y1152",
+   "ad": "Hyssos Antik Kenti",
+   "il": "Trabzon",
+   "tur": "Ören Yeri",
+   "kelime": 71,
+   "is": "genislet",
+   "tarih": "2026-12-19T10:43"
+  },
+  {
+   "sid": "Y1729",
+   "ad": "Gökmeydan Camii",
+   "il": "Bitlis",
+   "tur": "Dini Yapı",
+   "kelime": 71,
+   "is": "genislet",
+   "tarih": "2026-12-19T10:43"
+  },
+  {
+   "sid": "BAR01",
+   "ad": "Bursa Arkeoloji Müzesi",
+   "il": "Bursa",
+   "tur": "Müze",
+   "kelime": 72,
+   "is": "genislet",
+   "tarih": "2026-12-19T10:43"
+  },
+  {
+   "sid": "MUD02",
+   "ad": "Mudanya Mütareke Evi Müzesi",
+   "il": "Bursa",
+   "tur": "Müze",
+   "kelime": 72,
+   "is": "genislet",
+   "tarih": "2026-12-19T10:43"
+  },
+  {
+   "sid": "COR02",
+   "ad": "Çorum Müzesi",
+   "il": "Çorum",
+   "tur": "Müze",
+   "kelime": 72,
+   "is": "genislet",
+   "tarih": "2026-12-19T10:43"
+  }
+ ]
 }
