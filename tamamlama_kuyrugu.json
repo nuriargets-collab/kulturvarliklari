@@ -2,182 +2,6 @@
  "aciklama": "Açıklama tamamlama kuyruğu (17 Ara 2026). Sırayla işlenir; bitenler tamamlanan listesine eklenir.",
  "kuyruk": [
   {
-   "sid": "DAT01",
-   "ad": "Denizli Atatürk ve Etnografya Müzesi",
-   "il": "Denizli",
-   "tur": "Müze",
-   "kelime": 72,
-   "is": "genislet"
-  },
-  {
-   "sid": "KAB01",
-   "ad": "Batı Cephesi Karargahı Müzesi",
-   "il": "Konya",
-   "tur": "Müze",
-   "kelime": 72,
-   "is": "genislet"
-  },
-  {
-   "sid": "NRZ01",
-   "ad": "Zamantı Irmağı",
-   "il": "Adana",
-   "tur": "Rafting",
-   "kelime": 72,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y012",
-   "ad": "Daskyleion Antik Kenti",
-   "il": "Balıkesir",
-   "tur": "Ören Yeri",
-   "kelime": 72,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y026",
-   "ad": "Adada Antik Kenti",
-   "il": "Isparta",
-   "tur": "Ören Yeri",
-   "kelime": 72,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y112",
-   "ad": "Zazadin Hanı",
-   "il": "Konya",
-   "tur": "Kale & Tarihi Yapı",
-   "kelime": 72,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y155",
-   "ad": "Antiokheia ad Cragum Antik Kenti",
-   "il": "Antalya",
-   "tur": "Ören Yeri",
-   "kelime": 72,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y224",
-   "ad": "Satala Antik Kenti",
-   "il": "Gümüşhane",
-   "tur": "Ören Yeri",
-   "kelime": 72,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y942",
-   "ad": "Ayia Irini Kutsal Alanı",
-   "il": "Girne",
-   "tur": "Ören Yeri",
-   "kelime": 72,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y1082",
-   "ad": "Phoenix Antik Kenti",
-   "il": "Muğla",
-   "tur": "Ören Yeri",
-   "kelime": 72,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y1130",
-   "ad": "Kadoi Antik Kenti",
-   "il": "Kütahya",
-   "tur": "Ören Yeri",
-   "kelime": 72,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y1733",
-   "ad": "Ceritkale Kaya Mezarları",
-   "il": "Kırıkkale",
-   "tur": "Ören Yeri",
-   "kelime": 72,
-   "is": "genislet"
-  },
-  {
-   "sid": "OTS01",
-   "ad": "Kahramankazan 15 Temmuz Şehitleri ve Demokrasi Müzesi",
-   "il": "Ankara",
-   "tur": "Müze",
-   "kelime": 73,
-   "is": "genislet"
-  },
-  {
-   "sid": "AYO01",
-   "ad": "Yörük Ali Efe Evi Müzesi",
-   "il": "Aydın",
-   "tur": "Müze",
-   "kelime": 73,
-   "is": "genislet"
-  },
-  {
-   "sid": "EAT01",
-   "ad": "Erzurum Atatürk Evi Müzesi",
-   "il": "Erzurum",
-   "tur": "Müze",
-   "kelime": 73,
-   "is": "genislet"
-  },
-  {
-   "sid": "IAT01",
-   "ad": "İzmir Atatürk Müzesi",
-   "il": "İzmir",
-   "tur": "Müze",
-   "kelime": 73,
-   "is": "genislet"
-  },
-  {
-   "sid": "ODM02",
-   "ad": "Ödemiş Müzesi",
-   "il": "İzmir",
-   "tur": "Müze",
-   "kelime": 73,
-   "is": "genislet"
-  },
-  {
-   "sid": "KAS01",
-   "ad": "Kars Müzesi",
-   "il": "Kars",
-   "tur": "Müze",
-   "kelime": 73,
-   "is": "genislet"
-  },
-  {
-   "sid": "KSL01",
-   "ad": "Livapaşa Konağı Etnografya Müzesi",
-   "il": "Kastamonu",
-   "tur": "Müze",
-   "kelime": 73,
-   "is": "genislet"
-  },
-  {
-   "sid": "AYM01",
-   "ad": "Alaeddin Yavaşça Müze Evi",
-   "il": "Kilis",
-   "tur": "Müze",
-   "kelime": 73,
-   "is": "genislet"
-  },
-  {
-   "sid": "KEM01",
-   "ad": "Konya Etnografya Müzesi",
-   "il": "Konya",
-   "tur": "Müze",
-   "kelime": 73,
-   "is": "genislet"
-  },
-  {
-   "sid": "MNA01",
-   "ad": "Aigai Örenyeri",
-   "il": "Manisa",
-   "tur": "Ören Yeri",
-   "kelime": 73,
-   "is": "genislet"
-  },
-  {
    "sid": "TKM01",
    "ad": "Tekirdağ Müzesi",
    "il": "Tekirdağ",
@@ -5408,5 +5232,204 @@
    "tarih": "2026-12-19 11:20"
   }
  ],
- "isleniyor": []
+ "isleniyor": [
+  {
+   "sid": "DAT01",
+   "ad": "Denizli Atatürk ve Etnografya Müzesi",
+   "il": "Denizli",
+   "tur": "Müze",
+   "kelime": 72,
+   "is": "genislet",
+   "tarih": "2026-12-19T11:43:08Z"
+  },
+  {
+   "sid": "KAB01",
+   "ad": "Batı Cephesi Karargahı Müzesi",
+   "il": "Konya",
+   "tur": "Müze",
+   "kelime": 72,
+   "is": "genislet",
+   "tarih": "2026-12-19T11:43:08Z"
+  },
+  {
+   "sid": "NRZ01",
+   "ad": "Zamantı Irmağı",
+   "il": "Adana",
+   "tur": "Rafting",
+   "kelime": 72,
+   "is": "genislet",
+   "tarih": "2026-12-19T11:43:08Z"
+  },
+  {
+   "sid": "Y012",
+   "ad": "Daskyleion Antik Kenti",
+   "il": "Balıkesir",
+   "tur": "Ören Yeri",
+   "kelime": 72,
+   "is": "genislet",
+   "tarih": "2026-12-19T11:43:08Z"
+  },
+  {
+   "sid": "Y026",
+   "ad": "Adada Antik Kenti",
+   "il": "Isparta",
+   "tur": "Ören Yeri",
+   "kelime": 72,
+   "is": "genislet",
+   "tarih": "2026-12-19T11:43:08Z"
+  },
+  {
+   "sid": "Y112",
+   "ad": "Zazadin Hanı",
+   "il": "Konya",
+   "tur": "Kale & Tarihi Yapı",
+   "kelime": 72,
+   "is": "genislet",
+   "tarih": "2026-12-19T11:43:08Z"
+  },
+  {
+   "sid": "Y155",
+   "ad": "Antiokheia ad Cragum Antik Kenti",
+   "il": "Antalya",
+   "tur": "Ören Yeri",
+   "kelime": 72,
+   "is": "genislet",
+   "tarih": "2026-12-19T11:43:08Z"
+  },
+  {
+   "sid": "Y224",
+   "ad": "Satala Antik Kenti",
+   "il": "Gümüşhane",
+   "tur": "Ören Yeri",
+   "kelime": 72,
+   "is": "genislet",
+   "tarih": "2026-12-19T11:43:08Z"
+  },
+  {
+   "sid": "Y942",
+   "ad": "Ayia Irini Kutsal Alanı",
+   "il": "Girne",
+   "tur": "Ören Yeri",
+   "kelime": 72,
+   "is": "genislet",
+   "tarih": "2026-12-19T11:43:08Z"
+  },
+  {
+   "sid": "Y1082",
+   "ad": "Phoenix Antik Kenti",
+   "il": "Muğla",
+   "tur": "Ören Yeri",
+   "kelime": 72,
+   "is": "genislet",
+   "tarih": "2026-12-19T11:43:08Z"
+  },
+  {
+   "sid": "Y1130",
+   "ad": "Kadoi Antik Kenti",
+   "il": "Kütahya",
+   "tur": "Ören Yeri",
+   "kelime": 72,
+   "is": "genislet",
+   "tarih": "2026-12-19T11:43:08Z"
+  },
+  {
+   "sid": "Y1733",
+   "ad": "Ceritkale Kaya Mezarları",
+   "il": "Kırıkkale",
+   "tur": "Ören Yeri",
+   "kelime": 72,
+   "is": "genislet",
+   "tarih": "2026-12-19T11:43:08Z"
+  },
+  {
+   "sid": "OTS01",
+   "ad": "Kahramankazan 15 Temmuz Şehitleri ve Demokrasi Müzesi",
+   "il": "Ankara",
+   "tur": "Müze",
+   "kelime": 73,
+   "is": "genislet",
+   "tarih": "2026-12-19T11:43:08Z"
+  },
+  {
+   "sid": "AYO01",
+   "ad": "Yörük Ali Efe Evi Müzesi",
+   "il": "Aydın",
+   "tur": "Müze",
+   "kelime": 73,
+   "is": "genislet",
+   "tarih": "2026-12-19T11:43:08Z"
+  },
+  {
+   "sid": "EAT01",
+   "ad": "Erzurum Atatürk Evi Müzesi",
+   "il": "Erzurum",
+   "tur": "Müze",
+   "kelime": 73,
+   "is": "genislet",
+   "tarih": "2026-12-19T11:43:08Z"
+  },
+  {
+   "sid": "IAT01",
+   "ad": "İzmir Atatürk Müzesi",
+   "il": "İzmir",
+   "tur": "Müze",
+   "kelime": 73,
+   "is": "genislet",
+   "tarih": "2026-12-19T11:43:08Z"
+  },
+  {
+   "sid": "ODM02",
+   "ad": "Ödemiş Müzesi",
+   "il": "İzmir",
+   "tur": "Müze",
+   "kelime": 73,
+   "is": "genislet",
+   "tarih": "2026-12-19T11:43:08Z"
+  },
+  {
+   "sid": "KAS01",
+   "ad": "Kars Müzesi",
+   "il": "Kars",
+   "tur": "Müze",
+   "kelime": 73,
+   "is": "genislet",
+   "tarih": "2026-12-19T11:43:08Z"
+  },
+  {
+   "sid": "KSL01",
+   "ad": "Livapaşa Konağı Etnografya Müzesi",
+   "il": "Kastamonu",
+   "tur": "Müze",
+   "kelime": 73,
+   "is": "genislet",
+   "tarih": "2026-12-19T11:43:08Z"
+  },
+  {
+   "sid": "AYM01",
+   "ad": "Alaeddin Yavaşça Müze Evi",
+   "il": "Kilis",
+   "tur": "Müze",
+   "kelime": 73,
+   "is": "genislet",
+   "tarih": "2026-12-19T11:43:08Z"
+  },
+  {
+   "sid": "KEM01",
+   "ad": "Konya Etnografya Müzesi",
+   "il": "Konya",
+   "tur": "Müze",
+   "kelime": 73,
+   "is": "genislet",
+   "tarih": "2026-12-19T11:43:08Z"
+  },
+  {
+   "sid": "MNA01",
+   "ad": "Aigai Örenyeri",
+   "il": "Manisa",
+   "tur": "Ören Yeri",
+   "kelime": 73,
+   "is": "genislet",
+   "tarih": "2026-12-19T11:43:08Z"
+  }
+ ]
 }
