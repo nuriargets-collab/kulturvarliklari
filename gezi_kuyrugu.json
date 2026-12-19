@@ -5649,208 +5649,7 @@
 "tur": "Kale & Tarihi Yapı"
 }
 ],
-"isleniyor": [
-{
-"sid": "Y968",
-"ad": "Mağazberd Kalesi",
-"il": "Kars",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T08:28Z",
-"parti": "gz029"
-},
-{
-"sid": "Y1180",
-"ad": "Micingert Kalesi",
-"il": "Kars",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T08:28Z",
-"parti": "gz029"
-},
-{
-"sid": "Y739",
-"ad": "Kastamonu Kalesi",
-"il": "Kastamonu",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T08:28Z",
-"parti": "gz029"
-},
-{
-"sid": "Y1432",
-"ad": "Kastamonu Saat Kulesi",
-"il": "Kastamonu",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T08:28Z",
-"parti": "gz029"
-},
-{
-"sid": "Y1455",
-"ad": "Taşköprü (Gökırmak Köprüsü)",
-"il": "Kastamonu",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T08:28Z",
-"parti": "gz029"
-},
-{
-"sid": "Y1323",
-"ad": "Yılanlı Darüşşifası (Kastamonu)",
-"il": "Kastamonu",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T08:28Z",
-"parti": "gz029"
-},
-{
-"sid": "Y1506",
-"ad": "Kara Mustafa Paşa Külliyesi (İncesu)",
-"il": "Kayseri",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T08:28Z",
-"parti": "gz029"
-},
-{
-"sid": "Y823",
-"ad": "Karatay Han",
-"il": "Kayseri",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T08:28Z",
-"parti": "gz029"
-},
-{
-"sid": "Y251",
-"ad": "Kayseri Kalesi",
-"il": "Kayseri",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T08:28Z",
-"parti": "gz029"
-},
-{
-"sid": "Y1462",
-"ad": "Kayseri Kapalı Çarşı ve Bedesteni",
-"il": "Kayseri",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T08:28Z",
-"parti": "gz029"
-},
-{
-"sid": "Y1510",
-"ad": "Kayseri Saat Kulesi",
-"il": "Kayseri",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T08:28Z",
-"parti": "gz029"
-},
-{
-"sid": "Y824",
-"ad": "Sultanhanı Kervansarayı (Kayseri)",
-"il": "Kayseri",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T08:28Z",
-"parti": "gz029"
-},
-{
-"sid": "Y737",
-"ad": "Ravanda Kalesi",
-"il": "Kilis",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T08:28Z",
-"parti": "gz029"
-},
-{
-"sid": "Y1625",
-"ad": "Hereke Kalesi",
-"il": "Kocaeli",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T08:28Z",
-"parti": "gz029"
-},
-{
-"sid": "Y1639",
-"ad": "Kutluca Taşköprü (Roma Köprüsü)",
-"il": "Kocaeli",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T08:28Z",
-"parti": "gz029"
-},
-{
-"sid": "Y1417",
-"ad": "İzmit Saat Kulesi",
-"il": "Kocaeli",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T08:28Z",
-"parti": "gz029"
-},
-{
-"sid": "Y839",
-"ad": "Altınapa Hanı",
-"il": "Konya",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T08:28Z",
-"parti": "gz029"
-},
-{
-"sid": "Y826",
-"ad": "Horozlu Han",
-"il": "Konya",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T08:28Z",
-"parti": "gz029"
-},
-{
-"sid": "Y837",
-"ad": "Kadın Han",
-"il": "Konya",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T08:28Z",
-"parti": "gz029"
-},
-{
-"sid": "Y838",
-"ad": "Kuruçeşme Hanı",
-"il": "Konya",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T08:28Z",
-"parti": "gz029"
-},
-{
-"sid": "Y1062",
-"ad": "Kızılören Han (Kandemir Han)",
-"il": "Konya",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T08:28Z",
-"parti": "gz029"
-},
-{
-"sid": "Y825",
-"ad": "Obruk Han",
-"il": "Konya",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T08:28Z",
-"parti": "gz029"
-},
-{
-"sid": "Y112",
-"ad": "Zazadin Hanı",
-"il": "Konya",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T08:28Z",
-"parti": "gz029"
-},
-{
-"sid": "Y1436",
-"ad": "Germiyan Sokağı (Kütahya)",
-"il": "Kütahya",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T08:28Z",
-"parti": "gz029"
-},
-{
-"sid": "Y264",
-"ad": "Kütahya Kalesi",
-"il": "Kütahya",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T08:28Z",
-"parti": "gz029"
-}
-],
+"isleniyor": [],
 "tamamlanan": [
 {
 "sid": "Y1452",
@@ -10109,6 +9908,204 @@
 "zaman": "2026-12-19T07:28Z",
 "parti": "gz028",
 "bitti": "2026-12-19T07:34:55Z"
+},
+{
+"sid": "Y739",
+"ad": "Kastamonu Kalesi",
+"il": "Kastamonu",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T08:28Z",
+"parti": "gz029",
+"bitti": "2026-12-19T08:41:11Z"
+},
+{
+"sid": "Y1432",
+"ad": "Kastamonu Saat Kulesi",
+"il": "Kastamonu",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T08:28Z",
+"parti": "gz029",
+"bitti": "2026-12-19T08:41:11Z"
+},
+{
+"sid": "Y1455",
+"ad": "Taşköprü (Gökırmak Köprüsü)",
+"il": "Kastamonu",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T08:28Z",
+"parti": "gz029",
+"bitti": "2026-12-19T08:41:11Z"
+},
+{
+"sid": "Y1323",
+"ad": "Yılanlı Darüşşifası (Kastamonu)",
+"il": "Kastamonu",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T08:28Z",
+"parti": "gz029",
+"bitti": "2026-12-19T08:41:11Z"
+},
+{
+"sid": "Y1506",
+"ad": "Kara Mustafa Paşa Külliyesi (İncesu)",
+"il": "Kayseri",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T08:28Z",
+"parti": "gz029",
+"bitti": "2026-12-19T08:41:11Z"
+},
+{
+"sid": "Y823",
+"ad": "Karatay Han",
+"il": "Kayseri",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T08:28Z",
+"parti": "gz029",
+"bitti": "2026-12-19T08:41:11Z"
+},
+{
+"sid": "Y251",
+"ad": "Kayseri Kalesi",
+"il": "Kayseri",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T08:28Z",
+"parti": "gz029",
+"bitti": "2026-12-19T08:41:11Z"
+},
+{
+"sid": "Y1462",
+"ad": "Kayseri Kapalı Çarşı ve Bedesteni",
+"il": "Kayseri",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T08:28Z",
+"parti": "gz029",
+"bitti": "2026-12-19T08:41:11Z"
+},
+{
+"sid": "Y1510",
+"ad": "Kayseri Saat Kulesi",
+"il": "Kayseri",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T08:28Z",
+"parti": "gz029",
+"bitti": "2026-12-19T08:41:11Z"
+},
+{
+"sid": "Y824",
+"ad": "Sultanhanı Kervansarayı (Kayseri)",
+"il": "Kayseri",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T08:28Z",
+"parti": "gz029",
+"bitti": "2026-12-19T08:41:11Z"
+},
+{
+"sid": "Y737",
+"ad": "Ravanda Kalesi",
+"il": "Kilis",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T08:28Z",
+"parti": "gz029",
+"bitti": "2026-12-19T08:41:11Z"
+},
+{
+"sid": "Y1625",
+"ad": "Hereke Kalesi",
+"il": "Kocaeli",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T08:28Z",
+"parti": "gz029",
+"bitti": "2026-12-19T08:41:11Z"
+},
+{
+"sid": "Y1639",
+"ad": "Kutluca Taşköprü (Roma Köprüsü)",
+"il": "Kocaeli",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T08:28Z",
+"parti": "gz029",
+"bitti": "2026-12-19T08:41:11Z"
+},
+{
+"sid": "Y1417",
+"ad": "İzmit Saat Kulesi",
+"il": "Kocaeli",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T08:28Z",
+"parti": "gz029",
+"bitti": "2026-12-19T08:41:11Z"
+},
+{
+"sid": "Y826",
+"ad": "Horozlu Han",
+"il": "Konya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T08:28Z",
+"parti": "gz029",
+"bitti": "2026-12-19T08:41:11Z"
+},
+{
+"sid": "Y837",
+"ad": "Kadın Han",
+"il": "Konya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T08:28Z",
+"parti": "gz029",
+"bitti": "2026-12-19T08:41:11Z"
+},
+{
+"sid": "Y838",
+"ad": "Kuruçeşme Hanı",
+"il": "Konya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T08:28Z",
+"parti": "gz029",
+"bitti": "2026-12-19T08:41:11Z"
+},
+{
+"sid": "Y1062",
+"ad": "Kızılören Han (Kandemir Han)",
+"il": "Konya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T08:28Z",
+"parti": "gz029",
+"bitti": "2026-12-19T08:41:11Z"
+},
+{
+"sid": "Y825",
+"ad": "Obruk Han",
+"il": "Konya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T08:28Z",
+"parti": "gz029",
+"bitti": "2026-12-19T08:41:11Z"
+},
+{
+"sid": "Y112",
+"ad": "Zazadin Hanı",
+"il": "Konya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T08:28Z",
+"parti": "gz029",
+"bitti": "2026-12-19T08:41:11Z"
+},
+{
+"sid": "Y1436",
+"ad": "Germiyan Sokağı (Kütahya)",
+"il": "Kütahya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T08:28Z",
+"parti": "gz029",
+"bitti": "2026-12-19T08:41:11Z"
+},
+{
+"sid": "Y264",
+"ad": "Kütahya Kalesi",
+"il": "Kütahya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T08:28Z",
+"parti": "gz029",
+"bitti": "2026-12-19T08:41:11Z"
 }
 ],
 "zaman_kagidi_kuyruk": [],
@@ -12070,6 +12067,36 @@
 "parti": "gz028",
 "bitti": "2026-12-19T07:34:55Z",
 "neden": "Ağrı Dağı yamacında kırsal, kayalık tepe; ziyarete düzenlenmiş alan ve okul grubu için güvenli erişim doğrulanamadı."
+},
+{
+"sid": "Y968",
+"ad": "Mağazberd Kalesi",
+"il": "Kars",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T08:28Z",
+"parti": "gz029",
+"bitti": "2026-12-19T08:41:11Z",
+"neden": "Kale birinci derece askerî yasak bölge içinde ve ziyareti kısıtlı olduğundan okul grubu gezisi için uygun değil."
+},
+{
+"sid": "Y1180",
+"ad": "Micingert Kalesi",
+"il": "Kars",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T08:28Z",
+"parti": "gz029",
+"bitti": "2026-12-19T08:41:11Z",
+"neden": "Kale köy yakınındaki kayalık bir kütle üzerinde düzenlenmemiş bir harabe; ziyaretçi düzenlemesi ve okul grubu için güvenli erişim doğrulanamadı."
+},
+{
+"sid": "Y839",
+"ad": "Altınapa Hanı",
+"il": "Konya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T08:28Z",
+"parti": "gz029",
+"bitti": "2026-12-19T08:41:11Z",
+"neden": "Han Altınapa Barajı göl suları altında kalır, yalnız kuraklıkta görünür ve alan ziyarete düzenlenmemiştir; güvenli okul grubu erişimi doğrulanamadı."
 }
 ]
 }
