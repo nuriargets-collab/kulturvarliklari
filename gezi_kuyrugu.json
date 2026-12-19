@@ -5799,183 +5799,7 @@
 "tur": "Kale & Tarihi Yapı"
 }
 ],
-"isleniyor": [
-{
-"sid": "Y1537",
-"ad": "Kov Kalesi",
-"il": "Gümüşhane",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T07:28Z"
-},
-{
-"sid": "Y1536",
-"ad": "Torul Kalesi ve Cam Seyir Terası",
-"il": "Gümüşhane",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T07:28Z"
-},
-{
-"sid": "Y414",
-"ad": "Hakkari Meydan Medresesi",
-"il": "Hakkari",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T07:28Z"
-},
-{
-"sid": "Y145",
-"ad": "Bakras Kalesi",
-"il": "Hatay",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T07:28Z"
-},
-{
-"sid": "Y687",
-"ad": "Darb-ı Sak Kalesi (Trapessac)",
-"il": "Hatay",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T07:28Z"
-},
-{
-"sid": "Y965",
-"ad": "Koz Kalesi (Kürşat Kalesi)",
-"il": "Hatay",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T07:28Z"
-},
-{
-"sid": "Y727",
-"ad": "Payas Sokullu Mehmet Paşa Külliyesi",
-"il": "Hatay",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T07:28Z"
-},
-{
-"sid": "Y1714",
-"ad": "Cirimbolu Köprüsü ve Su Kemeri",
-"il": "Isparta",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T07:28Z"
-},
-{
-"sid": "Y840",
-"ad": "Ertokuş Hanı",
-"il": "Isparta",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T07:28Z"
-},
-{
-"sid": "Y1060",
-"ad": "Eğirdir Han (Keyhüsrev Kervansarayı)",
-"il": "Isparta",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T07:28Z"
-},
-{
-"sid": "Y1399",
-"ad": "Eğirdir Kalesi",
-"il": "Isparta",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T07:28Z"
-},
-{
-"sid": "Y1334",
-"ad": "Firdevs Bey Bedesteni (Isparta)",
-"il": "Isparta",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T07:28Z"
-},
-{
-"sid": "Y1049",
-"ad": "Uluborlu Kalesi (Apollonia – Sozopolis)",
-"il": "Isparta",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T07:28Z"
-},
-{
-"sid": "Y1419",
-"ad": "Iğdır (Korhan) Kalesi",
-"il": "Iğdır",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T07:28Z"
-},
-{
-"sid": "Y1418",
-"ad": "Iğdır Kervansarayı (Ejder / Harmandöven Hanı)",
-"il": "Iğdır",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T07:28Z"
-},
-{
-"sid": "Y1404",
-"ad": "Kahramanmaraş Kalesi",
-"il": "Kahramanmaraş",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T07:28Z"
-},
-{
-"sid": "Y1468",
-"ad": "Cinci Hamamı",
-"il": "Karabük",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T07:28Z"
-},
-{
-"sid": "Y253",
-"ad": "Cinci Hanı",
-"il": "Karabük",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T07:28Z"
-},
-{
-"sid": "Y864",
-"ad": "Safranbolu Tarihi Kenti",
-"il": "Karabük",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T07:28Z"
-},
-{
-"sid": "Y254",
-"ad": "Yörük Köyü",
-"il": "Karabük",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T07:28Z"
-},
-{
-"sid": "Y1335",
-"ad": "Karaman Kalesi",
-"il": "Karaman",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T07:28Z"
-},
-{
-"sid": "Y1385",
-"ad": "Taşkale Tahıl Ambarları",
-"il": "Karaman",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T07:28Z"
-},
-{
-"sid": "Y225",
-"ad": "Kars Kalesi",
-"il": "Kars",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T07:28Z"
-},
-{
-"sid": "Y861",
-"ad": "Kars Taşköprü",
-"il": "Kars",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T07:28Z"
-},
-{
-"sid": "Y703",
-"ad": "Keçivan Kalesi",
-"il": "Kars",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T07:28Z"
-}
-],
+"isleniyor": [],
 "tamamlanan": [
 {
 "sid": "Y1452",
@@ -10045,6 +9869,195 @@
 "zaman": "2026-12-19T06:28:00Z",
 "parti": "gz027",
 "bitti": "2026-12-19T06:43:23Z"
+},
+{
+"sid": "Y1537",
+"ad": "Kov Kalesi",
+"il": "Gümüşhane",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z",
+"parti": "gz028",
+"bitti": "2026-12-19T07:34:55Z"
+},
+{
+"sid": "Y1536",
+"ad": "Torul Kalesi ve Cam Seyir Terası",
+"il": "Gümüşhane",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z",
+"parti": "gz028",
+"bitti": "2026-12-19T07:34:55Z"
+},
+{
+"sid": "Y414",
+"ad": "Hakkari Meydan Medresesi",
+"il": "Hakkari",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z",
+"parti": "gz028",
+"bitti": "2026-12-19T07:34:55Z"
+},
+{
+"sid": "Y727",
+"ad": "Payas Sokullu Mehmet Paşa Külliyesi",
+"il": "Hatay",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z",
+"parti": "gz028",
+"bitti": "2026-12-19T07:34:55Z"
+},
+{
+"sid": "Y1714",
+"ad": "Cirimbolu Köprüsü ve Su Kemeri",
+"il": "Isparta",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z",
+"parti": "gz028",
+"bitti": "2026-12-19T07:34:55Z"
+},
+{
+"sid": "Y840",
+"ad": "Ertokuş Hanı",
+"il": "Isparta",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z",
+"parti": "gz028",
+"bitti": "2026-12-19T07:34:55Z"
+},
+{
+"sid": "Y1060",
+"ad": "Eğirdir Han (Keyhüsrev Kervansarayı)",
+"il": "Isparta",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z",
+"parti": "gz028",
+"bitti": "2026-12-19T07:34:55Z"
+},
+{
+"sid": "Y1399",
+"ad": "Eğirdir Kalesi",
+"il": "Isparta",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z",
+"parti": "gz028",
+"bitti": "2026-12-19T07:34:55Z"
+},
+{
+"sid": "Y1334",
+"ad": "Firdevs Bey Bedesteni (Isparta)",
+"il": "Isparta",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z",
+"parti": "gz028",
+"bitti": "2026-12-19T07:34:55Z"
+},
+{
+"sid": "Y1049",
+"ad": "Uluborlu Kalesi (Apollonia – Sozopolis)",
+"il": "Isparta",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z",
+"parti": "gz028",
+"bitti": "2026-12-19T07:34:55Z"
+},
+{
+"sid": "Y1418",
+"ad": "Iğdır Kervansarayı (Ejder / Harmandöven Hanı)",
+"il": "Iğdır",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z",
+"parti": "gz028",
+"bitti": "2026-12-19T07:34:55Z"
+},
+{
+"sid": "Y1404",
+"ad": "Kahramanmaraş Kalesi",
+"il": "Kahramanmaraş",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z",
+"parti": "gz028",
+"bitti": "2026-12-19T07:34:55Z"
+},
+{
+"sid": "Y1468",
+"ad": "Cinci Hamamı",
+"il": "Karabük",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z",
+"parti": "gz028",
+"bitti": "2026-12-19T07:34:55Z"
+},
+{
+"sid": "Y253",
+"ad": "Cinci Hanı",
+"il": "Karabük",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z",
+"parti": "gz028",
+"bitti": "2026-12-19T07:34:55Z"
+},
+{
+"sid": "Y864",
+"ad": "Safranbolu Tarihi Kenti",
+"il": "Karabük",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z",
+"parti": "gz028",
+"bitti": "2026-12-19T07:34:55Z"
+},
+{
+"sid": "Y254",
+"ad": "Yörük Köyü",
+"il": "Karabük",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z",
+"parti": "gz028",
+"bitti": "2026-12-19T07:34:55Z"
+},
+{
+"sid": "Y1335",
+"ad": "Karaman Kalesi",
+"il": "Karaman",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z",
+"parti": "gz028",
+"bitti": "2026-12-19T07:34:55Z"
+},
+{
+"sid": "Y1385",
+"ad": "Taşkale Tahıl Ambarları",
+"il": "Karaman",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z",
+"parti": "gz028",
+"bitti": "2026-12-19T07:34:55Z"
+},
+{
+"sid": "Y225",
+"ad": "Kars Kalesi",
+"il": "Kars",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z",
+"parti": "gz028",
+"bitti": "2026-12-19T07:34:55Z"
+},
+{
+"sid": "Y861",
+"ad": "Kars Taşköprü",
+"il": "Kars",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z",
+"parti": "gz028",
+"bitti": "2026-12-19T07:34:55Z"
+},
+{
+"sid": "Y703",
+"ad": "Keçivan Kalesi",
+"il": "Kars",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z",
+"parti": "gz028",
+"bitti": "2026-12-19T07:34:55Z"
 }
 ],
 "zaman_kagidi_kuyruk": [],
@@ -11966,6 +11979,46 @@
 "parti": "gz027",
 "bitti": "2026-12-19T06:43:23Z",
 "neden": "Uçurumlarla çevrili sarp tepe, patikayla çıkılıyor; okul grubu için güvenli erişim doğrulanamadı."
+},
+{
+"sid": "Y145",
+"ad": "Bakras Kalesi",
+"il": "Hatay",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z",
+"parti": "gz028",
+"bitti": "2026-12-19T07:34:55Z",
+"neden": "2023 depremlerinde ağır hasar gördü; güncel ziyaret durumu ve güvenli erişim doğrulanamadı."
+},
+{
+"sid": "Y687",
+"ad": "Darb-ı Sak Kalesi (Trapessac)",
+"il": "Hatay",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z",
+"parti": "gz028",
+"bitti": "2026-12-19T07:34:55Z",
+"neden": "Alan ziyarete düzenlenmemiş; 2023 depremlerinde ağır hasar gördü (yer sayfası da böyle belirtiyor)."
+},
+{
+"sid": "Y965",
+"ad": "Koz Kalesi (Kürşat Kalesi)",
+"il": "Hatay",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z",
+"parti": "gz028",
+"bitti": "2026-12-19T07:34:55Z",
+"neden": "2023 depremlerinde hasar gördü; büyük kısmı toprak altında, güncel ziyaret durumu ve güvenli erişim doğrulanamadı."
+},
+{
+"sid": "Y1419",
+"ad": "Iğdır (Korhan) Kalesi",
+"il": "Iğdır",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z",
+"parti": "gz028",
+"bitti": "2026-12-19T07:34:55Z",
+"neden": "Ağrı Dağı yamacında kırsal, kayalık tepe; ziyarete düzenlenmiş alan ve okul grubu için güvenli erişim doğrulanamadı."
 }
 ]
 }
