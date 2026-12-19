@@ -2,156 +2,6 @@
 "aciklama": "Okul gezisi kâğıdı kuyruğu (17 Ara 2026). Yöntem: GEZI.md",
 "kuyruk": [
 {
-"sid": "Y1537",
-"ad": "Kov Kalesi",
-"il": "Gümüşhane",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1536",
-"ad": "Torul Kalesi ve Cam Seyir Terası",
-"il": "Gümüşhane",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y414",
-"ad": "Hakkari Meydan Medresesi",
-"il": "Hakkari",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y145",
-"ad": "Bakras Kalesi",
-"il": "Hatay",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y687",
-"ad": "Darb-ı Sak Kalesi (Trapessac)",
-"il": "Hatay",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y965",
-"ad": "Koz Kalesi (Kürşat Kalesi)",
-"il": "Hatay",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y727",
-"ad": "Payas Sokullu Mehmet Paşa Külliyesi",
-"il": "Hatay",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1714",
-"ad": "Cirimbolu Köprüsü ve Su Kemeri",
-"il": "Isparta",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y840",
-"ad": "Ertokuş Hanı",
-"il": "Isparta",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1060",
-"ad": "Eğirdir Han (Keyhüsrev Kervansarayı)",
-"il": "Isparta",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1399",
-"ad": "Eğirdir Kalesi",
-"il": "Isparta",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1334",
-"ad": "Firdevs Bey Bedesteni (Isparta)",
-"il": "Isparta",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1049",
-"ad": "Uluborlu Kalesi (Apollonia – Sozopolis)",
-"il": "Isparta",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1419",
-"ad": "Iğdır (Korhan) Kalesi",
-"il": "Iğdır",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1418",
-"ad": "Iğdır Kervansarayı (Ejder / Harmandöven Hanı)",
-"il": "Iğdır",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1404",
-"ad": "Kahramanmaraş Kalesi",
-"il": "Kahramanmaraş",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1468",
-"ad": "Cinci Hamamı",
-"il": "Karabük",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y253",
-"ad": "Cinci Hanı",
-"il": "Karabük",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y864",
-"ad": "Safranbolu Tarihi Kenti",
-"il": "Karabük",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y254",
-"ad": "Yörük Köyü",
-"il": "Karabük",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1335",
-"ad": "Karaman Kalesi",
-"il": "Karaman",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1385",
-"ad": "Taşkale Tahıl Ambarları",
-"il": "Karaman",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y225",
-"ad": "Kars Kalesi",
-"il": "Kars",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y861",
-"ad": "Kars Taşköprü",
-"il": "Kars",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y703",
-"ad": "Keçivan Kalesi",
-"il": "Kars",
-"tur": "Kale & Tarihi Yapı"
-},
-{
 "sid": "Y968",
 "ad": "Mağazberd Kalesi",
 "il": "Kars",
@@ -5949,7 +5799,183 @@
 "tur": "Kale & Tarihi Yapı"
 }
 ],
-"isleniyor": [],
+"isleniyor": [
+{
+"sid": "Y1537",
+"ad": "Kov Kalesi",
+"il": "Gümüşhane",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z"
+},
+{
+"sid": "Y1536",
+"ad": "Torul Kalesi ve Cam Seyir Terası",
+"il": "Gümüşhane",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z"
+},
+{
+"sid": "Y414",
+"ad": "Hakkari Meydan Medresesi",
+"il": "Hakkari",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z"
+},
+{
+"sid": "Y145",
+"ad": "Bakras Kalesi",
+"il": "Hatay",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z"
+},
+{
+"sid": "Y687",
+"ad": "Darb-ı Sak Kalesi (Trapessac)",
+"il": "Hatay",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z"
+},
+{
+"sid": "Y965",
+"ad": "Koz Kalesi (Kürşat Kalesi)",
+"il": "Hatay",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z"
+},
+{
+"sid": "Y727",
+"ad": "Payas Sokullu Mehmet Paşa Külliyesi",
+"il": "Hatay",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z"
+},
+{
+"sid": "Y1714",
+"ad": "Cirimbolu Köprüsü ve Su Kemeri",
+"il": "Isparta",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z"
+},
+{
+"sid": "Y840",
+"ad": "Ertokuş Hanı",
+"il": "Isparta",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z"
+},
+{
+"sid": "Y1060",
+"ad": "Eğirdir Han (Keyhüsrev Kervansarayı)",
+"il": "Isparta",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z"
+},
+{
+"sid": "Y1399",
+"ad": "Eğirdir Kalesi",
+"il": "Isparta",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z"
+},
+{
+"sid": "Y1334",
+"ad": "Firdevs Bey Bedesteni (Isparta)",
+"il": "Isparta",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z"
+},
+{
+"sid": "Y1049",
+"ad": "Uluborlu Kalesi (Apollonia – Sozopolis)",
+"il": "Isparta",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z"
+},
+{
+"sid": "Y1419",
+"ad": "Iğdır (Korhan) Kalesi",
+"il": "Iğdır",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z"
+},
+{
+"sid": "Y1418",
+"ad": "Iğdır Kervansarayı (Ejder / Harmandöven Hanı)",
+"il": "Iğdır",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z"
+},
+{
+"sid": "Y1404",
+"ad": "Kahramanmaraş Kalesi",
+"il": "Kahramanmaraş",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z"
+},
+{
+"sid": "Y1468",
+"ad": "Cinci Hamamı",
+"il": "Karabük",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z"
+},
+{
+"sid": "Y253",
+"ad": "Cinci Hanı",
+"il": "Karabük",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z"
+},
+{
+"sid": "Y864",
+"ad": "Safranbolu Tarihi Kenti",
+"il": "Karabük",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z"
+},
+{
+"sid": "Y254",
+"ad": "Yörük Köyü",
+"il": "Karabük",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z"
+},
+{
+"sid": "Y1335",
+"ad": "Karaman Kalesi",
+"il": "Karaman",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z"
+},
+{
+"sid": "Y1385",
+"ad": "Taşkale Tahıl Ambarları",
+"il": "Karaman",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z"
+},
+{
+"sid": "Y225",
+"ad": "Kars Kalesi",
+"il": "Kars",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z"
+},
+{
+"sid": "Y861",
+"ad": "Kars Taşköprü",
+"il": "Kars",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z"
+},
+{
+"sid": "Y703",
+"ad": "Keçivan Kalesi",
+"il": "Kars",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T07:28Z"
+}
+],
 "tamamlanan": [
 {
 "sid": "Y1452",
