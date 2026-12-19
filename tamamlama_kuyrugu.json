@@ -2,182 +2,6 @@
  "aciklama": "Açıklama tamamlama kuyruğu (17 Ara 2026). Sırayla işlenir; bitenler tamamlanan listesine eklenir.",
  "kuyruk": [
   {
-   "sid": "OSM01",
-   "ad": "Osmaniye Müzesi",
-   "il": "Osmaniye",
-   "tur": "Müze",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
-   "sid": "SUM01",
-   "ad": "Haleplibahçe Mozaik Müzesi",
-   "il": "Şanlıurfa",
-   "tur": "Müze",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
-   "sid": "QGZ01",
-   "ad": "Güzelyurt Arkeoloji ve Doğa Tarihi Müzesi",
-   "il": "Güzelyurt",
-   "tur": "Müze",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
-   "sid": "NRF01",
-   "ad": "Fırtına Deresi",
-   "il": "Rize",
-   "tur": "Rafting",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y016",
-   "ad": "Kyme Antik Kenti",
-   "il": "İzmir",
-   "tur": "Ören Yeri",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y039",
-   "ad": "Maslak Kasırları",
-   "il": "İstanbul",
-   "tur": "Kale & Tarihi Yapı",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y096",
-   "ad": "Muradiye Külliyesi",
-   "il": "Bursa",
-   "tur": "Dini Yapı",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y158",
-   "ad": "Kyaneai Antik Kenti",
-   "il": "Antalya",
-   "tur": "Ören Yeri",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y169",
-   "ad": "Kremna Antik Kenti",
-   "il": "Burdur",
-   "tur": "Ören Yeri",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y221",
-   "ad": "Harşena Kalesi",
-   "il": "Amasya",
-   "tur": "Kale & Tarihi Yapı",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y264",
-   "ad": "Kütahya Kalesi",
-   "il": "Kütahya",
-   "tur": "Kale & Tarihi Yapı",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y346",
-   "ad": "Gagae Antik Kenti",
-   "il": "Antalya",
-   "tur": "Ören Yeri",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
-   "sid": "NWD01",
-   "ad": "Barhal Çayı",
-   "il": "Artvin",
-   "tur": "Rafting",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y956",
-   "ad": "Krizokava Antik Taş Ocağı ve Ayia Mavra",
-   "il": "Girne",
-   "tur": "Ören Yeri",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y985",
-   "ad": "Tilbeş Höyük",
-   "il": "Şanlıurfa",
-   "tur": "Ören Yeri",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y1001",
-   "ad": "Dilkaya Höyüğü",
-   "il": "Van",
-   "tur": "Ören Yeri",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y1004",
-   "ad": "Resuloğlu Höyüğü ve Mezarlığı",
-   "il": "Çorum",
-   "tur": "Ören Yeri",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y1100",
-   "ad": "Ayios Sergios ve Bakhos Kilisesi (Taşlıca)",
-   "il": "İskele",
-   "tur": "Dini Yapı",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y1113",
-   "ad": "Kidrama Antik Kenti",
-   "il": "Denizli",
-   "tur": "Ören Yeri",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y1137",
-   "ad": "Kavuşan Höyük",
-   "il": "Diyarbakır",
-   "tur": "Ören Yeri",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y1146",
-   "ad": "Artake Antik Kenti",
-   "il": "Balıkesir",
-   "tur": "Ören Yeri",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y1154",
-   "ad": "Tekkadın Ören Yeri",
-   "il": "Mersin",
-   "tur": "Ören Yeri",
-   "kelime": 78,
-   "is": "genislet"
-  },
-  {
    "sid": "Y1679",
    "ad": "Tekir (Tekfur) Ambarı Sarnıcı",
    "il": "Mersin",
@@ -4911,5 +4735,204 @@
    "tarih": "2026-12-19 16:59"
   }
  ],
- "isleniyor": []
+ "isleniyor": [
+  {
+   "sid": "OSM01",
+   "ad": "Osmaniye Müzesi",
+   "il": "Osmaniye",
+   "tur": "tam050",
+   "kelime": 78,
+   "is": "genislet",
+   "tarih": "2026-12-19T17:42:52Z"
+  },
+  {
+   "sid": "SUM01",
+   "ad": "Haleplibahçe Mozaik Müzesi",
+   "il": "Şanlıurfa",
+   "tur": "tam050",
+   "kelime": 78,
+   "is": "genislet",
+   "tarih": "2026-12-19T17:42:52Z"
+  },
+  {
+   "sid": "QGZ01",
+   "ad": "Güzelyurt Arkeoloji ve Doğa Tarihi Müzesi",
+   "il": "Güzelyurt",
+   "tur": "tam050",
+   "kelime": 78,
+   "is": "genislet",
+   "tarih": "2026-12-19T17:42:52Z"
+  },
+  {
+   "sid": "NRF01",
+   "ad": "Fırtına Deresi",
+   "il": "Rize",
+   "tur": "tam050",
+   "kelime": 78,
+   "is": "genislet",
+   "tarih": "2026-12-19T17:42:52Z"
+  },
+  {
+   "sid": "Y016",
+   "ad": "Kyme Antik Kenti",
+   "il": "İzmir",
+   "tur": "tam050",
+   "kelime": 78,
+   "is": "genislet",
+   "tarih": "2026-12-19T17:42:52Z"
+  },
+  {
+   "sid": "Y039",
+   "ad": "Maslak Kasırları",
+   "il": "İstanbul",
+   "tur": "tam050",
+   "kelime": 78,
+   "is": "genislet",
+   "tarih": "2026-12-19T17:42:52Z"
+  },
+  {
+   "sid": "Y096",
+   "ad": "Muradiye Külliyesi",
+   "il": "Bursa",
+   "tur": "tam050",
+   "kelime": 78,
+   "is": "genislet",
+   "tarih": "2026-12-19T17:42:52Z"
+  },
+  {
+   "sid": "Y158",
+   "ad": "Kyaneai Antik Kenti",
+   "il": "Antalya",
+   "tur": "tam050",
+   "kelime": 78,
+   "is": "genislet",
+   "tarih": "2026-12-19T17:42:52Z"
+  },
+  {
+   "sid": "Y169",
+   "ad": "Kremna Antik Kenti",
+   "il": "Burdur",
+   "tur": "tam050",
+   "kelime": 78,
+   "is": "genislet",
+   "tarih": "2026-12-19T17:42:52Z"
+  },
+  {
+   "sid": "Y221",
+   "ad": "Harşena Kalesi",
+   "il": "Amasya",
+   "tur": "tam050",
+   "kelime": 78,
+   "is": "genislet",
+   "tarih": "2026-12-19T17:42:52Z"
+  },
+  {
+   "sid": "Y264",
+   "ad": "Kütahya Kalesi",
+   "il": "Kütahya",
+   "tur": "tam050",
+   "kelime": 78,
+   "is": "genislet",
+   "tarih": "2026-12-19T17:42:52Z"
+  },
+  {
+   "sid": "Y346",
+   "ad": "Gagae Antik Kenti",
+   "il": "Antalya",
+   "tur": "tam050",
+   "kelime": 78,
+   "is": "genislet",
+   "tarih": "2026-12-19T17:42:52Z"
+  },
+  {
+   "sid": "NWD01",
+   "ad": "Barhal Çayı",
+   "il": "Artvin",
+   "tur": "tam050",
+   "kelime": 78,
+   "is": "genislet",
+   "tarih": "2026-12-19T17:42:52Z"
+  },
+  {
+   "sid": "Y956",
+   "ad": "Krizokava Antik Taş Ocağı ve Ayia Mavra",
+   "il": "Girne",
+   "tur": "tam050",
+   "kelime": 78,
+   "is": "genislet",
+   "tarih": "2026-12-19T17:42:52Z"
+  },
+  {
+   "sid": "Y985",
+   "ad": "Tilbeş Höyük",
+   "il": "Şanlıurfa",
+   "tur": "tam050",
+   "kelime": 78,
+   "is": "genislet",
+   "tarih": "2026-12-19T17:42:52Z"
+  },
+  {
+   "sid": "Y1001",
+   "ad": "Dilkaya Höyüğü",
+   "il": "Van",
+   "tur": "tam050",
+   "kelime": 78,
+   "is": "genislet",
+   "tarih": "2026-12-19T17:42:52Z"
+  },
+  {
+   "sid": "Y1004",
+   "ad": "Resuloğlu Höyüğü ve Mezarlığı",
+   "il": "Çorum",
+   "tur": "tam050",
+   "kelime": 78,
+   "is": "genislet",
+   "tarih": "2026-12-19T17:42:52Z"
+  },
+  {
+   "sid": "Y1100",
+   "ad": "Ayios Sergios ve Bakhos Kilisesi (Taşlıca)",
+   "il": "İskele",
+   "tur": "tam050",
+   "kelime": 78,
+   "is": "genislet",
+   "tarih": "2026-12-19T17:42:52Z"
+  },
+  {
+   "sid": "Y1113",
+   "ad": "Kidrama Antik Kenti",
+   "il": "Denizli",
+   "tur": "tam050",
+   "kelime": 78,
+   "is": "genislet",
+   "tarih": "2026-12-19T17:42:52Z"
+  },
+  {
+   "sid": "Y1137",
+   "ad": "Kavuşan Höyük",
+   "il": "Diyarbakır",
+   "tur": "tam050",
+   "kelime": 78,
+   "is": "genislet",
+   "tarih": "2026-12-19T17:42:52Z"
+  },
+  {
+   "sid": "Y1146",
+   "ad": "Artake Antik Kenti",
+   "il": "Balıkesir",
+   "tur": "tam050",
+   "kelime": 78,
+   "is": "genislet",
+   "tarih": "2026-12-19T17:42:52Z"
+  },
+  {
+   "sid": "Y1154",
+   "ad": "Tekkadın Ören Yeri",
+   "il": "Mersin",
+   "tur": "tam050",
+   "kelime": 78,
+   "is": "genislet",
+   "tarih": "2026-12-19T17:42:52Z"
+  }
+ ]
 }
