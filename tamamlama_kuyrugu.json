@@ -464,6 +464,15 @@
    "kelime": 72,
    "is": "genislet",
    "not": "tam044'te atlandı: tarihlendirme kaynaklarda çelişkili (Roma dönemi / '3000 yıllık'); resmî/akademik tanım bulunamadı."
+  },
+  {
+   "sid": "DAE01",
+   "ad": "Atatürk Evi Müzesi",
+   "il": "Diyarbakır",
+   "tur": "Müze",
+   "kelime": 78,
+   "is": "genislet",
+   "not": "Atlandı (tam049): metin Dicle kıyısındaki Gazi Köşkü'nü anlatıyor, Bakanlığın Atatürk Müzesi ise İçkale'deki 1902 tarihli farklı yapı; hangisi kastedildiği, köşkün armağan tarihi (1926/1937) ve 1916-17'de kalınan yer kaynaklarda çelişkili; Gazi Köşkü 2023'ten beri restorasyonda."
   }
  ],
  "tamamlanan": [
@@ -4795,96 +4804,112 @@
   {
    "sid": "Y239",
    "tarih": "2026-12-19 15:56"
-  }
- ],
- "isleniyor": [
+  },
   {
    "sid": "Y300",
-   "tarih": "2026-12-19 16:44"
+   "ad": "İdyros Antik Kenti",
+   "tarih": "2026-12-19 16:59"
   },
   {
    "sid": "Y316",
-   "tarih": "2026-12-19 16:44"
+   "ad": "Amyzon Antik Kenti",
+   "tarih": "2026-12-19 16:59"
   },
   {
    "sid": "Y323",
-   "tarih": "2026-12-19 16:44"
+   "ad": "Trebenna Antik Kenti",
+   "tarih": "2026-12-19 16:59"
   },
   {
    "sid": "Y986",
-   "tarih": "2026-12-19 16:44"
+   "ad": "Akarçay Tepe",
+   "tarih": "2026-12-19 16:59"
   },
   {
    "sid": "Y987",
-   "tarih": "2026-12-19 16:44"
+   "ad": "Bademağacı Höyüğü",
+   "tarih": "2026-12-19 16:59"
   },
   {
    "sid": "Y1008",
-   "tarih": "2026-12-19 16:44"
+   "ad": "Yassıhöyük",
+   "tarih": "2026-12-19 16:59"
   },
   {
    "sid": "Y1108",
-   "tarih": "2026-12-19 16:44"
+   "ad": "Daidala Antik Kenti",
+   "tarih": "2026-12-19 16:59"
   },
   {
    "sid": "Y1109",
-   "tarih": "2026-12-19 16:44"
+   "ad": "Krya Antik Kenti",
+   "tarih": "2026-12-19 16:59"
   },
   {
    "sid": "Y1131",
-   "tarih": "2026-12-19 16:44"
+   "ad": "Miletupolis Antik Kenti",
+   "tarih": "2026-12-19 16:59"
   },
   {
    "sid": "Y1136",
-   "tarih": "2026-12-19 16:44"
+   "ad": "Horum Höyük",
+   "tarih": "2026-12-19 16:59"
   },
   {
    "sid": "Y1144",
-   "tarih": "2026-12-19 16:44"
+   "ad": "Ayios Iakovos Kilisesi (İskele)",
+   "tarih": "2026-12-19 16:59"
   },
   {
    "sid": "Y1171",
-   "tarih": "2026-12-19 16:44"
+   "ad": "Tabala Antik Kenti",
+   "tarih": "2026-12-19 16:59"
   },
   {
    "sid": "NKR02",
-   "tarih": "2026-12-19 16:44"
+   "ad": "Antalya Nekropol Müzesi",
+   "tarih": "2026-12-19 16:59"
   },
   {
    "sid": "ALI01",
-   "tarih": "2026-12-19 16:44"
+   "ad": "Alinda Örenyeri",
+   "tarih": "2026-12-19 16:59"
   },
   {
    "sid": "BUR02",
-   "tarih": "2026-12-19 16:44"
+   "ad": "Burdur Müzesi",
+   "tarih": "2026-12-19 16:59"
   },
   {
    "sid": "CHT01",
-   "tarih": "2026-12-19 16:44"
-  },
-  {
-   "sid": "DAE01",
-   "tarih": "2026-12-19 16:44"
+   "ad": "Hamidiye Tabyası ve Çanakkale Savaşları Tarihi Müzesi",
+   "tarih": "2026-12-19 16:59"
   },
   {
    "sid": "GZA02",
-   "tarih": "2026-12-19 16:44"
+   "ad": "Gaziantep Arkeoloji Müzesi",
+   "tarih": "2026-12-19 16:59"
   },
   {
    "sid": "IDM01",
-   "tarih": "2026-12-19 16:44"
+   "ad": "Adam Mickiewicz Müzesi",
+   "tarih": "2026-12-19 16:59"
   },
   {
    "sid": "KCH02",
-   "tarih": "2026-12-19 16:44"
+   "ad": "Kars Kafkas Cephesi Harp Tarihi Müzesi",
+   "tarih": "2026-12-19 16:59"
   },
   {
    "sid": "KAN01",
-   "tarih": "2026-12-19 16:44"
+   "ad": "Akşehir Nasreddin Hoca Arkeoloji ve Etnografya Müzesi",
+   "tarih": "2026-12-19 16:59"
   },
   {
    "sid": "SAR02",
-   "tarih": "2026-12-19 16:44"
+   "ad": "Sardes Örenyeri",
+   "tarih": "2026-12-19 16:59"
   }
- ]
+ ],
+ "isleniyor": []
 }
