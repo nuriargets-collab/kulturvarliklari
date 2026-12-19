@@ -2,156 +2,6 @@
 "aciklama": "Okul gezisi kâğıdı kuyruğu (17 Ara 2026). Yöntem: GEZI.md",
 "kuyruk": [
 {
-"sid": "Y758",
-"ad": "Ali Paşa Çarşısı",
-"il": "Edirne",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1553",
-"ad": "Edirne Kaleiçi",
-"il": "Edirne",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "EMK02",
-"ad": "Edirne Makedonya Kulesi",
-"il": "Edirne",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y202",
-"ad": "Enez Kalesi (Ainos)",
-"il": "Edirne",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1068",
-"ad": "Gazi Mihal Köprüsü",
-"il": "Edirne",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y204",
-"ad": "Lozan Anıtı ve Karaağaç Garı",
-"il": "Edirne",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y268",
-"ad": "Meriç Köprüsü",
-"il": "Edirne",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1254",
-"ad": "Rüstem Paşa Kervansarayı (Edirne)",
-"il": "Edirne",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1469",
-"ad": "Sokullu Mehmed Paşa Hamamı (Edirne)",
-"il": "Edirne",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1067",
-"ad": "Uzunköprü (Ergene Köprüsü)",
-"il": "Edirne",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "HPK01",
-"ad": "Harput Kalesi",
-"il": "Elazığ",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y530",
-"ad": "Palu Kalesi",
-"il": "Elazığ",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y799",
-"ad": "Kemah Kalesi",
-"il": "Erzincan",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y256",
-"ad": "Kemaliye (Eğin) Tarihi Kenti",
-"il": "Erzincan",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1540",
-"ad": "Kemaliye Taş Yolu",
-"il": "Erzincan",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1181",
-"ad": "Engüzekkapı Kalesi",
-"il": "Erzurum",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "ERZ02",
-"ad": "Erzurum Kalesi",
-"il": "Erzurum",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y661",
-"ad": "Oltu Kalesi",
-"il": "Erzurum",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y531",
-"ad": "Pasinler (Hasankale) Kalesi",
-"il": "Erzurum",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1253",
-"ad": "Rüstem Paşa Kervansarayı (Taşhan, Erzurum)",
-"il": "Erzurum",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1179",
-"ad": "Tortum Kalesi",
-"il": "Erzurum",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y903",
-"ad": "Çobandede Köprüsü",
-"il": "Erzurum",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y918",
-"ad": "İspir Kalesi",
-"il": "Erzurum",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1437",
-"ad": "Odunpazarı Tarihi Kent Merkezi",
-"il": "Eskişehir",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1461",
-"ad": "Bakırcılar Çarşısı (Gaziantep)",
-"il": "Gaziantep",
-"tur": "Kale & Tarihi Yapı"
-},
-{
 "sid": "Y1447",
 "ad": "Bey Mahallesi (Gaziantep)",
 "il": "Gaziantep",
@@ -6249,7 +6099,208 @@
 "tur": "Kale & Tarihi Yapı"
 }
 ],
-"isleniyor": [],
+"isleniyor": [
+{
+"sid": "Y758",
+"ad": "Ali Paşa Çarşısı",
+"il": "Edirne",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T05:28:01Z",
+"parti": "gz026"
+},
+{
+"sid": "Y1553",
+"ad": "Edirne Kaleiçi",
+"il": "Edirne",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T05:28:01Z",
+"parti": "gz026"
+},
+{
+"sid": "EMK02",
+"ad": "Edirne Makedonya Kulesi",
+"il": "Edirne",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T05:28:01Z",
+"parti": "gz026"
+},
+{
+"sid": "Y202",
+"ad": "Enez Kalesi (Ainos)",
+"il": "Edirne",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T05:28:01Z",
+"parti": "gz026"
+},
+{
+"sid": "Y1068",
+"ad": "Gazi Mihal Köprüsü",
+"il": "Edirne",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T05:28:01Z",
+"parti": "gz026"
+},
+{
+"sid": "Y204",
+"ad": "Lozan Anıtı ve Karaağaç Garı",
+"il": "Edirne",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T05:28:01Z",
+"parti": "gz026"
+},
+{
+"sid": "Y268",
+"ad": "Meriç Köprüsü",
+"il": "Edirne",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T05:28:01Z",
+"parti": "gz026"
+},
+{
+"sid": "Y1254",
+"ad": "Rüstem Paşa Kervansarayı (Edirne)",
+"il": "Edirne",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T05:28:01Z",
+"parti": "gz026"
+},
+{
+"sid": "Y1469",
+"ad": "Sokullu Mehmed Paşa Hamamı (Edirne)",
+"il": "Edirne",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T05:28:01Z",
+"parti": "gz026"
+},
+{
+"sid": "Y1067",
+"ad": "Uzunköprü (Ergene Köprüsü)",
+"il": "Edirne",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T05:28:01Z",
+"parti": "gz026"
+},
+{
+"sid": "HPK01",
+"ad": "Harput Kalesi",
+"il": "Elazığ",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T05:28:01Z",
+"parti": "gz026"
+},
+{
+"sid": "Y530",
+"ad": "Palu Kalesi",
+"il": "Elazığ",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T05:28:01Z",
+"parti": "gz026"
+},
+{
+"sid": "Y799",
+"ad": "Kemah Kalesi",
+"il": "Erzincan",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T05:28:01Z",
+"parti": "gz026"
+},
+{
+"sid": "Y256",
+"ad": "Kemaliye (Eğin) Tarihi Kenti",
+"il": "Erzincan",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T05:28:01Z",
+"parti": "gz026"
+},
+{
+"sid": "Y1540",
+"ad": "Kemaliye Taş Yolu",
+"il": "Erzincan",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T05:28:01Z",
+"parti": "gz026"
+},
+{
+"sid": "Y1181",
+"ad": "Engüzekkapı Kalesi",
+"il": "Erzurum",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T05:28:01Z",
+"parti": "gz026"
+},
+{
+"sid": "ERZ02",
+"ad": "Erzurum Kalesi",
+"il": "Erzurum",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T05:28:01Z",
+"parti": "gz026"
+},
+{
+"sid": "Y661",
+"ad": "Oltu Kalesi",
+"il": "Erzurum",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T05:28:01Z",
+"parti": "gz026"
+},
+{
+"sid": "Y531",
+"ad": "Pasinler (Hasankale) Kalesi",
+"il": "Erzurum",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T05:28:01Z",
+"parti": "gz026"
+},
+{
+"sid": "Y1253",
+"ad": "Rüstem Paşa Kervansarayı (Taşhan, Erzurum)",
+"il": "Erzurum",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T05:28:01Z",
+"parti": "gz026"
+},
+{
+"sid": "Y1179",
+"ad": "Tortum Kalesi",
+"il": "Erzurum",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T05:28:01Z",
+"parti": "gz026"
+},
+{
+"sid": "Y903",
+"ad": "Çobandede Köprüsü",
+"il": "Erzurum",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T05:28:01Z",
+"parti": "gz026"
+},
+{
+"sid": "Y918",
+"ad": "İspir Kalesi",
+"il": "Erzurum",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T05:28:01Z",
+"parti": "gz026"
+},
+{
+"sid": "Y1437",
+"ad": "Odunpazarı Tarihi Kent Merkezi",
+"il": "Eskişehir",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T05:28:01Z",
+"parti": "gz026"
+},
+{
+"sid": "Y1461",
+"ad": "Bakırcılar Çarşısı (Gaziantep)",
+"il": "Gaziantep",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T05:28:01Z",
+"parti": "gz026"
+}
+],
 "tamamlanan": [
 {
 "sid": "Y1452",
