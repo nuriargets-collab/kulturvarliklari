@@ -2,286 +2,6 @@
 "aciklama": "Zamanda yolculuk hikâyeleri (ZY): 50–200 kelime, yerin önemine göre. Yöntem: HIKAYE.md",
 "kuyruk": [
 {
-"zid": "ZY641",
-"ad": "Demircili (Imbriogon) Mezar Anıtları",
-"il": "Mersin",
-"tur": "Ören Yeri",
-"kelime": 49
-},
-{
-"zid": "ZY642",
-"ad": "Babakale Kalesi",
-"il": "Çanakkale",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 49
-},
-{
-"zid": "ZY647",
-"ad": "Kayalıpınar (Şamuha)",
-"il": "Sivas",
-"tur": "Ören Yeri",
-"kelime": 49
-},
-{
-"zid": "ZY670",
-"ad": "Nevalı Çori",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri",
-"kelime": 49
-},
-{
-"zid": "ZY700",
-"ad": "Yedi Kilise (Varak Manastırı)",
-"il": "Van",
-"tur": "Dini Yapı",
-"kelime": 49
-},
-{
-"zid": "ZY985",
-"ad": "Tilbeş Höyük",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri",
-"kelime": 49
-},
-{
-"zid": "ZY1587",
-"ad": "Karaca Mağarası",
-"il": "Gümüşhane",
-"tur": "Doğal Alan",
-"kelime": 49
-},
-{
-"zid": "ZY1306",
-"ad": "Atabey Gazi (Kırkdirekli) Camii",
-"il": "Kastamonu",
-"tur": "Dini Yapı",
-"kelime": 31
-},
-{
-"zid": "ZY1340",
-"ad": "Kapı Camii (Konya)",
-"il": "Konya",
-"tur": "Dini Yapı",
-"kelime": 31
-},
-{
-"zid": "ZY1387",
-"ad": "Güzelyurt Kilise Camii (Aziz Gregorios Kilisesi)",
-"il": "Aksaray",
-"tur": "Dini Yapı",
-"kelime": 31
-},
-{
-"zid": "ZY1402",
-"ad": "Panagia Melandryna Manastırı",
-"il": "Girne",
-"tur": "Dini Yapı",
-"kelime": 31
-},
-{
-"zid": "ZY1419",
-"ad": "Iğdır (Korhan) Kalesi",
-"il": "Iğdır",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 31
-},
-{
-"zid": "ZY1454",
-"ad": "Künç Köprü",
-"il": "Amasya",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 31
-},
-{
-"zid": "ZY1475",
-"ad": "Saçaklı Ev (Lefkoşa)",
-"il": "Lefkoşa",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 31
-},
-{
-"zid": "ZY1496",
-"ad": "Pancarlık Kilisesi",
-"il": "Nevşehir",
-"tur": "Dini Yapı",
-"kelime": 31
-},
-{
-"zid": "ZY1499",
-"ad": "Üç Haçlı Kilise (Güllüdere)",
-"il": "Nevşehir",
-"tur": "Dini Yapı",
-"kelime": 31
-},
-{
-"zid": "ZY1523",
-"ad": "Kutu Han (Tire)",
-"il": "İzmir",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 31
-},
-{
-"zid": "ZY760",
-"ad": "Yıldırım Bayezid Külliyesi",
-"il": "Bursa",
-"tur": "Dini Yapı",
-"kelime": 31
-},
-{
-"zid": "ZY764",
-"ad": "Afyonkarahisar Ulu Camii",
-"il": "Afyonkarahisar",
-"tur": "Dini Yapı",
-"kelime": 31
-},
-{
-"zid": "ZY784",
-"ad": "Harput Ulu Camii",
-"il": "Elazığ",
-"tur": "Dini Yapı",
-"kelime": 31
-},
-{
-"zid": "ZY796",
-"ad": "Meryem Ana Süryani Kilisesi (Diyarbakır)",
-"il": "Diyarbakır",
-"tur": "Dini Yapı",
-"kelime": 31
-},
-{
-"zid": "ZY813",
-"ad": "Birgi Ulu Camii",
-"il": "İzmir",
-"tur": "Dini Yapı",
-"kelime": 31
-},
-{
-"zid": "ZY822",
-"ad": "Karmelit Kilisesi (Gazimağusa)",
-"il": "Gazimağusa",
-"tur": "Dini Yapı",
-"kelime": 31
-},
-{
-"zid": "ZY940",
-"ad": "Karussa Antik Kenti",
-"il": "Sinop",
-"tur": "Ören Yeri",
-"kelime": 31
-},
-{
-"zid": "ZY997",
-"ad": "Bitik Höyüğü",
-"il": "Ankara",
-"tur": "Ören Yeri",
-"kelime": 31
-},
-{
-"zid": "ZY1004",
-"ad": "Resuloğlu Höyüğü ve Mezarlığı",
-"il": "Çorum",
-"tur": "Ören Yeri",
-"kelime": 32
-},
-{
-"zid": "ZY1191",
-"ad": "Akköprü (Ankara)",
-"il": "Ankara",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 32
-},
-{
-"zid": "ZY1227",
-"ad": "Clandras (Çandır) Köprüsü",
-"il": "Uşak",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 32
-},
-{
-"zid": "ZY1256",
-"ad": "Kurşunlu (Hacı Ahmet Paşa) Camii",
-"il": "Kayseri",
-"tur": "Dini Yapı",
-"kelime": 32
-},
-{
-"zid": "ZY1308",
-"ad": "Hatuniye (Gülbahar Hatun) Camii",
-"il": "Tokat",
-"tur": "Dini Yapı",
-"kelime": 32
-},
-{
-"zid": "ZY1309",
-"ad": "Çankırı Ulu Camii (Sultan Süleyman Camii)",
-"il": "Çankırı",
-"tur": "Dini Yapı",
-"kelime": 32
-},
-{
-"zid": "ZY1314",
-"ad": "Silahtar Mustafa Paşa Kervansarayı",
-"il": "Malatya",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 32
-},
-{
-"zid": "ZY1315",
-"ad": "İplikçi Camii (Ebülfazl Mescidi)",
-"il": "Konya",
-"tur": "Dini Yapı",
-"kelime": 32
-},
-{
-"zid": "ZY1321",
-"ad": "Çifte Kümbet (Melike Adile Hatun Kümbeti)",
-"il": "Kayseri",
-"tur": "Dini Yapı",
-"kelime": 32
-},
-{
-"zid": "ZY1342",
-"ad": "Ayia Anna Kilisesi (Gazimağusa)",
-"il": "Gazimağusa",
-"tur": "Dini Yapı",
-"kelime": 32
-},
-{
-"zid": "ZY1344",
-"ad": "Kurşunlu (İslampaşa) Camii (Rize)",
-"il": "Rize",
-"tur": "Dini Yapı",
-"kelime": 32
-},
-{
-"zid": "ZY1373",
-"ad": "Hasbey Darülhuffazı",
-"il": "Konya",
-"tur": "Dini Yapı",
-"kelime": 32
-},
-{
-"zid": "ZY1420",
-"ad": "Karakoyunlu Koçbaşlı Açık Hava Müzesi",
-"il": "Iğdır",
-"tur": "Müze",
-"kelime": 32
-},
-{
-"zid": "ZY737",
-"ad": "Ravanda Kalesi",
-"il": "Kilis",
-"tur": "Kale & Tarihi Yapı",
-"kelime": 32
-},
-{
-"zid": "ZY773",
-"ad": "Niğde Alaeddin Camii",
-"il": "Niğde",
-"tur": "Dini Yapı",
-"kelime": 32
-},
-{
 "zid": "ZY786",
 "ad": "Samanbahçe Evleri",
 "il": "Lefkoşa",
@@ -324,7 +44,328 @@
 "kelime": 33
 }
 ],
-"isleniyor": [],
+"isleniyor": [
+{
+"zid": "ZY641",
+"ad": "Demircili (Imbriogon) Mezar Anıtları",
+"il": "Mersin",
+"tur": "Ören Yeri",
+"kelime": 49,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY642",
+"ad": "Babakale Kalesi",
+"il": "Çanakkale",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 49,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY647",
+"ad": "Kayalıpınar (Şamuha)",
+"il": "Sivas",
+"tur": "Ören Yeri",
+"kelime": 49,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY670",
+"ad": "Nevalı Çori",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"kelime": 49,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY700",
+"ad": "Yedi Kilise (Varak Manastırı)",
+"il": "Van",
+"tur": "Dini Yapı",
+"kelime": 49,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY985",
+"ad": "Tilbeş Höyük",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"kelime": 49,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY1587",
+"ad": "Karaca Mağarası",
+"il": "Gümüşhane",
+"tur": "Doğal Alan",
+"kelime": 49,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY1306",
+"ad": "Atabey Gazi (Kırkdirekli) Camii",
+"il": "Kastamonu",
+"tur": "Dini Yapı",
+"kelime": 31,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY1340",
+"ad": "Kapı Camii (Konya)",
+"il": "Konya",
+"tur": "Dini Yapı",
+"kelime": 31,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY1387",
+"ad": "Güzelyurt Kilise Camii (Aziz Gregorios Kilisesi)",
+"il": "Aksaray",
+"tur": "Dini Yapı",
+"kelime": 31,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY1402",
+"ad": "Panagia Melandryna Manastırı",
+"il": "Girne",
+"tur": "Dini Yapı",
+"kelime": 31,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY1419",
+"ad": "Iğdır (Korhan) Kalesi",
+"il": "Iğdır",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 31,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY1454",
+"ad": "Künç Köprü",
+"il": "Amasya",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 31,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY1475",
+"ad": "Saçaklı Ev (Lefkoşa)",
+"il": "Lefkoşa",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 31,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY1496",
+"ad": "Pancarlık Kilisesi",
+"il": "Nevşehir",
+"tur": "Dini Yapı",
+"kelime": 31,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY1499",
+"ad": "Üç Haçlı Kilise (Güllüdere)",
+"il": "Nevşehir",
+"tur": "Dini Yapı",
+"kelime": 31,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY1523",
+"ad": "Kutu Han (Tire)",
+"il": "İzmir",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 31,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY760",
+"ad": "Yıldırım Bayezid Külliyesi",
+"il": "Bursa",
+"tur": "Dini Yapı",
+"kelime": 31,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY764",
+"ad": "Afyonkarahisar Ulu Camii",
+"il": "Afyonkarahisar",
+"tur": "Dini Yapı",
+"kelime": 31,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY784",
+"ad": "Harput Ulu Camii",
+"il": "Elazığ",
+"tur": "Dini Yapı",
+"kelime": 31,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY796",
+"ad": "Meryem Ana Süryani Kilisesi (Diyarbakır)",
+"il": "Diyarbakır",
+"tur": "Dini Yapı",
+"kelime": 31,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY813",
+"ad": "Birgi Ulu Camii",
+"il": "İzmir",
+"tur": "Dini Yapı",
+"kelime": 31,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY822",
+"ad": "Karmelit Kilisesi (Gazimağusa)",
+"il": "Gazimağusa",
+"tur": "Dini Yapı",
+"kelime": 31,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY940",
+"ad": "Karussa Antik Kenti",
+"il": "Sinop",
+"tur": "Ören Yeri",
+"kelime": 31,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY997",
+"ad": "Bitik Höyüğü",
+"il": "Ankara",
+"tur": "Ören Yeri",
+"kelime": 31,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY1004",
+"ad": "Resuloğlu Höyüğü ve Mezarlığı",
+"il": "Çorum",
+"tur": "Ören Yeri",
+"kelime": 32,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY1191",
+"ad": "Akköprü (Ankara)",
+"il": "Ankara",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 32,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY1227",
+"ad": "Clandras (Çandır) Köprüsü",
+"il": "Uşak",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 32,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY1256",
+"ad": "Kurşunlu (Hacı Ahmet Paşa) Camii",
+"il": "Kayseri",
+"tur": "Dini Yapı",
+"kelime": 32,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY1308",
+"ad": "Hatuniye (Gülbahar Hatun) Camii",
+"il": "Tokat",
+"tur": "Dini Yapı",
+"kelime": 32,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY1309",
+"ad": "Çankırı Ulu Camii (Sultan Süleyman Camii)",
+"il": "Çankırı",
+"tur": "Dini Yapı",
+"kelime": 32,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY1314",
+"ad": "Silahtar Mustafa Paşa Kervansarayı",
+"il": "Malatya",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 32,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY1315",
+"ad": "İplikçi Camii (Ebülfazl Mescidi)",
+"il": "Konya",
+"tur": "Dini Yapı",
+"kelime": 32,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY1321",
+"ad": "Çifte Kümbet (Melike Adile Hatun Kümbeti)",
+"il": "Kayseri",
+"tur": "Dini Yapı",
+"kelime": 32,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY1342",
+"ad": "Ayia Anna Kilisesi (Gazimağusa)",
+"il": "Gazimağusa",
+"tur": "Dini Yapı",
+"kelime": 32,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY1344",
+"ad": "Kurşunlu (İslampaşa) Camii (Rize)",
+"il": "Rize",
+"tur": "Dini Yapı",
+"kelime": 32,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY1373",
+"ad": "Hasbey Darülhuffazı",
+"il": "Konya",
+"tur": "Dini Yapı",
+"kelime": 32,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY1420",
+"ad": "Karakoyunlu Koçbaşlı Açık Hava Müzesi",
+"il": "Iğdır",
+"tur": "Müze",
+"kelime": 32,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY737",
+"ad": "Ravanda Kalesi",
+"il": "Kilis",
+"tur": "Kale & Tarihi Yapı",
+"kelime": 32,
+"tarih": "2026-12-19T00:12:54Z"
+},
+{
+"zid": "ZY773",
+"ad": "Niğde Alaeddin Camii",
+"il": "Niğde",
+"tur": "Dini Yapı",
+"kelime": 32,
+"tarih": "2026-12-19T00:12:54Z"
+}
+],
 "tamamlanan": [
 {
 "zid": "ZY1452",
