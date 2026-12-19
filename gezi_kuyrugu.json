@@ -2,156 +2,6 @@
 "aciklama": "Okul gezisi kâğıdı kuyruğu (17 Ara 2026). Yöntem: GEZI.md",
 "kuyruk": [
 {
-"sid": "Y1673",
-"ad": "Çakırsaz Han",
-"il": "Kütahya",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1070",
-"ad": "Alpullu Sokullu Mehmet Paşa Köprüsü",
-"il": "Kırklareli",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1391",
-"ad": "Kıyıköy Kalesi ve Aya Nikola Manastırı",
-"il": "Kırklareli",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1390",
-"ad": "Vize Kalesi",
-"il": "Kırklareli",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1071",
-"ad": "Çeşnigir Köprüsü",
-"il": "Kırıkkale",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y833",
-"ad": "Kesikköprü Hanı",
-"il": "Kırşehir",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1448",
-"ad": "Arabahmet Mahallesi",
-"il": "Lefkoşa",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1466",
-"ad": "Arasta Sokağı (Lefkoşa)",
-"il": "Lefkoşa",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1439",
-"ad": "Bandabuliya (Belediye Pazarı)",
-"il": "Lefkoşa",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y717",
-"ad": "Büyük Hamam",
-"il": "Lefkoşa",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "QBH01",
-"ad": "Büyük Han",
-"il": "Lefkoşa",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y693",
-"ad": "Girne Kapısı",
-"il": "Lefkoşa",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y692",
-"ad": "Kumarcılar Hanı",
-"il": "Lefkoşa",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y909",
-"ad": "Lefkoşa Venedik Surları",
-"il": "Lefkoşa",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y741",
-"ad": "Lüzinyan Evi",
-"il": "Lefkoşa",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y786",
-"ad": "Samanbahçe Evleri",
-"il": "Lefkoşa",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1475",
-"ad": "Saçaklı Ev (Lefkoşa)",
-"il": "Lefkoşa",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y767",
-"ad": "Venedik Sütunu",
-"il": "Lefkoşa",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y529",
-"ad": "Eski Malatya (Melitene) Surları",
-"il": "Malatya",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y841",
-"ad": "Hekimhan Taşhan",
-"il": "Malatya",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1314",
-"ad": "Silahtar Mustafa Paşa Kervansarayı",
-"il": "Malatya",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1441",
-"ad": "Kula Tarihi Evleri",
-"il": "Manisa",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1333",
-"ad": "Kurşunlu Han (Manisa)",
-"il": "Manisa",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y789",
-"ad": "Midyat Taş Konakları",
-"il": "Mardin",
-"tur": "Kale & Tarihi Yapı"
-},
-{
-"sid": "Y1175",
-"ad": "Savur Kalesi",
-"il": "Mardin",
-"tur": "Kale & Tarihi Yapı"
-},
-{
 "sid": "Y1228",
 "ad": "Baç (Justinianus) Köprüsü",
 "il": "Mersin",
@@ -5649,7 +5499,183 @@
 "tur": "Kale & Tarihi Yapı"
 }
 ],
-"isleniyor": [],
+"isleniyor": [
+{
+"sid": "Y1673",
+"ad": "Çakırsaz Han",
+"il": "Kütahya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T09:28Z"
+},
+{
+"sid": "Y1070",
+"ad": "Alpullu Sokullu Mehmet Paşa Köprüsü",
+"il": "Kırklareli",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T09:28Z"
+},
+{
+"sid": "Y1391",
+"ad": "Kıyıköy Kalesi ve Aya Nikola Manastırı",
+"il": "Kırklareli",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T09:28Z"
+},
+{
+"sid": "Y1390",
+"ad": "Vize Kalesi",
+"il": "Kırklareli",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T09:28Z"
+},
+{
+"sid": "Y1071",
+"ad": "Çeşnigir Köprüsü",
+"il": "Kırıkkale",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T09:28Z"
+},
+{
+"sid": "Y833",
+"ad": "Kesikköprü Hanı",
+"il": "Kırşehir",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T09:28Z"
+},
+{
+"sid": "Y1448",
+"ad": "Arabahmet Mahallesi",
+"il": "Lefkoşa",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T09:28Z"
+},
+{
+"sid": "Y1466",
+"ad": "Arasta Sokağı (Lefkoşa)",
+"il": "Lefkoşa",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T09:28Z"
+},
+{
+"sid": "Y1439",
+"ad": "Bandabuliya (Belediye Pazarı)",
+"il": "Lefkoşa",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T09:28Z"
+},
+{
+"sid": "Y717",
+"ad": "Büyük Hamam",
+"il": "Lefkoşa",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T09:28Z"
+},
+{
+"sid": "QBH01",
+"ad": "Büyük Han",
+"il": "Lefkoşa",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T09:28Z"
+},
+{
+"sid": "Y693",
+"ad": "Girne Kapısı",
+"il": "Lefkoşa",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T09:28Z"
+},
+{
+"sid": "Y692",
+"ad": "Kumarcılar Hanı",
+"il": "Lefkoşa",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T09:28Z"
+},
+{
+"sid": "Y909",
+"ad": "Lefkoşa Venedik Surları",
+"il": "Lefkoşa",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T09:28Z"
+},
+{
+"sid": "Y741",
+"ad": "Lüzinyan Evi",
+"il": "Lefkoşa",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T09:28Z"
+},
+{
+"sid": "Y786",
+"ad": "Samanbahçe Evleri",
+"il": "Lefkoşa",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T09:28Z"
+},
+{
+"sid": "Y1475",
+"ad": "Saçaklı Ev (Lefkoşa)",
+"il": "Lefkoşa",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T09:28Z"
+},
+{
+"sid": "Y767",
+"ad": "Venedik Sütunu",
+"il": "Lefkoşa",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T09:28Z"
+},
+{
+"sid": "Y529",
+"ad": "Eski Malatya (Melitene) Surları",
+"il": "Malatya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T09:28Z"
+},
+{
+"sid": "Y841",
+"ad": "Hekimhan Taşhan",
+"il": "Malatya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T09:28Z"
+},
+{
+"sid": "Y1314",
+"ad": "Silahtar Mustafa Paşa Kervansarayı",
+"il": "Malatya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T09:28Z"
+},
+{
+"sid": "Y1441",
+"ad": "Kula Tarihi Evleri",
+"il": "Manisa",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T09:28Z"
+},
+{
+"sid": "Y1333",
+"ad": "Kurşunlu Han (Manisa)",
+"il": "Manisa",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T09:28Z"
+},
+{
+"sid": "Y789",
+"ad": "Midyat Taş Konakları",
+"il": "Mardin",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T09:28Z"
+},
+{
+"sid": "Y1175",
+"ad": "Savur Kalesi",
+"il": "Mardin",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T09:28Z"
+}
+],
 "tamamlanan": [
 {
 "sid": "Y1452",
