@@ -2,182 +2,6 @@
  "aciklama": "Açıklama tamamlama kuyruğu (17 Ara 2026). Sırayla işlenir; bitenler tamamlanan listesine eklenir.",
  "kuyruk": [
   {
-   "sid": "MML01",
-   "ad": "Labraunda Örenyeri",
-   "il": "Muğla",
-   "tur": "Ören Yeri",
-   "kelime": 75,
-   "is": "genislet"
-  },
-  {
-   "sid": "QEN01",
-   "ad": "Enkomi (Alasya) Örenyeri",
-   "il": "Gazimağusa",
-   "tur": "Ören Yeri",
-   "kelime": 75,
-   "is": "genislet"
-  },
-  {
-   "sid": "NEC01",
-   "ad": "Erciyes Kayak Merkezi",
-   "il": "Kayseri",
-   "tur": "Kayak Merkezi",
-   "kelime": 75,
-   "is": "genislet"
-  },
-  {
-   "sid": "NKS01",
-   "ad": "Kartepe Kayak Merkezi",
-   "il": "Kocaeli",
-   "tur": "Kayak Merkezi",
-   "kelime": 75,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y027",
-   "ad": "Amorium Antik Kenti",
-   "il": "Afyonkarahisar",
-   "tur": "Ören Yeri",
-   "kelime": 75,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y121",
-   "ad": "Kerkenes Antik Kenti",
-   "il": "Yozgat",
-   "tur": "Ören Yeri",
-   "kelime": 75,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y126",
-   "ad": "Korykos ve Kızkalesi",
-   "il": "Mersin",
-   "tur": "Kale & Tarihi Yapı",
-   "kelime": 75,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y144",
-   "ad": "Titus Tüneli (Vespasianus Tüneli)",
-   "il": "Hatay",
-   "tur": "Ören Yeri",
-   "kelime": 75,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y321",
-   "ad": "Etenna Antik Kenti",
-   "il": "Antalya",
-   "tur": "Ören Yeri",
-   "kelime": 75,
-   "is": "genislet"
-  },
-  {
-   "sid": "NWG01",
-   "ad": "Harşit Çayı",
-   "il": "Gümüşhane",
-   "tur": "Rafting",
-   "kelime": 75,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y967",
-   "ad": "Bagaran Antik Kenti (Kilittaşı)",
-   "il": "Kars",
-   "tur": "Ören Yeri",
-   "kelime": 75,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y974",
-   "ad": "Üçtepe Höyüğü (Kurkh)",
-   "il": "Diyarbakır",
-   "tur": "Ören Yeri",
-   "kelime": 75,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y1120",
-   "ad": "Hamaksitos Antik Kenti",
-   "il": "Çanakkale",
-   "tur": "Ören Yeri",
-   "kelime": 75,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y1132",
-   "ad": "Tiberiopolis Antik Kenti",
-   "il": "Konya",
-   "tur": "Ören Yeri",
-   "kelime": 75,
-   "is": "genislet"
-  },
-  {
-   "sid": "AEN01",
-   "ad": "Antalya Etnografya Müzesi",
-   "il": "Antalya",
-   "tur": "Müze",
-   "kelime": 76,
-   "is": "genislet"
-  },
-  {
-   "sid": "CKK01",
-   "ad": "Kilitbahir Kale Müzesi",
-   "il": "Çanakkale",
-   "tur": "Müze",
-   "kelime": 76,
-   "is": "genislet"
-  },
-  {
-   "sid": "BOG02",
-   "ad": "Boğazköy Müzesi",
-   "il": "Çorum",
-   "tur": "Müze",
-   "kelime": 76,
-   "is": "genislet"
-  },
-  {
-   "sid": "GRS01",
-   "ad": "Giresun Müzesi",
-   "il": "Giresun",
-   "tur": "Müze",
-   "kelime": 76,
-   "is": "genislet"
-  },
-  {
-   "sid": "MAE01",
-   "ad": "Mehmet Akif Ersoy Hatıra Evi",
-   "il": "İstanbul",
-   "tur": "Müze",
-   "kelime": 76,
-   "is": "genislet"
-  },
-  {
-   "sid": "KGK02",
-   "ad": "Güpgüpoğlu Konağı Etnografya Müzesi",
-   "il": "Kayseri",
-   "tur": "Müze",
-   "kelime": 76,
-   "is": "genislet"
-  },
-  {
-   "sid": "KRK01",
-   "ad": "Kırklareli Müzesi",
-   "il": "Kırklareli",
-   "tur": "Müze",
-   "kelime": 76,
-   "is": "genislet"
-  },
-  {
-   "sid": "NIG01",
-   "ad": "Niğde Müzesi",
-   "il": "Niğde",
-   "tur": "Müze",
-   "kelime": 76,
-   "is": "genislet"
-  },
-  {
    "sid": "SIV02",
    "ad": "Sivas Arkeoloji Müzesi",
    "il": "Sivas",
@@ -5149,5 +4973,94 @@
    "tarih": "2026-12-19 13:59"
   }
  ],
- "isleniyor": []
+ "isleniyor": [
+  {
+   "sid": "MML01",
+   "tarih": "2026-12-19 14:42"
+  },
+  {
+   "sid": "QEN01",
+   "tarih": "2026-12-19 14:42"
+  },
+  {
+   "sid": "NEC01",
+   "tarih": "2026-12-19 14:42"
+  },
+  {
+   "sid": "NKS01",
+   "tarih": "2026-12-19 14:42"
+  },
+  {
+   "sid": "Y027",
+   "tarih": "2026-12-19 14:42"
+  },
+  {
+   "sid": "Y121",
+   "tarih": "2026-12-19 14:42"
+  },
+  {
+   "sid": "Y126",
+   "tarih": "2026-12-19 14:42"
+  },
+  {
+   "sid": "Y144",
+   "tarih": "2026-12-19 14:42"
+  },
+  {
+   "sid": "Y321",
+   "tarih": "2026-12-19 14:42"
+  },
+  {
+   "sid": "NWG01",
+   "tarih": "2026-12-19 14:42"
+  },
+  {
+   "sid": "Y967",
+   "tarih": "2026-12-19 14:42"
+  },
+  {
+   "sid": "Y974",
+   "tarih": "2026-12-19 14:42"
+  },
+  {
+   "sid": "Y1120",
+   "tarih": "2026-12-19 14:42"
+  },
+  {
+   "sid": "Y1132",
+   "tarih": "2026-12-19 14:42"
+  },
+  {
+   "sid": "AEN01",
+   "tarih": "2026-12-19 14:42"
+  },
+  {
+   "sid": "CKK01",
+   "tarih": "2026-12-19 14:42"
+  },
+  {
+   "sid": "BOG02",
+   "tarih": "2026-12-19 14:42"
+  },
+  {
+   "sid": "GRS01",
+   "tarih": "2026-12-19 14:42"
+  },
+  {
+   "sid": "MAE01",
+   "tarih": "2026-12-19 14:42"
+  },
+  {
+   "sid": "KGK02",
+   "tarih": "2026-12-19 14:42"
+  },
+  {
+   "sid": "KRK01",
+   "tarih": "2026-12-19 14:42"
+  },
+  {
+   "sid": "NIG01",
+   "tarih": "2026-12-19 14:42"
+  }
+ ]
 }
