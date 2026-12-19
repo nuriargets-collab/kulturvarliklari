@@ -6696,206 +6696,6 @@
 "il": "Şanlıurfa",
 "tur": "Ören Yeri",
 "zaman": "2026-12-19T00:27:48Z"
-},
-{
-"sid": "Y1058",
-"ad": "Ezinepazar Hanı",
-"il": "Amasya",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T02:27:53Z",
-"parti": "gz023"
-},
-{
-"sid": "Y221",
-"ad": "Harşena Kalesi",
-"il": "Amasya",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T02:27:53Z",
-"parti": "gz023"
-},
-{
-"sid": "Y1454",
-"ad": "Künç Köprü",
-"il": "Amasya",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T02:27:53Z",
-"parti": "gz023"
-},
-{
-"sid": "Y1191",
-"ad": "Akköprü (Ankara)",
-"il": "Ankara",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T02:27:53Z",
-"parti": "gz023"
-},
-{
-"sid": "Y248",
-"ad": "Ankara Kalesi",
-"il": "Ankara",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T02:27:53Z",
-"parti": "gz023"
-},
-{
-"sid": "Y087",
-"ad": "Devlet Mezarlığı",
-"il": "Ankara",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T02:27:53Z",
-"parti": "gz023"
-},
-{
-"sid": "Y1445",
-"ad": "Hamamönü",
-"il": "Ankara",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T02:27:53Z",
-"parti": "gz023"
-},
-{
-"sid": "Y1170",
-"ad": "Kalecik Kalesi",
-"il": "Ankara",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T02:27:53Z",
-"parti": "gz023"
-},
-{
-"sid": "Y1464",
-"ad": "Suluhan (Hasan Paşa Hanı)",
-"il": "Ankara",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T02:27:53Z",
-"parti": "gz023"
-},
-{
-"sid": "ALN01",
-"ad": "Alanya Kalesi",
-"il": "Antalya",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T02:27:53Z",
-"parti": "gz023"
-},
-{
-"sid": "Y787",
-"ad": "Alanya Tersanesi",
-"il": "Antalya",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T02:27:53Z",
-"parti": "gz023"
-},
-{
-"sid": "Y380",
-"ad": "Alarahan",
-"il": "Antalya",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T02:27:53Z",
-"parti": "gz023"
-},
-{
-"sid": "Y1240",
-"ad": "Arapsu Köprüsü",
-"il": "Antalya",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T02:27:53Z",
-"parti": "gz023"
-},
-{
-"sid": "Y827",
-"ad": "Evdir Han",
-"il": "Antalya",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T02:27:53Z",
-"parti": "gz023"
-},
-{
-"sid": "Y278",
-"ad": "Hadrian Kapısı",
-"il": "Antalya",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T02:27:53Z",
-"parti": "gz023"
-},
-{
-"sid": "Y781",
-"ad": "Hıdırlık Kulesi",
-"il": "Antalya",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T02:27:53Z",
-"parti": "gz023"
-},
-{
-"sid": "Y779",
-"ad": "Kaleiçi (Antalya)",
-"il": "Antalya",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T02:27:53Z",
-"parti": "gz023"
-},
-{
-"sid": "Y1059",
-"ad": "Kargı Han",
-"il": "Antalya",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T02:27:53Z",
-"parti": "gz023"
-},
-{
-"sid": "Y165",
-"ad": "Köprüpazar (Aspendos) Köprüsü",
-"il": "Antalya",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T02:27:53Z",
-"parti": "gz023"
-},
-{
-"sid": "Y828",
-"ad": "Kırkgöz Han",
-"il": "Antalya",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T02:27:53Z",
-"parti": "gz023"
-},
-{
-"sid": "Y1208",
-"ad": "Kırkgöz Kemeri (Limyra Köprüsü)",
-"il": "Antalya",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T02:27:53Z",
-"parti": "gz023"
-},
-{
-"sid": "Y167",
-"ad": "Kızılkule",
-"il": "Antalya",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T02:27:53Z",
-"parti": "gz023"
-},
-{
-"sid": "Y1073",
-"ad": "Oluk Köprü (Eurymedon Köprüsü)",
-"il": "Antalya",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T02:27:53Z",
-"parti": "gz023"
-},
-{
-"sid": "Y367",
-"ad": "Şarapsa Hanı",
-"il": "Antalya",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T02:27:53Z",
-"parti": "gz023"
-},
-{
-"sid": "Y880",
-"ad": "Ardahan Kalesi",
-"il": "Ardahan",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T02:27:53Z",
-"parti": "gz023"
 }
 ],
 "tamamlanan": [
@@ -10067,6 +9867,195 @@
 "zaman": "2026-12-19T01:29:37Z",
 "parti": "gz022",
 "bitti": "2026-12-19T01:43:58Z"
+},
+{
+"sid": "Y1058",
+"ad": "Ezinepazar Hanı",
+"il": "Amasya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T02:27:53Z",
+"parti": "gz023",
+"bitti": "2026-12-19T02:45:24Z"
+},
+{
+"sid": "Y221",
+"ad": "Harşena Kalesi",
+"il": "Amasya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T02:27:53Z",
+"parti": "gz023",
+"bitti": "2026-12-19T02:45:24Z"
+},
+{
+"sid": "Y1454",
+"ad": "Künç Köprü",
+"il": "Amasya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T02:27:53Z",
+"parti": "gz023",
+"bitti": "2026-12-19T02:45:24Z"
+},
+{
+"sid": "Y1191",
+"ad": "Akköprü (Ankara)",
+"il": "Ankara",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T02:27:53Z",
+"parti": "gz023",
+"bitti": "2026-12-19T02:45:24Z"
+},
+{
+"sid": "Y248",
+"ad": "Ankara Kalesi",
+"il": "Ankara",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T02:27:53Z",
+"parti": "gz023",
+"bitti": "2026-12-19T02:45:24Z"
+},
+{
+"sid": "Y087",
+"ad": "Devlet Mezarlığı",
+"il": "Ankara",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T02:27:53Z",
+"parti": "gz023",
+"bitti": "2026-12-19T02:45:24Z"
+},
+{
+"sid": "Y1445",
+"ad": "Hamamönü",
+"il": "Ankara",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T02:27:53Z",
+"parti": "gz023",
+"bitti": "2026-12-19T02:45:24Z"
+},
+{
+"sid": "Y1464",
+"ad": "Suluhan (Hasan Paşa Hanı)",
+"il": "Ankara",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T02:27:53Z",
+"parti": "gz023",
+"bitti": "2026-12-19T02:45:24Z"
+},
+{
+"sid": "ALN01",
+"ad": "Alanya Kalesi",
+"il": "Antalya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T02:27:53Z",
+"parti": "gz023",
+"bitti": "2026-12-19T02:45:24Z"
+},
+{
+"sid": "Y787",
+"ad": "Alanya Tersanesi",
+"il": "Antalya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T02:27:53Z",
+"parti": "gz023",
+"bitti": "2026-12-19T02:45:24Z"
+},
+{
+"sid": "Y380",
+"ad": "Alarahan",
+"il": "Antalya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T02:27:53Z",
+"parti": "gz023",
+"bitti": "2026-12-19T02:45:24Z"
+},
+{
+"sid": "Y1240",
+"ad": "Arapsu Köprüsü",
+"il": "Antalya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T02:27:53Z",
+"parti": "gz023",
+"bitti": "2026-12-19T02:45:24Z"
+},
+{
+"sid": "Y827",
+"ad": "Evdir Han",
+"il": "Antalya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T02:27:53Z",
+"parti": "gz023",
+"bitti": "2026-12-19T02:45:24Z"
+},
+{
+"sid": "Y278",
+"ad": "Hadrian Kapısı",
+"il": "Antalya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T02:27:53Z",
+"parti": "gz023",
+"bitti": "2026-12-19T02:45:24Z"
+},
+{
+"sid": "Y781",
+"ad": "Hıdırlık Kulesi",
+"il": "Antalya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T02:27:53Z",
+"parti": "gz023",
+"bitti": "2026-12-19T02:45:24Z"
+},
+{
+"sid": "Y779",
+"ad": "Kaleiçi (Antalya)",
+"il": "Antalya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T02:27:53Z",
+"parti": "gz023",
+"bitti": "2026-12-19T02:45:24Z"
+},
+{
+"sid": "Y165",
+"ad": "Köprüpazar (Aspendos) Köprüsü",
+"il": "Antalya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T02:27:53Z",
+"parti": "gz023",
+"bitti": "2026-12-19T02:45:24Z"
+},
+{
+"sid": "Y1208",
+"ad": "Kırkgöz Kemeri (Limyra Köprüsü)",
+"il": "Antalya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T02:27:53Z",
+"parti": "gz023",
+"bitti": "2026-12-19T02:45:24Z"
+},
+{
+"sid": "Y167",
+"ad": "Kızılkule",
+"il": "Antalya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T02:27:53Z",
+"parti": "gz023",
+"bitti": "2026-12-19T02:45:24Z"
+},
+{
+"sid": "Y1073",
+"ad": "Oluk Köprü (Eurymedon Köprüsü)",
+"il": "Antalya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T02:27:53Z",
+"parti": "gz023",
+"bitti": "2026-12-19T02:45:24Z"
+},
+{
+"sid": "Y880",
+"ad": "Ardahan Kalesi",
+"il": "Ardahan",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T02:27:53Z",
+"parti": "gz023",
+"bitti": "2026-12-19T02:45:24Z"
 }
 ],
 "zaman_kagidi_kuyruk": [],
@@ -11528,6 +11517,46 @@
 "parti": "gz022",
 "bitti": "2026-12-19T01:43:58Z",
 "neden": "Medresenin güncel kullanımı ve ziyarete açık olup olmadığı doğrulanamadı."
+},
+{
+"sid": "Y1170",
+"ad": "Kalecik Kalesi",
+"il": "Ankara",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T02:27:53Z",
+"parti": "gz023",
+"bitti": "2026-12-19T02:45:24Z",
+"neden": "Sarp kaya tepesinde, içinde kazı sürüyor; güvenli erişim ve ziyaret koşulları doğrulanamadı."
+},
+{
+"sid": "Y1059",
+"ad": "Kargı Han",
+"il": "Antalya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T02:27:53Z",
+"parti": "gz023",
+"bitti": "2026-12-19T02:45:24Z",
+"neden": "Ormanlık alanda harap durumda; güncel ziyaret koşulları ve restorasyon durumu doğrulanamadı."
+},
+{
+"sid": "Y828",
+"ad": "Kırkgöz Han",
+"il": "Antalya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T02:27:53Z",
+"parti": "gz023",
+"bitti": "2026-12-19T02:45:24Z",
+"neden": "Özel etkinlik ve düğün mekânı olarak kiralanıyor; okul ziyaretine açıklığı doğrulanamadı."
+},
+{
+"sid": "Y367",
+"ad": "Şarapsa Hanı",
+"il": "Antalya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T02:27:53Z",
+"parti": "gz023",
+"bitti": "2026-12-19T02:45:24Z",
+"neden": "Akşamları eğlence mekânı olarak işletiliyor; okul gezisi için uygunluğu doğrulanamadı."
 }
 ]
 }
