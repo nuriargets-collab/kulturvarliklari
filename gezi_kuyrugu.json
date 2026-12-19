@@ -6846,206 +6846,6 @@
 "il": "Şanlıurfa",
 "tur": "Ören Yeri",
 "zaman": "2026-12-19T00:27:48Z"
-},
-{
-"sid": "Y1698",
-"ad": "Bahri Paşa Çeşmesi",
-"il": "Adana",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T01:29:37Z",
-"parti": "gz022"
-},
-{
-"sid": "Y1196",
-"ad": "Feke Kalesi (Vahka)",
-"il": "Adana",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T01:29:37Z",
-"parti": "gz022"
-},
-{
-"sid": "Y631",
-"ad": "Kozan Kalesi (Sis)",
-"il": "Adana",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T01:29:37Z",
-"parti": "gz022"
-},
-{
-"sid": "Y1248",
-"ad": "Kurtkulağı Kervansarayı",
-"il": "Adana",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T01:29:37Z",
-"parti": "gz022"
-},
-{
-"sid": "Y1072",
-"ad": "Misis Köprüsü",
-"il": "Adana",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T01:29:37Z",
-"parti": "gz022"
-},
-{
-"sid": "Y1337",
-"ad": "Ramazanoğlu Konağı (Adana)",
-"il": "Adana",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T01:29:37Z",
-"parti": "gz022"
-},
-{
-"sid": "Y1597",
-"ad": "Süleyman Kulesi (Yumurtalık)",
-"il": "Adana",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T01:29:37Z",
-"parti": "gz022"
-},
-{
-"sid": "Y142",
-"ad": "Taşköprü",
-"il": "Adana",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T01:29:37Z",
-"parti": "gz022"
-},
-{
-"sid": "Y738",
-"ad": "Tumlu Kalesi",
-"il": "Adana",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T01:29:37Z",
-"parti": "gz022"
-},
-{
-"sid": "Y141",
-"ad": "Varda Köprüsü",
-"il": "Adana",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T01:29:37Z",
-"parti": "gz022"
-},
-{
-"sid": "Y136",
-"ad": "Yılankale",
-"il": "Adana",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T01:29:37Z",
-"parti": "gz022"
-},
-{
-"sid": "Y228",
-"ad": "Cendere Köprüsü",
-"il": "Adıyaman",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T01:29:37Z",
-"parti": "gz022"
-},
-{
-"sid": "Y613",
-"ad": "Gerger Kalesi (Arsameia)",
-"il": "Adıyaman",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T01:29:37Z",
-"parti": "gz022"
-},
-{
-"sid": "Y263",
-"ad": "Afyonkarahisar Kalesi",
-"il": "Afyonkarahisar",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T01:29:37Z",
-"parti": "gz022"
-},
-{
-"sid": "Y1675",
-"ad": "Altıgöz Köprüsü",
-"il": "Afyonkarahisar",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T01:29:37Z",
-"parti": "gz022"
-},
-{
-"sid": "Y1676",
-"ad": "Millet Hamamı (Afyonkarahisar)",
-"il": "Afyonkarahisar",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T01:29:37Z",
-"parti": "gz022"
-},
-{
-"sid": "Y1056",
-"ad": "İshaklı (Sahip Ata) Kervansarayı",
-"il": "Afyonkarahisar",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T01:29:37Z",
-"parti": "gz022"
-},
-{
-"sid": "Y368",
-"ad": "Alay Han",
-"il": "Aksaray",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T01:29:37Z",
-"parti": "gz022"
-},
-{
-"sid": "Y114",
-"ad": "Ağzıkara Han",
-"il": "Aksaray",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T01:29:37Z",
-"parti": "gz022"
-},
-{
-"sid": "Y113",
-"ad": "Sultanhanı Kervansarayı",
-"il": "Aksaray",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T01:29:37Z",
-"parti": "gz022"
-},
-{
-"sid": "Y1313",
-"ad": "Zinciriye Medresesi (Aksaray)",
-"il": "Aksaray",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T01:29:37Z",
-"parti": "gz022"
-},
-{
-"sid": "Y1055",
-"ad": "Öresin Han (Tepesidelik Han)",
-"il": "Aksaray",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T01:29:37Z",
-"parti": "gz022"
-},
-{
-"sid": "Y1740",
-"ad": "Amasya Bedesteni",
-"il": "Amasya",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T01:29:37Z",
-"parti": "gz022"
-},
-{
-"sid": "Y1221",
-"ad": "Amasya Darüşşifası (Bimarhane)",
-"il": "Amasya",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T01:29:37Z",
-"parti": "gz022"
-},
-{
-"sid": "Y1438",
-"ad": "Amasya Yalıboyu Evleri",
-"il": "Amasya",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T01:29:37Z",
-"parti": "gz022"
 }
 ],
 "tamamlanan": [
@@ -10037,6 +9837,186 @@
 "zaman": "2026-12-19T00:27:48Z",
 "parti": "gz021",
 "bitti": "2026-12-19T00:31:24Z"
+},
+{
+"sid": "Y1698",
+"ad": "Bahri Paşa Çeşmesi",
+"il": "Adana",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T01:29:37Z",
+"parti": "gz022",
+"bitti": "2026-12-19T01:43:58Z"
+},
+{
+"sid": "Y631",
+"ad": "Kozan Kalesi (Sis)",
+"il": "Adana",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T01:29:37Z",
+"parti": "gz022",
+"bitti": "2026-12-19T01:43:58Z"
+},
+{
+"sid": "Y1248",
+"ad": "Kurtkulağı Kervansarayı",
+"il": "Adana",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T01:29:37Z",
+"parti": "gz022",
+"bitti": "2026-12-19T01:43:58Z"
+},
+{
+"sid": "Y1072",
+"ad": "Misis Köprüsü",
+"il": "Adana",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T01:29:37Z",
+"parti": "gz022",
+"bitti": "2026-12-19T01:43:58Z"
+},
+{
+"sid": "Y1337",
+"ad": "Ramazanoğlu Konağı (Adana)",
+"il": "Adana",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T01:29:37Z",
+"parti": "gz022",
+"bitti": "2026-12-19T01:43:58Z"
+},
+{
+"sid": "Y1597",
+"ad": "Süleyman Kulesi (Yumurtalık)",
+"il": "Adana",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T01:29:37Z",
+"parti": "gz022",
+"bitti": "2026-12-19T01:43:58Z"
+},
+{
+"sid": "Y142",
+"ad": "Taşköprü",
+"il": "Adana",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T01:29:37Z",
+"parti": "gz022",
+"bitti": "2026-12-19T01:43:58Z"
+},
+{
+"sid": "Y141",
+"ad": "Varda Köprüsü",
+"il": "Adana",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T01:29:37Z",
+"parti": "gz022",
+"bitti": "2026-12-19T01:43:58Z"
+},
+{
+"sid": "Y228",
+"ad": "Cendere Köprüsü",
+"il": "Adıyaman",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T01:29:37Z",
+"parti": "gz022",
+"bitti": "2026-12-19T01:43:58Z"
+},
+{
+"sid": "Y263",
+"ad": "Afyonkarahisar Kalesi",
+"il": "Afyonkarahisar",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T01:29:37Z",
+"parti": "gz022",
+"bitti": "2026-12-19T01:43:58Z"
+},
+{
+"sid": "Y1675",
+"ad": "Altıgöz Köprüsü",
+"il": "Afyonkarahisar",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T01:29:37Z",
+"parti": "gz022",
+"bitti": "2026-12-19T01:43:58Z"
+},
+{
+"sid": "Y1676",
+"ad": "Millet Hamamı (Afyonkarahisar)",
+"il": "Afyonkarahisar",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T01:29:37Z",
+"parti": "gz022",
+"bitti": "2026-12-19T01:43:58Z"
+},
+{
+"sid": "Y1056",
+"ad": "İshaklı (Sahip Ata) Kervansarayı",
+"il": "Afyonkarahisar",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T01:29:37Z",
+"parti": "gz022",
+"bitti": "2026-12-19T01:43:58Z"
+},
+{
+"sid": "Y368",
+"ad": "Alay Han",
+"il": "Aksaray",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T01:29:37Z",
+"parti": "gz022",
+"bitti": "2026-12-19T01:43:58Z"
+},
+{
+"sid": "Y114",
+"ad": "Ağzıkara Han",
+"il": "Aksaray",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T01:29:37Z",
+"parti": "gz022",
+"bitti": "2026-12-19T01:43:58Z"
+},
+{
+"sid": "Y113",
+"ad": "Sultanhanı Kervansarayı",
+"il": "Aksaray",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T01:29:37Z",
+"parti": "gz022",
+"bitti": "2026-12-19T01:43:58Z"
+},
+{
+"sid": "Y1055",
+"ad": "Öresin Han (Tepesidelik Han)",
+"il": "Aksaray",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T01:29:37Z",
+"parti": "gz022",
+"bitti": "2026-12-19T01:43:58Z"
+},
+{
+"sid": "Y1740",
+"ad": "Amasya Bedesteni",
+"il": "Amasya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T01:29:37Z",
+"parti": "gz022",
+"bitti": "2026-12-19T01:43:58Z"
+},
+{
+"sid": "Y1221",
+"ad": "Amasya Darüşşifası (Bimarhane)",
+"il": "Amasya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T01:29:37Z",
+"parti": "gz022",
+"bitti": "2026-12-19T01:43:58Z"
+},
+{
+"sid": "Y1438",
+"ad": "Amasya Yalıboyu Evleri",
+"il": "Amasya",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T01:29:37Z",
+"parti": "gz022",
+"bitti": "2026-12-19T01:43:58Z"
 }
 ],
 "zaman_kagidi_kuyruk": [],
@@ -11448,6 +11428,56 @@
 "parti": "gz020",
 "bitti": "2026-12-18T23:37:35Z",
 "neden": "Kazı yapılmamış arazide dağınık kalıntılar; erişim ve görülebilirlik doğrulanamadı."
+},
+{
+"sid": "Y1196",
+"ad": "Feke Kalesi (Vahka)",
+"il": "Adana",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T01:29:37Z",
+"parti": "gz022",
+"bitti": "2026-12-19T01:43:58Z",
+"neden": "Kale yüksek ve sarp bir dağın zirvesinde; okul grubu için güvenli erişim yolu güvenilir kaynakla doğrulanamadı."
+},
+{
+"sid": "Y738",
+"ad": "Tumlu Kalesi",
+"il": "Adana",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T01:29:37Z",
+"parti": "gz022",
+"bitti": "2026-12-19T01:43:58Z",
+"neden": "Kaleye köyden patikayla çıkılıyor; patikanın okul grubu için güvenliği doğrulanamadı."
+},
+{
+"sid": "Y136",
+"ad": "Yılankale",
+"il": "Adana",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T01:29:37Z",
+"parti": "gz022",
+"bitti": "2026-12-19T01:43:58Z",
+"neden": "Üst kaleye dik kayalık patika ve yer yer kaya tırmanışıyla çıkılıyor; okul gezisi için güvenli değil."
+},
+{
+"sid": "Y613",
+"ad": "Gerger Kalesi (Arsameia)",
+"il": "Adıyaman",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T01:29:37Z",
+"parti": "gz022",
+"bitti": "2026-12-19T01:43:58Z",
+"neden": "Ulaşımı zor, sarp kayalık üzerinde; ziyaret koşulları ve güvenli erişim doğrulanamadı."
+},
+{
+"sid": "Y1313",
+"ad": "Zinciriye Medresesi (Aksaray)",
+"il": "Aksaray",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T01:29:37Z",
+"parti": "gz022",
+"bitti": "2026-12-19T01:43:58Z",
+"neden": "Medresenin güncel kullanımı ve ziyarete açık olup olmadığı doğrulanamadı."
 }
 ]
 }
