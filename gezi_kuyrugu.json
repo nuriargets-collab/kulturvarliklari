@@ -6399,330 +6399,7 @@
 "tur": "Kale & Tarihi Yapı"
 }
 ],
-"isleniyor": [
-{
-"sid": "Y1016",
-"ad": "Ulucak Höyük",
-"il": "İzmir",
-"tur": "Ören Yeri",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y1027",
-"ad": "Çeşme-Bağlararası",
-"il": "İzmir",
-"tur": "Ören Yeri",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y1015",
-"ad": "Çukuriçi Höyük",
-"il": "İzmir",
-"tur": "Ören Yeri",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y986",
-"ad": "Akarçay Tepe",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y976",
-"ad": "Ayanlar Höyük (Gre Hut)",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y675",
-"ad": "Gürcütepe",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y677",
-"ad": "Hacınebi Höyüğü",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y977",
-"ad": "Harbetsuvan Tepesi",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y1134",
-"ad": "Hassek Höyük",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y1141",
-"ad": "Kazane Höyük",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y1142",
-"ad": "Kumartepe",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y993",
-"ad": "Kurban Höyük",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y676",
-"ad": "Lidar Höyük",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y999",
-"ad": "Mezraa-Teleilat Höyüğü",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y670",
-"ad": "Nevalı Çori",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y612",
-"ad": "Sayburç",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y655",
-"ad": "Sefertepe",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y1199",
-"ad": "Sultantepe Höyüğü",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y985",
-"ad": "Tilbeş Höyük",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y991",
-"ad": "Titriş Höyük",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y1009",
-"ad": "Çakmaktepe",
-"il": "Şanlıurfa",
-"tur": "Ören Yeri",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y533",
-"ad": "Şeytan Kalesi",
-"il": "Ardahan",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y614",
-"ad": "Ardanuç Kalesi (Gevhernik)",
-"il": "Artvin",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y1405",
-"ad": "Artvin (Livane) Kalesi",
-"il": "Artvin",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y689",
-"ad": "Peterek Kalesi",
-"il": "Artvin",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y688",
-"ad": "Şavşat Kalesi",
-"il": "Artvin",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y1446",
-"ad": "Eski Doğanbey Köyü (Domatia)",
-"il": "Aydın",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y643",
-"ad": "Güvercinada Kalesi",
-"il": "Aydın",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y1393",
-"ad": "Öküz Mehmet Paşa Kervansarayı",
-"il": "Aydın",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "ISH02",
-"ad": "İshak Paşa Sarayı",
-"il": "Ağrı",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y1440",
-"ad": "Ayvalık Tarihi Kent Merkezi",
-"il": "Balıkesir",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y1216",
-"ad": "Güvercin Köprüsü (Aisepos Köprüsü)",
-"il": "Balıkesir",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y1226",
-"ad": "Makestos (Sultançayır) Köprüsü",
-"il": "Balıkesir",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y211",
-"ad": "Amasra Kalesi",
-"il": "Bartın",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y889",
-"ad": "Kemerdere Köprüsü",
-"il": "Bartın",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y888",
-"ad": "Kemere Köprüsü",
-"il": "Bartın",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y1708",
-"ad": "Kozluk (Hezo) Kalesi",
-"il": "Batman",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y536",
-"ad": "Bayburt Kalesi",
-"il": "Bayburt",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y1709",
-"ad": "Bilecik Saat Kulesi",
-"il": "Bilecik",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y1409",
-"ad": "Vezirhan Köprülü Mehmed Paşa Külliyesi",
-"il": "Bilecik",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y1173",
-"ad": "Kiğı Kalesi",
-"il": "Bingöl",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y702",
-"ad": "Adilcevaz Kalesi",
-"il": "Bitlis",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y246",
-"ad": "Bitlis Kalesi",
-"il": "Bitlis",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y862",
-"ad": "El Aman Hanı",
-"il": "Bitlis",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y632",
-"ad": "Kef Kalesi",
-"il": "Bitlis",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T03:28:02Z"
-},
-{
-"sid": "Y1757",
-"ad": "Asar Kalesi (Gerede)",
-"il": "Bolu",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T03:28:02Z"
-}
-],
+"isleniyor": [],
 "tamamlanan": [
 {
 "sid": "Y1452",
@@ -10081,6 +9758,105 @@
 "zaman": "2026-12-19T02:27:53Z",
 "parti": "gz023",
 "bitti": "2026-12-19T02:45:24Z"
+},
+{
+"sid": "Y688",
+"ad": "Şavşat Kalesi",
+"il": "Artvin",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z"
+},
+{
+"sid": "Y1446",
+"ad": "Eski Doğanbey Köyü (Domatia)",
+"il": "Aydın",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z"
+},
+{
+"sid": "Y643",
+"ad": "Güvercinada Kalesi",
+"il": "Aydın",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z"
+},
+{
+"sid": "Y1393",
+"ad": "Öküz Mehmet Paşa Kervansarayı",
+"il": "Aydın",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z"
+},
+{
+"sid": "ISH02",
+"ad": "İshak Paşa Sarayı",
+"il": "Ağrı",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z"
+},
+{
+"sid": "Y1440",
+"ad": "Ayvalık Tarihi Kent Merkezi",
+"il": "Balıkesir",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z"
+},
+{
+"sid": "Y211",
+"ad": "Amasra Kalesi",
+"il": "Bartın",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z"
+},
+{
+"sid": "Y889",
+"ad": "Kemerdere Köprüsü",
+"il": "Bartın",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z"
+},
+{
+"sid": "Y888",
+"ad": "Kemere Köprüsü",
+"il": "Bartın",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z"
+},
+{
+"sid": "Y536",
+"ad": "Bayburt Kalesi",
+"il": "Bayburt",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z"
+},
+{
+"sid": "Y1409",
+"ad": "Vezirhan Köprülü Mehmed Paşa Külliyesi",
+"il": "Bilecik",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z"
 }
 ],
 "zaman_kagidi_kuyruk": [],
@@ -11582,6 +11358,356 @@
 "parti": "gz023",
 "bitti": "2026-12-19T02:45:24Z",
 "neden": "Akşamları eğlence mekânı olarak işletiliyor; okul gezisi için uygunluğu doğrulanamadı."
+},
+{
+"sid": "Y1016",
+"ad": "Ulucak Höyük",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Kazı sürüyor; alanın ziyaretçiye açık ve düzenli olduğu güvenilir kaynakla doğrulanamadı."
+},
+{
+"sid": "Y1027",
+"ad": "Çeşme-Bağlararası",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Kurtarma kazısı yapılmış kent içi alan; ziyaret düzenlemesi ve görülebilir kalıntılar güvenilir kaynakla doğrulanamadı."
+},
+{
+"sid": "Y1015",
+"ad": "Çukuriçi Höyük",
+"il": "İzmir",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Alan ziyarete düzenlenmemiş (yer sayfası da böyle belirtiyor)."
+},
+{
+"sid": "Y986",
+"ad": "Akarçay Tepe",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Karkamış/Birecik baraj alanında kurtarma kazısı yapılmış höyük; bugün görülebilirliği doğrulanamadı, ziyarete düzenlenmemiş."
+},
+{
+"sid": "Y976",
+"ad": "Ayanlar Höyük (Gre Hut)",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Kazı sürüyor; alanın ziyaretçiye açık ve düzenli olduğu güvenilir kaynakla doğrulanamadı."
+},
+{
+"sid": "Y675",
+"ad": "Gürcütepe",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Alan ziyarete düzenlenmemiş (yer sayfası da böyle belirtiyor)."
+},
+{
+"sid": "Y677",
+"ad": "Hacınebi Höyüğü",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Alan ziyarete düzenlenmemiş; yalnız uzaktan görülebiliyor."
+},
+{
+"sid": "Y977",
+"ad": "Harbetsuvan Tepesi",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Kazı sürüyor; alanın ziyaretçiye açık ve düzenli olduğu güvenilir kaynakla doğrulanamadı."
+},
+{
+"sid": "Y1134",
+"ad": "Hassek Höyük",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Baraj gölünün suları altında; yerinde görülemiyor, buluntular müzede."
+},
+{
+"sid": "Y1141",
+"ad": "Kazane Höyük",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Alan ziyarete düzenlenmemiş; yerinde görülebilen kalıntı ve erişim güvenilir kaynakla doğrulanamadı."
+},
+{
+"sid": "Y1142",
+"ad": "Kumartepe",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Baraj gölünün suları altında; yerinde görülemiyor, buluntular müzede."
+},
+{
+"sid": "Y993",
+"ad": "Kurban Höyük",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Baraj gölünün suları altında; yerinde görülemiyor, buluntular müzede."
+},
+{
+"sid": "Y676",
+"ad": "Lidar Höyük",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Baraj gölünün suları altında; yerinde görülemiyor, buluntular müzede."
+},
+{
+"sid": "Y999",
+"ad": "Mezraa-Teleilat Höyüğü",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Karkamış Barajı alanında kurtarma kazısı yapılmış höyük; bugün görülebilirliği doğrulanamadı."
+},
+{
+"sid": "Y670",
+"ad": "Nevalı Çori",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Baraj gölünün suları altında; yerinde görülemiyor, buluntular müzede."
+},
+{
+"sid": "Y612",
+"ad": "Sayburç",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Kazı sürüyor, alan köy evleri arasında ve ziyarete düzenlenmemiş."
+},
+{
+"sid": "Y655",
+"ad": "Sefertepe",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Alan ziyarete düzenlenmemiş; kazı sürüyor."
+},
+{
+"sid": "Y1199",
+"ad": "Sultantepe Höyüğü",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Höyük ziyarete düzenlenmemiş; ünlü tabletler Ankara'da müzede, yerinde görülebilen kalıntı doğrulanamadı."
+},
+{
+"sid": "Y985",
+"ad": "Tilbeş Höyük",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Birecik Barajı gölünde kalan bölümüne yalnız tekneyle ulaşılıyor; okul gezisine uygun değil."
+},
+{
+"sid": "Y991",
+"ad": "Titriş Höyük",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Alan ziyarete düzenlenmemiş; yerinde görülebilen kalıntı ve erişim güvenilir kaynakla doğrulanamadı."
+},
+{
+"sid": "Y1009",
+"ad": "Çakmaktepe",
+"il": "Şanlıurfa",
+"tur": "Ören Yeri",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Kazı sürüyor; alanın ziyaretçiye açık ve düzenli olduğu güvenilir kaynakla doğrulanamadı."
+},
+{
+"sid": "Y533",
+"ad": "Şeytan Kalesi",
+"il": "Ardahan",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Kale kanyonun ortasındaki sarp kayalık burunda, patikayla çıkılıyor; okul grubu için güvenli erişim doğrulanamadı."
+},
+{
+"sid": "Y614",
+"ad": "Ardanuç Kalesi (Gevhernik)",
+"il": "Artvin",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Kale dev bir kaya kütlesi üzerinde, tırmanış tehlikeli ve kazı sürüyor; okul grubu için güvenli erişim doğrulanamadı."
+},
+{
+"sid": "Y1405",
+"ad": "Artvin (Livane) Kalesi",
+"il": "Artvin",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Uzun süre askerî alanda kaldı; turizme açılıp gezilebilir olduğu güncel güvenilir kaynakla doğrulanamadı."
+},
+{
+"sid": "Y689",
+"ad": "Peterek Kalesi",
+"il": "Artvin",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Sarp kaya kütlesi üzerinde, çıkış zor ve alan ziyarete düzenlenmemiş."
+},
+{
+"sid": "Y1216",
+"ad": "Güvercin Köprüsü (Aisepos Köprüsü)",
+"il": "Balıkesir",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Kalıntılar ırmak yatağında, ziyaretçi düzenlemesi yok; güvenli gözlem noktası ve erişim doğrulanamadı."
+},
+{
+"sid": "Y1226",
+"ad": "Makestos (Sultançayır) Köprüsü",
+"il": "Balıkesir",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Kırsalda, ziyaretçi düzenlemesi yok; güvenli erişim güvenilir kaynakla doğrulanamadı."
+},
+{
+"sid": "Y1708",
+"ad": "Kozluk (Hezo) Kalesi",
+"il": "Batman",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Kayalık ve dik tepede, ziyarete düzenlenmemiş; güvenli erişim doğrulanamadı."
+},
+{
+"sid": "Y1709",
+"ad": "Bilecik Saat Kulesi",
+"il": "Bilecik",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Yapım tarihi ve yaptıran bilgisi güvenilir bir kaynakla doğrulanamadı."
+},
+{
+"sid": "Y1173",
+"ad": "Kiğı Kalesi",
+"il": "Bingöl",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Çevresi askerî güvenlik bölgesinde; ziyaret için izin gerekiyor."
+},
+{
+"sid": "Y702",
+"ad": "Adilcevaz Kalesi",
+"il": "Bitlis",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Restorasyon sürüyor (2021'de başladı); ziyarete açıldığı güncel güvenilir kaynakla doğrulanamadı."
+},
+{
+"sid": "Y246",
+"ad": "Bitlis Kalesi",
+"il": "Bitlis",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Kazı ve restorasyon sürüyor (Temmuz 2026 haberi: turizme açılması restorasyondan sonra); henüz ziyarete açık değil."
+},
+{
+"sid": "Y862",
+"ad": "El Aman Hanı",
+"il": "Bitlis",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Üniversite tarafından kültür merkezine dönüştürülüyor; restorasyonun bitip ziyarete açıldığı güncel kaynakla doğrulanamadı."
+},
+{
+"sid": "Y632",
+"ad": "Kef Kalesi",
+"il": "Bitlis",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Alan ziyarete düzenlenmemiş; tepeye çıkış dik ve yorucu, kazı sürüyor."
+},
+{
+"sid": "Y1757",
+"ad": "Asar Kalesi (Gerede)",
+"il": "Bolu",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T03:28:02Z",
+"parti": "gz024",
+"bitti": "2026-12-19T03:34:37Z",
+"neden": "Kayalık tepeye tırmanmak tehlikeli; yalnız uzaktan görülebiliyor."
 }
 ]
 }
