@@ -6249,183 +6249,7 @@
 "tur": "Kale & Tarihi Yapı"
 }
 ],
-"isleniyor": [
-{
-"sid": "Y1443",
-"ad": "Göynük Tarihi Kenti",
-"il": "Bolu",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T04:28:03Z"
-},
-{
-"sid": "Y1435",
-"ad": "Mudurnu Tarihi Çarşısı ve Konakları",
-"il": "Bolu",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T04:28:03Z"
-},
-{
-"sid": "Y829",
-"ad": "Susuz Han",
-"il": "Burdur",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T04:28:03Z"
-},
-{
-"sid": "Y830",
-"ad": "İncir Han",
-"il": "Burdur",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T04:28:03Z"
-},
-{
-"sid": "Y1238",
-"ad": "Abdal Köprüsü",
-"il": "Bursa",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T04:28:03Z"
-},
-{
-"sid": "Y1358",
-"ad": "Bursa Bedesteni",
-"il": "Bursa",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T04:28:03Z"
-},
-{
-"sid": "Y095",
-"ad": "Cumalıkızık Köyü",
-"il": "Bursa",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T04:28:03Z"
-},
-{
-"sid": "Y1465",
-"ad": "Emir Han (Bursa)",
-"il": "Bursa",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T04:28:03Z"
-},
-{
-"sid": "Y1470",
-"ad": "Eski Kaplıca (Bursa)",
-"il": "Bursa",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T04:28:03Z"
-},
-{
-"sid": "Y1359",
-"ad": "Fidan Han (Bursa)",
-"il": "Bursa",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T04:28:03Z"
-},
-{
-"sid": "Y269",
-"ad": "Irgandı Köprüsü",
-"il": "Bursa",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T04:28:03Z"
-},
-{
-"sid": "Y094",
-"ad": "Koza Han",
-"il": "Bursa",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T04:28:03Z"
-},
-{
-"sid": "Y1317",
-"ad": "Pirinç Hanı",
-"il": "Bursa",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T04:28:03Z"
-},
-{
-"sid": "Y1489",
-"ad": "Tophane Saat Kulesi (Bursa)",
-"il": "Bursa",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T04:28:03Z"
-},
-{
-"sid": "Y1471",
-"ad": "Yeni Kaplıca (Rüstem Paşa Hamamı)",
-"il": "Bursa",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T04:28:03Z"
-},
-{
-"sid": "Y832",
-"ad": "Ak Han (Denizli)",
-"il": "Denizli",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T04:28:03Z"
-},
-{
-"sid": "Y836",
-"ad": "Çardak Han",
-"il": "Denizli",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T04:28:03Z"
-},
-{
-"sid": "Y1348",
-"ad": "Deliller (Hüsrev Paşa) Hanı",
-"il": "Diyarbakır",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T04:28:03Z"
-},
-{
-"sid": "Y232",
-"ad": "Diyarbakır Surları",
-"il": "Diyarbakır",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T04:28:03Z"
-},
-{
-"sid": "Y235",
-"ad": "Eğil Kalesi ve Peygamber Türbeleri",
-"il": "Diyarbakır",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T04:28:03Z"
-},
-{
-"sid": "Y364",
-"ad": "Gazi Köşkü",
-"il": "Diyarbakır",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T04:28:03Z"
-},
-{
-"sid": "Y234",
-"ad": "Hasan Paşa Hanı",
-"il": "Diyarbakır",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T04:28:03Z"
-},
-{
-"sid": "Y260",
-"ad": "Malabadi Köprüsü",
-"il": "Diyarbakır",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T04:28:03Z"
-},
-{
-"sid": "Y233",
-"ad": "On Gözlü (Dicle) Köprüsü",
-"il": "Diyarbakır",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T04:28:03Z"
-},
-{
-"sid": "Y351",
-"ad": "Akçakoca (Ceneviz) Kalesi",
-"il": "Düzce",
-"tur": "Kale & Tarihi Yapı",
-"zaman": "2026-12-19T04:28:03Z"
-}
-],
+"isleniyor": [],
 "tamamlanan": [
 {
 "sid": "Y1452",
@@ -9883,6 +9707,231 @@
 "zaman": "2026-12-19T03:28:02Z",
 "parti": "gz024",
 "bitti": "2026-12-19T03:34:37Z"
+},
+{
+"sid": "Y1443",
+"ad": "Göynük Tarihi Kenti",
+"il": "Bolu",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T04:28:03Z",
+"parti": "gz025",
+"bitti": "2026-12-19T04:35:06Z"
+},
+{
+"sid": "Y1435",
+"ad": "Mudurnu Tarihi Çarşısı ve Konakları",
+"il": "Bolu",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T04:28:03Z",
+"parti": "gz025",
+"bitti": "2026-12-19T04:35:06Z"
+},
+{
+"sid": "Y829",
+"ad": "Susuz Han",
+"il": "Burdur",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T04:28:03Z",
+"parti": "gz025",
+"bitti": "2026-12-19T04:35:06Z"
+},
+{
+"sid": "Y830",
+"ad": "İncir Han",
+"il": "Burdur",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T04:28:03Z",
+"parti": "gz025",
+"bitti": "2026-12-19T04:35:06Z"
+},
+{
+"sid": "Y1238",
+"ad": "Abdal Köprüsü",
+"il": "Bursa",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T04:28:03Z",
+"parti": "gz025",
+"bitti": "2026-12-19T04:35:06Z"
+},
+{
+"sid": "Y1358",
+"ad": "Bursa Bedesteni",
+"il": "Bursa",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T04:28:03Z",
+"parti": "gz025",
+"bitti": "2026-12-19T04:35:06Z"
+},
+{
+"sid": "Y095",
+"ad": "Cumalıkızık Köyü",
+"il": "Bursa",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T04:28:03Z",
+"parti": "gz025",
+"bitti": "2026-12-19T04:35:06Z"
+},
+{
+"sid": "Y1465",
+"ad": "Emir Han (Bursa)",
+"il": "Bursa",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T04:28:03Z",
+"parti": "gz025",
+"bitti": "2026-12-19T04:35:06Z"
+},
+{
+"sid": "Y1470",
+"ad": "Eski Kaplıca (Bursa)",
+"il": "Bursa",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T04:28:03Z",
+"parti": "gz025",
+"bitti": "2026-12-19T04:35:06Z"
+},
+{
+"sid": "Y1359",
+"ad": "Fidan Han (Bursa)",
+"il": "Bursa",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T04:28:03Z",
+"parti": "gz025",
+"bitti": "2026-12-19T04:35:06Z"
+},
+{
+"sid": "Y269",
+"ad": "Irgandı Köprüsü",
+"il": "Bursa",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T04:28:03Z",
+"parti": "gz025",
+"bitti": "2026-12-19T04:35:06Z"
+},
+{
+"sid": "Y094",
+"ad": "Koza Han",
+"il": "Bursa",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T04:28:03Z",
+"parti": "gz025",
+"bitti": "2026-12-19T04:35:06Z"
+},
+{
+"sid": "Y1317",
+"ad": "Pirinç Hanı",
+"il": "Bursa",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T04:28:03Z",
+"parti": "gz025",
+"bitti": "2026-12-19T04:35:06Z"
+},
+{
+"sid": "Y1489",
+"ad": "Tophane Saat Kulesi (Bursa)",
+"il": "Bursa",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T04:28:03Z",
+"parti": "gz025",
+"bitti": "2026-12-19T04:35:06Z"
+},
+{
+"sid": "Y1471",
+"ad": "Yeni Kaplıca (Rüstem Paşa Hamamı)",
+"il": "Bursa",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T04:28:03Z",
+"parti": "gz025",
+"bitti": "2026-12-19T04:35:06Z"
+},
+{
+"sid": "Y832",
+"ad": "Ak Han (Denizli)",
+"il": "Denizli",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T04:28:03Z",
+"parti": "gz025",
+"bitti": "2026-12-19T04:35:06Z"
+},
+{
+"sid": "Y836",
+"ad": "Çardak Han",
+"il": "Denizli",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T04:28:03Z",
+"parti": "gz025",
+"bitti": "2026-12-19T04:35:06Z"
+},
+{
+"sid": "Y1348",
+"ad": "Deliller (Hüsrev Paşa) Hanı",
+"il": "Diyarbakır",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T04:28:03Z",
+"parti": "gz025",
+"bitti": "2026-12-19T04:35:06Z"
+},
+{
+"sid": "Y232",
+"ad": "Diyarbakır Surları",
+"il": "Diyarbakır",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T04:28:03Z",
+"parti": "gz025",
+"bitti": "2026-12-19T04:35:06Z"
+},
+{
+"sid": "Y235",
+"ad": "Eğil Kalesi ve Peygamber Türbeleri",
+"il": "Diyarbakır",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T04:28:03Z",
+"parti": "gz025",
+"bitti": "2026-12-19T04:35:06Z"
+},
+{
+"sid": "Y364",
+"ad": "Gazi Köşkü",
+"il": "Diyarbakır",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T04:28:03Z",
+"parti": "gz025",
+"bitti": "2026-12-19T04:35:06Z"
+},
+{
+"sid": "Y234",
+"ad": "Hasan Paşa Hanı",
+"il": "Diyarbakır",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T04:28:03Z",
+"parti": "gz025",
+"bitti": "2026-12-19T04:35:06Z"
+},
+{
+"sid": "Y260",
+"ad": "Malabadi Köprüsü",
+"il": "Diyarbakır",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T04:28:03Z",
+"parti": "gz025",
+"bitti": "2026-12-19T04:35:06Z"
+},
+{
+"sid": "Y233",
+"ad": "On Gözlü (Dicle) Köprüsü",
+"il": "Diyarbakır",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T04:28:03Z",
+"parti": "gz025",
+"bitti": "2026-12-19T04:35:06Z"
+},
+{
+"sid": "Y351",
+"ad": "Akçakoca (Ceneviz) Kalesi",
+"il": "Düzce",
+"tur": "Kale & Tarihi Yapı",
+"zaman": "2026-12-19T04:28:03Z",
+"parti": "gz025",
+"bitti": "2026-12-19T04:35:06Z"
 }
 ],
 "zaman_kagidi_kuyruk": [],
