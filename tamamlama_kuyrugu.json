@@ -2,182 +2,6 @@
  "aciklama": "Açıklama tamamlama kuyruğu (17 Ara 2026). Sırayla işlenir; bitenler tamamlanan listesine eklenir.",
  "kuyruk": [
   {
-   "sid": "Y128",
-   "ad": "Soli Pompeiopolis Antik Kenti",
-   "il": "Mersin",
-   "tur": "Ören Yeri",
-   "kelime": 69,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y280",
-   "ad": "Kekova Batık Kent",
-   "il": "Antalya",
-   "tur": "Ören Yeri",
-   "kelime": 69,
-   "is": "genislet"
-  },
-  {
-   "sid": "JAM01",
-   "ad": "Amasra Koyları",
-   "il": "Bartın",
-   "tur": "Koy & Plaj",
-   "kelime": 69,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y955",
-   "ad": "Arzen Antik Kenti",
-   "il": "Siirt",
-   "tur": "Ören Yeri",
-   "kelime": 69,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y1083",
-   "ad": "Bybassos Antik Kenti",
-   "il": "Muğla",
-   "tur": "Ören Yeri",
-   "kelime": 69,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y1106",
-   "ad": "Kisthene Antik Kenti",
-   "il": "Balıkesir",
-   "tur": "Ören Yeri",
-   "kelime": 69,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y1149",
-   "ad": "Chadisia Antik Kenti",
-   "il": "Samsun",
-   "tur": "Ören Yeri",
-   "kelime": 69,
-   "is": "genislet"
-  },
-  {
-   "sid": "AKE01",
-   "ad": "Karacasu Etnografya Müzesi",
-   "il": "Aydın",
-   "tur": "Müze",
-   "kelime": 70,
-   "is": "genislet"
-  },
-  {
-   "sid": "BYS01",
-   "ad": "Yenişehir Şemaki Evi Müzesi",
-   "il": "Bursa",
-   "tur": "Müze",
-   "kelime": 70,
-   "is": "genislet"
-  },
-  {
-   "sid": "NEM02",
-   "ad": "Necmi İğe Evi Etnografya Müzesi",
-   "il": "Edirne",
-   "tur": "Müze",
-   "kelime": 70,
-   "is": "genislet"
-  },
-  {
-   "sid": "AST01",
-   "ad": "Silifke Astım Mağarası",
-   "il": "Mersin",
-   "tur": "Doğal Alan",
-   "kelime": 70,
-   "is": "genislet"
-  },
-  {
-   "sid": "MER02",
-   "ad": "Mersin Müzesi",
-   "il": "Mersin",
-   "tur": "Müze",
-   "kelime": 70,
-   "is": "genislet"
-  },
-  {
-   "sid": "BSA04",
-   "ad": "Bodrum Sualtı Arkeoloji Müzesi",
-   "il": "Muğla",
-   "tur": "Müze",
-   "kelime": 70,
-   "is": "genislet"
-  },
-  {
-   "sid": "MFM01",
-   "ad": "Fethiye Müzesi",
-   "il": "Muğla",
-   "tur": "Müze",
-   "kelime": 70,
-   "is": "genislet"
-  },
-  {
-   "sid": "MTE01",
-   "ad": "Milas Taş Eserler Müzesi",
-   "il": "Muğla",
-   "tur": "Müze",
-   "kelime": 70,
-   "is": "genislet"
-  },
-  {
-   "sid": "MAL01",
-   "ad": "Malazgirt Müzesi",
-   "il": "Muş",
-   "tur": "Müze",
-   "kelime": 70,
-   "is": "genislet"
-  },
-  {
-   "sid": "KYY01",
-   "ad": "Kaymaklı Yeraltı Şehri",
-   "il": "Nevşehir",
-   "tur": "Yeraltı Şehri",
-   "kelime": 70,
-   "is": "genislet"
-  },
-  {
-   "sid": "SAK03",
-   "ad": "Sivas Atatürk ve Kongre Müzesi",
-   "il": "Sivas",
-   "tur": "Müze",
-   "kelime": 70,
-   "is": "genislet"
-  },
-  {
-   "sid": "NDA01",
-   "ad": "Davraz Kayak Merkezi",
-   "il": "Isparta",
-   "tur": "Kayak Merkezi",
-   "kelime": 70,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y135",
-   "ad": "Tarsus Kleopatra Kapısı ve Antik Yol",
-   "il": "Mersin",
-   "tur": "Ören Yeri",
-   "kelime": 70,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y176",
-   "ad": "Loryma Antik Kenti",
-   "il": "Muğla",
-   "tur": "Ören Yeri",
-   "kelime": 70,
-   "is": "genislet"
-  },
-  {
-   "sid": "Y240",
-   "ad": "Soğmatar Antik Kenti",
-   "il": "Şanlıurfa",
-   "tur": "Ören Yeri",
-   "kelime": 70,
-   "is": "genislet"
-  },
-  {
    "sid": "Y276",
    "ad": "Sultanahmet Meydanı (Hipodrom)",
    "il": "İstanbul",
@@ -5667,5 +5491,204 @@
    "tarih": "2026-12-19 07:55"
   }
  ],
- "isleniyor": []
+ "isleniyor": [
+  {
+   "sid": "Y128",
+   "ad": "Soli Pompeiopolis Antik Kenti",
+   "il": "Mersin",
+   "tur": "Ören Yeri",
+   "kelime": 69,
+   "is": "genislet",
+   "tarih": "2026-12-19T08:43Z"
+  },
+  {
+   "sid": "Y280",
+   "ad": "Kekova Batık Kent",
+   "il": "Antalya",
+   "tur": "Ören Yeri",
+   "kelime": 69,
+   "is": "genislet",
+   "tarih": "2026-12-19T08:43Z"
+  },
+  {
+   "sid": "JAM01",
+   "ad": "Amasra Koyları",
+   "il": "Bartın",
+   "tur": "Koy & Plaj",
+   "kelime": 69,
+   "is": "genislet",
+   "tarih": "2026-12-19T08:43Z"
+  },
+  {
+   "sid": "Y955",
+   "ad": "Arzen Antik Kenti",
+   "il": "Siirt",
+   "tur": "Ören Yeri",
+   "kelime": 69,
+   "is": "genislet",
+   "tarih": "2026-12-19T08:43Z"
+  },
+  {
+   "sid": "Y1083",
+   "ad": "Bybassos Antik Kenti",
+   "il": "Muğla",
+   "tur": "Ören Yeri",
+   "kelime": 69,
+   "is": "genislet",
+   "tarih": "2026-12-19T08:43Z"
+  },
+  {
+   "sid": "Y1106",
+   "ad": "Kisthene Antik Kenti",
+   "il": "Balıkesir",
+   "tur": "Ören Yeri",
+   "kelime": 69,
+   "is": "genislet",
+   "tarih": "2026-12-19T08:43Z"
+  },
+  {
+   "sid": "Y1149",
+   "ad": "Chadisia Antik Kenti",
+   "il": "Samsun",
+   "tur": "Ören Yeri",
+   "kelime": 69,
+   "is": "genislet",
+   "tarih": "2026-12-19T08:43Z"
+  },
+  {
+   "sid": "AKE01",
+   "ad": "Karacasu Etnografya Müzesi",
+   "il": "Aydın",
+   "tur": "Müze",
+   "kelime": 70,
+   "is": "genislet",
+   "tarih": "2026-12-19T08:43Z"
+  },
+  {
+   "sid": "BYS01",
+   "ad": "Yenişehir Şemaki Evi Müzesi",
+   "il": "Bursa",
+   "tur": "Müze",
+   "kelime": 70,
+   "is": "genislet",
+   "tarih": "2026-12-19T08:43Z"
+  },
+  {
+   "sid": "NEM02",
+   "ad": "Necmi İğe Evi Etnografya Müzesi",
+   "il": "Edirne",
+   "tur": "Müze",
+   "kelime": 70,
+   "is": "genislet",
+   "tarih": "2026-12-19T08:43Z"
+  },
+  {
+   "sid": "AST01",
+   "ad": "Silifke Astım Mağarası",
+   "il": "Mersin",
+   "tur": "Doğal Alan",
+   "kelime": 70,
+   "is": "genislet",
+   "tarih": "2026-12-19T08:43Z"
+  },
+  {
+   "sid": "MER02",
+   "ad": "Mersin Müzesi",
+   "il": "Mersin",
+   "tur": "Müze",
+   "kelime": 70,
+   "is": "genislet",
+   "tarih": "2026-12-19T08:43Z"
+  },
+  {
+   "sid": "BSA04",
+   "ad": "Bodrum Sualtı Arkeoloji Müzesi",
+   "il": "Muğla",
+   "tur": "Müze",
+   "kelime": 70,
+   "is": "genislet",
+   "tarih": "2026-12-19T08:43Z"
+  },
+  {
+   "sid": "MFM01",
+   "ad": "Fethiye Müzesi",
+   "il": "Muğla",
+   "tur": "Müze",
+   "kelime": 70,
+   "is": "genislet",
+   "tarih": "2026-12-19T08:43Z"
+  },
+  {
+   "sid": "MTE01",
+   "ad": "Milas Taş Eserler Müzesi",
+   "il": "Muğla",
+   "tur": "Müze",
+   "kelime": 70,
+   "is": "genislet",
+   "tarih": "2026-12-19T08:43Z"
+  },
+  {
+   "sid": "MAL01",
+   "ad": "Malazgirt Müzesi",
+   "il": "Muş",
+   "tur": "Müze",
+   "kelime": 70,
+   "is": "genislet",
+   "tarih": "2026-12-19T08:43Z"
+  },
+  {
+   "sid": "KYY01",
+   "ad": "Kaymaklı Yeraltı Şehri",
+   "il": "Nevşehir",
+   "tur": "Yeraltı Şehri",
+   "kelime": 70,
+   "is": "genislet",
+   "tarih": "2026-12-19T08:43Z"
+  },
+  {
+   "sid": "SAK03",
+   "ad": "Sivas Atatürk ve Kongre Müzesi",
+   "il": "Sivas",
+   "tur": "Müze",
+   "kelime": 70,
+   "is": "genislet",
+   "tarih": "2026-12-19T08:43Z"
+  },
+  {
+   "sid": "NDA01",
+   "ad": "Davraz Kayak Merkezi",
+   "il": "Isparta",
+   "tur": "Kayak Merkezi",
+   "kelime": 70,
+   "is": "genislet",
+   "tarih": "2026-12-19T08:43Z"
+  },
+  {
+   "sid": "Y135",
+   "ad": "Tarsus Kleopatra Kapısı ve Antik Yol",
+   "il": "Mersin",
+   "tur": "Ören Yeri",
+   "kelime": 70,
+   "is": "genislet",
+   "tarih": "2026-12-19T08:43Z"
+  },
+  {
+   "sid": "Y176",
+   "ad": "Loryma Antik Kenti",
+   "il": "Muğla",
+   "tur": "Ören Yeri",
+   "kelime": 70,
+   "is": "genislet",
+   "tarih": "2026-12-19T08:43Z"
+  },
+  {
+   "sid": "Y240",
+   "ad": "Soğmatar Antik Kenti",
+   "il": "Şanlıurfa",
+   "tur": "Ören Yeri",
+   "kelime": 70,
+   "is": "genislet",
+   "tarih": "2026-12-19T08:43Z"
+  }
+ ]
 }
